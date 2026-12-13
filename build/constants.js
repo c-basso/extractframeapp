@@ -76,6 +76,15 @@ const MS_VALIDATE = 'E15B500A4986A32DDDF23064D5A94A0F';
 /** App Store id and listing URL, the same for all locales. */
 const APP_ID = '6743497797';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
+/**
+ * The App Store link on the pages: a campaign link, so App Store Connect → Acquisition → Campaigns shows the
+ * downloads that came from the site (`pt` = provider token of the developer account, `ct` = campaign name).
+ * Every link is its own campaign, `<language>_<page>_<place>`: `en_home_hero`, `ru_hub_header`, `de_g_pdf_inline`
+ * (a guide: `ct` in its JSON). The tool fills `{lang}`; `{page_key}` and the place are filled in the templates
+ * (`{{header.download_url|fill:place=hero|attr}}`). JSON-LD and llms.txt keep the plain APP_STORE_URL.
+ */
+const APP_STORE_PROVIDER_TOKEN = '118672082';
+const APP_STORE_CAMPAIGN_URL = `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct={lang}_{page_key}_{place}&mt=8`;
 
 const FOOTER_PRIVACY_URL = 'https://extractframeapp.com/privacy.html';
 const FOOTER_TERMS_URL = 'https://extractframeapp.com/terms.html';
@@ -159,6 +168,13 @@ const STRUCTURED_DATA = {
 const GUIDES_PATH = 'guides/';
 const GUIDES_DIR = path.join(__dirname, 'guides');
 const GUIDE_LANGUAGES = LANGUAGES;
+/**
+ * Guide languages that are built but not offered to search engines: `noindex, follow`, no hreflang, not in the
+ * sitemap, no guide cards on their home page. Picked 2026-12-13 from Search Console (90 days): 0 clicks and
+ * under 35 impressions for all guides of the language. Remove a language here to announce its guides again.
+ */
+const GUIDE_NOINDEX_LANGUAGES = ['ta', 'bn', 'te', 'ml'];
+const GUIDES_INDEXED_LANGUAGES = GUIDE_LANGUAGES.filter((lang) => !GUIDE_NOINDEX_LANGUAGES.includes(lang));
 const guidesPathFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_PATH : `${lang}/${GUIDES_PATH}`);
 const guidesDirFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang));
 const guideSlugsCache = new Map();
@@ -179,13 +195,13 @@ const GUIDES_HUB_URL = guideHubUrl();
 /** A guide is announced with the same hreflang as the home page of its language. */
 const hreflangOf = (lang) => URLS.find(({ code }) => code === lang).hreflang;
 const getGuideHubAlternates = () =>
-    GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideHubUrl(lang) }));
+    GUIDES_INDEXED_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideHubUrl(lang) }));
 let guideGroups = null;
-/** English slug → the versions of that guide, one per language. */
+/** English slug → the versions of that guide, one per indexed language. */
 const getGuideGroups = () => {
     if (!guideGroups) {
         guideGroups = new Map();
-        for (const lang of GUIDE_LANGUAGES) {
+        for (const lang of GUIDES_INDEXED_LANGUAGES) {
             for (const slug of getGuideSlugs(lang)) {
                 const key = lang === DEFAULT_LANGUAGE
                     ? slug
@@ -202,8 +218,8 @@ const getGuideAlternates = (slug, lang = DEFAULT_LANGUAGE) => {
     const group = [...getGuideGroups().values()].find((versions) => versions.some((v) => v.lang === lang && v.slug === slug));
     return (group || [{ lang, slug }]).map((v) => ({ lang: v.lang, hreflang: hreflangOf(v.lang), url: guideUrlForSlug(v.slug, v.lang) }));
 };
-const GUIDE_HUBS = GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
-const GUIDE_URLS = GUIDE_LANGUAGES.flatMap((lang) =>
+const GUIDE_HUBS = GUIDES_INDEXED_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
+const GUIDE_URLS = GUIDES_INDEXED_LANGUAGES.flatMap((lang) =>
     getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
 );
 
@@ -219,6 +235,7 @@ module.exports = {
     EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
     APP_ID,
     APP_STORE_URL,
+    APP_STORE_CAMPAIGN_URL,
     SOFTWARE_APPLICATION_AGGREGATE_RATING,
     STRUCTURED_DATA,
     FOOTER_PRIVACY_URL,
@@ -230,6 +247,7 @@ module.exports = {
     APP_ICON_URL,
     GUIDES_DIR,
     GUIDE_LANGUAGES,
+    GUIDE_NOINDEX_LANGUAGES,
     GUIDE_HUBS,
     GUIDE_URLS,
     GUIDES_HUB_URL,

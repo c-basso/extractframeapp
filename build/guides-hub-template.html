@@ -23,7 +23,7 @@
             <span class="eyebrow">{{guides.hub.eyebrow}}</span>
             <h1>{{guides.hub.h1}}</h1>
             <p>{{guides.hub.intro}}</p>
-            <p style="margin-top:26px"><a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hub"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="174" height="58" style="margin:0 auto"></a></p>
+            <p style="margin-top:26px"><a class="appstore-badge" href="{{header.download_url|fill:place=hero|attr}}" rel="noopener" data-cta="hub"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="174" height="58" style="margin:0 auto"></a></p>
         </div>
     </section>
     <section class="section" style="padding-top:24px">
@@ -47,7 +47,7 @@
                     <h2>{{guides.labels.final_cta_title}}</h2>
                     <p>{{guides.labels.final_cta_text}}</p>
                     <div class="cta-actions">
-                        <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hub-final"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy"></a>
+                        <a class="appstore-badge" href="{{header.download_url|fill:place=final|attr}}" rel="noopener" data-cta="hub-final"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy"></a>
                     </div>
                 </div>
                 <div class="cta-phones" aria-hidden="true">

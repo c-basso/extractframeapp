@@ -13,7 +13,7 @@
             <a href="{{nav.home_url}}#faq">{{nav.faq}}</a>
         </nav>
         {{/if}}
-        <a class="appstore-badge header-cta" href="{{header.download_url}}" rel="noopener" data-cta="header">
+        <a class="appstore-badge header-cta" href="{{header.download_url|fill:place=header|attr}}" rel="noopener" data-cta="header">
             <img src="/img/download.svg" alt="{{hero.download_alt}}" width="120" height="40" style="height:40px">
         </a>
     </div>

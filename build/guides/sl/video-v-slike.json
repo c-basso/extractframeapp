@@ -1,5 +1,6 @@
 {
   "priority": 5,
+  "ct": "g_multi",
   "translation_of": "extract-multiple-frames-from-video",
   "keyword": "video v slike",
   "keywords": "video v slike, več slik iz videa, video slike, razdeliti video na slike",

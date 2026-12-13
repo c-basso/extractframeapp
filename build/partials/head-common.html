@@ -3,7 +3,12 @@
     <title>{{meta.title}}</title>
     <meta name="description" content="{{meta.description}}">
     <meta name="author" content="{{meta.author}}">
+    {{#if meta.indexable}}
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    {{/if}}
+    {{#if meta.noindex}}
+    <meta name="robots" content="noindex, follow">
+    {{/if}}
     {{#if page.home}}
     <meta name="application-name" content="{{header.app_name}}">
     <meta name="apple-mobile-web-app-title" content="{{header.app_name}}">
@@ -51,10 +56,12 @@
     <meta name="twitter:image:height" content="{{meta.og_image_height}}">
 
     <link rel="canonical" href="{{meta.canonical}}">
+    {{#if meta.indexable}}
     {{#each meta.alternate_languages as |alt|}}
     <link rel="alternate" hreflang="{{alt.hreflang}}" href="{{alt.url}}" />
     {{/each}}
     <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
+    {{/if}}
     <meta name="theme-color" content="#0d0a1c">
     <meta name="color-scheme" content="dark">
     <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">

@@ -1,5 +1,6 @@
 {
   "priority": 7,
+  "ct": "g_clear",
   "keyword": "clear picture from a video",
   "keywords": "clear picture from a video, how to get a high quality picture from a video, how to get a clear picture from a video on iphone, high quality frame from video, extract high quality image from video, how to get a good photo from a video iphone",
   "title": "How to Get a Clear, High-Quality Picture From a Video",
@@ -52,7 +53,7 @@
       }
     ]
   },
-  "body_html": "<h2>Record for better stills next time</h2><ul><li><strong>Use 4K.</strong> More pixels per frame means more detail and room to crop (Settings → Camera → Record Video).</li><li><strong>Use 60 fps for action.</strong> More frames to choose from and shorter exposure per frame means less blur.</li><li><strong>Add light.</strong> Daylight or a bright room makes the biggest difference to sharpness.</li><li><strong>Hold steady.</strong> Brace your elbows or use a stand; camera shake blurs every frame.</li></ul><h2>Should I upscale or \"enhance\" the frame?</h2><p>AI upscalers can make a small frame look bigger, but they invent detail. Start from the best real frame first — extracted at the video's own resolution — and only enhance if you really need a larger print.</p><p>Choosing between formats? Read <a href=\"/guides/video-to-jpg-png-heic-iphone/\">video to JPG, PNG or HEIC</a> or the blog's <a href=\"/guides/heic-vs-jpg-exporting-frames/\">HEIC vs JPG for exported frames</a>.</p>",
+  "body_html": "<h2>Record for better stills next time</h2><ul><li><strong>Use 4K.</strong> More pixels per frame means more detail and room to crop (Settings → Camera → Record Video).</li><li><strong>Use 60 fps for action.</strong> More frames to choose from and shorter exposure per frame means less blur.</li><li><strong>Add light.</strong> Daylight or a bright room makes the biggest difference to sharpness.</li><li><strong>Hold steady.</strong> Brace your elbows or use a stand; camera shake blurs every frame.</li></ul><h2>Should I upscale or \"enhance\" the frame?</h2><p>AI upscalers can make a small frame look bigger, but they invent detail. Start from the best real frame first — extracted at the video's own resolution — and only enhance if you really need a larger print.</p><p>Choosing between formats? Read <a href=\"/guides/video-to-jpg-png-heic-iphone/\">video to JPG, PNG or HEIC</a> or <a href=\"/guides/heic-vs-jpg-exporting-frames/\">HEIC vs JPG for exported frames</a>.</p>",
   "faq": [
     {
       "question": "Can a picture from a video be as good as a photo?",

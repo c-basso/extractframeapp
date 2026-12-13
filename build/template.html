@@ -20,7 +20,7 @@
     <section class="hero" data-hero>
         <div class="container hero-grid">
             <div class="hero-copy">
-                <a class="hero-pill" href="{{header.download_url}}" rel="noopener" data-cta="hero-pill">
+                <a class="hero-pill" href="{{header.download_url|fill:place=pill|attr}}" rel="noopener" data-cta="hero-pill">
                     <img src="/img/app-icon-192.webp" alt="{{hero.logo_alt}}" width="24" height="24">
                     <span>{{header.app_name}}</span>
                     <span class="pill-sep" aria-hidden="true"></span>
@@ -29,7 +29,7 @@
                 <h1>{{hero.title_html}}</h1>
                 <p class="lead">{{hero.subtitle}}</p>
                 <div class="hero-cta">
-                    <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hero">
+                    <a class="appstore-badge" href="{{header.download_url|fill:place=hero|attr}}" rel="noopener" data-cta="hero">
                         <img src="/img/download.svg" alt="{{hero.download_alt}}" width="162" height="54" fetchpriority="high">
                     </a>
                     <div class="rating" aria-label="{{meta.rating_value}} / 5">
@@ -69,7 +69,7 @@
                         <h2>{{download.title}}</h2>
                         <p>{{hero.entity_definition}}</p>
                     </div>
-                    <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="download">
+                    <a class="appstore-badge" href="{{header.download_url|fill:place=download|attr}}" rel="noopener" data-cta="download">
                         <img src="/img/download.svg" alt="{{hero.download_alt}}" width="174" height="58" loading="lazy">
                     </a>
                 </div>
@@ -165,7 +165,7 @@
                 {{/each}}
             </ol>
             {{#if how.cta}}
-            <p class="center"><a class="btn btn-primary" href="{{header.download_url}}" rel="noopener" data-cta="how">{{how.cta}}</a></p>
+            <p class="center"><a class="btn btn-primary" href="{{header.download_url|fill:place=how|attr}}" rel="noopener" data-cta="how">{{how.cta}}</a></p>
             {{/if}}
         </div>
     </section>
@@ -223,7 +223,7 @@
                     <h2>{{cta.title}}</h2>
                     <p>{{cta.text}}</p>
                     <div class="cta-actions">
-                        <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="final">
+                        <a class="appstore-badge" href="{{header.download_url|fill:place=final|attr}}" rel="noopener" data-cta="final">
                             <img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy">
                         </a>
                         <div class="qr">

@@ -1,5 +1,6 @@
 {
   "priority": 8,
+  "ct": "g_formats",
   "keyword": "video to JPG / PNG converter",
   "keywords": "video to JPG / PNG converter, video to jpg converter high quality, video to jpg, video to png, video to png frames, video to heic, convert video to image iphone, video to image converter app",
   "title": "Video to JPG, PNG or HEIC on iPhone: High-Quality Frames",
@@ -17,7 +18,7 @@
     "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
     "hide_in_article": true
   },
-  "intro_html": "<h2>JPG vs PNG vs HEIC for video frames</h2><table><thead><tr><th>Format</th><th>Quality</th><th>File size</th><th>Best for</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Very good (lossy)</td><td>Small</td><td>Messages, social media, email, websites — works everywhere</td></tr><tr><td><strong>PNG</strong></td><td>Lossless</td><td>Largest</td><td>Editing, thumbnails with text, collages, anything you'll re-save</td></tr><tr><td><strong>HEIC</strong></td><td>Excellent (efficient)</td><td>Smallest for the quality</td><td>Keeping in your Apple Photos library, iPhone-to-Mac workflows</td></tr></tbody></table><p>Not sure? Pick <strong>JPG</strong> for sharing and <strong>PNG</strong> for anything you'll edit. Our blog covers the trade-offs in depth: <a href=\"/guides/heic-vs-jpg-exporting-frames/\">HEIC vs JPG when exporting frames</a>.</p><h2>Why not an online video-to-JPG converter?</h2><ul><li>You have to upload the full video — slow on mobile data and not great for private clips.</li><li>Many convert at fixed intervals, so you get hundreds of images but maybe not the moment you wanted.</li><li>Free tiers often cap file size or add watermarks.</li></ul>",
+  "intro_html": "<h2>JPG vs PNG vs HEIC for video frames</h2><table><thead><tr><th>Format</th><th>Quality</th><th>File size</th><th>Best for</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Very good (lossy)</td><td>Small</td><td>Messages, social media, email, websites — works everywhere</td></tr><tr><td><strong>PNG</strong></td><td>Lossless</td><td>Largest</td><td>Editing, thumbnails with text, collages, anything you'll re-save</td></tr><tr><td><strong>HEIC</strong></td><td>Excellent (efficient)</td><td>Smallest for the quality</td><td>Keeping in your Apple Photos library, iPhone-to-Mac workflows</td></tr></tbody></table><p>Not sure? Pick <strong>JPG</strong> for sharing and <strong>PNG</strong> for anything you'll edit. The trade-offs in depth: <a href=\"/guides/heic-vs-jpg-exporting-frames/\">HEIC vs JPG when exporting frames</a>.</p><h2>Why not an online video-to-JPG converter?</h2><ul><li>You have to upload the full video — slow on mobile data and not great for private clips.</li><li>Many convert at fixed intervals, so you get hundreds of images but maybe not the moment you wanted.</li><li>Free tiers often cap file size or add watermarks.</li></ul>",
   "steps": {
     "heading": "How to convert video frames to JPG, PNG or HEIC on iPhone",
     "total_time": "PT1M",

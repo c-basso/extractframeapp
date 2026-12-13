@@ -1,5 +1,6 @@
 {
   "priority": 5,
+  "ct": "g_multi",
   "translation_of": "extract-multiple-frames-from-video",
   "keyword": "视频提取帧",
   "keywords": "视频提取帧, 视频提取帧, 视频逐帧提取图片, 视频转图片帧, 视频提取图片",

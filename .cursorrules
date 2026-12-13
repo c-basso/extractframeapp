@@ -32,4 +32,5 @@
 ## Landing + guides content rules
 
 - Every locale JSON is complete (`localeFallback: false`): a key that is missing is simply not on the page.
+- App Store links are campaign links (`APP_STORE_CAMPAIGN_URL`): print them as `{{header.download_url|fill:place=<place>|attr}}`; the campaign name is `<lang>_<page>_<place>`, a guide's page code is `ct` in its JSON (new guide → new short `ct`, translations reuse it).
 - A homepage FAQ item links to a guide through `guide` (the slug); the build warns when the guide doesn't exist.

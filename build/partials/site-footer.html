@@ -7,7 +7,7 @@
                     <span>{{header.app_name}}</span>
                 </a>
                 <p>{{footer.developer_info}}</p>
-                <p><a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="footer"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="150" height="50" style="height:50px" loading="lazy"></a></p>
+                <p><a class="appstore-badge" href="{{header.download_url|fill:place=footer|attr}}" rel="noopener" data-cta="footer"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="150" height="50" style="height:50px" loading="lazy"></a></p>
             </div>
             {{#if footer.guides}}
             <div>
@@ -23,7 +23,7 @@
                 <h4>{{header.app_name}}</h4>
                 <ul>
                     {{#if footer.guides_hub_url}}<li><a href="{{footer.guides_hub_url}}">{{footer.guides_text}}</a></li>{{/if}}
-                    <li><a href="{{header.download_url}}" rel="noopener">App Store</a></li>
+                    <li><a href="{{header.download_url|fill:place=footer_link|attr}}" rel="noopener">App Store</a></li>
                     <li><a href="{{footer.privacy_url}}">{{footer.privacy_text}}</a></li>
                     <li><a href="{{footer.terms_url}}">{{footer.terms_text}}</a></li>
                     <li><a href="{{meta.support_url}}">{{footer.support_text}}</a></li>
@@ -41,7 +41,7 @@
     </div>
 </footer>
 
-<a class="sticky-cta" href="{{header.download_url}}" rel="noopener" data-cta="sticky" aria-label="{{hero.download_alt}}">
+<a class="sticky-cta" href="{{header.download_url|fill:place=sticky|attr}}" rel="noopener" data-cta="sticky" aria-label="{{hero.download_alt}}">
     <img class="sticky-icon" src="/img/app-icon-192.webp" alt="" width="48" height="48" loading="lazy">
     <span class="sticky-text"><b>{{header.app_name}}</b><span>{{sticky.text}}</span></span>
     <img class="sticky-badge" src="/img/download.svg" alt="" width="120" height="40" loading="lazy">
