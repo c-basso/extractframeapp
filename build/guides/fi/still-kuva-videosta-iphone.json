@@ -1,0 +1,76 @@
+{
+  "priority": 3,
+  "translation_of": "save-frame-from-video-iphone",
+  "keyword": "still kuva videosta iPhone",
+  "keywords": "still kuva videosta iPhone, still kuva videosta iphone, still kuva videosta, tallenna ruutu videosta kuvana",
+  "title": "Still-kuva videosta iPhonella ja sen tallentaminen",
+  "description": "Näin tallennat still-kuvan videosta valokuvana iPhonella: iOS 27 -toiminto ja tapa vanhemmalle iOS:lle tai monelle ruudulle JPG-, PNG- tai HEIC-muodossa.",
+  "h1": "Näin tallennat still-kuvan videosta iPhonella",
+  "nav_title": "Still-kuva videosta",
+  "eyebrow": "still kuva videosta iPhone",
+  "card_title": "Still-kuva videosta valokuvaksi",
+  "card_summary": "Vie oikea ruutu Kuviin tai Tiedostoihin muuttamatta alkuperäistä videota.",
+  "lead": "Tiedät tarkalleen, minkä ruudun haluat. Haluat vain sen tavallisena valokuvana muiden joukkoon. Näin se onnistuu iPhonella.",
+  "quick_answer": "iOS 27 ja uudempi: avaa video Kuvissa, pysäytä ja tallenna ruutu •••-valikosta. Vanhempi iOS tai monta ruutua, PNG, ZIP tai PDF: jaa video Video To Photo – Grab Frameen, tallenna ruudut ja vie ne Kuviin tai Tiedostoihin.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Tapa 1: iOS 27:n sisäänrakennettu toiminto</h2><ol><li>Avaa video Kuvissa ja pysäytä haluamaasi ruutuun (vedä nauhaa osuaksesi tarkasti).</li><li>Napauta oikeassa yläkulmassa <strong>•••</strong>.</li><li>Valitse ruudun tallennus kuvana (<em>Save Video Frame as Photo</em>).</li></ol><p>Saat kuvan videon tarkkuudella HEIF- tai JPG-muodossa (kameran asetusten mukaan). Huomaa: <strong>yksi ruutu kerrallaan</strong>, ja kuva saa <strong>videon päivämäärän</strong>. Etsi se videon vierestä, ei Viimeisimpien ylhäältä.</p><h2>Tapa 2: monta ruutua tai iOS 26 ja vanhempi</h2><p>Vanhemmissa versioissa ei ole sisäänrakennettua toimintoa, vain näyttökuva (<a href=\"/fi/guides/nayttokuva-videosta-iphone/\">miksi se heikentää laatua</a>). iOS 27:ssäkin sovellus on nopeampi, kun haluat ruutusarjan, PNG:n tai ZIP/PDF:n.</p>",
+  "steps": {
+    "heading": "Näin tallennat ruudun Video To Photo – Grab Framella",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Jaa video Kuvista",
+        "text": "Avaa video, napauta Jaa ja valitse sovellus. Ruutunäkymä aukeaa heti.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+      },
+      {
+        "name": "Etsi ruutu ja tallenna",
+        "text": "Vedä hetkeen ja napauta tallenna. Laskuri näyttää, montako ruutua sinulla on.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+      },
+      {
+        "name": "Valitse muoto",
+        "text": "Napauta Vie. JPEG jakamiseen, PNG häviöttömästi, HEIC kevyt ja tarkka.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Vientinäkymä, jossa JPEG, PNG, HEIC ja tiedostot, ZIP tai PDF"
+      },
+      {
+        "name": "Tallenna Kuviin tai Tiedostoihin",
+        "text": "Jaa-valikosta tallennat kirjastoon tai Tiedostoihin tai lähetät suoraan keskusteluun.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "iOS:n Jaa-valikko vie ruutujen ZIPin"
+      }
+    ]
+  },
+  "body_html": "<h2>Minne tallennettu ruutu menee?</h2><ul><li><strong>Kuvakirjasto</strong>: muokkaa, jaa ja tulosta kuten mitä tahansa kuvaa.</li><li><strong>Tiedostot</strong>: iCloud Drive tai Omalla iPhonella, kätevä työdokumenteille.</li><li><strong>Muut sovellukset</strong>: WhatsApp, Messenger, Instagram, sähköposti Jaa-valikosta.</li></ul><h2>Monta ruutua kerralla</h2><p>Tallenna kaikki tarvitsemasi ruudut ennen vientiä ja vie ne yhdessä erillisinä tiedostoina, <strong>ZIPinä</strong> tai <strong>PDF:nä</strong>. Katso myös <a href=\"/fi/guides/kuvia-videosta/\">kuvia videosta</a>.</p><h2>Jatka myöhemmin</h2><p>Jokainen video tallentuu projektiksi, joten voit jatkaa seuraavana päivänä etsimättä videota uudelleen.</p>",
+  "faq": [
+    {
+      "question": "Voiko Kuvat-sovellus tallentaa ruudun videosta?",
+      "answer": "iOS 27:stä alkaen voi: pysäytä ja tallenna •••-valikosta. Yksi ruutu kerrallaan, HEIF- tai JPG-muodossa. Ennen iOS 27:ää oli vain näyttökuva."
+    },
+    {
+      "question": "Muuttuuko alkuperäinen videoni?",
+      "answer": "Ei. Sovellus lukee videon ja luo uusia kuvatiedostoja. Video Kuvissa pysyy samana."
+    },
+    {
+      "question": "Toimiiko se ilman verkkoyhteyttä?",
+      "answer": "Toimii. Ruudut otetaan videosta iPhonella, joten internetiä ei tarvita eikä mitään ladata palvelimelle."
+    }
+  ],
+  "related": [
+    "kuva-videosta-iphone",
+    "kuvia-videosta",
+    "video-jpg-png"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "priority": 8,
+  "translation_of": "video-to-jpg-png-heic-iphone",
+  "keyword": "video to jpg",
+  "keywords": "video to jpg, video to jpg converter, видео в jpg, video to png, video to heic",
+  "title": "Видео в JPG, PNG или HEIC на iPhone",
+  "description": "Запазете кадри от видео като JPG, PNG или HEIC на iPhone. Кога кой формат да изберете и как да експортирате във Файлове, ZIP или PDF.",
+  "h1": "Видео в JPG, PNG или HEIC на iPhone",
+  "nav_title": "Видео в JPG/PNG",
+  "eyebrow": "video to jpg",
+  "card_title": "Видео в JPG, PNG или HEIC",
+  "card_summary": "За какво е всеки формат и как да експортирате кадрите.",
+  "lead": "Видеото не може просто да се превърне в един JPG: снимката винаги идва от избран кадър. Въпросът е в какъв формат да я запазите: JPG, PNG или HEIC. Всеки има своето място.",
+  "quick_answer": "Изберете кадъра във Video To Photo – Grab Frame и експортирайте в JPG (отваря се навсякъде), PNG (без загуби, за обработка) или HEIC (малки файлове, за устройства на Apple). Много кадри наведнъж можете да запазите във Файлове, ZIP или PDF.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: най-добрият момент от всяко видео",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Кой формат да изберете?</h2><table><thead><tr><th>Формат</th><th>Предимство</th><th>Кога</th></tr></thead><tbody><tr><td>JPG</td><td>Работи навсякъде</td><td>Споделяне, имейл, уеб</td></tr><tr><td>PNG</td><td>Без загуби</td><td>Обработка, thumbnail, текст върху снимката</td></tr><tr><td>HEIC</td><td>Малък файл</td><td>Библиотеката Снимки, устройства на Apple</td></tr></tbody></table><h2>Вграденият начин (iOS 27)</h2><p>От iOS 27 приложението Снимки може само да запази кадър: отворете видеото, поставете го на пауза в точния момент, докоснете <strong>•••</strong> и изберете <em>Save Video Frame as Photo</em>. Снимката се запазва във формат HEIF или JPG с датата на видеото. По един кадър наведнъж.</p><p>Снимки не предлага нито PNG, нито групово запазване. За това трябва приложение.</p>",
+  "steps": {
+    "heading": "Експорт на кадри в JPG/PNG/HEIC",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Отворете видеото",
+        "text": "В Снимки докоснете Сподели и изберете Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: най-добрият момент от всяко видео"
+      },
+      {
+        "name": "Изберете кадрите",
+        "text": "Плъзнете лентата и запазете нужните кадри. Един или десетки.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Бутон за запазване на кадър и тава с 4 запазени кадъра"
+      },
+      {
+        "name": "Изберете формат",
+        "text": "При експорт изберете JPG, PNG или HEIC.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Изглед за експорт с JPEG, PNG, HEIC и Файлове, ZIP или PDF"
+      },
+      {
+        "name": "Запазете",
+        "text": "В Снимки, Файлове, ZIP или PDF, или споделете директно.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Менюто Сподели в iOS със ZIP файл с кадри"
+      }
+    ]
+  },
+  "body_html": "<h2>Отваряне на HEIC в Windows</h2><p>По-стари версии на Windows и някои сайтове не поддържат HEIC. Ако снимката не отива към устройство на Apple, изберете JPG.</p><h2>Запазват ли се метаданните?</h2><p>Снимката получава резолюцията на видеото. Датата и мястото зависят от изходното видео и начина на експорт. Ако е важно, проверете информацията за снимката в Снимки.</p>",
+  "faq": [
+    {
+      "question": "Как да превърна видео в JPG на iPhone?",
+      "answer": "Изберете кадър във Video To Photo – Grab Frame и го експортирайте като JPG. На iOS 27 и Снимки запазва кадър в HEIF или JPG."
+    },
+    {
+      "question": "PNG или JPG?",
+      "answer": "PNG за обработка и снимки с текст, JPG за споделяне. PNG е по-голям файл, но без загуба на качество."
+    },
+    {
+      "question": "Мога ли да запазя много кадри наведнъж?",
+      "answer": "Да, в груповия режим на Grab Frame, после експортирайте в ZIP или PDF."
+    }
+  ],
+  "related": [
+    "zapazvane-na-snimka-ot-video",
+    "video-v-snimki",
+    "video-v-pdf"
+  ]
+}

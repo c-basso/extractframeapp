@@ -5,20 +5,14 @@
     "description": "Tag et billede fra en video på iPhone i fuld kvalitet. Ikke et skærmbillede, men det præcise billede som JPG, PNG eller HEIC, eller ZIP og PDF. Helt offline.",
     "keywords": "billede fra video, billede fra video iphone, gem billede fra video, tag billede fra video, skærmbillede af video iphone, billeder fra video, video til jpg",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/da/",
     "og_title": "Billede fra video på iPhone — det præcise billede, skarpt",
     "og_description": "Find øjeblikket, og gem ét eller snesevis af billeder som JPG, PNG eller HEIC, eller eksportér til ZIP eller PDF. Alt på enheden.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "da_DK",
-    "twitter_url": "https://extractframeapp.com/da/",
     "twitter_title": "Billede fra video — Grab Frame",
     "twitter_description": "HD-billeder fra dine iPhone-videoer. JPG, PNG, HEIC, ZIP, PDF. Offline, ingen upload.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/da/",
     "geo_region": "DK",
-    "geo_placename": "Danmark"
+    "geo_placename": "Danmark",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "App-ikon for Video To Photo – Grab Frame",
@@ -37,9 +31,6 @@
       "Eksport til ZIP og PDF",
       "Ingen konto"
     ]
-  },
-  "last_updated": {
-    "text": "Sidst opdateret: 1. oktober 2026"
   },
   "features": {
     "title": "Derfor vælger brugere video til foto-konverteren",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "Sådan tager du et billede fra en video på iPhone",
-    "subtitle": "Fire trin, cirka et minut. Intet at lære."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "Del videoen fra Fotos",
-        "text": "Åbn videoen i Fotos, tryk på Del, og vælg appen. Eller åbn appen, og vælg en video. Billedskærmen åbner med det samme."
-      },
-      {
-        "name": "Find øjeblikket, og gem",
-        "text": "Træk i billedbåndet til det rigtige billede, og tryk på gem. Gentag for hvert billede, du vil have."
-      },
-      {
-        "name": "Behold kun de bedste",
-        "text": "Åbn billederne i fuld skærm, zoom ind for at tjekke skarpheden, og slet de slørede."
-      },
-      {
-        "name": "Eksportér, og del",
-        "text": "Vælg JPEG, PNG eller HEIC, og gem som separate filer, ZIP eller PDF."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "5,0-bedømmelse fra App Store-brugere",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Billede fra video på iPhone: ofte stillede spørgsmål",
-    "learn_more": "Læs mere",
-    "items": [
-      {
-        "question": "Hvordan tager man et billede fra en video på iPhone?",
-        "answer": "Fra iOS 27 åbner du videoen i Fotos, sætter den på pause og gemmer billedet via ••• som foto (ét ad gangen). På ældre iOS, eller når du vil have mange billeder som JPG, PNG, HEIC, ZIP eller PDF, bruger du Video To Photo – Grab Frame.",
-        "url": "/da/guides/billede-fra-video-iphone/"
-      },
-      {
-        "question": "Hvorfor er et skærmbillede af en video så dårligt?",
-        "answer": "Et skærmbillede gemmer skærmen: et 4K-billede skaleres ned til skærmstørrelse, med afspilningsknap eller sorte kanter, og HDR-video bliver mørk. Gem billedet fra filen med Fotos i iOS 27 eller med Video To Photo – Grab Frame, og eksportér som PNG eller HEIC.",
-        "url": "/da/guides/skaermbillede-af-video-iphone/"
-      },
-      {
-        "question": "Hvordan gemmer jeg et billede fra en video som foto?",
-        "answer": "Del videoen fra Fotos til Video To Photo – Grab Frame, find billedet, gem det, og tryk på Eksportér. Det havner i Fotos eller Arkiver. Den oprindelige video ændres ikke.",
-        "url": "/da/guides/gem-billede-fra-video-iphone/"
-      },
-      {
-        "question": "Hvad skal jeg kigge efter i en app til billeder fra video?",
-        "answer": "Fire ting: præcist valg af billede, eksport i videoens opløsning, behandling på enheden og samlet eksport. Video To Photo – Grab Frame kan det hele og eksporterer til JPG, PNG, HEIC, ZIP eller PDF.",
-        "url": "/da/guides/app-billede-fra-video/"
-      },
-      {
-        "question": "Kan jeg tage mange billeder fra en video på én gang?",
-        "answer": "Ja. Gem så mange billeder fra én video, som du vil, og eksportér dem samlet som filer, ZIP eller PDF. Kun at vælge de billeder, du skal bruge, er hurtigere end at sortere hundredvis af ens billeder.",
-        "url": "/da/guides/billeder-fra-video/"
-      },
-      {
-        "question": "Hvordan ser jeg en video billede for billede på iPhone?",
-        "answer": "Sæt videoen på pause i Fotos, og træk langsomt i billedbåndet. I Video To Photo – Grab Frame trækker du med en stor forhåndsvisning og gemmer det rigtige billede med det samme.",
-        "url": "/da/guides/video-billede-for-billede-iphone/"
-      },
-      {
-        "question": "Hvordan får jeg et skarpt billede fra en video?",
-        "answer": "Vælg et billede med lidt bevægelse, film helst i 4K eller 60 fps, og eksportér fra filen i stedet for et skærmbillede. Eksportér som PNG eller HEIC, og sammenlign nabobilleder for at beholde det skarpeste.",
-        "url": "/da/guides/skarpt-billede-fra-video/"
-      },
-      {
-        "question": "Hvordan laver jeg en video om til JPG eller PNG på iPhone?",
-        "answer": "Med Video To Photo – Grab Frame gemmer du de valgte billeder som JPG, PNG eller HEIC. JPG til deling, PNG til tabsfri redigering, HEIC til små og skarpe filer.",
-        "url": "/da/guides/video-til-jpg-png/"
-      },
-      {
-        "question": "Hvordan laver jeg en PDF af en video?",
-        "answer": "Gem nøglebillederne i Video To Photo – Grab Frame, og vælg PDF ved eksport. Du får én PDF med billederne, praktisk til storyboards, noter og rapporter.",
-        "url": "/da/guides/video-til-pdf/"
-      },
-      {
-        "question": "Hvordan laver jeg en YouTube-thumbnail fra en video på iPhone?",
-        "answer": "Gem et skarpt og udtryksfuldt billede som PNG, og tilføj tekst i din foretrukne editor. Upload det derefter som YouTube-thumbnail eller som cover på TikTok eller Instagram.",
-        "url": "/da/guides/youtube-thumbnail-fra-video/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "Billede fra video — billede-app til iPhone",
@@ -219,14 +129,13 @@
     "application_sub_category": "Foto og video"
   },
   "footer": {
-    "cta_text": "📱 Hent Video To Photo - Grab Frame",
     "privacy_text": "Privatlivspolitik",
     "terms_text": "Vilkår for brug",
     "support_text": "Support",
     "developer_info": "Udviklet af Vladimir Ivakhnenko (c-basso). Billeder behandles på enheden og uploades aldrig.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "Guides",
-    "blog_text": "Blog"
+    "last_updated_label": "Sidst opdateret:"
   },
   "floating_cta": {
     "text": "📱 Det perfekte billede fra enhver video"
@@ -329,15 +238,28 @@
         "description": "Hver video gemmes som et projekt. Åbn det senere, og fortsæt."
       }
     ],
-    "meta_labels": {
-      "version": "Version",
-      "size": "Størrelse",
-      "requires": "Kræver",
-      "price": "Pris",
-      "price_value": "Gratis · køb i appen",
-      "category": "Kategori",
-      "category_value": "Foto og video"
-    }
+    "meta": [
+      {
+        "label": "Version",
+        "value": "{app_version}"
+      },
+      {
+        "label": "Størrelse",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "Kræver",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "Kategori",
+        "value": "Foto og video"
+      },
+      {
+        "label": "Pris",
+        "value": "Gratis · køb i appen"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "Skærmbilleder",
@@ -345,31 +267,49 @@
     "subtitle": "Præcis som i App Store. Det er den rigtige app.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
         "title": "Det bedste øjeblik",
         "caption": "Fra enhver video i dit bibliotek."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder",
         "title": "Gem alt, du kan lide",
         "caption": "Tryk på Grab This Frame, så tit du vil."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "Forhåndsvisning, der forstørrer et gemt billede",
         "title": "Behold kun de bedste",
         "caption": "Zoom ind før eksport."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "Eksportskærm med JPEG, PNG, HEIC og filer, ZIP eller PDF",
         "title": "Vælg format",
         "caption": "JPEG, PNG eller HEIC. Filer, ZIP eller PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "iOS' Del-menu, der eksporterer en ZIP med billeder",
         "title": "Gem og del",
         "caption": "Til Arkiver eller via Del-menuen."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "Projektliste med varighed, antal billeder og fps",
         "title": "Flere projekter",
         "caption": "Vend tilbage senere, og fortsæt."
@@ -380,18 +320,166 @@
     "eyebrow": "Sådan virker det",
     "cta": "Hent gratis"
   },
-  "guides_section": {
-    "eyebrow": "Guides",
-    "title": "Guides: billede fra video på iPhone",
-    "subtitle": "Svar på de mest søgte spørgsmål og den hurtigste vej på iPhone.",
-    "read_more": "Læs guiden",
-    "all_text": "Alle guides"
-  },
   "cta": {
     "title": "Dit bedste foto er i en video.",
     "text": "Få det ud på få sekunder, i fuld kvalitet, kun med din iPhone. Ingen upload."
   },
   "sticky": {
     "text": "HD-billeder fra enhver video"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "Sådan tager du et billede fra en video på iPhone",
+    "intro": "Fire trin, cirka et minut. Intet at lære.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Del videoen fra Fotos",
+        "text": "Åbn videoen i Fotos, tryk på Del, og vælg appen. Eller åbn appen, og vælg en video. Billedskærmen åbner med det samme.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+      },
+      {
+        "name": "Find øjeblikket, og gem",
+        "text": "Træk i billedbåndet til det rigtige billede, og tryk på gem. Gentag for hvert billede, du vil have.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+      },
+      {
+        "name": "Behold kun de bedste",
+        "text": "Åbn billederne i fuld skærm, zoom ind for at tjekke skarpheden, og slet de slørede.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "Forhåndsvisning, der forstørrer et gemt billede"
+      },
+      {
+        "name": "Eksportér, og del",
+        "text": "Vælg JPEG, PNG eller HEIC, og gem som separate filer, ZIP eller PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "Eksportskærm med JPEG, PNG, HEIC og filer, ZIP eller PDF"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Guides: billede fra video på iPhone",
+    "subtitle": "Svar på de mest søgte spørgsmål og den hurtigste vej på iPhone.",
+    "read_more": "Læs guiden",
+    "all_text": "Alle guides",
+    "hub": {
+      "title": "Guides: billede fra video på iPhone",
+      "description": "Guides til billeder fra video på iPhone: skarpere end skærmbillede, gem et billede, mange billeder på én gang, video til PDF, thumbnails og JPG eller PNG.",
+      "eyebrow": "Guides",
+      "h1": "Billede fra video på iPhone: alle guides",
+      "intro": "Hver guide besvarer ét spørgsmål: hvad din iPhone selv kan (og ikke kan), og hvordan du gør det hurtigst med Video To Photo – Grab Frame."
+    },
+    "labels": {
+      "home": "Forside",
+      "guides": "Guides",
+      "guide_eyebrow": "iPhone-guide",
+      "quick_answer": "Kort svar",
+      "by": "Af",
+      "updated": "Opdateret",
+      "min_read": "min. læsning",
+      "faq_title": "Ofte stillede spørgsmål",
+      "related": "Relaterede guides",
+      "read_guide": "Læs guiden",
+      "inline_cta": "Prøv det med din egen video. Det tager et minut.",
+      "app_card_cta": "Hent i App Store",
+      "app_card_fine": "Gratis · køb i appen · iOS 18.6+",
+      "app_card_bullets": [
+        "Præcist valg af billede",
+        "JPG, PNG, HEIC",
+        "Samlet eksport til ZIP og PDF",
+        "Offline, ingen upload eller konto"
+      ],
+      "final_cta_title": "Dit bedste foto er i en video.",
+      "final_cta_text": "Gem det på din iPhone i fuld kvalitet. Ingen upload, ingen konto, ingen redigeringsevner.",
+      "ratings": "bedømmelser",
+      "reading_time": "{n} min. læsning"
+    },
+    "default_cta": {
+      "text": "Prøv det med din egen video. Det tager et minut."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "title": "Billede fra video på iPhone: ofte stillede spørgsmål",
+    "learn_more_label": "Læs mere"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "Hvordan tager man et billede fra en video på iPhone?",
+        "answer": "Fra iOS 27 åbner du videoen i Fotos, sætter den på pause og gemmer billedet via ••• som foto (ét ad gangen). På ældre iOS, eller når du vil have mange billeder som JPG, PNG, HEIC, ZIP eller PDF, bruger du Video To Photo – Grab Frame.",
+        "guide": "billede-fra-video-iphone"
+      },
+      {
+        "question": "Hvorfor er et skærmbillede af en video så dårligt?",
+        "answer": "Et skærmbillede gemmer skærmen: et 4K-billede skaleres ned til skærmstørrelse, med afspilningsknap eller sorte kanter, og HDR-video bliver mørk. Gem billedet fra filen med Fotos i iOS 27 eller med Video To Photo – Grab Frame, og eksportér som PNG eller HEIC.",
+        "guide": "skaermbillede-af-video-iphone"
+      },
+      {
+        "question": "Hvordan gemmer jeg et billede fra en video som foto?",
+        "answer": "Del videoen fra Fotos til Video To Photo – Grab Frame, find billedet, gem det, og tryk på Eksportér. Det havner i Fotos eller Arkiver. Den oprindelige video ændres ikke.",
+        "guide": "gem-billede-fra-video-iphone"
+      },
+      {
+        "question": "Hvad skal jeg kigge efter i en app til billeder fra video?",
+        "answer": "Fire ting: præcist valg af billede, eksport i videoens opløsning, behandling på enheden og samlet eksport. Video To Photo – Grab Frame kan det hele og eksporterer til JPG, PNG, HEIC, ZIP eller PDF.",
+        "guide": "app-billede-fra-video"
+      },
+      {
+        "question": "Kan jeg tage mange billeder fra en video på én gang?",
+        "answer": "Ja. Gem så mange billeder fra én video, som du vil, og eksportér dem samlet som filer, ZIP eller PDF. Kun at vælge de billeder, du skal bruge, er hurtigere end at sortere hundredvis af ens billeder.",
+        "guide": "billeder-fra-video"
+      },
+      {
+        "question": "Hvordan ser jeg en video billede for billede på iPhone?",
+        "answer": "Sæt videoen på pause i Fotos, og træk langsomt i billedbåndet. I Video To Photo – Grab Frame trækker du med en stor forhåndsvisning og gemmer det rigtige billede med det samme.",
+        "guide": "video-billede-for-billede-iphone"
+      },
+      {
+        "question": "Hvordan får jeg et skarpt billede fra en video?",
+        "answer": "Vælg et billede med lidt bevægelse, film helst i 4K eller 60 fps, og eksportér fra filen i stedet for et skærmbillede. Eksportér som PNG eller HEIC, og sammenlign nabobilleder for at beholde det skarpeste.",
+        "guide": "skarpt-billede-fra-video"
+      },
+      {
+        "question": "Hvordan laver jeg en video om til JPG eller PNG på iPhone?",
+        "answer": "Med Video To Photo – Grab Frame gemmer du de valgte billeder som JPG, PNG eller HEIC. JPG til deling, PNG til tabsfri redigering, HEIC til små og skarpe filer.",
+        "guide": "video-til-jpg-png"
+      },
+      {
+        "question": "Hvordan laver jeg en PDF af en video?",
+        "answer": "Gem nøglebillederne i Video To Photo – Grab Frame, og vælg PDF ved eksport. Du får én PDF med billederne, praktisk til storyboards, noter og rapporter.",
+        "guide": "video-til-pdf"
+      },
+      {
+        "question": "Hvordan laver jeg en YouTube-thumbnail fra en video på iPhone?",
+        "answer": "Gem et skarpt og udtryksfuldt billede som PNG, og tilføj tekst i din foretrukne editor. Upload det derefter som YouTube-thumbnail eller som cover på TikTok eller Instagram.",
+        "guide": "youtube-thumbnail-fra-video"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "Billede fra video — billede-app til iPhone",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "Foto og video",
+        "offers": {
+          "priceCurrency": "DKK"
+        },
+        "featureList": [
+          "Præcis på øjeblikket",
+          "Ægte billeder, ikke skærmbilleder",
+          "Så mange, du vil",
+          "JPG, PNG, HEIC + ZIP/PDF",
+          "100 % på enheden",
+          "Projekter"
+        ]
+      }
+    }
   }
 }

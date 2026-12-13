@@ -1,183 +1,18 @@
 <!DOCTYPE html>
-<html lang="{{meta.lang}}" dir="{{meta.text_direction}}">
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>{{meta.title}}</title>
-    <meta name="description" content="{{meta.description}}">
-    <meta name="author" content="{{meta.author}}">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="application-name" content="{{app_info.name}}">
-    <meta name="apple-mobile-web-app-title" content="{{app_info.name}}">
-    {{#if meta.ms_validate}}
-    <meta name="msvalidate.01" content="{{meta.ms_validate}}" />
-    {{/if}}
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="{{meta.og_url}}">
-    <meta property="og:title" content="{{meta.og_title}}">
-    <meta property="og:site_name" content="{{meta.site_name}}">
-    <meta property="og:locale" content="{{meta.og_locale}}">
-    <meta property="og:description" content="{{meta.og_description}}">
-    <meta property="og:image" content="{{meta.og_image}}">
-    <meta property="og:image:width" content="{{meta.og_image_width}}">
-    <meta property="og:image:height" content="{{meta.og_image_height}}">
-    <meta property="og:image:alt" content="{{meta.og_title}}">
-    <meta property="og:logo" content="{{meta.og_logo}}">
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="{{meta.twitter_url}}">
-    <meta name="twitter:title" content="{{meta.twitter_title}}">
-    <meta name="twitter:description" content="{{meta.twitter_description}}">
-    <meta name="twitter:image" content="{{meta.twitter_image}}">
-    <meta name="twitter:image:width" content="{{meta.og_image_width}}">
-    <meta name="twitter:image:height" content="{{meta.og_image_height}}">
-
-    <link rel="canonical" href="{{meta.canonical}}">
-    {{#each meta.alternate_languages_head as |alt|}}
-    <link rel="alternate" hreflang="{{alt.hreflang}}" href="{{alt.url}}" />
-    {{/each}}
-    <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
 {{> head-common}}
     <link rel="preload" as="image" href="/screenshots/v2/hero-screen-780.webp?v=3" imagesrcset="/screenshots/v2/hero-screen-390.webp?v=3 390w, /screenshots/v2/hero-screen-780.webp?v=3 780w" imagesizes="(min-width: 980px) 290px, 66vw" fetchpriority="high">
-
-    <!-- WebPage -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": {{meta.title | json}},
-        "description": {{meta.description | json}},
-        "url": "{{meta.canonical}}",
-        "dateModified": "{{meta.date_modified_iso}}",
-        "inLanguage": "{{meta.lang}}",
-        "isPartOf": { "@type": "WebSite", "name": "{{app_info.name}}", "url": "{{meta.site_url}}" },
-        "about": { "@type": "SoftwareApplication", "name": "{{app_info.name}}", "applicationCategory": "{{app_info.application_category}}" },
-        "primaryImageOfPage": "{{meta.og_image}}"
-    }
-    </script>
-
-    <!-- WebSite -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "{{app_info.name}}",
-        "url": "{{meta.site_url}}",
-        "inLanguage": "{{meta.lang}}"
-    }
-    </script>
-
-    <!-- Organization -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "{{app_info.publisher}}",
-        "url": "{{meta.site_url}}",
-        "logo": "{{meta.og_logo}}",
-        "sameAs": ["{{site.cta_url}}"]
-    }
-    </script>
-
-    <!-- SoftwareApplication -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "{{app_info.name}}",
-        "alternateName": {{app_info.alternate_name | json}},
-        "description": {{meta.description | json}},
-        "url": "{{meta.canonical}}",
-        "image": "{{meta.og_logo}}",
-        "applicationCategory": "{{app_info.application_category}}",
-        "applicationSubCategory": "{{app_info.application_sub_category}}",
-        "operatingSystem": "iOS {{app_info.min_ios}} or later",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "{{app_info.price_currency}}",
-            "availability": "https://schema.org/InStock"
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": {{schema_rating.rating_value}},
-            "ratingCount": {{schema_rating.rating_count}},
-            "bestRating": {{schema_rating.best_rating}},
-            "worstRating": {{schema_rating.worst_rating}}
-        },
-        "author": { "@type": "Person", "name": "{{meta.author}}" },
-        "publisher": { "@type": "Organization", "name": "{{app_info.publisher}}" },
-        "screenshot": [
-            {{#each shots as |shot|}}
-            "{{meta.site_url}}{{shot.src_780_rel}}",
-            {{/each}}
-        ],
-        "downloadUrl": "{{site.cta_url}}",
-        "installUrl": "{{site.cta_url}}",
-        "softwareVersion": "{{app_info.version}}",
-        "fileSize": "{{app_info.file_size}}",
-        "dateModified": "{{meta.date_modified_iso}}",
-        "featureList": [
-            {{#each facts as |item|}}
-            {{item.title | json}},
-            {{/each}}
-        ]
-    }
-    </script>
-
-    <!-- HowTo -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": {{demo.title | json}},
-        "description": {{demo.subtitle | json}},
-        "totalTime": "PT1M",
-        "tool": [{ "@type": "HowToTool", "name": "{{app_info.name}}" }],
-        "step": [
-            {{#each howto_steps.items as |step|}}
-            {
-                "@type": "HowToStep",
-                "name": {{step.name | json}},
-                "text": {{step.text | json}},
-                "image": "{{meta.site_url}}{{step.image_rel}}"
-            },
-            {{/each}}
-        ]
-    }
-    </script>
-
-    <!-- FAQPage -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {{#each faq.items as |item|}}
-            {
-                "@type": "Question",
-                "name": {{item.question | json}},
-                "acceptedAnswer": { "@type": "Answer", "text": {{item.answer | json}} }
-            },
-            {{/each}}
-        ]
-    }
-    </script>
-
-    <!-- BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "{{app_info.name}}", "item": "{{meta.canonical}}" }]
-    }
-    </script>
+    <script type="application/ld+json">{{seo.structured_data.webpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.website|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.software_application|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
 </head>
 <body>
-{{> header}}
+{{> site-header}}
 
 <main id="main">
 
@@ -185,21 +20,21 @@
     <section class="hero" data-hero>
         <div class="container hero-grid">
             <div class="hero-copy">
-                <a class="hero-pill" href="{{site.cta_url}}" rel="noopener" data-cta="hero-pill">
+                <a class="hero-pill" href="{{header.download_url}}" rel="noopener" data-cta="hero-pill">
                     <img src="/img/app-icon-192.webp" alt="{{hero.logo_alt}}" width="24" height="24">
-                    <span>{{app_info.name}}</span>
+                    <span>{{header.app_name}}</span>
                     <span class="pill-sep" aria-hidden="true"></span>
-                    <span class="pill-rating"><span class="stars" aria-hidden="true">★</span> {{schema_rating.rating_value}}</span>
+                    <span class="pill-rating"><span class="stars" aria-hidden="true">★</span> {{meta.rating_value}}</span>
                 </a>
                 <h1>{{hero.title_html}}</h1>
                 <p class="lead">{{hero.subtitle}}</p>
                 <div class="hero-cta">
-                    <a class="appstore-badge" href="{{site.cta_url}}" rel="noopener" data-cta="hero">
+                    <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hero">
                         <img src="/img/download.svg" alt="{{hero.download_alt}}" width="162" height="54" fetchpriority="high">
                     </a>
-                    <div class="rating" aria-label="{{schema_rating.rating_value}} / 5">
+                    <div class="rating" aria-label="{{meta.rating_value}} / 5">
                         <span class="stars" aria-hidden="true">★★★★★</span>
-                        <span><b>{{schema_rating.rating_value}}</b> · {{schema_rating.rating_count}} {{labels.ratings}}</span>
+                        <span><b>{{meta.rating_value}}</b> · {{meta.rating_count}} {{labels.ratings}}</span>
                     </div>
                 </div>
                 {{#if hero.bullets}}
@@ -211,7 +46,7 @@
             <div class="hero-visual">
                 <div class="iphone">
                     <div class="iphone-screen">
-                        <img src="/screenshots/v2/hero-screen-780.webp?v=3" srcset="/screenshots/v2/hero-screen-390.webp?v=3 390w, /screenshots/v2/hero-screen-780.webp?v=3 780w" sizes="(min-width: 980px) 290px, 66vw" alt="{{shots.1.alt}}" width="780" height="1688" fetchpriority="high">
+                        <img src="/screenshots/v2/hero-screen-780.webp?v=3" srcset="/screenshots/v2/hero-screen-390.webp?v=3 390w, /screenshots/v2/hero-screen-780.webp?v=3 780w" sizes="(min-width: 980px) 290px, 66vw" alt="{{screenshots.items.1.alt}}" width="780" height="1688" fetchpriority="high">
                         <div class="iphone-status" aria-hidden="true">
                             <span class="iphone-time">9:41</span>
                             <span class="iphone-icons"><svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" width="16" height="12"><path d="M8 2.6c2.3 0 4.4.9 6 2.4l1.3-1.3A10.3 10.3 0 0 0 8 .8 10.3 10.3 0 0 0 .7 3.7L2 5c1.6-1.5 3.7-2.4 6-2.4Zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.3-1.3A6.6 6.6 0 0 0 8 4.4c-1.8 0-3.5.7-4.7 1.8l1.3 1.3c.9-.8 2.1-1.3 3.4-1.3Zm0 3.6c-.6 0-1.1.2-1.5.6L8 11.9l1.5-1.5c-.4-.4-.9-.6-1.5-.6Z"/></svg><svg viewBox="0 0 27 12" width="27" height="12"><rect x=".5" y=".5" width="23" height="11" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="8" rx="2"/><path d="M25 4v4c.8-.3 1.3-1.1 1.3-2S25.8 4.3 25 4Z" opacity=".4"/></svg></span>
@@ -234,12 +69,12 @@
                         <h2>{{download.title}}</h2>
                         <p>{{hero.entity_definition}}</p>
                     </div>
-                    <a class="appstore-badge" href="{{site.cta_url}}" rel="noopener" data-cta="download">
+                    <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="download">
                         <img src="/img/download.svg" alt="{{hero.download_alt}}" width="174" height="58" loading="lazy">
                     </a>
                 </div>
                 <div class="facts">
-                    {{#each facts as |item|}}
+                    {{#each download.facts as |item|}}
                     <div class="fact">
                         <span class="icon" aria-hidden="true">{{item.icon}}</span>
                         <h3>{{item.title}}</h3>
@@ -249,7 +84,7 @@
                 </div>
                 {{#if download.meta}}
                 <dl class="meta-row">
-                    {{#each download.meta as |item|}}<div><dt>{{item.label}}</dt><dd>{{item.value}}</dd></div>{{/each}}
+                    {{#each download.meta as |item|}}<div><dt>{{item.label}}</dt><dd>{{item.value|fill}}</dd></div>{{/each}}
                 </dl>
                 {{/if}}
             </div>
@@ -268,7 +103,7 @@
             {{/if}}
             <div class="shots-wrap">
                 <div class="shots" tabindex="0" role="list" data-shots>
-                    {{#each shots as |shot|}}
+                    {{#each screenshots.items as |shot|}}
                     <figure class="shot" role="listitem">
                         <div class="phone">
                             <img src="{{shot.src_390}}" srcset="{{shot.src_390}} 390w, {{shot.src_780}} 780w" sizes="(min-width: 1180px) 250px, (min-width: 640px) 224px, 66vw" alt="{{shot.alt}}" width="390" height="844" loading="lazy" decoding="async">
@@ -317,78 +152,44 @@
         <div class="container">
             <div class="section-head">
                 {{#if how.eyebrow}}<span class="eyebrow">{{how.eyebrow}}</span>{{/if}}
-                <h2>{{demo.title}}</h2>
-                <p>{{demo.subtitle}}</p>
+                <h2>{{steps.heading}}</h2>
+                <p>{{steps.intro}}</p>
             </div>
             <ol class="steps" style="list-style:none">
-                {{#each howto_steps.items as |step|}}
-                <li class="step">
-                    <div class="step-top" aria-hidden="true"><span class="step-icon"></span><span class="step-num">{{step.num}}</span></div>
+                {{#each steps.items as |step|}}
+                <li class="step" id="step-{{step_index}}">
+                    <div class="step-top" aria-hidden="true"><span class="step-icon"></span><span class="step-num">{{step_index}}</span></div>
                     <h3>{{step.name}}</h3>
                     <p>{{step.text}}</p>
                 </li>
                 {{/each}}
             </ol>
             {{#if how.cta}}
-            <p class="center"><a class="btn btn-primary" href="{{site.cta_url}}" rel="noopener" data-cta="how">{{how.cta}}</a></p>
+            <p class="center"><a class="btn btn-primary" href="{{header.download_url}}" rel="noopener" data-cta="how">{{how.cta}}</a></p>
             {{/if}}
         </div>
     </section>
 
-    {{#if guides_section}}
+    {{#if guides.items}}
     <!-- ============ GUIDES ============ -->
     <section class="section" id="guides" style="padding-top:0">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow">{{guides_section.eyebrow}}</span>
-                <h2>{{guides_section.title}}</h2>
-                <p>{{guides_section.subtitle}}</p>
+                <span class="eyebrow">{{guides.eyebrow}}</span>
+                <h2>{{guides.title}}</h2>
+                <p>{{guides.subtitle}}</p>
             </div>
             <div class="guides-grid">
-                {{#each guides_section.items as |guide|}}
+                {{#each guides.items as |guide|}}
                 <a class="guide-card" href="{{guide.url}}">
-                    <span class="kw">{{guide.keyword}}</span>
-                    <h3>{{guide.card_title}}</h3>
-                    <p>{{guide.excerpt}}</p>
-                    <span class="more">{{guides_section.read_more}}</span>
+                    <span class="kw">{{guide.eyebrow}}</span>
+                    <h3>{{guide.title}}</h3>
+                    <p>{{guide.summary}}</p>
+                    <span class="more">{{guides.read_more}}</span>
                 </a>
                 {{/each}}
             </div>
-            <p class="center"><a class="btn btn-ghost" href="{{site.guides_url}}">{{guides_section.all_text}}</a></p>
-        </div>
-    </section>
-    {{/if}}
-
-    {{#if show_seo_chapter}}
-    <!-- ============ MORE (locales without guides) ============ -->
-    <section class="section" id="more" style="padding-top:0">
-        <div class="container prose-block">
-            <div class="section-head">
-                <h2>{{seo_chapter.title}}</h2>
-                <p>{{seo_chapter.subtitle}}</p>
-            </div>
-            <p>{{seo_chapter.intro}}</p>
-            {{#each seo_chapter.sections as |section|}}
-            <h3>{{section.heading}}</h3>
-            <p>{{section.body}}</p>
-            {{/each}}
-            <h3>{{seo_chapter.bullets_title}}</h3>
-            <ul>{{#each seo_chapter.bullets as |item|}}<li>{{item}}</li>{{/each}}</ul>
-            <p>{{seo_chapter.conclusion}}</p>
-            {{#if comparison.title}}
-            <h3>{{comparison.title}}</h3>
-            <p>{{comparison.intro}}</p>
-            <div class="table-wrap">
-                <table class="comparison-table">
-                    <thead><tr><th>{{comparison.table.feature}}</th><th>{{comparison.table.online_converters}}</th><th>{{comparison.table.this_app}}</th></tr></thead>
-                    <tbody>
-                        {{#each comparison.table.rows as |row|}}
-                        <tr><td>{{row.feature}}</td><td>{{row.online}}</td><td>{{row.app}}</td></tr>
-                        {{/each}}
-                    </tbody>
-                </table>
-            </div>
-            {{/if}}
+            <p class="center"><a class="btn btn-ghost" href="{{guides.hub_url}}">{{guides.all_text}}</a></p>
         </div>
     </section>
     {{/if}}
@@ -397,16 +198,16 @@
     <section class="section" id="faq" style="padding-top:0">
         <div class="container">
             <div class="section-head">
-                {{#if faq.eyebrow}}<span class="eyebrow">{{faq.eyebrow}}</span>{{/if}}
-                <h2>{{faq.title}}</h2>
+                {{#if faq_section.eyebrow}}<span class="eyebrow">{{faq_section.eyebrow}}</span>{{/if}}
+                <h2>{{faq_section.title}}</h2>
             </div>
             <div class="faq-list">
-                {{#each faq.items as |item|}}
+                {{#each seo.faq as |item|}}
                 <details>
                     <summary>{{item.question}}</summary>
                     <div class="answer">
                         <p>{{item.answer}}</p>
-                        {{#if item.url}}<a class="learn-more" href="{{item.url}}">{{faq.learn_more}}<span class="visually-hidden">: {{item.question}}</span></a>{{/if}}
+                        {{#if item.learn_more_url}}<a class="learn-more" href="{{item.learn_more_url}}">{{item.link_label}}<span class="visually-hidden">: {{item.question}}</span></a>{{/if}}
                     </div>
                 </details>
                 {{/each}}
@@ -422,7 +223,7 @@
                     <h2>{{cta.title}}</h2>
                     <p>{{cta.text}}</p>
                     <div class="cta-actions">
-                        <a class="appstore-badge" href="{{site.cta_url}}" rel="noopener" data-cta="final">
+                        <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="final">
                             <img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy">
                         </a>
                         <div class="qr">
@@ -432,17 +233,17 @@
                     </div>
                 </div>
                 <div class="cta-phones" aria-hidden="true">
-                    <div class="phone cta-phone-l"><img src="{{shots.2.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
-                    <div class="phone cta-phone-r"><img src="{{shots.5.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
-                    <div class="phone cta-phone-c"><img src="{{shots.1.src_390}}" srcset="{{shots.1.src_390}} 390w, {{shots.1.src_780}} 780w" sizes="220px" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-l"><img src="{{screenshots.items.2.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-r"><img src="{{screenshots.items.5.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-c"><img src="{{screenshots.items.1.src_390}}" srcset="{{screenshots.items.1.src_390}} 390w, {{screenshots.items.1.src_780}} 780w" sizes="220px" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <p class="container" style="text-align:center;color:var(--text-3);font-size:.85rem">{{last_updated.text}}</p>
+    <p class="container" style="text-align:center;color:var(--text-3);font-size:.85rem">{{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{seo.last_updated}}</time></p>
 </main>
 
-{{> footer}}
+{{> site-footer}}
 </body>
 </html>

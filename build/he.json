@@ -5,20 +5,14 @@
     "description": "הוציאו תמונה מסרטון באייפון באיכות מלאה. לא צילום מסך, אלא הפריים המדויק כ-JPG,‏ PNG או HEIC, או ZIP ו-PDF. אופליין, בלי העלאה.",
     "keywords": "תמונה מסרטון, איך להוציא תמונה מסרטון באייפון, הוצאת תמונה מסרטון, צילום מסך מסרטון, פירוק סרטון לתמונות, המרת סרטון לתמונות, המרת וידאו ל pdf",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/he/",
     "og_title": "תמונה מסרטון באייפון — הפריים המדויק, חד",
     "og_description": "מצאו את הרגע ושמרו פריים אחד או עשרות באיכות מלאה כ-JPG,‏ PNG או HEIC, או ייצאו ל-ZIP או PDF. בלי העלאה ובלי חשבון, הכול במכשיר.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "he_IL",
-    "twitter_url": "https://extractframeapp.com/he/",
     "twitter_title": "תמונה מסרטון — Grab Frame",
     "twitter_description": "תמונות HD מסרטונים באייפון. JPG,‏ PNG,‏ HEIC,‏ ZIP,‏ PDF. אופליין, בלי העלאה.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/he/",
     "geo_region": "IL",
-    "geo_placename": "ישראל"
+    "geo_placename": "ישראל",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "סמל האפליקציה Video To Photo – Grab Frame",
@@ -37,9 +31,6 @@
       "ייצוא ל-ZIP ול-PDF",
       "בלי חשבון"
     ]
-  },
-  "last_updated": {
-    "text": "עודכן לאחרונה: 1 באוקטובר 2026"
   },
   "features": {
     "title": "למה בוחרים בוידאו לתמונה",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "איך להוציא תמונה מסרטון באייפון",
-    "subtitle": "ארבעה שלבים, בערך דקה. אין מה ללמוד."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "שתפו את הסרטון מ'תמונות'",
-        "text": "פתחו את הסרטון ב'תמונות', הקישו על 'שיתוף' ובחרו באפליקציה. או פתחו את האפליקציה ובחרו סרטון. מסך הפריימים נפתח מיד."
-      },
-      {
-        "name": "מצאו את הרגע ושמרו",
-        "text": "גררו את רצועת הפריימים לפריים הנכון והקישו על שמירה. חזרו על זה לכל פריים שרוצים."
-      },
-      {
-        "name": "השאירו רק את הטובים",
-        "text": "פתחו את הפריימים במסך מלא, הגדילו כדי לבדוק חדות ומחקו את המטושטשים."
-      },
-      {
-        "name": "ייצאו ושתפו",
-        "text": "בחרו JPEG,‏ PNG או HEIC ושמרו כקבצים נפרדים, ZIP או PDF."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "דירוג 5.0 ממשתמשי App Store",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "שאלות נפוצות",
-    "title": "תמונה מסרטון באייפון: שאלות נפוצות",
-    "learn_more": "למידע נוסף",
-    "items": [
-      {
-        "question": "איך להוציא תמונה מסרטון באייפון?",
-        "answer": "מ-iOS 27 פתחו את הסרטון ב'תמונות', עצרו ושמרו את הפריים דרך ••• כתמונה (אחת בכל פעם). ב-iOS ישן יותר, או כשרוצים הרבה תמונות כ-JPG,‏ PNG,‏ HEIC,‏ ZIP או PDF, השתמשו ב-Video To Photo – Grab Frame.",
-        "url": "/he/guides/eich-lehotzi-tmuna-mesirton-iphone/"
-      },
-      {
-        "question": "למה צילום מסך מסרטון יוצא כל כך גרוע?",
-        "answer": "צילום מסך שומר את המסך: פריים 4K מוקטן לגודל המסך, עם כפתור הפעלה או פסים שחורים, ווידאו HDR יוצא כהה. שמרו את הפריים מהקובץ עם 'תמונות' ב-iOS 27 או עם Video To Photo – Grab Frame וייצאו כ-PNG או HEIC.",
-        "url": "/he/guides/tzilum-masach-mesirton-iphone/"
-      },
-      {
-        "question": "איך שומרים פריים מסרטון כתמונה?",
-        "answer": "שתפו את הסרטון מ'תמונות' ל-Video To Photo – Grab Frame, מצאו את הפריים, שמרו והקישו על 'ייצוא'. הוא יישמר ב'תמונות' או ב'קבצים'. הסרטון המקורי לא משתנה.",
-        "url": "/he/guides/shmirat-frame-mesirton-iphone/"
-      },
-      {
-        "question": "מה לבדוק באפליקציה להוצאת תמונה מסרטון?",
-        "answer": "ארבעה דברים: בחירת פריים מדויקת, ייצוא ברזולוציה של הסרטון, עיבוד במכשיר וייצוא מרוכז. Video To Photo – Grab Frame עונה על כולם ומייצאת ל-JPG,‏ PNG,‏ HEIC,‏ ZIP או PDF.",
-        "url": "/he/guides/aplikatzia-tmuna-mesirton/"
-      },
-      {
-        "question": "אפשר לפרק סרטון לכמה תמונות בבת אחת?",
-        "answer": "כן. שמרו מסרטון אחד כמה פריימים שרוצים וייצאו הכול יחד כקבצים, ZIP או PDF. לבחור רק את הפריימים הנחוצים מהיר יותר ממיון מאות תמונות דומות.",
-        "url": "/he/guides/pirok-sirton-letmunot/"
-      },
-      {
-        "question": "איך צופים בסרטון פריים אחר פריים באייפון?",
-        "answer": "עצרו את הסרטון ב'תמונות' וגררו לאט את רצועת הפריימים. ב-Video To Photo – Grab Frame גוררים עם תצוגה מקדימה גדולה ושומרים מיד את הפריים הנכון.",
-        "url": "/he/guides/sirton-frame-frame-iphone/"
-      },
-      {
-        "question": "איך מקבלים תמונה חדה מסרטון?",
-        "answer": "בחרו פריים עם מעט תנועה, צלמו אם אפשר ב-4K או ב-60 fps וייצאו מהקובץ במקום צילום מסך. ייצאו כ-PNG או HEIC והשוו פריימים סמוכים כדי להשאיר את החד ביותר.",
-        "url": "/he/guides/tmuna-chada-mesirton/"
-      },
-      {
-        "question": "איך ממירים סרטון ל-JPG או PNG באייפון?",
-        "answer": "ב-Video To Photo – Grab Frame שומרים את הפריימים שנבחרו כ-JPG,‏ PNG או HEIC. JPG לשיתוף, PNG לעריכה ללא אובדן, HEIC לקבצים קטנים וחדים.",
-        "url": "/he/guides/hamarat-video-le-jpg/"
-      },
-      {
-        "question": "איך הופכים סרטון ל-PDF?",
-        "answer": "שמרו את פריימי המפתח ב-Video To Photo – Grab Frame ובחרו PDF בייצוא. מקבלים PDF אחד עם הפריימים, נוח לסטוריבורד, לסיכומים ולדוחות.",
-        "url": "/he/guides/hamarat-video-le-pdf/"
-      },
-      {
-        "question": "איך יוצרים תמונה ממוזערת ליוטיוב מסרטון באייפון?",
-        "answer": "שמרו פריים חד ומלא הבעה כ-PNG והוסיפו טקסט בעורך האהוב עליכם. אחר כך העלו אותו כתמונה ממוזערת ביוטיוב או ככריכה בטיקטוק או באינסטגרם.",
-        "url": "/he/guides/thumbnail-youtube-mesirton/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "תמונה מסרטון — אפליקציית פריימים לאייפון",
@@ -219,14 +129,13 @@
     "application_sub_category": "צילום ווידאו"
   },
   "footer": {
-    "cta_text": "📱 הורידו את Video To Photo - Grab Frame",
     "privacy_text": "מדיניות פרטיות",
     "terms_text": "תנאי שימוש",
     "support_text": "תמיכה",
     "developer_info": "פותח על ידי Vladimir Ivakhnenko ‏(c-basso). הפריימים מעובדים במכשיר ולעולם לא מועלים.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "מדריכים",
-    "blog_text": "בלוג"
+    "last_updated_label": "עודכן לאחרונה:"
   },
   "floating_cta": {
     "text": "📱 הפריים המושלם מכל סרטון"
@@ -329,15 +238,28 @@
         "description": "כל סרטון נשמר כפרויקט. פתחו אותו אחר כך והמשיכו."
       }
     ],
-    "meta_labels": {
-      "version": "גרסה",
-      "size": "גודל",
-      "requires": "דרישות",
-      "price": "מחיר",
-      "price_value": "חינם · רכישות מתוך האפליקציה",
-      "category": "קטגוריה",
-      "category_value": "צילום ווידאו"
-    }
+    "meta": [
+      {
+        "label": "גרסה",
+        "value": "{app_version}"
+      },
+      {
+        "label": "גודל",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "דרישות",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "קטגוריה",
+        "value": "צילום ווידאו"
+      },
+      {
+        "label": "מחיר",
+        "value": "חינם · רכישות מתוך האפליקציה"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "צילומי מסך",
@@ -345,31 +267,49 @@
     "subtitle": "בדיוק כמו ב-App Store. זו האפליקציה האמיתית.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון",
         "title": "הרגע הכי טוב",
         "caption": "מכל סרטון בספרייה."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "כפתור שמירת פריים ומגש עם 4 פריימים שמורים",
         "title": "שמרו כל מה שאהבתם",
         "caption": "הקישו על Grab This Frame כמה שרוצים."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "תצוגה מקדימה שמגדילה פריים שמור",
         "title": "השאירו רק את הטובים",
         "caption": "הגדילו לפני הייצוא."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "מסך ייצוא עם JPEG,‏ PNG,‏ HEIC וקבצים, ZIP או PDF",
         "title": "בחרו פורמט",
         "caption": "JPEG,‏ PNG או HEIC. קבצים, ZIP או PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "תפריט השיתוף של iOS מייצא ZIP עם פריימים",
         "title": "שמרו ושתפו",
         "caption": "ל'קבצים' או דרך תפריט השיתוף."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "רשימת פרויקטים עם אורך, מספר פריימים ו-fps",
         "title": "כמה פרויקטים",
         "caption": "חזרו אחר כך והמשיכו."
@@ -380,18 +320,166 @@
     "eyebrow": "איך זה עובד",
     "cta": "להורדה בחינם"
   },
-  "guides_section": {
-    "eyebrow": "מדריכים",
-    "title": "מדריכים: תמונה מסרטון באייפון",
-    "subtitle": "תשובות לשאלות הכי מחופשות והדרך הכי מהירה באייפון.",
-    "read_more": "לקריאת המדריך",
-    "all_text": "כל המדריכים"
-  },
   "cta": {
     "title": "התמונה הכי טובה שלכם נמצאת בתוך סרטון.",
     "text": "הוציאו אותה בתוך שניות, באיכות מלאה, רק עם האייפון. בלי העלאה."
   },
   "sticky": {
     "text": "תמונות HD מכל סרטון"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "איך להוציא תמונה מסרטון באייפון",
+    "intro": "ארבעה שלבים, בערך דקה. אין מה ללמוד.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "שתפו את הסרטון מ'תמונות'",
+        "text": "פתחו את הסרטון ב'תמונות', הקישו על 'שיתוף' ובחרו באפליקציה. או פתחו את האפליקציה ובחרו סרטון. מסך הפריימים נפתח מיד.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון"
+      },
+      {
+        "name": "מצאו את הרגע ושמרו",
+        "text": "גררו את רצועת הפריימים לפריים הנכון והקישו על שמירה. חזרו על זה לכל פריים שרוצים.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "כפתור שמירת פריים ומגש עם 4 פריימים שמורים"
+      },
+      {
+        "name": "השאירו רק את הטובים",
+        "text": "פתחו את הפריימים במסך מלא, הגדילו כדי לבדוק חדות ומחקו את המטושטשים.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "תצוגה מקדימה שמגדילה פריים שמור"
+      },
+      {
+        "name": "ייצאו ושתפו",
+        "text": "בחרו JPEG,‏ PNG או HEIC ושמרו כקבצים נפרדים, ZIP או PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "מסך ייצוא עם JPEG,‏ PNG,‏ HEIC וקבצים, ZIP או PDF"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "מדריכים",
+    "title": "מדריכים: תמונה מסרטון באייפון",
+    "subtitle": "תשובות לשאלות הכי מחופשות והדרך הכי מהירה באייפון.",
+    "read_more": "לקריאת המדריך",
+    "all_text": "כל המדריכים",
+    "hub": {
+      "title": "מדריכים: תמונה מסרטון באייפון",
+      "description": "מדריכים להוצאת תמונה מסרטון באייפון: חד יותר מצילום מסך, שמירת פריים, פירוק סרטון לתמונות, וידאו ל-PDF, תמונות ממוזערות ו-JPG או PNG.",
+      "eyebrow": "מדריכים",
+      "h1": "תמונה מסרטון באייפון: כל המדריכים",
+      "intro": "כל מדריך עונה על שאלה אחת: מה האייפון יודע לעשות לבד (ומה לא), ואיך עושים את זה הכי מהר עם Video To Photo – Grab Frame."
+    },
+    "labels": {
+      "home": "דף הבית",
+      "guides": "מדריכים",
+      "guide_eyebrow": "מדריך לאייפון",
+      "quick_answer": "תשובה קצרה",
+      "by": "מאת",
+      "updated": "עודכן",
+      "min_read": "דקות קריאה",
+      "faq_title": "שאלות נפוצות",
+      "related": "מדריכים קשורים",
+      "read_guide": "לקריאת המדריך",
+      "inline_cta": "נסו עם סרטון משלכם. זה לוקח דקה.",
+      "app_card_cta": "להורדה ב-App Store",
+      "app_card_fine": "חינם · רכישות מתוך האפליקציה · iOS 18.6+",
+      "app_card_bullets": [
+        "בחירת פריים מדויקת",
+        "JPG,‏ PNG,‏ HEIC",
+        "ייצוא מרוכז ל-ZIP ול-PDF",
+        "אופליין, בלי העלאה ובלי חשבון"
+      ],
+      "final_cta_title": "התמונה הכי טובה שלכם נמצאת בתוך סרטון.",
+      "final_cta_text": "שמרו אותה באייפון באיכות מלאה. בלי העלאה, בלי חשבון, בלי ידע בעריכה.",
+      "ratings": "דירוגים",
+      "reading_time": "{n} דקות קריאה"
+    },
+    "default_cta": {
+      "text": "נסו עם סרטון משלכם. זה לוקח דקה."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "שאלות נפוצות",
+    "title": "תמונה מסרטון באייפון: שאלות נפוצות",
+    "learn_more_label": "למידע נוסף"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "איך להוציא תמונה מסרטון באייפון?",
+        "answer": "מ-iOS 27 פתחו את הסרטון ב'תמונות', עצרו ושמרו את הפריים דרך ••• כתמונה (אחת בכל פעם). ב-iOS ישן יותר, או כשרוצים הרבה תמונות כ-JPG,‏ PNG,‏ HEIC,‏ ZIP או PDF, השתמשו ב-Video To Photo – Grab Frame.",
+        "guide": "eich-lehotzi-tmuna-mesirton-iphone"
+      },
+      {
+        "question": "למה צילום מסך מסרטון יוצא כל כך גרוע?",
+        "answer": "צילום מסך שומר את המסך: פריים 4K מוקטן לגודל המסך, עם כפתור הפעלה או פסים שחורים, ווידאו HDR יוצא כהה. שמרו את הפריים מהקובץ עם 'תמונות' ב-iOS 27 או עם Video To Photo – Grab Frame וייצאו כ-PNG או HEIC.",
+        "guide": "tzilum-masach-mesirton-iphone"
+      },
+      {
+        "question": "איך שומרים פריים מסרטון כתמונה?",
+        "answer": "שתפו את הסרטון מ'תמונות' ל-Video To Photo – Grab Frame, מצאו את הפריים, שמרו והקישו על 'ייצוא'. הוא יישמר ב'תמונות' או ב'קבצים'. הסרטון המקורי לא משתנה.",
+        "guide": "shmirat-frame-mesirton-iphone"
+      },
+      {
+        "question": "מה לבדוק באפליקציה להוצאת תמונה מסרטון?",
+        "answer": "ארבעה דברים: בחירת פריים מדויקת, ייצוא ברזולוציה של הסרטון, עיבוד במכשיר וייצוא מרוכז. Video To Photo – Grab Frame עונה על כולם ומייצאת ל-JPG,‏ PNG,‏ HEIC,‏ ZIP או PDF.",
+        "guide": "aplikatzia-tmuna-mesirton"
+      },
+      {
+        "question": "אפשר לפרק סרטון לכמה תמונות בבת אחת?",
+        "answer": "כן. שמרו מסרטון אחד כמה פריימים שרוצים וייצאו הכול יחד כקבצים, ZIP או PDF. לבחור רק את הפריימים הנחוצים מהיר יותר ממיון מאות תמונות דומות.",
+        "guide": "pirok-sirton-letmunot"
+      },
+      {
+        "question": "איך צופים בסרטון פריים אחר פריים באייפון?",
+        "answer": "עצרו את הסרטון ב'תמונות' וגררו לאט את רצועת הפריימים. ב-Video To Photo – Grab Frame גוררים עם תצוגה מקדימה גדולה ושומרים מיד את הפריים הנכון.",
+        "guide": "sirton-frame-frame-iphone"
+      },
+      {
+        "question": "איך מקבלים תמונה חדה מסרטון?",
+        "answer": "בחרו פריים עם מעט תנועה, צלמו אם אפשר ב-4K או ב-60 fps וייצאו מהקובץ במקום צילום מסך. ייצאו כ-PNG או HEIC והשוו פריימים סמוכים כדי להשאיר את החד ביותר.",
+        "guide": "tmuna-chada-mesirton"
+      },
+      {
+        "question": "איך ממירים סרטון ל-JPG או PNG באייפון?",
+        "answer": "ב-Video To Photo – Grab Frame שומרים את הפריימים שנבחרו כ-JPG,‏ PNG או HEIC. JPG לשיתוף, PNG לעריכה ללא אובדן, HEIC לקבצים קטנים וחדים.",
+        "guide": "hamarat-video-le-jpg"
+      },
+      {
+        "question": "איך הופכים סרטון ל-PDF?",
+        "answer": "שמרו את פריימי המפתח ב-Video To Photo – Grab Frame ובחרו PDF בייצוא. מקבלים PDF אחד עם הפריימים, נוח לסטוריבורד, לסיכומים ולדוחות.",
+        "guide": "hamarat-video-le-pdf"
+      },
+      {
+        "question": "איך יוצרים תמונה ממוזערת ליוטיוב מסרטון באייפון?",
+        "answer": "שמרו פריים חד ומלא הבעה כ-PNG והוסיפו טקסט בעורך האהוב עליכם. אחר כך העלו אותו כתמונה ממוזערת ביוטיוב או ככריכה בטיקטוק או באינסטגרם.",
+        "guide": "thumbnail-youtube-mesirton"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "תמונה מסרטון — אפליקציית פריימים לאייפון",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "צילום ווידאו",
+        "offers": {
+          "priceCurrency": "ILS"
+        },
+        "featureList": [
+          "בדיוק ברגע",
+          "פריימים אמיתיים, לא צילומי מסך",
+          "כמה שרוצים",
+          "JPG,‏ PNG,‏ HEIC + ZIP/PDF",
+          "100% במכשיר",
+          "פרויקטים"
+        ]
+      }
+    }
   }
 }

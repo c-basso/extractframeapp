@@ -1,0 +1,76 @@
+{
+  "priority": 10,
+  "translation_of": "make-thumbnail-from-video-iphone",
+  "keyword": "cara buat thumbnail youtube",
+  "keywords": "cara buat thumbnail youtube, thumbnail youtube, thumbnail youtube size, cara buat thumbnail youtube menarik",
+  "title": "Cara Buat Thumbnail YouTube dari Video di iPhone",
+  "description": "Buat thumbnail YouTube, Instagram atau TikTok daripada bingkai terbaik video anda di iPhone: memilih bingkai, eksport PNG, saiz betul dan tip supaya diklik.",
+  "h1": "Cara buat thumbnail YouTube dari video di iPhone",
+  "nav_title": "Thumbnail YouTube",
+  "eyebrow": "cara buat thumbnail youtube",
+  "card_title": "Thumbnail YouTube daripada video sendiri",
+  "card_summary": "Memilih dan mengeksport bingkai terbaik untuk thumbnail.",
+  "lead": "Thumbnail menentukan sama ada orang klik video anda. Bahan terbaiknya selalu ada dalam video itu sendiri: wajah ekspresif, klimaks, detik yang jelas. Hanya perlu dicari dan disimpan dengan tajam.",
+  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, cari bingkai yang tajam dan ekspresif, dan eksport ke PNG. Tambah teks dan potong (1280×720, 16:9) dalam penyunting kegemaran anda, kemudian muat naik ke YouTube.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Saiz yang disyorkan</h2><table><thead><tr><th>Platform</th><th>Saiz</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Hantaran Instagram</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
+  "steps": {
+    "heading": "Thumbnail langkah demi langkah",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+      },
+      {
+        "name": "Cari klimaksnya",
+        "text": "Gerak bingkai demi bingkai dan cari wajah ekspresif atau detik yang kuat, tanpa kabur.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+      },
+      {
+        "name": "Simpan beberapa calon",
+        "text": "Simpan tiga atau empat bingkai supaya ada pilihan.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Paparan eksport dengan JPEG, PNG, HEIC serta Fail, ZIP atau PDF"
+      },
+      {
+        "name": "Eksport ke PNG",
+        "text": "PNG mengekalkan kualiti sebelum ditambah teks dan dipotong.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Kongsi iOS dengan fail ZIP berisi bingkai"
+      }
+    ]
+  },
+  "body_html": "<h2>Tip thumbnail yang menarik</h2><ul><li>Teks besar dan mudah dibaca: maksimum 3–5 perkataan.</li><li>Wajah dengan emosi: menonjol dalam senarai.</li><li>Kontras kuat, sedikit butiran.</li><li>Semak juga dalam saiz kecil, seperti dipaparkan di telefon.</li></ul><p>Guna video milik sendiri. Jangan muat naik bingkai kandungan orang lain tanpa kebenaran.</p>",
+  "faq": [
+    {
+      "question": "Apakah saiz thumbnail YouTube?",
+      "answer": "1280×720 piksel, nisbah 16:9, maksimum 2 MB (JPG atau PNG)."
+    },
+    {
+      "question": "Bolehkah buat thumbnail daripada bingkai video?",
+      "answer": "Boleh. Simpan bingkai dengan Video To Photo – Grab Frame dalam PNG, kemudian tambah teks dalam penyunting."
+    },
+    {
+      "question": "Kenapa thumbnail kabur?",
+      "answer": "Bingkai yang dipilih sedang bergerak atau videonya beresolusi rendah. Pilih bingkai sebelahnya dan rakam dalam 4K."
+    }
+  ],
+  "related": [
+    "gambar-hd-dari-video",
+    "video-ke-jpg-png",
+    "cara-ambil-gambar-dari-video-iphone"
+  ]
+}

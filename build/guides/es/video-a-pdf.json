@@ -1,0 +1,76 @@
+{
+  "priority": 9,
+  "translation_of": "video-frames-to-pdf",
+  "keyword": "convertir video a PDF",
+  "keywords": "convertir video a PDF, video a pdf, convertir video a pdf gratis, fotogramas de un video a pdf, storyboard de un video",
+  "title": "Convertir un video a PDF en iPhone, sin subir nada",
+  "description": "Cómo convertir un video a PDF en iPhone: elige los fotogramas clave y guárdalos en un solo PDF para storyboards, apuntes o revisiones. Sin conexión.",
+  "h1": "Cómo convertir un video a PDF en iPhone",
+  "nav_title": "Video a PDF",
+  "eyebrow": "convertir video a PDF",
+  "card_title": "Convertir los fotogramas de un video a PDF",
+  "card_summary": "Los momentos clave de un video en un solo PDF limpio: storyboards, clases y revisiones.",
+  "lead": "Un PDF con los fotogramas clave es la forma más rápida de enseñar lo que pasa en un video a alguien que no lo va a ver: un cliente que revisa un montaje, un alumno que repasa una clase o un equipo que aprueba un storyboard.",
+  "quick_answer": "Abre el video en Video To Photo – Grab Frame, captura cada momento clave, toca Exportar, elige un formato de imagen y PDF como formato de guardado. Obtienes un PDF con esos fotogramas, listo para AirDrop, WhatsApp, correo o Archivos.",
+  "published": "2026-09-30",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Qué significa «video a PDF»</h2><p>Un PDF no reproduce video, así que convertir un video a PDF significa guardar <strong>fotogramas</strong> y reunirlos en un documento. Lo importante es elegir <em>cuáles</em>: un PDF de 900 fotogramas iguales no sirve; uno con los 12 momentos clave vale oro.</p><h2>Para qué sirve</h2><ul><li><strong>Storyboards y listas de planos</strong>: un fotograma por escena para planificar o presentar.</li><li><strong>Apuntes de clases</strong>: diapositivas y pizarra de una clase grabada.</li><li><strong>Revisiones con clientes</strong>: comentar un PDF es más fácil que buscar en un video.</li><li><strong>Análisis deportivo</strong>: fases clave de un movimiento en orden.</li><li><strong>Manuales</strong>: una grabación de pantalla convertida en pasos.</li></ul>",
+  "steps": {
+    "heading": "Cómo convertir los fotogramas de un video a PDF en iPhone",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Abre el video",
+        "text": "Compártelo desde Fotos con Video To Photo – Grab Frame o elígelo dentro de la app.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+      },
+      {
+        "name": "Captura los momentos clave",
+        "text": "Recorre el video y pulsa capturar en cada escena, diapositiva o paso que quieras en el documento.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+      },
+      {
+        "name": "Elige PDF al exportar",
+        "text": "Toca Exportar, elige JPEG, PNG o HEIC para las imágenes y PDF como formato de guardado.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Pantalla de exportación con JPEG, PNG y HEIC y opciones Archivos, ZIP y PDF"
+      },
+      {
+        "name": "Comparte o guarda el PDF",
+        "text": "Guárdalo en Archivos o envíalo por AirDrop, WhatsApp o correo desde el menú Compartir.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menú Compartir de iOS exportando un ZIP de fotogramas"
+      }
+    ]
+  },
+  "body_html": "<h2>Consejos para un PDF limpio</h2><ul><li>Captura los fotogramas en orden, del principio al final.</li><li>Elige momentos en los que el texto en pantalla se vea entero y sin transiciones.</li><li>Para diapositivas o texto pequeño, elige PNG.</li><li>El proyecto se guarda: añade fotogramas y vuelve a exportar cuando quieras.</li></ul><h2>¿PDF o ZIP?</h2><p><strong>PDF</strong> cuando haya que leer y comentar los fotogramas en orden. <strong>ZIP</strong> cuando se necesiten los archivos por separado, por ejemplo para diseño. Ambos en <a href=\"/es/guides/extraer-fotogramas-de-un-video/\">extraer fotogramas de un video</a>.</p>",
+  "faq": [
+    {
+      "question": "¿Puedo convertir un video a PDF sin subirlo a internet?",
+      "answer": "Sí. Video To Photo – Grab Frame crea el PDF en el iPhone a partir de los fotogramas capturados; el video no sale del dispositivo."
+    },
+    {
+      "question": "¿En qué orden aparecen los fotogramas en el PDF?",
+      "answer": "El PDF contiene los fotogramas que capturaste, así que captúralos del principio al final para que el documento siga el orden del video."
+    },
+    {
+      "question": "¿Cómo hago un storyboard de un video en el móvil?",
+      "answer": "Captura un fotograma por plano o escena y expórtalo a PDF. Tendrás un storyboard sencillo que puedes anotar con Marcación o cualquier app de PDF."
+    }
+  ],
+  "related": [
+    "extraer-fotogramas-de-un-video",
+    "convertir-video-a-jpg-png",
+    "app-para-sacar-fotos-de-videos"
+  ]
+}

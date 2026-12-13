@@ -1,0 +1,11 @@
+{
+  "/blog/": "/guides/",
+  "/blog/extract-frame-from-video-iphone/": "/guides/save-frame-from-video-iphone/",
+  "/blog/best-apps-extract-frames-from-video/": "/guides/frame-grabber-app-iphone/",
+  "/blog/create-thumbnails-from-videos/": "/guides/make-thumbnail-from-video-iphone/",
+  "/blog/convert-live-photos-to-still-images/": "/guides/convert-live-photos-to-still-images/",
+  "/blog/heic-vs-jpg-exporting-frames/": "/guides/heic-vs-jpg-exporting-frames/",
+  "/blog/save-still-image-from-video/": "/guides/save-still-image-from-video/",
+  "/blog/convert-live-photos-to-still/": "/guides/convert-live-photos-to-still-images/",
+  "/blog/convert-live-photos-to-still-iphone/": "/guides/convert-live-photos-to-still-images/"
+}

@@ -1,0 +1,76 @@
+{
+  "priority": 8,
+  "translation_of": "video-to-jpg-png-heic-iphone",
+  "keyword": "video jpg converter",
+  "keywords": "video jpg converter, video til jpg, video to png, video to heic, video jpg",
+  "title": "Video til JPG, PNG eller HEIC på iPhone",
+  "description": "Lagre bilder fra video som JPG, PNG eller HEIC på iPhone. Når du bør velge hvilket format, og hvordan du eksporterer til Filer, ZIP eller PDF.",
+  "h1": "Gjør video om til JPG, PNG eller HEIC på iPhone",
+  "nav_title": "Video til JPG/PNG",
+  "eyebrow": "video jpg converter",
+  "card_title": "Video til JPG, PNG eller HEIC",
+  "card_summary": "Hva hvert format passer til, og hvordan du eksporterer bildene.",
+  "lead": "En video kan ikke gjøres om til én JPG direkte: bildet kommer alltid fra et valgt bilde i videoen. Spørsmålet er hvilket format du lagrer i: JPG, PNG eller HEIC. Hvert har sin plass.",
+  "quick_answer": "Velg bildet i Video To Photo – Grab Frame og eksporter som JPG (åpnes overalt), PNG (tapsfritt, til redigering) eller HEIC (små filer, til Apple-enheter). Flere bilder kan lagres samtidig i Filer, ZIP eller PDF.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Hvilket format bør du velge?</h2><table><thead><tr><th>Format</th><th>Fordel</th><th>Når</th></tr></thead><tbody><tr><td>JPG</td><td>Fungerer overalt</td><td>Deling, e-post, nett</td></tr><tr><td>PNG</td><td>Tapsfritt</td><td>Redigering, thumbnail, tekst på bildet</td></tr><tr><td>HEIC</td><td>Liten fil</td><td>Bilder-biblioteket, Apple-enheter</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p><p>Bilder tilbyr verken PNG eller masselagring. Til det trenger du en app.</p>",
+  "steps": {
+    "heading": "Eksporter bilder som JPG/PNG/HEIC",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åpne videoen",
+        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+      },
+      {
+        "name": "Velg bildene",
+        "text": "Dra stripen og lagre bildene du vil ha. Ett eller dusinvis.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+      },
+      {
+        "name": "Velg format",
+        "text": "Velg mellom JPG, PNG og HEIC ved eksport.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Eksportvisning med JPEG, PNG, HEIC og Filer, ZIP eller PDF"
+      },
+      {
+        "name": "Lagre",
+        "text": "I Bilder, Filer, ZIP eller PDF, eller del direkte.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "iOS-delemenyen med en ZIP-fil med bilder"
+      }
+    ]
+  },
+  "body_html": "<h2>Åpne HEIC på Windows</h2><p>Eldre Windows og enkelte nettsider støtter ikke HEIC. Hvis bildet ikke skal til en Apple-enhet, velg JPG.</p><h2>Beholdes metadataene?</h2><p>Bildet får videoens oppløsning. Dato og sted avhenger av kildevideoen og eksportmåten. Er det viktig, sjekk bildeinformasjonen i Bilder.</p>",
+  "faq": [
+    {
+      "question": "Hvordan gjør jeg video om til JPG på iPhone?",
+      "answer": "Velg et bilde i Video To Photo – Grab Frame og eksporter som JPG. På iOS 27 lagrer også Bilder et bilde som HEIF eller JPG."
+    },
+    {
+      "question": "PNG eller JPG?",
+      "answer": "PNG til redigering og bilder med tekst, JPG til deling. PNG gir større filer, men uten kvalitetstap."
+    },
+    {
+      "question": "Kan jeg lagre mange bilder samtidig?",
+      "answer": "Ja, i massemodusen i Grab Frame, og så eksportere som ZIP eller PDF."
+    }
+  ],
+  "related": [
+    "lagre-bilde-fra-video-iphone",
+    "video-til-bilder",
+    "video-til-pdf"
+  ]
+}

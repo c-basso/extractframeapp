@@ -5,20 +5,14 @@
     "description": "แคปรูปจากวิดีโอบน iPhone แบบคุณภาพเต็ม ไม่ใช่แคปหน้าจอ แต่เป็นเฟรมจริงจากไฟล์วิดีโอ บันทึกเป็น JPG, PNG หรือ HEIC หรือส่งออกเป็น ZIP และ PDF ออฟไลน์ ไม่ต้องอัปโหลด",
     "keywords": "เปลี่ยนวิดีโอเป็นภาพ iphone, แคปรูปจากวิดีโอ, แคปรูปจากวิดีโอ iphone, แคปรูปจากวิดีโอให้ชัด, แคปภาพจากวิดีโอ, ดึงภาพจากวิดีโอ, แปลงวิดีโอเป็นรูป, วิดีโอเป็น pdf",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/th/",
     "og_title": "แคปรูปจากวิดีโอบน iPhone — เฟรมที่ใช่ คมชัด",
     "og_description": "หาจังหวะที่ใช่แล้วบันทึกหนึ่งหรือหลายสิบเฟรมเป็น JPG, PNG หรือ HEIC หรือส่งออกเป็น ZIP และ PDF ทุกอย่างทำบน iPhone ไม่ต้องอัปโหลด",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "th_TH",
-    "twitter_url": "https://extractframeapp.com/th/",
     "twitter_title": "แคปรูปจากวิดีโอ — Grab Frame",
     "twitter_description": "รูป HD จากวิดีโอบน iPhone JPG, PNG, HEIC, ZIP, PDF ออฟไลน์ ไม่ต้องอัปโหลด",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/th/",
     "geo_region": "TH",
-    "geo_placename": "ประเทศไทย"
+    "geo_placename": "ประเทศไทย",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "ไอคอนแอป Video To Photo – Grab Frame",
@@ -37,9 +31,6 @@
       "ส่งออก ZIP และ PDF",
       "ไม่ต้องมีบัญชี"
     ]
-  },
-  "last_updated": {
-    "text": "อัปเดตล่าสุด: 1 ตุลาคม 2026"
   },
   "features": {
     "title": "ทำไมต้องเลือกวิดีโอเป็นภาพบน iPhone",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "วิธีแคปรูปจากวิดีโอบน iPhone",
-    "subtitle": "4 ขั้นตอน ประมาณ 1 นาที ไม่ต้องเรียนรู้อะไร"
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "แชร์วิดีโอจากรูปภาพ",
-        "text": "เปิดวิดีโอในแอปรูปภาพ แตะแชร์ แล้วเลือกแอป หรือเปิดแอปแล้วเลือกวิดีโอ หน้าดึงเฟรมจะเปิดขึ้นทันที"
-      },
-      {
-        "name": "หาจังหวะแล้วบันทึก",
-        "text": "เลื่อนแถบเฟรมไปที่เฟรมที่ต้องการแล้วแตะบันทึก ทำซ้ำได้ทุกเฟรมที่อยากได้"
-      },
-      {
-        "name": "เก็บเฉพาะที่ดีที่สุด",
-        "text": "เปิดเฟรมเต็มจอ ซูมเช็กความคม แล้วลบอันที่เบลอ"
-      },
-      {
-        "name": "ส่งออกและแชร์",
-        "text": "เลือก JPEG, PNG หรือ HEIC แล้วบันทึกเป็นไฟล์แยก, ZIP หรือ PDF"
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "คะแนน 5.0 จากผู้ใช้ App Store",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "แคปรูปจากวิดีโอบน iPhone: คำถามที่พบบ่อย",
-    "learn_more": "อ่านเพิ่มเติม",
-    "items": [
-      {
-        "question": "แคปรูปจากวิดีโอบน iPhone ยังไง?",
-        "answer": "ตั้งแต่ iOS 27 เปิดวิดีโอในแอปรูปภาพ หยุด แล้วบันทึกเฟรมเป็นรูปผ่าน ••• (ครั้งละ 1 รูป) ถ้าใช้ iOS เก่า หรืออยากได้หลายรูปเป็น JPG, PNG, HEIC, ZIP หรือ PDF ให้ใช้ Video To Photo – Grab Frame",
-        "url": "/th/guides/cap-roop-jak-video-iphone/"
-      },
-      {
-        "question": "ทำไมแคปหน้าจอวิดีโอแล้วภาพไม่ชัดหรือมืด?",
-        "answer": "การแคปหน้าจอบันทึกหน้าจอ เฟรม 4K จึงถูกย่อเท่าจอ ติดปุ่มเล่นหรือขอบดำ และวิดีโอ HDR จะดูมืดลง ให้บันทึกเฟรมจากไฟล์วิดีโอด้วยแอปรูปภาพใน iOS 27 หรือ Video To Photo – Grab Frame แล้วส่งออกเป็น PNG หรือ HEIC",
-        "url": "/th/guides/cap-na-jor-video-iphone/"
-      },
-      {
-        "question": "เซฟภาพจากวิดีโอเป็นรูปยังไง?",
-        "answer": "แชร์วิดีโอจากรูปภาพไปที่ Video To Photo – Grab Frame หาเฟรม บันทึก แล้วแตะส่งออก รูปจะไปอยู่ในรูปภาพหรือไฟล์ วิดีโอต้นฉบับไม่เปลี่ยน",
-        "url": "/th/guides/save-phap-jak-video-iphone/"
-      },
-      {
-        "question": "เลือกแอพแคปรูปจากวิดีโอควรดูอะไร?",
-        "answer": "ดู 4 อย่าง: เลือกเฟรมได้แม่น ส่งออกที่ความละเอียดเท่าวิดีโอ ประมวลผลบนเครื่อง และส่งออกหลายรูปพร้อมกัน Video To Photo – Grab Frame ทำได้ครบ และส่งออกเป็น JPG, PNG, HEIC, ZIP หรือ PDF",
-        "url": "/th/guides/app-cap-roop-jak-video/"
-      },
-      {
-        "question": "ดึงภาพหลายเฟรมจากวิดีโอพร้อมกันได้ไหม?",
-        "answer": "ได้ บันทึกเฟรมจากวิดีโอเดียวได้มากเท่าที่ต้องการ แล้วส่งออกพร้อมกันเป็นไฟล์, ZIP หรือ PDF เลือกเฉพาะเฟรมที่ต้องใช้เร็วกว่านั่งคัดรูปเกือบเหมือนกันหลายร้อยรูป",
-        "url": "/th/guides/dueng-frame-jak-video/"
-      },
-      {
-        "question": "ดูวิดีโอทีละเฟรมบน iPhone ยังไง?",
-        "answer": "หยุดวิดีโอในแอปรูปภาพแล้วเลื่อนแถบเฟรมช้า ๆ ใน Video To Photo – Grab Frame เลื่อนดูด้วยหน้าตัวอย่างใหญ่และบันทึกเฟรมที่ต้องการได้ทันที",
-        "url": "/th/guides/video-tee-la-frame-iphone/"
-      },
-      {
-        "question": "แคปรูปจากวิดีโอให้ชัดทำยังไง?",
-        "answer": "เลือกเฟรมที่เคลื่อนไหวน้อย ถ้าได้ให้ถ่าย 4K หรือ 60 fps และดึงจากไฟล์แทนการแคปหน้าจอ ส่งออกเป็น PNG หรือ HEIC แล้วเทียบเฟรมข้าง ๆ เพื่อเก็บอันที่คมที่สุด",
-        "url": "/th/guides/cap-roop-jak-video-hai-chad/"
-      },
-      {
-        "question": "แปลงวิดีโอเป็นรูป JPG หรือ PNG บน iPhone ยังไง?",
-        "answer": "ใน Video To Photo – Grab Frame บันทึกเฟรมที่เลือกเป็น JPG, PNG หรือ HEIC ได้ JPG สำหรับส่ง, PNG สำหรับแต่งแบบไม่เสียคุณภาพ, HEIC ไฟล์เล็กและคม",
-        "url": "/th/guides/plaeng-video-pen-jpg/"
-      },
-      {
-        "question": "แปลงวิดีโอเป็น PDF ยังไง?",
-        "answer": "บันทึกเฟรมสำคัญใน Video To Photo – Grab Frame แล้วเลือก PDF ตอนส่งออก จะได้ PDF ไฟล์เดียวที่รวมเฟรม เหมาะกับสตอรี่บอร์ด สรุปเลกเชอร์ และรายงาน",
-        "url": "/th/guides/plaeng-video-pen-pdf/"
-      },
-      {
-        "question": "ทำปกยูทูปจากวิดีโอบน iPhone ยังไง?",
-        "answer": "บันทึกเฟรมที่คมและมีอารมณ์เป็น PNG แล้วใส่ตัวหนังสือในแอปแต่งรูปที่ชอบ จากนั้นอัปโหลดเป็นปก YouTube หรือปกบน TikTok และ Instagram",
-        "url": "/th/guides/tham-pok-youtube-jak-video/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "แคปรูปจากวิดีโอ — แอปดึงเฟรมสำหรับ iPhone",
@@ -219,14 +129,13 @@
     "application_sub_category": "รูปภาพและวิดีโอ"
   },
   "footer": {
-    "cta_text": "📱 ดาวน์โหลด Video To Photo - Grab Frame",
     "privacy_text": "นโยบายความเป็นส่วนตัว",
     "terms_text": "ข้อกำหนดการใช้งาน",
     "support_text": "ช่วยเหลือ",
     "developer_info": "พัฒนาโดย Vladimir Ivakhnenko (c-basso) เฟรมถูกประมวลผลบนเครื่องและไม่ถูกอัปโหลด",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "คู่มือ",
-    "blog_text": "บล็อก"
+    "last_updated_label": "อัปเดตล่าสุด:"
   },
   "floating_cta": {
     "text": "📱 เฟรมที่ใช่จากทุกวิดีโอ"
@@ -329,15 +238,28 @@
         "description": "ทุกวิดีโอถูกเก็บเป็นโปรเจกต์ เปิดทีหลังแล้วทำต่อได้"
       }
     ],
-    "meta_labels": {
-      "version": "เวอร์ชัน",
-      "size": "ขนาด",
-      "requires": "ต้องใช้",
-      "price": "ราคา",
-      "price_value": "ฟรี · มีการซื้อในแอป",
-      "category": "หมวดหมู่",
-      "category_value": "รูปภาพและวิดีโอ"
-    }
+    "meta": [
+      {
+        "label": "เวอร์ชัน",
+        "value": "{app_version}"
+      },
+      {
+        "label": "ขนาด",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "ต้องใช้",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "หมวดหมู่",
+        "value": "รูปภาพและวิดีโอ"
+      },
+      {
+        "label": "ราคา",
+        "value": "ฟรี · มีการซื้อในแอป"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "ภาพหน้าจอ",
@@ -345,31 +267,49 @@
     "subtitle": "เหมือนใน App Store ทุกอย่าง นี่คือแอปจริง",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ",
         "title": "จังหวะที่ดีที่สุด",
         "caption": "จากทุกวิดีโอในคลัง"
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "ปุ่มบันทึกเฟรมและถาดที่มี 4 เฟรมที่บันทึกแล้ว",
         "title": "บันทึกทุกเฟรมที่ชอบ",
         "caption": "แตะ Grab This Frame ได้ไม่จำกัด"
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "หน้าตัวอย่างที่ขยายเฟรมที่บันทึกไว้",
         "title": "เก็บแค่ที่ดีที่สุด",
         "caption": "ซูมเช็กก่อนส่งออก"
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "หน้าส่งออกที่เลือก JPEG, PNG, HEIC และไฟล์, ZIP หรือ PDF",
         "title": "เลือกฟอร์แมต",
         "caption": "JPEG, PNG หรือ HEIC เป็นไฟล์, ZIP หรือ PDF"
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "เมนูแชร์ของ iOS กำลังส่งออก ZIP ของเฟรม",
         "title": "บันทึกและแชร์",
         "caption": "ลงไฟล์หรือผ่านเมนูแชร์"
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "รายการโปรเจกต์ที่แสดงความยาว จำนวนเฟรม และ fps",
         "title": "หลายโปรเจกต์",
         "caption": "กลับมาทำต่อได้ทีหลัง"
@@ -380,18 +320,166 @@
     "eyebrow": "วิธีใช้",
     "cta": "ดาวน์โหลดฟรี"
   },
-  "guides_section": {
-    "eyebrow": "คู่มือ",
-    "title": "คู่มือ: แคปรูปจากวิดีโอบน iPhone",
-    "subtitle": "คำตอบของคำถามที่คนค้นหามากที่สุด และวิธีที่เร็วที่สุดบน iPhone",
-    "read_more": "อ่านคู่มือ",
-    "all_text": "คู่มือทั้งหมด"
-  },
   "cta": {
     "title": "รูปที่ดีที่สุดของคุณอยู่ในวิดีโอ",
     "text": "ดึงออกมาในไม่กี่วินาที คุณภาพเต็ม ใช้แค่ iPhone ไม่ต้องอัปโหลด"
   },
   "sticky": {
     "text": "รูป HD จากทุกวิดีโอ"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "วิธีแคปรูปจากวิดีโอบน iPhone",
+    "intro": "4 ขั้นตอน ประมาณ 1 นาที ไม่ต้องเรียนรู้อะไร",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "แชร์วิดีโอจากรูปภาพ",
+        "text": "เปิดวิดีโอในแอปรูปภาพ แตะแชร์ แล้วเลือกแอป หรือเปิดแอปแล้วเลือกวิดีโอ หน้าดึงเฟรมจะเปิดขึ้นทันที",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ"
+      },
+      {
+        "name": "หาจังหวะแล้วบันทึก",
+        "text": "เลื่อนแถบเฟรมไปที่เฟรมที่ต้องการแล้วแตะบันทึก ทำซ้ำได้ทุกเฟรมที่อยากได้",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "ปุ่มบันทึกเฟรมและถาดที่มี 4 เฟรมที่บันทึกแล้ว"
+      },
+      {
+        "name": "เก็บเฉพาะที่ดีที่สุด",
+        "text": "เปิดเฟรมเต็มจอ ซูมเช็กความคม แล้วลบอันที่เบลอ",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "หน้าตัวอย่างที่ขยายเฟรมที่บันทึกไว้"
+      },
+      {
+        "name": "ส่งออกและแชร์",
+        "text": "เลือก JPEG, PNG หรือ HEIC แล้วบันทึกเป็นไฟล์แยก, ZIP หรือ PDF",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "หน้าส่งออกที่เลือก JPEG, PNG, HEIC และไฟล์, ZIP หรือ PDF"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "คู่มือ",
+    "title": "คู่มือ: แคปรูปจากวิดีโอบน iPhone",
+    "subtitle": "คำตอบของคำถามที่คนค้นหามากที่สุด และวิธีที่เร็วที่สุดบน iPhone",
+    "read_more": "อ่านคู่มือ",
+    "all_text": "คู่มือทั้งหมด",
+    "hub": {
+      "title": "คู่มือ: แคปรูปจากวิดีโอบน iPhone",
+      "description": "คู่มือแคปรูปจากวิดีโอบน iPhone: ชัดกว่าแคปหน้าจอ เซฟเฟรม ดึงภาพหลายเฟรม แปลงวิดีโอเป็น PDF ทำปกยูทูป และแปลงเป็น JPG หรือ PNG",
+      "eyebrow": "คู่มือ",
+      "h1": "แคปรูปจากวิดีโอบน iPhone: คู่มือทั้งหมด",
+      "intro": "แต่ละคู่มือตอบหนึ่งคำถาม: iPhone ทำอะไรได้เอง (และทำอะไรไม่ได้) และวิธีที่เร็วที่สุดด้วย Video To Photo – Grab Frame"
+    },
+    "labels": {
+      "home": "หน้าแรก",
+      "guides": "คู่มือ",
+      "guide_eyebrow": "คู่มือ iPhone",
+      "quick_answer": "คำตอบสั้น ๆ",
+      "by": "โดย",
+      "updated": "อัปเดต",
+      "min_read": "นาทีในการอ่าน",
+      "faq_title": "คำถามที่พบบ่อย",
+      "related": "คู่มือที่เกี่ยวข้อง",
+      "read_guide": "อ่านคู่มือ",
+      "inline_cta": "ลองกับวิดีโอของคุณเอง ใช้เวลาแค่นาทีเดียว",
+      "app_card_cta": "ดาวน์โหลดใน App Store",
+      "app_card_fine": "ฟรี · มีการซื้อในแอป · iOS 18.6+",
+      "app_card_bullets": [
+        "เลือกเฟรมได้แม่นยำ",
+        "JPG, PNG, HEIC",
+        "ส่งออกหลายรูปเป็น ZIP และ PDF",
+        "ออฟไลน์ ไม่อัปโหลด ไม่ต้องมีบัญชี"
+      ],
+      "final_cta_title": "รูปที่ดีที่สุดของคุณอยู่ในวิดีโอ",
+      "final_cta_text": "บันทึกลง iPhone แบบคุณภาพเต็ม ไม่อัปโหลด ไม่ต้องมีบัญชี ไม่ต้องตัดต่อเป็น",
+      "ratings": "รีวิว",
+      "reading_time": "{n} นาทีในการอ่าน"
+    },
+    "default_cta": {
+      "text": "ลองกับวิดีโอของคุณเอง ใช้เวลาแค่นาทีเดียว"
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "title": "แคปรูปจากวิดีโอบน iPhone: คำถามที่พบบ่อย",
+    "learn_more_label": "อ่านเพิ่มเติม"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "แคปรูปจากวิดีโอบน iPhone ยังไง?",
+        "answer": "ตั้งแต่ iOS 27 เปิดวิดีโอในแอปรูปภาพ หยุด แล้วบันทึกเฟรมเป็นรูปผ่าน ••• (ครั้งละ 1 รูป) ถ้าใช้ iOS เก่า หรืออยากได้หลายรูปเป็น JPG, PNG, HEIC, ZIP หรือ PDF ให้ใช้ Video To Photo – Grab Frame",
+        "guide": "cap-roop-jak-video-iphone"
+      },
+      {
+        "question": "ทำไมแคปหน้าจอวิดีโอแล้วภาพไม่ชัดหรือมืด?",
+        "answer": "การแคปหน้าจอบันทึกหน้าจอ เฟรม 4K จึงถูกย่อเท่าจอ ติดปุ่มเล่นหรือขอบดำ และวิดีโอ HDR จะดูมืดลง ให้บันทึกเฟรมจากไฟล์วิดีโอด้วยแอปรูปภาพใน iOS 27 หรือ Video To Photo – Grab Frame แล้วส่งออกเป็น PNG หรือ HEIC",
+        "guide": "cap-na-jor-video-iphone"
+      },
+      {
+        "question": "เซฟภาพจากวิดีโอเป็นรูปยังไง?",
+        "answer": "แชร์วิดีโอจากรูปภาพไปที่ Video To Photo – Grab Frame หาเฟรม บันทึก แล้วแตะส่งออก รูปจะไปอยู่ในรูปภาพหรือไฟล์ วิดีโอต้นฉบับไม่เปลี่ยน",
+        "guide": "save-phap-jak-video-iphone"
+      },
+      {
+        "question": "เลือกแอพแคปรูปจากวิดีโอควรดูอะไร?",
+        "answer": "ดู 4 อย่าง: เลือกเฟรมได้แม่น ส่งออกที่ความละเอียดเท่าวิดีโอ ประมวลผลบนเครื่อง และส่งออกหลายรูปพร้อมกัน Video To Photo – Grab Frame ทำได้ครบ และส่งออกเป็น JPG, PNG, HEIC, ZIP หรือ PDF",
+        "guide": "app-cap-roop-jak-video"
+      },
+      {
+        "question": "ดึงภาพหลายเฟรมจากวิดีโอพร้อมกันได้ไหม?",
+        "answer": "ได้ บันทึกเฟรมจากวิดีโอเดียวได้มากเท่าที่ต้องการ แล้วส่งออกพร้อมกันเป็นไฟล์, ZIP หรือ PDF เลือกเฉพาะเฟรมที่ต้องใช้เร็วกว่านั่งคัดรูปเกือบเหมือนกันหลายร้อยรูป",
+        "guide": "dueng-frame-jak-video"
+      },
+      {
+        "question": "ดูวิดีโอทีละเฟรมบน iPhone ยังไง?",
+        "answer": "หยุดวิดีโอในแอปรูปภาพแล้วเลื่อนแถบเฟรมช้า ๆ ใน Video To Photo – Grab Frame เลื่อนดูด้วยหน้าตัวอย่างใหญ่และบันทึกเฟรมที่ต้องการได้ทันที",
+        "guide": "video-tee-la-frame-iphone"
+      },
+      {
+        "question": "แคปรูปจากวิดีโอให้ชัดทำยังไง?",
+        "answer": "เลือกเฟรมที่เคลื่อนไหวน้อย ถ้าได้ให้ถ่าย 4K หรือ 60 fps และดึงจากไฟล์แทนการแคปหน้าจอ ส่งออกเป็น PNG หรือ HEIC แล้วเทียบเฟรมข้าง ๆ เพื่อเก็บอันที่คมที่สุด",
+        "guide": "cap-roop-jak-video-hai-chad"
+      },
+      {
+        "question": "แปลงวิดีโอเป็นรูป JPG หรือ PNG บน iPhone ยังไง?",
+        "answer": "ใน Video To Photo – Grab Frame บันทึกเฟรมที่เลือกเป็น JPG, PNG หรือ HEIC ได้ JPG สำหรับส่ง, PNG สำหรับแต่งแบบไม่เสียคุณภาพ, HEIC ไฟล์เล็กและคม",
+        "guide": "plaeng-video-pen-jpg"
+      },
+      {
+        "question": "แปลงวิดีโอเป็น PDF ยังไง?",
+        "answer": "บันทึกเฟรมสำคัญใน Video To Photo – Grab Frame แล้วเลือก PDF ตอนส่งออก จะได้ PDF ไฟล์เดียวที่รวมเฟรม เหมาะกับสตอรี่บอร์ด สรุปเลกเชอร์ และรายงาน",
+        "guide": "plaeng-video-pen-pdf"
+      },
+      {
+        "question": "ทำปกยูทูปจากวิดีโอบน iPhone ยังไง?",
+        "answer": "บันทึกเฟรมที่คมและมีอารมณ์เป็น PNG แล้วใส่ตัวหนังสือในแอปแต่งรูปที่ชอบ จากนั้นอัปโหลดเป็นปก YouTube หรือปกบน TikTok และ Instagram",
+        "guide": "tham-pok-youtube-jak-video"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "แคปรูปจากวิดีโอ — แอปดึงเฟรมสำหรับ iPhone",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "รูปภาพและวิดีโอ",
+        "offers": {
+          "priceCurrency": "THB"
+        },
+        "featureList": [
+          "ตรงจังหวะเป๊ะ",
+          "เฟรมจริง ไม่ใช่ภาพแคป",
+          "บันทึกได้ไม่จำกัด",
+          "JPG, PNG, HEIC + ZIP/PDF",
+          "100% บนเครื่อง",
+          "โปรเจกต์"
+        ]
+      }
+    }
   }
 }

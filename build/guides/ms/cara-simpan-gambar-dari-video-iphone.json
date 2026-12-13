@@ -1,0 +1,76 @@
+{
+  "priority": 3,
+  "translation_of": "save-frame-from-video-iphone",
+  "keyword": "cara simpan gambar dari video",
+  "keywords": "cara simpan gambar dari video, capture gambar dari video, tangkap gambar dari video, buat gambar dari video",
+  "title": "Cara Simpan Gambar dari Video di iPhone",
+  "description": "Simpan satu bingkai daripada video sebagai foto di iPhone: cari detiknya, simpan dalam resolusi penuh dan eksport ke Foto atau Fail. Video asal tidak berubah.",
+  "h1": "Cara simpan gambar dari video di iPhone",
+  "nav_title": "Simpan gambar",
+  "eyebrow": "cara simpan gambar dari video",
+  "card_title": "Cara simpan gambar dari video",
+  "card_summary": "Satu bingkai, resolusi penuh, disimpan dalam Foto atau Fail.",
+  "lead": "Kadangkala anda hanya perlukan satu gambar: untuk profil, kad ucapan atau mesej. Begini cara simpan gambar dari video di iPhone, tepat di tempat yang anda perlukan.",
+  "quick_answer": "Kongsi video dari apl Foto ke Video To Photo – Grab Frame, cari bingkainya, simpan dan ketik Eksport. Gambar masuk ke Foto atau Fail. Di iOS 27, apl Foto juga boleh: jeda video, ••• → simpan bingkai sebagai foto.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p><h2>Di mana gambar disimpan?</h2><table><thead><tr><th>Destinasi</th><th>Untuk</th></tr></thead><tbody><tr><td>Foto (Terkini)</td><td>Berkongsi, album, iCloud</td></tr><tr><td>Fail</td><td>Kerja, cetakan, komputer</td></tr><tr><td>Kongsi</td><td>Terus ke WhatsApp, Telegram, e-mel</td></tr></tbody></table>",
+  "steps": {
+    "heading": "Simpan gambar dari video",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video dalam apl",
+        "text": "Dalam apl Foto, ketik Kongsi → Video To Photo – Grab Frame, atau buka apl dan pilih video.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+      },
+      {
+        "name": "Cari bingkai",
+        "text": "Seret jalur bingkai sehingga sampai ke detik yang tepat.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+      },
+      {
+        "name": "Simpan bingkai",
+        "text": "Ketik butang simpan. Bingkai muncul dalam dulang.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Paparan eksport dengan JPEG, PNG, HEIC serta Fail, ZIP atau PDF"
+      },
+      {
+        "name": "Eksport",
+        "text": "Pilih format dan destinasi: Foto, Fail atau Kongsi.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Kongsi iOS dengan fail ZIP berisi bingkai"
+      }
+    ]
+  },
+  "body_html": "<h2>Adakah tarikh dikekalkan?</h2><p>Di iOS 27, apl Foto menyimpan bingkai dengan tarikh video. Selepas eksport daripada apl, semak maklumat foto jika tarikh penting bagi anda.</p><h2>Kesilapan biasa</h2><ul><li>Bingkai sedang bergerak: pilih bingkai di sebelahnya.</li><li>Salinan termampat: guna video asal.</li></ul>",
+  "faq": [
+    {
+      "question": "Di mana gambar dari video disimpan?",
+      "answer": "Dalam apl Foto, di bahagian Terkini, atau dalam Fail jika anda memilihnya."
+    },
+    {
+      "question": "Bolehkah disimpan dalam PNG?",
+      "answer": "Boleh, dalam Video To Photo – Grab Frame. Apl Foto di iOS 27 menyimpan dalam HEIF atau JPG."
+    },
+    {
+      "question": "Perlukan internet?",
+      "answer": "Tidak. Semuanya berlaku di iPhone."
+    }
+  ],
+  "related": [
+    "cara-ambil-gambar-dari-video-iphone",
+    "tukar-video-ke-gambar",
+    "video-ke-jpg-png"
+  ]
+}

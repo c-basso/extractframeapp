@@ -5,20 +5,14 @@
     "description": "Зробіть фото з відео на iPhone у повній якості. Не скріншот, а точний кадр у JPG, PNG чи HEIC, або ZIP і PDF. Офлайн, без завантаження.",
     "keywords": "фото з відео, як зробити фото з відео на айфоні, зберегти кадр з відео, скріншот відео iphone, розкадровка відео, відео в jpg, відео в pdf",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/uk/",
     "og_title": "Фото з відео на iPhone — точний кадр, чітко",
     "og_description": "Знайдіть момент і збережіть один чи десятки кадрів у JPG, PNG або HEIC чи експортуйте в ZIP або PDF. Усе на пристрої.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "uk_UA",
-    "twitter_url": "https://extractframeapp.com/uk/",
     "twitter_title": "Фото з відео — Grab Frame",
     "twitter_description": "HD-фото з відео на iPhone. JPG, PNG, HEIC, ZIP, PDF. Офлайн, без завантаження.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/uk/",
     "geo_region": "UA",
-    "geo_placename": "Україна"
+    "geo_placename": "Україна",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "Іконка застосунку Video To Photo – Grab Frame",
@@ -37,9 +31,6 @@
       "Експорт у ZIP і PDF",
       "Без акаунта"
     ]
-  },
-  "last_updated": {
-    "text": "Останнє оновлення: 1 жовтня 2026"
   },
   "features": {
     "title": "Чому обирають відео в фотографію",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "Як зробити фото з відео на айфоні",
-    "subtitle": "Чотири кроки, близько хвилини. Нічого вчити не треба."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "Поділіться відео з Фотографій",
-        "text": "Відкрийте відео у Фотографіях, торкніться «Поділитися» й виберіть застосунок. Або відкрийте застосунок і виберіть відео. Екран кадрів відкриється одразу."
-      },
-      {
-        "name": "Знайдіть момент і збережіть",
-        "text": "Прогорніть стрічку кадрів до потрібного кадру й торкніться збереження. Повторіть для кожного потрібного кадру."
-      },
-      {
-        "name": "Залиште найкращі",
-        "text": "Відкрийте кадри на весь екран, збільште, щоб перевірити чіткість, і видаліть розмиті."
-      },
-      {
-        "name": "Експортуйте й поділіться",
-        "text": "Виберіть JPEG, PNG або HEIC і збережіть окремими файлами, ZIP чи PDF."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "Рейтинг 5,0 від користувачів App Store",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Фото з відео на iPhone: часті запитання",
-    "learn_more": "Докладніше",
-    "items": [
-      {
-        "question": "Як зробити фото з відео на айфоні?",
-        "answer": "З iOS 27 відкрийте відео у Фотографіях, поставте на паузу й збережіть кадр через ••• як фото (по одному). На старішій iOS або коли потрібно багато фото в JPG, PNG, HEIC, ZIP чи PDF, використайте Video To Photo – Grab Frame.",
-        "url": "/uk/guides/yak-zrobyty-foto-z-video-na-aifoni/"
-      },
-      {
-        "question": "Чому скріншот відео такий неякісний?",
-        "answer": "Скріншот зберігає екран: 4K-кадр зменшується до розміру екрана, з кнопкою відтворення чи чорними смугами, а HDR-відео виходить темним. Збережіть кадр з файлу у Фотографіях на iOS 27 або у Video To Photo – Grab Frame і експортуйте в PNG чи HEIC.",
-        "url": "/uk/guides/skrinshot-video-iphone-bez-vtraty-yakosti/"
-      },
-      {
-        "question": "Як зберегти кадр з відео на айфоні?",
-        "answer": "Поділіться відео з Фотографій у Video To Photo – Grab Frame, знайдіть кадр, збережіть і торкніться «Експорт». Він потрапить у Фотографії або Файли. Оригінальне відео не змінюється.",
-        "url": "/uk/guides/zberehty-kadr-z-video-iphone/"
-      },
-      {
-        "question": "На що зважати, обираючи застосунок для фото з відео?",
-        "answer": "На чотири речі: точний вибір кадру, експорт у роздільності відео, обробку на пристрої й пакетний експорт. Video To Photo – Grab Frame має все це й експортує в JPG, PNG, HEIC, ZIP або PDF.",
-        "url": "/uk/guides/prohrama-foto-z-video/"
-      },
-      {
-        "question": "Чи можна витягти кілька кадрів з відео одразу?",
-        "answer": "Так. Збережіть з одного відео скільки завгодно кадрів і експортуйте разом файлами, ZIP або PDF. Обрати лише потрібні кадри швидше, ніж розбирати сотні схожих зображень.",
-        "url": "/uk/guides/rozkadrovka-video-na-foto/"
-      },
-      {
-        "question": "Як дивитися відео покадрово на iPhone?",
-        "answer": "Поставте відео на паузу у Фотографіях і повільно гортайте стрічку кадрів. У Video To Photo – Grab Frame ви гортаєте з великим переглядом і одразу зберігаєте потрібний кадр.",
-        "url": "/uk/guides/video-pokadrovo-iphone/"
-      },
-      {
-        "question": "Як отримати якісне фото з відео?",
-        "answer": "Виберіть кадр з мінімальним рухом, за можливості знімайте в 4K чи 60 fps і експортуйте з файлу, а не скріншотом. Експортуйте в PNG або HEIC і порівняйте сусідні кадри, щоб залишити найчіткіший.",
-        "url": "/uk/guides/yakisne-foto-z-video/"
-      },
-      {
-        "question": "Як перетворити відео на JPG чи PNG на iPhone?",
-        "answer": "У Video To Photo – Grab Frame вибрані кадри зберігаються в JPG, PNG або HEIC. JPG для надсилання, PNG для редагування без втрат, HEIC для малих і чітких файлів.",
-        "url": "/uk/guides/video-v-jpg-png/"
-      },
-      {
-        "question": "Як зробити PDF з відео?",
-        "answer": "Збережіть ключові кадри у Video To Photo – Grab Frame і під час експорту виберіть PDF. Ви отримаєте один PDF з кадрами, зручний для розкадровок, конспектів і звітів.",
-        "url": "/uk/guides/video-v-pdf/"
-      },
-      {
-        "question": "Як зробити обкладинку для YouTube з відео на iPhone?",
-        "answer": "Збережіть чіткий і виразний кадр у PNG і додайте текст в улюбленому редакторі. Потім завантажте його як обкладинку YouTube чи обкладинку в TikTok або Instagram.",
-        "url": "/uk/guides/obkladynka-youtube-z-video/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "Фото з відео — застосунок для кадрів на iPhone",
@@ -219,14 +129,13 @@
     "application_sub_category": "Фото і відео"
   },
   "footer": {
-    "cta_text": "📱 Завантажити Video To Photo - Grab Frame",
     "privacy_text": "Політика конфіденційності",
     "terms_text": "Умови використання",
     "support_text": "Підтримка",
     "developer_info": "Розробник: Vladimir Ivakhnenko (c-basso). Кадри обробляються на пристрої й ніколи не завантажуються.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "Гайди",
-    "blog_text": "Блог"
+    "last_updated_label": "Останнє оновлення:"
   },
   "floating_cta": {
     "text": "📱 Ідеальний кадр з будь-якого відео"
@@ -329,15 +238,28 @@
         "description": "Кожне відео зберігається як проєкт. Відкрийте пізніше й продовжуйте."
       }
     ],
-    "meta_labels": {
-      "version": "Версія",
-      "size": "Розмір",
-      "requires": "Потрібно",
-      "price": "Ціна",
-      "price_value": "Безкоштовно · покупки в застосунку",
-      "category": "Категорія",
-      "category_value": "Фото і відео"
-    }
+    "meta": [
+      {
+        "label": "Версія",
+        "value": "{app_version}"
+      },
+      {
+        "label": "Розмір",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "Потрібно",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "Категорія",
+        "value": "Фото і відео"
+      },
+      {
+        "label": "Ціна",
+        "value": "Безкоштовно · покупки в застосунку"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "Скріншоти",
@@ -345,31 +267,49 @@
     "subtitle": "Точно як в App Store. Це справжній застосунок.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: найкращий момент з будь-якого відео",
         "title": "Найкращий момент",
         "caption": "З будь-якого відео в бібліотеці."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "Кнопка збереження кадру й лоток із 4 збереженими кадрами",
         "title": "Збережіть усе, що подобається",
         "caption": "Торкайтеся Grab This Frame скільки завгодно."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "Перегляд, що збільшує збережений кадр",
         "title": "Залиште найкращі",
         "caption": "Збільште перед експортом."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "Екран експорту з JPEG, PNG, HEIC і файлами, ZIP або PDF",
         "title": "Оберіть формат",
         "caption": "JPEG, PNG або HEIC. Файли, ZIP або PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "Меню «Поділитися» iOS експортує ZIP з кадрами",
         "title": "Збережіть і поділіться",
         "caption": "У Файли або через меню «Поділитися»."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "Список проєктів з тривалістю, кількістю кадрів і fps",
         "title": "Кілька проєктів",
         "caption": "Поверніться пізніше й продовжуйте."
@@ -380,18 +320,166 @@
     "eyebrow": "Як це працює",
     "cta": "Завантажити безкоштовно"
   },
-  "guides_section": {
-    "eyebrow": "Гайди",
-    "title": "Гайди: фото з відео на iPhone",
-    "subtitle": "Відповіді на найпопулярніші запити й найшвидший спосіб на iPhone.",
-    "read_more": "Читати гайд",
-    "all_text": "Усі гайди"
-  },
   "cta": {
     "title": "Ваше найкраще фото — у відео.",
     "text": "Дістаньте його за секунди, у повній якості, лише з iPhone. Без завантаження."
   },
   "sticky": {
     "text": "HD-фото з будь-якого відео"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "Як зробити фото з відео на айфоні",
+    "intro": "Чотири кроки, близько хвилини. Нічого вчити не треба.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Поділіться відео з Фотографій",
+        "text": "Відкрийте відео у Фотографіях, торкніться «Поділитися» й виберіть застосунок. Або відкрийте застосунок і виберіть відео. Екран кадрів відкриється одразу.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: найкращий момент з будь-якого відео"
+      },
+      {
+        "name": "Знайдіть момент і збережіть",
+        "text": "Прогорніть стрічку кадрів до потрібного кадру й торкніться збереження. Повторіть для кожного потрібного кадру.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "Кнопка збереження кадру й лоток із 4 збереженими кадрами"
+      },
+      {
+        "name": "Залиште найкращі",
+        "text": "Відкрийте кадри на весь екран, збільште, щоб перевірити чіткість, і видаліть розмиті.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "Перегляд, що збільшує збережений кадр"
+      },
+      {
+        "name": "Експортуйте й поділіться",
+        "text": "Виберіть JPEG, PNG або HEIC і збережіть окремими файлами, ZIP чи PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "Екран експорту з JPEG, PNG, HEIC і файлами, ZIP або PDF"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Гайди",
+    "title": "Гайди: фото з відео на iPhone",
+    "subtitle": "Відповіді на найпопулярніші запити й найшвидший спосіб на iPhone.",
+    "read_more": "Читати гайд",
+    "all_text": "Усі гайди",
+    "hub": {
+      "title": "Гайди: фото з відео на iPhone",
+      "description": "Гайди про фото з відео на iPhone: чіткіше за скріншот, збереження кадру, розкадровка, відео в PDF, обкладинки для YouTube і конвертація в JPG чи PNG.",
+      "eyebrow": "Гайди",
+      "h1": "Фото з відео на iPhone: усі гайди",
+      "intro": "Кожен гайд відповідає на одне питання: що iPhone уміє сам (і чого не вміє) і як зробити це найшвидше у Video To Photo – Grab Frame."
+    },
+    "labels": {
+      "home": "Головна",
+      "guides": "Гайди",
+      "guide_eyebrow": "Гайд для iPhone",
+      "quick_answer": "Коротка відповідь",
+      "by": "Автор:",
+      "updated": "Оновлено",
+      "min_read": "хв читання",
+      "faq_title": "Часті запитання",
+      "related": "Схожі гайди",
+      "read_guide": "Читати гайд",
+      "inline_cta": "Спробуйте на своєму відео. Це займе хвилину.",
+      "app_card_cta": "Завантажити в App Store",
+      "app_card_fine": "Безкоштовно · покупки в застосунку · iOS 18.6+",
+      "app_card_bullets": [
+        "Точний вибір кадру",
+        "JPG, PNG, HEIC",
+        "Пакетний експорт у ZIP і PDF",
+        "Офлайн, без завантаження й акаунта"
+      ],
+      "final_cta_title": "Ваше найкраще фото — у відео.",
+      "final_cta_text": "Збережіть його на iPhone у повній якості. Без завантаження, без акаунта, без навичок монтажу.",
+      "ratings": "оцінок",
+      "reading_time": "{n} хв читання"
+    },
+    "default_cta": {
+      "text": "Спробуйте на своєму відео. Це займе хвилину."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "title": "Фото з відео на iPhone: часті запитання",
+    "learn_more_label": "Докладніше"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "Як зробити фото з відео на айфоні?",
+        "answer": "З iOS 27 відкрийте відео у Фотографіях, поставте на паузу й збережіть кадр через ••• як фото (по одному). На старішій iOS або коли потрібно багато фото в JPG, PNG, HEIC, ZIP чи PDF, використайте Video To Photo – Grab Frame.",
+        "guide": "yak-zrobyty-foto-z-video-na-aifoni"
+      },
+      {
+        "question": "Чому скріншот відео такий неякісний?",
+        "answer": "Скріншот зберігає екран: 4K-кадр зменшується до розміру екрана, з кнопкою відтворення чи чорними смугами, а HDR-відео виходить темним. Збережіть кадр з файлу у Фотографіях на iOS 27 або у Video To Photo – Grab Frame і експортуйте в PNG чи HEIC.",
+        "guide": "skrinshot-video-iphone-bez-vtraty-yakosti"
+      },
+      {
+        "question": "Як зберегти кадр з відео на айфоні?",
+        "answer": "Поділіться відео з Фотографій у Video To Photo – Grab Frame, знайдіть кадр, збережіть і торкніться «Експорт». Він потрапить у Фотографії або Файли. Оригінальне відео не змінюється.",
+        "guide": "zberehty-kadr-z-video-iphone"
+      },
+      {
+        "question": "На що зважати, обираючи застосунок для фото з відео?",
+        "answer": "На чотири речі: точний вибір кадру, експорт у роздільності відео, обробку на пристрої й пакетний експорт. Video To Photo – Grab Frame має все це й експортує в JPG, PNG, HEIC, ZIP або PDF.",
+        "guide": "prohrama-foto-z-video"
+      },
+      {
+        "question": "Чи можна витягти кілька кадрів з відео одразу?",
+        "answer": "Так. Збережіть з одного відео скільки завгодно кадрів і експортуйте разом файлами, ZIP або PDF. Обрати лише потрібні кадри швидше, ніж розбирати сотні схожих зображень.",
+        "guide": "rozkadrovka-video-na-foto"
+      },
+      {
+        "question": "Як дивитися відео покадрово на iPhone?",
+        "answer": "Поставте відео на паузу у Фотографіях і повільно гортайте стрічку кадрів. У Video To Photo – Grab Frame ви гортаєте з великим переглядом і одразу зберігаєте потрібний кадр.",
+        "guide": "video-pokadrovo-iphone"
+      },
+      {
+        "question": "Як отримати якісне фото з відео?",
+        "answer": "Виберіть кадр з мінімальним рухом, за можливості знімайте в 4K чи 60 fps і експортуйте з файлу, а не скріншотом. Експортуйте в PNG або HEIC і порівняйте сусідні кадри, щоб залишити найчіткіший.",
+        "guide": "yakisne-foto-z-video"
+      },
+      {
+        "question": "Як перетворити відео на JPG чи PNG на iPhone?",
+        "answer": "У Video To Photo – Grab Frame вибрані кадри зберігаються в JPG, PNG або HEIC. JPG для надсилання, PNG для редагування без втрат, HEIC для малих і чітких файлів.",
+        "guide": "video-v-jpg-png"
+      },
+      {
+        "question": "Як зробити PDF з відео?",
+        "answer": "Збережіть ключові кадри у Video To Photo – Grab Frame і під час експорту виберіть PDF. Ви отримаєте один PDF з кадрами, зручний для розкадровок, конспектів і звітів.",
+        "guide": "video-v-pdf"
+      },
+      {
+        "question": "Як зробити обкладинку для YouTube з відео на iPhone?",
+        "answer": "Збережіть чіткий і виразний кадр у PNG і додайте текст в улюбленому редакторі. Потім завантажте його як обкладинку YouTube чи обкладинку в TikTok або Instagram.",
+        "guide": "obkladynka-youtube-z-video"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "Фото з відео — застосунок для кадрів на iPhone",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "Фото і відео",
+        "offers": {
+          "priceCurrency": "UAH"
+        },
+        "featureList": [
+          "Точно в момент",
+          "Справжні кадри, а не скріншоти",
+          "Скільки завгодно",
+          "JPG, PNG, HEIC + ZIP/PDF",
+          "100% на пристрої",
+          "Проєкти"
+        ]
+      }
+    }
   }
 }

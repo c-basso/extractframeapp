@@ -5,20 +5,14 @@
     "description": "Vágjon ki képet videóból iPhone-on teljes minőségben. Nem képernyőkép, hanem pontos kocka JPG, PNG vagy HEIC formátumban, ZIP-ben vagy PDF-ben. Offline.",
     "keywords": "kép kivágása videóból, videóból kép iphone, kép mentése videóból, képkocka kivágása videóból, videóból fotó, képernyőkép videóról, video to jpg",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/hu/",
     "og_title": "Kép videóból iPhone-on — a pontos kocka, élesen",
     "og_description": "Keresse meg a pillanatot, és mentsen egy vagy több tucat kockát JPG, PNG vagy HEIC formátumban, vagy ZIP-ben és PDF-ben. Minden az eszközön.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "hu_HU",
-    "twitter_url": "https://extractframeapp.com/hu/",
     "twitter_title": "Kép videóból — Grab Frame",
     "twitter_description": "HD-fotók iPhone-videóiból. JPG, PNG, HEIC, ZIP, PDF. Offline, feltöltés nélkül.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/hu/",
     "geo_region": "HU",
-    "geo_placename": "Magyarország"
+    "geo_placename": "Magyarország",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "A Video To Photo – Grab Frame app ikonja",
@@ -37,9 +31,6 @@
       "Exportálás ZIP-be és PDF-be",
       "Fiók nélkül"
     ]
-  },
-  "last_updated": {
-    "text": "Utolsó frissítés: 2026. október 1."
   },
   "features": {
     "title": "Miért választják a videó képpé alkalmazást",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "Így vághat ki képet videóból iPhone-on",
-    "subtitle": "Négy lépés, kb. egy perc. Nincs mit megtanulni."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "Ossza meg a videót a Fotókból",
-        "text": "Nyissa meg a videót a Fotókban, koppintson a Megosztás gombra, és válassza az appot. Vagy nyissa meg az appot, és válasszon videót. A képkocka-nézet azonnal megnyílik."
-      },
-      {
-        "name": "Keresse meg a pillanatot és mentse",
-        "text": "Húzza a képkockasávot a kívánt kockára, és koppintson a mentésre. Ismételje meg minden kívánt kockánál."
-      },
-      {
-        "name": "Csak a legjobbakat tartsa meg",
-        "text": "Nyissa meg a kockákat teljes képernyőn, nagyítson rá az élesség ellenőrzéséhez, és törölje a homályosakat."
-      },
-      {
-        "name": "Exportáljon és osszon meg",
-        "text": "Válasszon JPEG, PNG vagy HEIC formátumot, és mentse külön fájlokként, ZIP-ben vagy PDF-ben."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "5,0 értékelés App Store felhasználóktól",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "GYIK",
-    "title": "Kép videóból iPhone-on: gyakori kérdések",
-    "learn_more": "Bővebben",
-    "items": [
-      {
-        "question": "Hogyan vághatok ki képet videóból iPhone-on?",
-        "answer": "iOS 27-től nyissa meg a videót a Fotókban, állítsa meg, és mentse a kockát fotóként a ••• menüből (egyszerre egyet). Régebbi iOS-en, vagy ha sok képet szeretne JPG, PNG, HEIC, ZIP vagy PDF formátumban, használja a Video To Photo – Grab Frame-et.",
-        "url": "/hu/guides/kep-kivagasa-videobol-iphone/"
-      },
-      {
-        "question": "Miért olyan rossz a képernyőkép a videóról?",
-        "answer": "A képernyőkép a kijelzőt rögzíti: a 4K-s kocka a kijelző méretére zsugorodik, rajta maradnak a lejátszásvezérlők vagy fekete sávok, a HDR-videó pedig sötét lesz. Mentse a kockát a fájlból az iOS 27 Fotók appjával vagy a Video To Photo – Grab Frame-mel, és exportáljon PNG-be vagy HEIC-be.",
-        "url": "/hu/guides/kepernyokep-videorol-iphone/"
-      },
-      {
-        "question": "Hogyan menthetek el egy képet a videóból?",
-        "answer": "Ossza meg a videót a Fotókból a Video To Photo – Grab Frame-mel, keresse meg a kockát, mentse, és koppintson az Exportálásra. A kép a Fotókba vagy a Fájlokba kerül. Az eredeti videó nem változik.",
-        "url": "/hu/guides/kep-mentese-videobol-iphone/"
-      },
-      {
-        "question": "Mire figyeljek egy képkivágó appnál?",
-        "answer": "Négy dologra: pontos kockaválasztás, exportálás a videó felbontásában, feldolgozás az eszközön és csoportos exportálás. A Video To Photo – Grab Frame mindet tudja, és JPG, PNG, HEIC, ZIP vagy PDF formátumba exportál.",
-        "url": "/hu/guides/alkalmazas-kep-videobol/"
-      },
-      {
-        "question": "Kivághatok egyszerre több képet egy videóból?",
-        "answer": "Igen. Egy videóból annyi kockát menthet, amennyit csak szeretne, és együtt exportálhatja fájlokként, ZIP-ben vagy PDF-ben. Csak a szükséges kockák kiválasztása gyorsabb, mint több száz hasonló kép átválogatása.",
-        "url": "/hu/guides/kepkockak-videobol/"
-      },
-      {
-        "question": "Hogyan nézhetem meg a videót képkockánként iPhone-on?",
-        "answer": "Állítsa meg a videót a Fotókban, és húzza lassan a képkockasávot. A Video To Photo – Grab Frame-ben nagy előnézettel húzhatja, és azonnal mentheti a megfelelő kockát.",
-        "url": "/hu/guides/video-kepkockankent-iphone/"
-      },
-      {
-        "question": "Hogyan kaphatok éles képet videóból?",
-        "answer": "Válasszon kevés mozgást tartalmazó kockát, lehetőleg 4K-ban vagy 60 fps-sel rögzítsen, és a fájlból exportáljon képernyőkép helyett. Exportáljon PNG-be vagy HEIC-be, és hasonlítsa össze a szomszédos kockákat, hogy a legélesebbet tartsa meg.",
-        "url": "/hu/guides/eles-kep-videobol/"
-      },
-      {
-        "question": "Hogyan alakíthatok videót JPG- vagy PNG-képpé iPhone-on?",
-        "answer": "A Video To Photo – Grab Frame-mel a kiválasztott kockákat JPG, PNG vagy HEIC formátumban mentheti. JPG megosztáshoz, PNG veszteségmentes szerkesztéshez, HEIC kis és éles fájlokhoz.",
-        "url": "/hu/guides/video-jpg-png/"
-      },
-      {
-        "question": "Hogyan készíthetek PDF-et videóból?",
-        "answer": "Mentse a fontos kockákat a Video To Photo – Grab Frame-ben, és exportáláskor válassza a PDF-et. Egyetlen PDF-et kap a kockákból: storyboardhoz, jegyzetekhez és jelentésekhez ideális.",
-        "url": "/hu/guides/video-pdf/"
-      },
-      {
-        "question": "Hogyan készíthetek YouTube bélyegképet videóból iPhone-on?",
-        "answer": "Mentsen egy éles, kifejező kockát PNG-ként, és adjon hozzá szöveget a kedvenc szerkesztőjében. Ezután töltse fel YouTube bélyegképként vagy TikTok-, illetve Instagram-borítóként.",
-        "url": "/hu/guides/youtube-belyegkep-videobol/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "Kép videóból — képkocka-app iPhone-ra",
@@ -219,14 +129,13 @@
     "application_sub_category": "Fotó és videó"
   },
   "footer": {
-    "cta_text": "📱 Video To Photo - Grab Frame letöltése",
     "privacy_text": "Adatvédelmi irányelvek",
     "terms_text": "Felhasználási feltételek",
     "support_text": "Támogatás",
     "developer_info": "Fejlesztő: Vladimir Ivakhnenko (c-basso). A kockák feldolgozása az eszközön történik, soha nem kerülnek szerverre.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "Útmutatók",
-    "blog_text": "Blog"
+    "last_updated_label": "Utolsó frissítés:"
   },
   "floating_cta": {
     "text": "📱 A tökéletes kocka bármelyik videóból"
@@ -329,15 +238,28 @@
         "description": "Minden videó projektként mentődik. Később megnyithatja és folytathatja."
       }
     ],
-    "meta_labels": {
-      "version": "Verzió",
-      "size": "Méret",
-      "requires": "Követelmény",
-      "price": "Ár",
-      "price_value": "Ingyenes · alkalmazáson belüli vásárlások",
-      "category": "Kategória",
-      "category_value": "Fotó és videó"
-    }
+    "meta": [
+      {
+        "label": "Verzió",
+        "value": "{app_version}"
+      },
+      {
+        "label": "Méret",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "Követelmény",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "Kategória",
+        "value": "Fotó és videó"
+      },
+      {
+        "label": "Ár",
+        "value": "Ingyenes · alkalmazáson belüli vásárlások"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "Képernyőképek",
@@ -345,31 +267,49 @@
     "subtitle": "Pontosan úgy, mint az App Store-ban. Ez a valódi app.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
         "title": "A legjobb pillanat",
         "caption": "A könyvtár bármelyik videójából."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "Kockamentés gomb és tálca 4 mentett kockával",
         "title": "Mentsen el mindent, ami tetszik",
         "caption": "Koppintson a Grab This Frame gombra, ahányszor csak akar."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "Előnézet, amely nagyítja a mentett kockát",
         "title": "Csak a legjobbakat tartsa meg",
         "caption": "Nagyítson rá exportálás előtt."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "Exportálási nézet JPEG, PNG, HEIC és Fájlok, ZIP vagy PDF lehetőséggel",
         "title": "Válasszon formátumot",
         "caption": "JPEG, PNG vagy HEIC. Fájlok, ZIP vagy PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "Az iOS Megosztás menüje a kockák ZIP-fájljával",
         "title": "Mentés és megosztás",
         "caption": "A Fájlokba vagy a Megosztás menün keresztül."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "Projektlista időtartammal, kockaszámmal és fps-sel",
         "title": "Több projekt",
         "caption": "Térjen vissza később, és folytassa."
@@ -380,18 +320,166 @@
     "eyebrow": "Hogyan működik",
     "cta": "Ingyenes letöltés"
   },
-  "guides_section": {
-    "eyebrow": "Útmutatók",
-    "title": "Útmutatók: kép videóból iPhone-on",
-    "subtitle": "Válaszok a leggyakoribb kérdésekre és a leggyorsabb módszer iPhone-on.",
-    "read_more": "Elolvasom",
-    "all_text": "Minden útmutató"
-  },
   "cta": {
     "title": "A legjobb fotója egy videóban van.",
     "text": "Mentse ki másodpercek alatt, teljes minőségben, csak az iPhone-jával. Feltöltés nélkül."
   },
   "sticky": {
     "text": "HD-fotók bármelyik videóból"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "Így vághat ki képet videóból iPhone-on",
+    "intro": "Négy lépés, kb. egy perc. Nincs mit megtanulni.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ossza meg a videót a Fotókból",
+        "text": "Nyissa meg a videót a Fotókban, koppintson a Megosztás gombra, és válassza az appot. Vagy nyissa meg az appot, és válasszon videót. A képkocka-nézet azonnal megnyílik.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+      },
+      {
+        "name": "Keresse meg a pillanatot és mentse",
+        "text": "Húzza a képkockasávot a kívánt kockára, és koppintson a mentésre. Ismételje meg minden kívánt kockánál.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+      },
+      {
+        "name": "Csak a legjobbakat tartsa meg",
+        "text": "Nyissa meg a kockákat teljes képernyőn, nagyítson rá az élesség ellenőrzéséhez, és törölje a homályosakat.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "Előnézet, amely nagyítja a mentett kockát"
+      },
+      {
+        "name": "Exportáljon és osszon meg",
+        "text": "Válasszon JPEG, PNG vagy HEIC formátumot, és mentse külön fájlokként, ZIP-ben vagy PDF-ben.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "Exportálási nézet JPEG, PNG, HEIC és Fájlok, ZIP vagy PDF lehetőséggel"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Útmutatók",
+    "title": "Útmutatók: kép videóból iPhone-on",
+    "subtitle": "Válaszok a leggyakoribb kérdésekre és a leggyorsabb módszer iPhone-on.",
+    "read_more": "Elolvasom",
+    "all_text": "Minden útmutató",
+    "hub": {
+      "title": "Útmutatók: kép videóból iPhone-on",
+      "description": "Útmutatók képek videóból való kivágásához iPhone-on: élesebb, mint a képernyőkép, képkockák mentése, videó PDF-be, bélyegképek és JPG vagy PNG.",
+      "eyebrow": "Útmutatók",
+      "h1": "Kép videóból iPhone-on: minden útmutató",
+      "intro": "Minden útmutató egy kérdésre felel: mit tud az iPhone magától (és mit nem), és hogyan megy a leggyorsabban a Video To Photo – Grab Frame-mel."
+    },
+    "labels": {
+      "home": "Főoldal",
+      "guides": "Útmutatók",
+      "guide_eyebrow": "iPhone-útmutató",
+      "quick_answer": "Röviden",
+      "by": "Szerző:",
+      "updated": "Frissítve",
+      "min_read": "perc olvasás",
+      "faq_title": "Gyakori kérdések",
+      "related": "Kapcsolódó útmutatók",
+      "read_guide": "Elolvasom",
+      "inline_cta": "Próbálja ki a saját videójával. Egy percig tart.",
+      "app_card_cta": "Letöltés az App Store-ból",
+      "app_card_fine": "Ingyenes · alkalmazáson belüli vásárlások · iOS 18.6+",
+      "app_card_bullets": [
+        "Pontos kockaválasztás",
+        "JPG, PNG, HEIC",
+        "Csoportos exportálás ZIP-be és PDF-be",
+        "Offline, feltöltés és fiók nélkül"
+      ],
+      "final_cta_title": "A legjobb fotója egy videóban rejtőzik.",
+      "final_cta_text": "Mentse ki iPhone-on, teljes minőségben. Feltöltés, fiók és szerkesztési tudás nélkül.",
+      "ratings": "értékelés",
+      "reading_time": "{n} perc olvasás"
+    },
+    "default_cta": {
+      "text": "Próbálja ki a saját videójával. Egy percig tart."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "GYIK",
+    "title": "Kép videóból iPhone-on: gyakori kérdések",
+    "learn_more_label": "Bővebben"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "Hogyan vághatok ki képet videóból iPhone-on?",
+        "answer": "iOS 27-től nyissa meg a videót a Fotókban, állítsa meg, és mentse a kockát fotóként a ••• menüből (egyszerre egyet). Régebbi iOS-en, vagy ha sok képet szeretne JPG, PNG, HEIC, ZIP vagy PDF formátumban, használja a Video To Photo – Grab Frame-et.",
+        "guide": "kep-kivagasa-videobol-iphone"
+      },
+      {
+        "question": "Miért olyan rossz a képernyőkép a videóról?",
+        "answer": "A képernyőkép a kijelzőt rögzíti: a 4K-s kocka a kijelző méretére zsugorodik, rajta maradnak a lejátszásvezérlők vagy fekete sávok, a HDR-videó pedig sötét lesz. Mentse a kockát a fájlból az iOS 27 Fotók appjával vagy a Video To Photo – Grab Frame-mel, és exportáljon PNG-be vagy HEIC-be.",
+        "guide": "kepernyokep-videorol-iphone"
+      },
+      {
+        "question": "Hogyan menthetek el egy képet a videóból?",
+        "answer": "Ossza meg a videót a Fotókból a Video To Photo – Grab Frame-mel, keresse meg a kockát, mentse, és koppintson az Exportálásra. A kép a Fotókba vagy a Fájlokba kerül. Az eredeti videó nem változik.",
+        "guide": "kep-mentese-videobol-iphone"
+      },
+      {
+        "question": "Mire figyeljek egy képkivágó appnál?",
+        "answer": "Négy dologra: pontos kockaválasztás, exportálás a videó felbontásában, feldolgozás az eszközön és csoportos exportálás. A Video To Photo – Grab Frame mindet tudja, és JPG, PNG, HEIC, ZIP vagy PDF formátumba exportál.",
+        "guide": "alkalmazas-kep-videobol"
+      },
+      {
+        "question": "Kivághatok egyszerre több képet egy videóból?",
+        "answer": "Igen. Egy videóból annyi kockát menthet, amennyit csak szeretne, és együtt exportálhatja fájlokként, ZIP-ben vagy PDF-ben. Csak a szükséges kockák kiválasztása gyorsabb, mint több száz hasonló kép átválogatása.",
+        "guide": "kepkockak-videobol"
+      },
+      {
+        "question": "Hogyan nézhetem meg a videót képkockánként iPhone-on?",
+        "answer": "Állítsa meg a videót a Fotókban, és húzza lassan a képkockasávot. A Video To Photo – Grab Frame-ben nagy előnézettel húzhatja, és azonnal mentheti a megfelelő kockát.",
+        "guide": "video-kepkockankent-iphone"
+      },
+      {
+        "question": "Hogyan kaphatok éles képet videóból?",
+        "answer": "Válasszon kevés mozgást tartalmazó kockát, lehetőleg 4K-ban vagy 60 fps-sel rögzítsen, és a fájlból exportáljon képernyőkép helyett. Exportáljon PNG-be vagy HEIC-be, és hasonlítsa össze a szomszédos kockákat, hogy a legélesebbet tartsa meg.",
+        "guide": "eles-kep-videobol"
+      },
+      {
+        "question": "Hogyan alakíthatok videót JPG- vagy PNG-képpé iPhone-on?",
+        "answer": "A Video To Photo – Grab Frame-mel a kiválasztott kockákat JPG, PNG vagy HEIC formátumban mentheti. JPG megosztáshoz, PNG veszteségmentes szerkesztéshez, HEIC kis és éles fájlokhoz.",
+        "guide": "video-jpg-png"
+      },
+      {
+        "question": "Hogyan készíthetek PDF-et videóból?",
+        "answer": "Mentse a fontos kockákat a Video To Photo – Grab Frame-ben, és exportáláskor válassza a PDF-et. Egyetlen PDF-et kap a kockákból: storyboardhoz, jegyzetekhez és jelentésekhez ideális.",
+        "guide": "video-pdf"
+      },
+      {
+        "question": "Hogyan készíthetek YouTube bélyegképet videóból iPhone-on?",
+        "answer": "Mentsen egy éles, kifejező kockát PNG-ként, és adjon hozzá szöveget a kedvenc szerkesztőjében. Ezután töltse fel YouTube bélyegképként vagy TikTok-, illetve Instagram-borítóként.",
+        "guide": "youtube-belyegkep-videobol"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "Kép videóból — képkocka-app iPhone-ra",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "Fotó és videó",
+        "offers": {
+          "priceCurrency": "HUF"
+        },
+        "featureList": [
+          "Pontosan a kívánt pillanat",
+          "Valódi kockák, nem képernyőképek",
+          "Annyit, amennyit szeretne",
+          "JPG, PNG, HEIC + ZIP/PDF",
+          "100% az eszközön",
+          "Projektek"
+        ]
+      }
+    }
   }
 }

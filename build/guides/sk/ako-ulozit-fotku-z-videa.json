@@ -1,0 +1,76 @@
+{
+  "priority": 3,
+  "translation_of": "save-frame-from-video-iphone",
+  "keyword": "ako spraviť fotku z videa",
+  "keywords": "ako spraviť fotku z videa, ako urobiť fotku z videa, ako uložiť fotku z videa, snímka z videa",
+  "title": "Ako spraviť a uložiť fotku z videa na iPhone",
+  "description": "Uložte jednu snímku z videa ako fotku na iPhone: nájdite okamih, uložte ho v plnom rozlíšení a exportujte do Fotiek alebo Súborov. Video zostane nezmenené.",
+  "h1": "Ako spraviť a uložiť fotku z videa na iPhone",
+  "nav_title": "Uložiť fotku",
+  "eyebrow": "ako spraviť fotku z videa",
+  "card_title": "Ako spraviť fotku z videa",
+  "card_summary": "Jedna snímka, plné rozlíšenie, uložená vo Fotkách alebo Súboroch.",
+  "lead": "Niekedy stačí jedna fotka: na profil, pohľadnicu alebo do správy. Takto spravíte fotku z videa na iPhone a uložíte ju presne tam, kde ju potrebujete.",
+  "quick_answer": "Zdieľajte video z Fotiek do Video To Photo – Grab Frame, nájdite snímku, uložte ju a ťuknite na Exportovať. Fotka sa uloží do Fotiek alebo Súborov. V iOS 27 to zvládnu aj Fotky: pozastavte video, ••• → uložiť snímku ako fotku.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p><h2>Kam sa fotka uloží?</h2><table><thead><tr><th>Cieľ</th><th>Na čo</th></tr></thead><tbody><tr><td>Fotky (Nedávne)</td><td>Zdieľanie, albumy, iCloud</td></tr><tr><td>Súbory</td><td>Práca, tlač, počítač</td></tr><tr><td>Zdieľať</td><td>Priamo do Messengera, WhatsAppu, e-mailu</td></tr></tbody></table>",
+  "steps": {
+    "heading": "Uloženie fotky z videa",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorte video v aplikácii",
+        "text": "Vo Fotkách ťuknite na Zdieľať → Video To Photo – Grab Frame, alebo otvorte aplikáciu a vyberte video.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+      },
+      {
+        "name": "Nájdite snímku",
+        "text": "Ťahajte pás snímok, kým sa nedostanete k správnemu okamihu.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+      },
+      {
+        "name": "Uložte snímku",
+        "text": "Ťuknite na tlačidlo uloženia. Snímka sa objaví v zásobníku.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Zobrazenie exportu s JPEG, PNG, HEIC a Súbory, ZIP alebo PDF"
+      },
+      {
+        "name": "Exportujte",
+        "text": "Vyberte formát a cieľ: Fotky, Súbory alebo Zdieľať.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Ponuka Zdieľať v iOS so ZIP súborom snímok"
+      }
+    ]
+  },
+  "body_html": "<h2>Zachová sa dátum?</h2><p>V iOS 27 ukladajú Fotky snímku s dátumom videa. Po exporte z aplikácie si skontrolujte informácie o fotke, ak je pre vás dátum dôležitý.</p><h2>Časté chyby</h2><ul><li>Snímka v pohybe: vyberte susednú.</li><li>Komprimovaná kópia: použite pôvodné video.</li></ul>",
+  "faq": [
+    {
+      "question": "Kam sa uloží fotka z videa?",
+      "answer": "Do Fotiek medzi nedávne položky, alebo do Súborov, ak to zvolíte."
+    },
+    {
+      "question": "Môžem uložiť do PNG?",
+      "answer": "Áno, vo Video To Photo – Grab Frame. Fotky v iOS 27 ukladajú do HEIF alebo JPG."
+    },
+    {
+      "question": "Potrebujem internet?",
+      "answer": "Nie. Všetko prebieha na iPhone."
+    }
+  ],
+  "related": [
+    "fotka-z-videa-iphone",
+    "video-na-fotky",
+    "video-do-jpg-png"
+  ]
+}

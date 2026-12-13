@@ -1,0 +1,76 @@
+{
+  "priority": 6,
+  "translation_of": "frame-by-frame-video-iphone",
+  "keyword": "video sličica za sličico iphone",
+  "keywords": "video sličica za sličico iphone, frame by frame iphone, ustaviti video na točni sličici, predvajanje po sličicah",
+  "title": "Video sličica za sličico na iPhonu: točen trenutek",
+  "description": "Kako pregledovati video sličico za sličico na iPhonu, najti točen trenutek (strel, mežik, gol) in ga shraniti kot ostro fotografijo.",
+  "h1": "Video sličica za sličico na iPhonu",
+  "nav_title": "Sličica za sličico",
+  "eyebrow": "video sličica za sličico iphone",
+  "card_title": "Video sličica za sličico na iPhonu",
+  "card_summary": "Kako natančno priti do prave sličice in jo shraniti.",
+  "lead": "Pri 30 fps ima vsaka sekunda 30 sličic, pri 60 fps 60. Pravi trenutek je le v eni od njih. Zato potrebujete pregled sličico za sličico.",
+  "quick_answer": "V Fotografijah ustavite video in počasi vlecite trak sličic. Natančneje gre v Video To Photo – Grab Frame: velik predogled, natančen trak in takojšnje shranjevanje sličice.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><h2>Fotografije ali Grab Frame?</h2><table><thead><tr><th></th><th>Fotografije</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Sličica za sličico</td><td>Vlečenje traku</td><td>Natančen trak, velik predogled</td></tr><tr><td>Shranjevanje</td><td>iOS 27, ena sličica</td><td>Takoj, več sličic</td></tr><tr><td>Formati</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
+  "steps": {
+    "heading": "Iskanje točne sličice",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Odprite video",
+        "text": "Delite ga iz Fotografij v Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+      },
+      {
+        "name": "Približajte se trenutku",
+        "text": "Hitro povlecite trak približno na pravo mesto.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+      },
+      {
+        "name": "Počasi, sličica za sličico",
+        "text": "Premikajte počasi in spremljajte velik predogled.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Pogled izvoza z JPEG, PNG, HEIC in Datoteke, ZIP ali PDF"
+      },
+      {
+        "name": "Shranite",
+        "text": "Tapnite shrani, ko je trenutek popoln.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Meni Deli v iOS z datoteko ZIP s sličicami"
+      }
+    ]
+  },
+  "body_html": "<h2>Nasveti</h2><ul><li>Počasni posnetek (120/240 fps) da veliko več sličic pri hitrem gibanju.</li><li>Pri 60 fps je gibanje manj zamegljeno kot pri 30 fps.</li><li>Shranite nekaj sosednjih sličic in jih primerjajte.</li></ul>",
+  "faq": [
+    {
+      "question": "Ali iPhone lahko predvaja video sličico za sličico?",
+      "answer": "V Fotografijah lahko video ustavite in vlečete trak. Natančnejši pogled ponujajo aplikacije, kot je Grab Frame."
+    },
+    {
+      "question": "Kako ustavim video na točni sličici?",
+      "answer": "Ustavite ga blizu trenutka, nato počasi vlecite trak sličic."
+    },
+    {
+      "question": "Deluje s počasnimi posnetki?",
+      "answer": "Da. Počasni posnetek ima več sličic, zato imate večjo izbiro."
+    }
+  ],
+  "related": [
+    "slika-iz-videa-iphone",
+    "ostra-slika-iz-videa",
+    "video-v-slike"
+  ]
+}

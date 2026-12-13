@@ -1,0 +1,76 @@
+{
+  "priority": 3,
+  "translation_of": "save-frame-from-video-iphone",
+  "keyword": "lagre bilde fra video iphone",
+  "keywords": "lagre bilde fra video iphone, lagre bilde fra video, stillbilde fra video, hente bilde fra video",
+  "title": "Lagre bilde fra video på iPhone",
+  "description": "Lagre ett bilde fra en video som foto på iPhone: finn øyeblikket, lagre det i full oppløsning og eksporter til Bilder eller Filer. Videoen forblir uendret.",
+  "h1": "Slik lagrer du bilde fra video på iPhone",
+  "nav_title": "Lagre bilde",
+  "eyebrow": "lagre bilde fra video iphone",
+  "card_title": "Slik lagrer du bilde fra video",
+  "card_summary": "Ett bilde, full oppløsning, lagret i Bilder eller Filer.",
+  "lead": "Noen ganger trenger du bare ett bilde: til profilen, et kort eller en melding. Slik lagrer du et bilde fra video på iPhone, akkurat der du trenger det.",
+  "quick_answer": "Del videoen fra Bilder til Video To Photo – Grab Frame, finn bildet, lagre det og trykk på Eksporter. Bildet havner i Bilder eller Filer. På iOS 27 kan også Bilder gjøre det: sett på pause, ••• → lagre bilde som foto.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p><h2>Hvor lagres bildet?</h2><table><thead><tr><th>Sted</th><th>Til</th></tr></thead><tbody><tr><td>Bilder (Nylige)</td><td>Deling, album, iCloud</td></tr><tr><td>Filer</td><td>Jobb, utskrift, datamaskin</td></tr><tr><td>Del</td><td>Rett til Messenger, Snapchat, e-post</td></tr></tbody></table>",
+  "steps": {
+    "heading": "Lagre bilde fra video",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åpne videoen i appen",
+        "text": "Trykk på Del → Video To Photo – Grab Frame i Bilder, eller åpne appen og velg videoen.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+      },
+      {
+        "name": "Finn bildet",
+        "text": "Dra bildestripen til du kommer til riktig øyeblikk.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+      },
+      {
+        "name": "Lagre bildet",
+        "text": "Trykk på lagre-knappen. Bildet dukker opp i brettet.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Eksportvisning med JPEG, PNG, HEIC og Filer, ZIP eller PDF"
+      },
+      {
+        "name": "Eksporter",
+        "text": "Velg format og sted: Bilder, Filer eller Del.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "iOS-delemenyen med en ZIP-fil med bilder"
+      }
+    ]
+  },
+  "body_html": "<h2>Beholder bildet datoen?</h2><p>På iOS 27 lagrer Bilder bildet med videoens dato. Etter eksport fra appen kan du sjekke bildeinformasjonen hvis datoen er viktig.</p><h2>Vanlige feil</h2><ul><li>Bilde i bevegelse: velg bildet ved siden av.</li><li>Komprimert kopi: bruk originalvideoen.</li></ul>",
+  "faq": [
+    {
+      "question": "Hvor lagres bildet fra videoen?",
+      "answer": "I Bilder, blant de nyeste, eller i Filer hvis du velger det."
+    },
+    {
+      "question": "Kan jeg lagre som PNG?",
+      "answer": "Ja, i Video To Photo – Grab Frame. Bilder på iOS 27 lagrer som HEIF eller JPG."
+    },
+    {
+      "question": "Trenger jeg internett?",
+      "answer": "Nei. Alt skjer på iPhone."
+    }
+  ],
+  "related": [
+    "ta-bilde-fra-video-iphone",
+    "video-til-bilder",
+    "video-til-jpg-png"
+  ]
+}

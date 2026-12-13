@@ -1,0 +1,76 @@
+{
+  "priority": 10,
+  "translation_of": "make-thumbnail-from-video-iphone",
+  "keyword": "YouTube-pikkukuva videosta",
+  "keywords": "YouTube-pikkukuva videosta, youtube thumbnail, youtube thumbnail size, youtube thumbnail maker, reels-kansikuva videosta",
+  "title": "YouTube-pikkukuva videosta iPhonella: näin teet sen",
+  "description": "Tee pikkukuva tai kansikuva omasta videostasi iPhonella: valitse paras ruutu, tallenna se tarkkana, lisää teksti ja lataa YouTubeen, TikTokiin tai Reelsiin.",
+  "h1": "Näin teet pikkukuvan videosta iPhonella",
+  "nav_title": "YouTube-pikkukuva videosta",
+  "eyebrow": "YouTube-pikkukuva videosta",
+  "card_title": "Pikkukuva tai kansikuva videosta",
+  "card_summary": "Löydä klikkejä tuova ruutu, tallenna se tarkkana ja käytä kansikuvana YouTubessa, TikTokissa tai Reelsissä.",
+  "lead": "Paras pikkukuva löytyy yleensä jo videostasi: aito ilme, aito hetki. Taito on löytää se ruutu ja saada se riittävän tarkkana talteen, jotta se kestää tekstin, rajauksen ja pakkauksen.",
+  "quick_answer": "Avaa video Video To Photo – Grab Framessa, tallenna 2–3 tarkkaa ja ilmeikästä hetkeä ja vie paras PNG:nä. Lisää suosikkieditorissasi iso teksti (1280×720 YouTubeen, 9:16 Shortsiin, TikTokiin ja Reelsiin) ja lataa pikkukuvaksi tai kanneksi.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Millainen ruutu sopii pikkukuvaksi?</h2><ul><li><strong>Selkeät kasvot tai kohde</strong>: läheltä, tarkkana, mieluiten kameraan katsoen.</li><li><strong>Tunne</strong>: yllätys, hymy tai keskittyminen toimii paremmin kuin neutraali ilme.</li><li><strong>Tilaa tekstille</strong>: rauhallinen alue muutamalle sanalle.</li><li><strong>Terävyys</strong>: pikkukuvat ovat pieniä, kaikki epätarkkuus näkyy.</li></ul><h2>Pikkukuvien koot</h2><table><thead><tr><th>Alusta</th><th>Kuvasuhde</th><th>Koko</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagram-ruudukko</td><td>rajattu 1:1 / 4:5</td><td>Kohde keskellä</td></tr></tbody></table><p>Ruutu 1080p- tai 4K-videosta on jo suurempi. Tärkeintä on viedä tiedostosta eikä ottaa näyttökuvaa.</p>",
+  "steps": {
+    "heading": "Näin teet pikkukuvan videosta iPhonella",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Avaa valmis video",
+        "text": "Jaa se Kuvista Video To Photo – Grab Frameen tai valitse se sovelluksessa.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+      },
+      {
+        "name": "Tallenna kolme ehdokasta",
+        "text": "Etsi vahvimmat hetket ja tallenna ne. Ilmeet vaihtuvat nopeasti, joten tallenna myös naapuriruudut.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+      },
+      {
+        "name": "Valitse tarkin",
+        "text": "Zoomaa esikatselussa kasvoihin ja poista epätarkat ruudut tai suljetut silmät.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Esikatselu, joka suurentaa tallennetun ruudun"
+      },
+      {
+        "name": "Vie PNG ja lisää teksti",
+        "text": "Vie PNG:nä, jottei muokkaus heikennä laatua, lisää lyhyt otsikko ja lataa pikkukuvaksi.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Vientinäkymä, jossa JPEG, PNG, HEIC ja tiedostot, ZIP tai PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Näin lataat pikkukuvan</h2><ul><li><strong>YouTube:</strong> muokkaa videon tietoja YouTube- tai YouTube Studio -sovelluksessa ja valitse oma pikkukuva kuvistasi (vaatii vahvistetun tilin).</li><li><strong>TikTok:</strong> ennen julkaisua napauta Muokkaa kantta ja valitse kuva.</li><li><strong>Instagram Reels:</strong> Muokkaa kantta -kohdassa lisää kuva kameran rullasta.</li></ul><h2>Vinkkejä useampiin klikkeihin</h2><ul><li>Vähän tekstiä, korkeintaan muutama sana.</li><li>Vahva kontrasti kohteen, tekstin ja taustan välillä.</li><li>Tunnistettava tyyli koko kanavalla.</li><li>Testaa kahta ruutua: vaihda pikkukuva muutaman päivän päästä ja vertaa.</li></ul>",
+  "faq": [
+    {
+      "question": "Voinko käyttää oman videoni ruutua YouTube-pikkukuvana?",
+      "answer": "Voit. Tallenna ruutu, lisää halutessasi teksti ja lataa se omaksi pikkukuvaksi. Paras on 1280×720 JPG- tai PNG-muodossa."
+    },
+    {
+      "question": "Minkä kokoinen on YouTube-pikkukuva?",
+      "answer": "1280×720 pikseliä (16:9), JPG tai PNG. Shortsin, TikTokin ja Reelsin kansikuva on 9:16 eli 1080×1920."
+    },
+    {
+      "question": "Miksi pikkukuvani on epätarkka?",
+      "answer": "Useimmiten näyttökuvan tai liikkuvan ruudun takia. Vie ruutu tiedostosta ja valitse hetki, jolloin kohde on paikallaan."
+    }
+  ],
+  "related": [
+    "tarkka-kuva-videosta",
+    "video-jpg-png",
+    "kuva-videosta-iphone"
+  ]
+}

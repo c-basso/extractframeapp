@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+<head>
+{{> head-common}}
+    <script type="application/ld+json">{{seo.structured_data.collection|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.item_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+</head>
+<body>
+{{> site-header}}
+
+<main id="main">
+    <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="{{nav.home_url}}">{{guides.labels.home}}</a></li>
+                <li aria-current="page">{{guides.labels.guides}}</li>
+            </ol>
+        </nav>
+    </div>
+    <section class="hub-hero" data-hero>
+        <div class="container">
+            <span class="eyebrow">{{guides.hub.eyebrow}}</span>
+            <h1>{{guides.hub.h1}}</h1>
+            <p>{{guides.hub.intro}}</p>
+            <p style="margin-top:26px"><a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hub"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="174" height="58" style="margin:0 auto"></a></p>
+        </div>
+    </section>
+    <section class="section" style="padding-top:24px">
+        <div class="container">
+            <div class="guides-grid">
+                {{#each guides.items as |item|}}
+                <a class="guide-card" href="{{item.url}}">
+                    <span class="kw">{{item.eyebrow}}</span>
+                    <h2 style="font-size:1.18rem;line-height:1.25">{{item.title}}</h2>
+                    <p>{{item.summary}}</p>
+                    <span class="more">{{guides.labels.read_guide}}</span>
+                </a>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+    <section class="section" style="padding-top:0" data-cta-end>
+        <div class="container">
+            <div class="cta-band">
+                <div>
+                    <h2>{{guides.labels.final_cta_title}}</h2>
+                    <p>{{guides.labels.final_cta_text}}</p>
+                    <div class="cta-actions">
+                        <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="hub-final"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy"></a>
+                    </div>
+                </div>
+                <div class="cta-phones" aria-hidden="true">
+                    <div class="phone cta-phone-l"><img src="{{screenshots.items.0.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-r"><img src="{{screenshots.items.4.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-c"><img src="{{screenshots.items.1.src_390}}" srcset="{{screenshots.items.1.src_390}} 390w, {{screenshots.items.1.src_780}} 780w" sizes="220px" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+{{> site-footer}}
+</body>
+</html>

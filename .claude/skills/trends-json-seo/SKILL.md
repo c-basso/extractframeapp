@@ -79,7 +79,7 @@ $TRENDS_PY $TRENDS_SCRIPT \
 
 | Источник в JSON отчёта | Куда в `build/{lang}.json` |
 |------------------------|----------------------------|
-| `rising` | новые/обновлённые `faq.items[].question`, подзаголовки |
+| `rising` | новые/обновлённые `seo.faq[].question`, подзаголовки |
 | `top` | `meta.title`, `hero.title`, `meta.keywords` |
 | `suggestions` | `app_info.alternate_name`, синонимы в `features` |
 | `pooled_keywords` | сверка покрытия; что ещё не использовано |

@@ -1,0 +1,76 @@
+{
+  "priority": 10,
+  "translation_of": "make-thumbnail-from-video-iphone",
+  "keyword": "youtube bélyegkép",
+  "keywords": "youtube bélyegkép, bélyegkép videóból, borítókép videóból, youtube thumbnail iphone",
+  "title": "YouTube bélyegkép videóból iPhone-on",
+  "description": "Készítsen YouTube-, Instagram- vagy TikTok-bélyegképet a saját videója legjobb kockájából iPhone-on: kiválasztás, PNG-export és tippek az átkattintáshoz.",
+  "h1": "YouTube bélyegkép készítése videóból iPhone-on",
+  "nav_title": "YouTube bélyegkép",
+  "eyebrow": "youtube bélyegkép",
+  "card_title": "YouTube bélyegkép a saját videójából",
+  "card_summary": "A legjobb kocka kiválasztása és exportálása bélyegképhez.",
+  "lead": "A bélyegkép dönti el, rákattintanak-e a videóra. A legjobb alap gyakran magában a videóban van: egy kifejező arc, egy csúcspont, egy tiszta pillanat. Csak meg kell találni és élesen kimenteni.",
+  "quick_answer": "Nyissa meg a videót a Video To Photo – Grab Frame-ben, keressen egy éles, kifejező kockát, és exportálja PNG-be. A szöveget és a vágást (1280×720, 16:9) a kedvenc szerkesztőjében adja hozzá, majd töltse fel a YouTube-ra.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Ajánlott méretek</h2><table><thead><tr><th>Platform</th><th>Méret</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Instagram-bejegyzés</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>A beépített mód (iOS 27)</h2><p>iOS 27-től a Fotók app maga is el tud menteni egy kockát: nyissa meg a videót, állítsa meg a kívánt pillanatnál, koppintson a <strong>•••</strong> gombra, és válassza a <em>Save Video Frame as Photo</em> lehetőséget. A kép HEIF vagy JPG formátumban, a videó dátumával kerül a könyvtárba. Egyszerre egy kockát ment.</p>",
+  "steps": {
+    "heading": "Bélyegkép készítése lépésről lépésre",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Nyissa meg a videót",
+        "text": "A Fotókban koppintson a Megosztás gombra, és válassza a Video To Photo – Grab Frame-et.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+      },
+      {
+        "name": "Keresse meg a csúcspontot",
+        "text": "Léptessen kockánként, és keressen kifejező arcot vagy erős pillanatot, elmosódás nélkül.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+      },
+      {
+        "name": "Mentsen több jelöltet",
+        "text": "Mentsen három-négy kockát, hogy legyen miből választani.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Exportálási nézet JPEG, PNG, HEIC és Fájlok, ZIP vagy PDF lehetőséggel"
+      },
+      {
+        "name": "Exportáljon PNG-be",
+        "text": "A PNG megőrzi a minőséget szövegezés és vágás előtt.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Az iOS Megosztás menüje a kockák ZIP-fájljával"
+      }
+    ]
+  },
+  "body_html": "<h2>Tippek a jó bélyegképhez</h2><ul><li>Nagy, olvasható szöveg: legfeljebb 3–5 szó.</li><li>Arc érzelemmel: kiemelkedik a listában.</li><li>Erős kontraszt, kevés részlet.</li><li>Ellenőrizze kis méretben is, ahogy a telefonon megjelenik.</li></ul><p>Saját videóit használja. Más tartalmának kockáit ne töltse fel engedély nélkül.</p>",
+  "faq": [
+    {
+      "question": "Mekkora legyen a YouTube bélyegkép?",
+      "answer": "1280×720 képpont, 16:9 arány, legfeljebb 2 MB (JPG vagy PNG)."
+    },
+    {
+      "question": "Lehet bélyegképet készíteni a videó egy kockájából?",
+      "answer": "Igen. Mentse a kockát a Video To Photo – Grab Frame-mel PNG-be, majd adjon hozzá szöveget egy szerkesztőben."
+    },
+    {
+      "question": "Miért homályos a bélyegkép?",
+      "answer": "Mozgás közbeni kockát választott, vagy a videó alacsony felbontású. Válasszon szomszédos kockát, és rögzítsen 4K-ban."
+    }
+  ],
+  "related": [
+    "eles-kep-videobol",
+    "video-jpg-png",
+    "kep-kivagasa-videobol-iphone"
+  ]
+}

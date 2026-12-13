@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+<head>
+{{> head-common}}
+    <script type="application/ld+json">{{seo.structured_data.article|json}}</script>
+    {{#if guide.steps}}
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    {{/if}}
+    {{#if guide.faq}}
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    {{/if}}
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+</head>
+<body>
+{{> site-header}}
+
+<main id="main">
+    <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="{{nav.home_url}}">{{guides.labels.home}}</a></li>
+                <li><a href="{{guides.hub_url}}">{{guides.labels.guides}}</a></li>
+                <li aria-current="page">{{guide.nav_title}}</li>
+            </ol>
+        </nav>
+    </div>
+
+    <section class="guide-hero" data-hero>
+        <div class="container guide-hero-grid">
+            <div class="article">
+                <span class="eyebrow">{{guides.labels.guide_eyebrow}}</span>
+                <h1>{{guide.h1}}</h1>
+                <p class="lead">{{guide.lead}}</p>
+                {{#if guide.quick_answer}}
+                <div class="quick-answer">
+                    <strong>{{guides.labels.quick_answer}}</strong>
+                    <p>{{guide.quick_answer}}</p>
+                </div>
+                {{/if}}
+                <p class="byline">{{guides.labels.by}} {{guides.author.name}} · {{guides.labels.updated}} <time datetime="{{guide.updated_iso}}">{{guide.updated_label}}</time> · {{guide.reading_time}}</p>
+            </div>
+            <aside class="app-card" aria-label="{{header.app_name}}">
+                <div class="app-card-head">
+                    <img src="/img/app-icon-192.webp" alt="{{hero.logo_alt}}" width="64" height="64">
+                    <div>
+                        <b>{{header.app_name}}</b>
+                        <small class="app-card-rating"><strong>{{meta.rating_value}}</strong><span class="stars" aria-hidden="true">★★★★★</span><span>{{meta.rating_count}} {{guides.labels.ratings}}</span></small>
+                    </div>
+                </div>
+                <ul>
+                    {{#each guides.labels.app_card_bullets as |item|}}<li>{{item}}</li>{{/each}}
+                </ul>
+                <a class="btn btn-primary app-card-btn" href="{{header.download_url}}" rel="noopener" data-cta="guide-card"><svg aria-hidden="true" viewBox="0 0 384 512" width="16" height="18"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>{{guides.labels.app_card_cta}}</a>
+                <p class="fine">{{guides.labels.app_card_fine}}</p>
+            </aside>
+        </div>
+    </section>
+
+    <div class="container">
+        <article class="article">
+            {{#if guide.figure}}
+            <figure class="guide-figure"><img src="/{{guide.figure.src}}" alt="{{guide.figure.alt}}" width="1920" height="1280" style="width:100%;height:auto;border-radius:16px" decoding="async"></figure>
+            {{/if}}
+            {{#if guide.intro_html}}
+            {{guide.intro_html}}
+            {{/if}}
+
+            {{#if guide.steps}}
+            <h2 id="steps">{{guide.steps.heading}}</h2>
+            <ol class="howto">
+                {{#each guide.steps.items as |step|}}
+                <li class="has-img" id="step-{{step.number}}">
+                    <div>
+                        <h3>{{step.name}}</h3>
+                        <p>{{step.text}}</p>
+                    </div>
+                    <img src="{{step.image_390}}" alt="{{step.image_alt}}" width="390" height="844" loading="lazy" decoding="async">
+                </li>
+                {{/each}}
+            </ol>
+            {{/if}}
+
+            <div class="inline-cta">
+                <p>{{guide.cta.text}}</p>
+                <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="guide-inline"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="150" height="50" loading="lazy"></a>
+            </div>
+
+            {{guide.body_html}}
+            {{#if guide.more_html}}
+            {{guide.more_html}}
+            {{/if}}
+
+            {{#if guide.faq}}
+            <h2 id="faq">{{guides.labels.faq_title}}</h2>
+            <div class="faq-list" style="margin:0">
+                {{#each guide.faq as |faq|}}
+                <details>
+                    <summary>{{faq.question}}</summary>
+                    <div class="answer"><p>{{faq.answer}}</p></div>
+                </details>
+                {{/each}}
+            </div>
+            {{/if}}
+
+            {{#if guide.related}}
+            <section class="related" aria-labelledby="related-title">
+                <h2 id="related-title">{{guides.labels.related}}</h2>
+                <div class="guides-grid" style="grid-template-columns:1fr">
+                    {{#each guide.related as |item|}}
+                    <a class="guide-card" href="{{item.url}}">
+                        <span class="kw">{{item.eyebrow}}</span>
+                        <h3>{{item.title}}</h3>
+                        <p>{{item.summary}}</p>
+                    </a>
+                    {{/each}}
+                </div>
+            </section>
+            {{/if}}
+        </article>
+    </div>
+
+    <section class="section" data-cta-end>
+        <div class="container">
+            <div class="cta-band">
+                <div>
+                    <h2>{{guides.labels.final_cta_title}}</h2>
+                    <p>{{guides.labels.final_cta_text}}</p>
+                    <div class="cta-actions">
+                        <a class="appstore-badge" href="{{header.download_url}}" rel="noopener" data-cta="guide-final"><img src="/img/download.svg" alt="{{hero.download_alt}}" width="168" height="56" loading="lazy"></a>
+                    </div>
+                </div>
+                <div class="cta-phones" aria-hidden="true">
+                    <div class="phone cta-phone-l"><img src="{{screenshots.items.2.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-r"><img src="{{screenshots.items.5.src_390}}" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                    <div class="phone cta-phone-c"><img src="{{screenshots.items.3.src_390}}" srcset="{{screenshots.items.3.src_390}} 390w, {{screenshots.items.3.src_780}} 780w" sizes="220px" alt="" width="390" height="844" loading="lazy" decoding="async"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+{{> site-footer}}
+</body>
+</html>

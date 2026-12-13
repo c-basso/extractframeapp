@@ -1,0 +1,76 @@
+{
+  "priority": 5,
+  "translation_of": "extract-multiple-frames-from-video",
+  "keyword": "cara tukar video ke gambar",
+  "keywords": "cara tukar video ke gambar, video ke gambar, ubah video ke gambar, convert video ke gambar",
+  "title": "Cara Tukar Video ke Gambar di iPhone",
+  "description": "Ambil banyak gambar daripada video serentak di iPhone, tanpa komputer dan ffmpeg. Simpan hanya bingkai yang diperlukan sebagai foto, ZIP atau PDF.",
+  "h1": "Cara tukar video ke gambar di iPhone",
+  "nav_title": "Video ke gambar",
+  "eyebrow": "cara tukar video ke gambar",
+  "card_title": "Cara tukar video ke gambar",
+  "card_summary": "Banyak bingkai serentak, hanya yang anda perlukan.",
+  "lead": "Kadangkala satu gambar tidak cukup: seluruh lompatan, setiap langkah resipi, semua babak untuk papan cerita. Menukar seluruh video kepada ratusan gambar hanya menyusahkan. Lebih baik pilih yang anda perlukan sahaja.",
+  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, simpan seberapa banyak bingkai yang anda mahu dan eksport serentak: sebagai fail, ZIP atau PDF. Apl Foto di iOS 27 hanya menyimpan satu bingkai pada satu masa.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Cara mendapatkan banyak gambar</h2><table><thead><tr><th>Cara</th><th>Kelebihan</th><th>Kekurangan</th></tr></thead><tbody><tr><td>Screenshot berulang</td><td>Tanpa apl</td><td>Lambat, resolusi rendah</td></tr><tr><td>Foto (iOS 27)</td><td>Terbina dalam</td><td>Satu bingkai pada satu masa</td></tr><tr><td>ffmpeg di komputer</td><td>Semua bingkai</td><td>Ribuan gambar, perlu komputer</td></tr><tr><td>Grab Frame</td><td>Hanya yang dipilih, eksport pukal</td><td>Sesetengah ciri Pro</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
+  "steps": {
+    "heading": "Banyak gambar daripada satu video",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+      },
+      {
+        "name": "Simpan bingkai mengikut urutan",
+        "text": "Seret ke setiap detik dan ketik simpan. Bingkai terkumpul dalam dulang.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+      },
+      {
+        "name": "Semak dan kemaskan",
+        "text": "Padam bingkai yang serupa atau kabur.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Paparan eksport dengan JPEG, PNG, HEIC serta Fail, ZIP atau PDF"
+      },
+      {
+        "name": "Eksport serentak",
+        "text": "Sebagai fail berasingan, arkib ZIP atau PDF.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Kongsi iOS dengan fail ZIP berisi bingkai"
+      }
+    ]
+  },
+  "body_html": "<h2>Berguna untuk</h2><ul><li>Sukan: fasa pergerakan.</li><li>Resipi dan tutorial: setiap langkah.</li><li>Papan cerita: babak utama.</li><li>Keluarga: detik terbaik hari jadi.</li></ul><p>Projek disimpan, jadi anda boleh sambung kemudian.</p>",
+  "faq": [
+    {
+      "question": "Bolehkah semua bingkai video diambil?",
+      "answer": "Di komputer, dengan ffmpeg. Di iPhone lebih praktikal memilih bingkai yang diperlukan sahaja dalam Grab Frame."
+    },
+    {
+      "question": "Berapa banyak bingkai boleh disimpan?",
+      "answer": "Seberapa banyak yang anda mahu. Untuk banyak gambar, eksport sebagai ZIP atau PDF."
+    },
+    {
+      "question": "Boleh sambung kemudian?",
+      "answer": "Boleh. Setiap video disimpan sebagai projek."
+    }
+  ],
+  "related": [
+    "aplikasi-ambil-gambar-dari-video",
+    "video-frame-demi-frame-iphone",
+    "video-ke-pdf"
+  ]
+}

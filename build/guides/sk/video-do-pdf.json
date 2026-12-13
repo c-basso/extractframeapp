@@ -1,0 +1,76 @@
+{
+  "priority": 9,
+  "translation_of": "video-frames-to-pdf",
+  "keyword": "video to pdf",
+  "keywords": "video to pdf, video do pdf, snímky z videa do pdf, storyboard z videa",
+  "title": "Video do PDF na iPhone: storyboard, návod, poznámky",
+  "description": "Uložte snímky z videa do jedného PDF na iPhone: na storyboard, návod krok za krokom, poznámky z prednášky alebo správu. Bez počítača.",
+  "h1": "Snímky z videa do jedného PDF na iPhone",
+  "nav_title": "Video do PDF",
+  "eyebrow": "video to pdf",
+  "card_title": "Snímky z videa do jedného PDF",
+  "card_summary": "Storyboard, návod alebo poznámky v jednom PDF, priamo z videa.",
+  "lead": "Niekedy nepotrebujete fotku, ale dokument: kroky receptu, návod na montáž, slajdy z prednášky alebo storyboard. Vtedy je najpraktickejšie, keď sa snímky dostanú do jedného PDF v poradí.",
+  "quick_answer": "Otvorte video vo Video To Photo – Grab Frame, uložte dôležité snímky a exportujte do PDF. Snímky budú v časovom poradí v jednom súbore, ktorý môžete poslať alebo vytlačiť.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Na čo je PDF z videa?</h2><table><thead><tr><th>Použitie</th><th>Príklad</th></tr></thead><tbody><tr><td>Návod</td><td>Recept, montáž nábytku, softvérový tutoriál</td></tr><tr><td>Storyboard</td><td>Film, reklama, video na sociálne siete</td></tr><tr><td>Poznámky</td><td>Slajdy z prednášky alebo webinára</td></tr><tr><td>Správa</td><td>Dokumentácia škody, chyby alebo práce</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p><p>Fotky ukladajú po jednej a PDF nevytvoria.</p>",
+  "steps": {
+    "heading": "Export snímok do PDF",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorte video",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+      },
+      {
+        "name": "Uložte dôležité snímky",
+        "text": "Prejdite video a uložte kroky alebo scény. Ako projekt môžete pokračovať neskôr.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+      },
+      {
+        "name": "Skontrolujte poradie",
+        "text": "Prezrite snímky a vymažte nadbytočné.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Zobrazenie exportu s JPEG, PNG, HEIC a Súbory, ZIP alebo PDF"
+      },
+      {
+        "name": "Exportujte do PDF",
+        "text": "Vyberte export do PDF a uložte do Súborov alebo zdieľajte.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Ponuka Zdieľať v iOS so ZIP súborom snímok"
+      }
+    ]
+  },
+  "body_html": "<h2>Tipy</h2><ul><li>Jeden krok, jedna snímka: neukladajte takmer rovnaké obrázky.</li><li>Pri tutoriáloch zo záznamu obrazovky musí byť text čitateľný: vyhnite sa snímkam v pohybe.</li><li>Ak je PDF veľké, pošlite ZIP alebo menej snímok.</li></ul>",
+  "faq": [
+    {
+      "question": "Dá sa video previesť do PDF?",
+      "answer": "Samotné video nie, ale jeho snímky áno. Video To Photo – Grab Frame vytvorí z vybraných snímok jedno PDF."
+    },
+    {
+      "question": "Potrebujem počítač?",
+      "answer": "Nie. Všetko prebieha na iPhone, bez internetu."
+    },
+    {
+      "question": "Koľko snímok sa zmestí do PDF?",
+      "answer": "Koľko vyberiete. Pri veľa snímkach môže byť súbor veľký, preto sa oplatí vyberať."
+    }
+  ],
+  "related": [
+    "video-na-fotky",
+    "video-do-jpg-png",
+    "aplikacia-fotka-z-videa"
+  ]
+}

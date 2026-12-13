@@ -1,0 +1,76 @@
+{
+  "priority": 5,
+  "translation_of": "extract-multiple-frames-from-video",
+  "keyword": "snímky z videa",
+  "keywords": "snímky z videa, snímek z videa, obrázek z videa, jak vytáhnout fotku z videa",
+  "title": "Snímky z videa na iPhonu: více najednou",
+  "description": "Vytáhněte z videa více snímků najednou na iPhonu, bez počítače či ffmpeg. Vyberte jen potřebné snímky a uložte je jako fotky, ZIP nebo PDF.",
+  "h1": "Jak vytáhnout více snímků z videa na iPhonu",
+  "nav_title": "Snímky z videa",
+  "eyebrow": "snímky z videa",
+  "card_title": "Jak vytáhnout více snímků z videa",
+  "card_summary": "Série snímků z jednoho videa exportovaná jako obrázky, ZIP nebo PDF.",
+  "lead": "Storyboard, sportovní sekvence, před a po, sestřih reakcí: někdy jedna fotka nestačí. Takhle z videa dostanete tolik snímků, kolik potřebujete, jen s iPhonem.",
+  "quick_answer": "Otevřete video ve Video To Photo – Grab Frame a v každém potřebném okamžiku klepněte na uložení. Zkontrolujte snímky, smažte nepovedené a vše vyexportujte najednou jako samostatné soubory JPG, PNG nebo HEIC, jako ZIP nebo jako PDF.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Všechny snímky, nebo jen ty dobré?</h2><p>30sekundové video při 30 fps má 900 snímků. Export všech, jako v ffmpeg nebo VLC na počítači, dá stovky téměř stejných souborů. Na telefonu je obvykle rychlejší <strong>vybrat jen potřebné snímky</strong>.</p><table><thead><tr><th>Cíl</th><th>Postup</th></tr></thead><tbody><tr><td>Storyboard, návod krok za krokem</td><td>Jeden snímek na scénu či krok</td></tr><tr><td>Sport, analýza pohybu</td><td>Snímky v pravidelných odstupech</td></tr><tr><td>Najít nejlepší fotku</td><td>Nejostřejší z 3–5 sousedních snímků</td></tr><tr><td>Všechny snímky pro animaci či analýzu</td><td>Program na počítači (ffmpeg)</td></tr></tbody></table><p>Vestavěná funkce iOS 27 ukládá jeden snímek najednou, takže na série není vhodná.</p>",
+  "steps": {
+    "heading": "Jak vytáhnout více snímků z videa na iPhonu",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otevřete video",
+        "text": "Nasdílejte ho z Fotek do aplikace, nebo ho vyberte ve Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+      },
+      {
+        "name": "Uložte každý okamžik",
+        "text": "Posouvejte pás a v každém okamžiku klepněte na uložení. Počítadlo počítá za vás.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+      },
+      {
+        "name": "Zkontrolujte snímky",
+        "text": "Otevřete je na celou obrazovku, zkontrolujte ostrost a smažte duplicity či rozmazané snímky.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Náhled zvětšující uložený snímek"
+      },
+      {
+        "name": "Exportujte vše",
+        "text": "Zvolte JPEG, PNG nebo HEIC. Jednotlivé obrázky do Souborů, ZIP jako jeden soubor, PDF jako dokument.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Obrazovka exportu s JPEG, PNG, HEIC a soubory, ZIP nebo PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>ZIP, PDF, nebo samostatné soubory?</h2><ul><li><strong>Samostatné soubory</strong>: úpravy nebo publikace po jednom.</li><li><strong>ZIP</strong>: jeden soubor k odeslání přes AirDrop, e-mail, WhatsApp nebo cloud.</li><li><strong>PDF</strong>: storyboard, poznámky, dokument ke schválení. Viz <a href=\"/cs/guides/video-do-pdf/\">video do PDF</a>.</li></ul><h2>Tipy pro série</h2><ul><li>Vybírejte snímky ve stejných odstupech, aby byl pohyb čitelný.</li><li>Na koláž exportujte PNG a vyhnete se další kompresi JPEG.</li><li>Projekt zůstává uložený, chybějící snímky přidáte později.</li></ul>",
+  "faq": [
+    {
+      "question": "Kolik snímků můžu z jednoho videa dostat?",
+      "answer": "Kolik potřebujete. V každém okamžiku klepněte na uložení a vyexportujte vše najednou. U mnoha snímků trvá export o něco déle."
+    },
+    {
+      "question": "Můžu automaticky exportovat všechny snímky?",
+      "answer": "Video To Photo – Grab Frame je určená k výběru snímků. Pokud opravdu potřebujete každý snímek pro animaci nebo analýzu, hodí se spíš program na počítači, například ffmpeg."
+    },
+    {
+      "question": "Jak poslat mnoho snímků najednou?",
+      "answer": "Exportujte jako ZIP a pošlete jeden soubor přes AirDrop, e-mail nebo WhatsApp. Nebo exportujte jako PDF."
+    }
+  ],
+  "related": [
+    "video-do-pdf",
+    "video-snimek-po-snimku-iphone",
+    "ulozit-snimek-z-videa-iphone"
+  ]
+}

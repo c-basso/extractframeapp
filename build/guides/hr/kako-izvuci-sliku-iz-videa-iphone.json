@@ -1,0 +1,76 @@
+{
+  "priority": 1,
+  "translation_of": "how-to-get-a-picture-from-a-video-on-iphone",
+  "keyword": "kako iz videa izvući sliku iphone",
+  "keywords": "kako iz videa izvući sliku iphone, kako izvući sliku iz videa, slika iz videa, kako od videa napraviti sliku",
+  "title": "Kako iz videa izvući sliku na iPhoneu (3 načina)",
+  "description": "Kako iz videa izvući sliku na iPhoneu u punoj kvaliteti: ugrađena funkcija iOS-a 27, snimka zaslona i aplikacija za oštre kadrove u JPG, PNG ili HEIC formatu.",
+  "h1": "Kako iz videa izvući sliku na iPhoneu",
+  "nav_title": "Slika iz videa",
+  "eyebrow": "kako iz videa izvući sliku iphone",
+  "card_title": "Kako iz videa izvući sliku na iPhoneu",
+  "card_summary": "Tri načina, od najbržeg do najkvalitetnijeg, i kada koji odabrati.",
+  "lead": "Najbolji trenutak često postoji samo u videu: osmijeh, skok, puhanje svjećica. Na iPhoneu ga možete spremiti kao fotografiju na tri načina. Razlika je u kvaliteti, brzini i tome koliko slika trebate.",
+  "quick_answer": "Na iOS-u 27 zaustavite video u aplikaciji Foto, dodirnite ••• i spremite kadar kao fotografiju. Na starijem iOS-u, ili za više slika u formatu JPG, PNG ili HEIC, otvorite video u aplikaciji Video To Photo – Grab Frame, pronađite kadar i spremite ga u punoj rezoluciji.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Usporedba načina</h2><table><thead><tr><th>Način</th><th>Kvaliteta</th><th>Više kadrova</th><th>Formati</th></tr></thead><tbody><tr><td>Snimka zaslona</td><td>Rezolucija zaslona</td><td>Ne</td><td>PNG</td></tr><tr><td>Foto (iOS 27)</td><td>Puna</td><td>Jedan po jedan</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Puna</td><td>Da, odjednom</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Ugrađeni način (iOS 27)</h2><p>Od iOS-a 27 aplikacija Foto može sama spremiti kadar: otvorite video, zaustavite ga na željenom trenutku, dodirnite <strong>•••</strong> i odaberite <em>Save Video Frame as Photo</em>. Slika se sprema u formatu HEIF ili JPG, s datumom videa. Sprema se jedan kadar odjednom.</p>",
+  "steps": {
+    "heading": "Izvlačenje slike iz videa s aplikacijom Grab Frame",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorite video",
+        "text": "U aplikaciji Foto otvorite video, dodirnite Podijeli i odaberite Video To Photo – Grab Frame. Prikaz kadrova odmah se otvara.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa"
+      },
+      {
+        "name": "Pronađite trenutak",
+        "text": "Povucite traku s kadrovima do željenog trenutka i dodirnite gumb za spremanje.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Gumb za spremanje kadra i traka s 4 spremljena kadra"
+      },
+      {
+        "name": "Provjerite oštrinu",
+        "text": "Otvorite kadar preko cijelog zaslona i uvećajte ga. Mutne kadrove izbrišite.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Pregled koji uvećava spremljeni kadar"
+      },
+      {
+        "name": "Izvezite",
+        "text": "Odaberite JPG, PNG ili HEIC i spremite u Foto, Datoteke, ZIP ili PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Prikaz izvoza s JPEG, PNG, HEIC i Datoteke, ZIP ili PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Zašto ne samo snimka zaslona?</h2><p>Snimka zaslona sprema ono što je na zaslonu, a ne sam video. 4K kadar smanjuje se na veličinu zaslona, a na slici mogu ostati kontrole reprodukcije ili crni rubovi. Za brzu bilješku je dovoljna, za uspomenu ili ispis nije.</p><h2>Savjeti</h2><ul><li>Snimajte u 4K i pri 60 fps za oštrije kadrove.</li><li>Usporedite susjedne kadrove i zadržite najoštriji.</li><li>Radite s izvornim videom, a ne s kopijom primljenom preko WhatsAppa ili Vibera.</li></ul>",
+  "faq": [
+    {
+      "question": "Može li iPhone sam izvući sliku iz videa?",
+      "answer": "Da, od iOS-a 27 aplikacija Foto sprema zaustavljeni kadar kao fotografiju, jedan po jedan. Na starijim verzijama trebate snimku zaslona ili aplikaciju."
+    },
+    {
+      "question": "Gubi li se kvaliteta?",
+      "answer": "Ako spremate iz datoteke videa, ne. Slika ima rezoluciju videa: oko 8 MP iz 4K, oko 2 MP iz 1080p."
+    },
+    {
+      "question": "Mijenja li se izvorni video?",
+      "answer": "Ne. Video ostaje netaknut, a kadrovi se spremaju kao nove fotografije."
+    }
+  ],
+  "related": [
+    "snimka-zaslona-videa-iphone",
+    "spremiti-sliku-iz-videa-iphone",
+    "kvalitetna-slika-iz-videa"
+  ]
+}

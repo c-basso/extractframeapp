@@ -1,0 +1,76 @@
+{
+  "priority": 9,
+  "translation_of": "video-frames-to-pdf",
+  "keyword": "video to pdf",
+  "keywords": "video to pdf, video to pdf converter, video ke pdf, papan cerita dari video",
+  "title": "Video ke PDF di iPhone: Papan Cerita, Panduan, Nota",
+  "description": "Simpan bingkai daripada video ke dalam satu PDF di iPhone: untuk papan cerita, panduan langkah demi langkah, nota kuliah atau laporan. Tanpa komputer.",
+  "h1": "Bingkai video ke dalam satu PDF di iPhone",
+  "nav_title": "Video ke PDF",
+  "eyebrow": "video to pdf",
+  "card_title": "Bingkai video ke dalam satu PDF",
+  "card_summary": "Papan cerita, panduan atau nota dalam satu PDF, terus daripada video.",
+  "lead": "Kadangkala yang diperlukan bukan gambar, tetapi dokumen: langkah resipi, panduan pemasangan, slaid kuliah atau papan cerita. Paling praktikal jika bingkai dimasukkan ke dalam satu PDF mengikut urutan.",
+  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, simpan bingkai penting dan eksport ke PDF. Bingkai tersusun mengikut masa dalam satu fail yang boleh dihantar atau dicetak.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Untuk apa PDF daripada video?</h2><table><thead><tr><th>Kegunaan</th><th>Contoh</th></tr></thead><tbody><tr><td>Panduan</td><td>Resipi, pemasangan perabot, tutorial perisian</td></tr><tr><td>Papan cerita</td><td>Filem, iklan, video media sosial</td></tr><tr><td>Nota</td><td>Slaid kuliah atau webinar</td></tr><tr><td>Laporan</td><td>Dokumentasi kerosakan, pepijat atau kerja</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p><p>Apl Foto menyimpan satu demi satu dan tidak membuat PDF.</p>",
+  "steps": {
+    "heading": "Eksport bingkai ke PDF",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+      },
+      {
+        "name": "Simpan bingkai penting",
+        "text": "Lalui video dan simpan langkah atau babaknya. Sebagai projek, boleh disambung kemudian.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+      },
+      {
+        "name": "Semak urutan",
+        "text": "Semak bingkai dan padam yang tidak perlu.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Paparan eksport dengan JPEG, PNG, HEIC serta Fail, ZIP atau PDF"
+      },
+      {
+        "name": "Eksport ke PDF",
+        "text": "Pilih eksport PDF dan simpan ke Fail atau kongsi.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Kongsi iOS dengan fail ZIP berisi bingkai"
+      }
+    ]
+  },
+  "body_html": "<h2>Tip</h2><ul><li>Satu langkah, satu bingkai: jangan simpan gambar yang hampir sama.</li><li>Untuk tutorial daripada rakaman skrin, teks mesti boleh dibaca: elakkan bingkai yang sedang bergerak.</li><li>Jika PDF terlalu besar, hantar ZIP atau kurangkan bingkai.</li></ul>",
+  "faq": [
+    {
+      "question": "Bolehkah video ditukar ke PDF?",
+      "answer": "Videonya tidak, tetapi bingkainya boleh. Video To Photo – Grab Frame membuat satu PDF daripada bingkai yang dipilih."
+    },
+    {
+      "question": "Perlukan komputer?",
+      "answer": "Tidak. Semuanya di iPhone, tanpa internet."
+    },
+    {
+      "question": "Berapa bingkai muat dalam satu PDF?",
+      "answer": "Seberapa banyak yang anda pilih. Dengan banyak bingkai, fail boleh menjadi besar, jadi lebih baik ditapis."
+    }
+  ],
+  "related": [
+    "tukar-video-ke-gambar",
+    "video-ke-jpg-png",
+    "aplikasi-ambil-gambar-dari-video"
+  ]
+}

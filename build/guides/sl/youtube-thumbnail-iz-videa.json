@@ -1,0 +1,76 @@
+{
+  "priority": 10,
+  "translation_of": "make-thumbnail-from-video-iphone",
+  "keyword": "youtube thumbnail size",
+  "keywords": "youtube thumbnail size, youtube thumbnail, naslovna slika videa, thumbnail iz videa",
+  "title": "YouTube thumbnail iz videa na iPhonu",
+  "description": "Naredite thumbnail za YouTube, Instagram ali TikTok iz najboljše sličice lastnega videa na iPhonu: izvoz v PNG, prava velikost in nasveti za več klikov.",
+  "h1": "Kako narediti YouTube thumbnail iz videa na iPhonu",
+  "nav_title": "YouTube thumbnail",
+  "eyebrow": "youtube thumbnail size",
+  "card_title": "YouTube thumbnail iz lastnega videa",
+  "card_summary": "Izbira in izvoz najboljše sličice za thumbnail.",
+  "lead": "Thumbnail odloča, ali bo kdo kliknil na video. Najboljša osnova je pogosto v samem videu: izrazit obraz, vrhunec, jasen trenutek. Le poiskati ga morate in ga ostro shraniti.",
+  "quick_answer": "Odprite video v Video To Photo – Grab Frame, poiščite ostro in izrazito sličico ter jo izvozite v PNG. Besedilo in obrez (1280×720, 16:9) dodajte v priljubljenem urejevalniku, nato naložite na YouTube.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Priporočene velikosti</h2><table><thead><tr><th>Platforma</th><th>Velikost</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Objava na Instagramu</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
+  "steps": {
+    "heading": "Thumbnail korak za korakom",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Odprite video",
+        "text": "V Fotografijah tapnite Deli in izberite Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+      },
+      {
+        "name": "Poiščite vrhunec",
+        "text": "Premikajte se sličico za sličico in iščite izrazit obraz ali močan trenutek brez zameglitve.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+      },
+      {
+        "name": "Shranite več kandidatk",
+        "text": "Shranite tri ali štiri sličice, da imate izbiro.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Pogled izvoza z JPEG, PNG, HEIC in Datoteke, ZIP ali PDF"
+      },
+      {
+        "name": "Izvozite v PNG",
+        "text": "PNG ohrani kakovost pred dodajanjem besedila in obrezovanjem.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Meni Deli v iOS z datoteko ZIP s sličicami"
+      }
+    ]
+  },
+  "body_html": "<h2>Nasveti za dober thumbnail</h2><ul><li>Veliko, berljivo besedilo: največ 3–5 besed.</li><li>Obraz s čustvom: izstopa na seznamu.</li><li>Močan kontrast, malo podrobnosti.</li><li>Preverite ga tudi v majhni velikosti, kot je prikazan na telefonu.</li></ul><p>Uporabljajte lastne videe. Sličic iz tuje vsebine ne objavljajte brez dovoljenja.</p>",
+  "faq": [
+    {
+      "question": "Kakšna je velikost YouTube thumbnaila?",
+      "answer": "1280×720 slikovnih pik, razmerje 16:9, največ 2 MB (JPG ali PNG)."
+    },
+    {
+      "question": "Ali lahko thumbnail naredim iz sličice videa?",
+      "answer": "Da. Shranite sličico z Video To Photo – Grab Frame v PNG in nato dodajte besedilo v urejevalniku."
+    },
+    {
+      "question": "Zakaj je thumbnail zamegljen?",
+      "answer": "Izbrali ste sličico v gibanju ali ima video nizko ločljivost. Izberite sosednjo sličico in snemajte v 4K."
+    }
+  ],
+  "related": [
+    "ostra-slika-iz-videa",
+    "video-v-jpg-png",
+    "slika-iz-videa-iphone"
+  ]
+}

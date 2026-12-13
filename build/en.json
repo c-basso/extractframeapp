@@ -5,18 +5,11 @@
     "description": "Turn any video into HD photos on iPhone. Scrub to the exact frame, grab one or many, and save as JPG, PNG or HEIC — offline, no upload. Free download.",
     "keywords": "video to photo, video to photo iphone, extract frame from video iphone, frame grabber app, save frame from video iphone, picture from video iphone, video frame extractor",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/",
     "og_title": "Video to Photo for iPhone — grab the exact frame in HD",
     "og_description": "Scrub to the perfect moment, grab one frame or dozens, and export JPG, PNG, HEIC, ZIP or PDF. 100% on-device, no upload, no account.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo – Grab Frame",
     "og_locale": "en_US",
-    "twitter_url": "https://extractframeapp.com/",
     "twitter_title": "Video to Photo for iPhone — Grab Frame",
     "twitter_description": "Grab HD stills from any video on iPhone. JPG, PNG, HEIC, ZIP or PDF. Offline, no upload.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/",
     "geo_region": "US",
     "geo_placename": "United States"
   },
@@ -83,15 +76,28 @@
         "description": "Every clip is saved as a project, so you can come back later and grab more frames."
       }
     ],
-    "meta_labels": {
-      "version": "Version",
-      "size": "Size",
-      "requires": "Requires",
-      "price": "Price",
-      "price_value": "Free · in-app purchases",
-      "category": "Category",
-      "category_value": "Photo & Video"
-    }
+    "meta": [
+      {
+        "label": "Version",
+        "value": "{app_version}"
+      },
+      {
+        "label": "Size",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "Requires",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "Category",
+        "value": "Photo & Video"
+      },
+      {
+        "label": "Price",
+        "value": "Free · in-app purchases"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "Screenshots",
@@ -99,31 +105,49 @@
     "subtitle": "Straight from the App Store listing — this is exactly what you get.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
         "title": "Grab the best moments",
         "caption": "From any video in your library."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "Grab This Frame button with a tray of four grabbed frames from a cat video",
         "title": "Save every frame you like",
         "caption": "Tap Grab This Frame as often as you want."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "Frame Preview screen zooming into a grabbed video frame",
         "title": "Choose only the best",
         "caption": "Preview and zoom before you export."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "Export Frames sheet with JPEG, PNG and HEIC formats and Files, ZIP Archive and PDF options",
         "title": "Pick the output format",
         "caption": "JPEG, PNG or HEIC — as files, ZIP or PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "iOS share sheet exporting a ZIP archive of video frames with Save to Files",
         "title": "Save and share anywhere",
         "caption": "Save to Files or share from the iOS share sheet."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "Projects list showing saved videos with duration, frame count, size and fps",
         "title": "Keep multiple projects",
         "caption": "Reopen any clip later and keep grabbing."
@@ -133,94 +157,6 @@
   "how": {
     "eyebrow": "How it works",
     "cta": "Get the app — it's a free download"
-  },
-  "demo": {
-    "title": "How to extract a frame from a video on iPhone",
-    "subtitle": "Four steps, about a minute, nothing to learn."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "Share a video from Photos",
-        "text": "Open the clip in Photos, tap Share and pick the app in the share sheet — or open the app and choose a video. It opens straight into frame-grab mode."
-      },
-      {
-        "name": "Scrub and grab",
-        "text": "Drag along the filmstrip to the exact moment and tap Grab This Frame. Repeat for every moment you want to keep."
-      },
-      {
-        "name": "Keep only the best",
-        "text": "Preview your grabbed frames full screen, zoom in to check sharpness, and delete the misses."
-      },
-      {
-        "name": "Export and share",
-        "text": "Choose JPEG, PNG or HEIC, then save as separate images, one ZIP archive or a PDF — and share them anywhere."
-      }
-    ]
-  },
-  "guides_section": {
-    "eyebrow": "Guides",
-    "title": "Video-to-photo guides for iPhone",
-    "subtitle": "Clear answers to the questions people search most — and the fastest way to do each one on your iPhone.",
-    "read_more": "Read the guide",
-    "all_text": "Browse all guides"
-  },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Video to photo on iPhone: FAQ",
-    "learn_more": "Learn more",
-    "items": [
-      {
-        "question": "How do I get a picture from a video on iPhone?",
-        "answer": "On iOS 27 and later, pause the video in Photos, tap ••• and choose Save Video Frame as Photo to save that one frame. For older iOS, or to grab many frames at once and export JPG, PNG, HEIC, ZIP or PDF, use Video To Photo – Grab Frame.",
-        "url": "/guides/how-to-get-a-picture-from-a-video-on-iphone/"
-      },
-      {
-        "question": "How do I screenshot a video on iPhone without losing quality?",
-        "answer": "A screenshot only captures your screen, with player controls and black bars, so a 4K frame shrinks to screen size. Instead, extract the frame from the video file itself: grab it in Video To Photo – Grab Frame and export as PNG or HEIC to keep full quality.",
-        "url": "/guides/screenshot-video-iphone-without-losing-quality/"
-      },
-      {
-        "question": "How do I save a single frame from a video to my Photos?",
-        "answer": "On iOS 27, Photos can do it: pause, tap ••• and choose Save Video Frame as Photo. With Video To Photo – Grab Frame you can do it on any supported iOS and save several frames at once: grab them, tap Export and save to Photos or Files. The original video is not changed.",
-        "url": "/blog/extract-frame-from-video-iphone/"
-      },
-      {
-        "question": "What is the best frame grabber app for iPhone?",
-        "answer": "Look for four things: frame-accurate scrubbing, export at the video's own resolution, on-device processing and batch export. Video To Photo – Grab Frame does all four and adds JPG, PNG and HEIC plus ZIP and PDF export.",
-        "url": "/blog/best-apps-extract-frames-from-video/"
-      },
-      {
-        "question": "Can I extract multiple frames from a video at once?",
-        "answer": "Yes. In Video To Photo – Grab Frame you can tap Grab This Frame as many times as you like in one clip, review them together, and export them all at once as separate images, a ZIP archive or a PDF.",
-        "url": "/guides/extract-multiple-frames-from-video/"
-      },
-      {
-        "question": "How do I go frame by frame through a video on iPhone?",
-        "answer": "The Photos player is built for watching, not precise stepping. In Video To Photo – Grab Frame, drag slowly along the filmstrip and watch the large preview to land on the exact moment, then grab it.",
-        "url": "/guides/frame-by-frame-video-iphone/"
-      },
-      {
-        "question": "How do I get a clear, high-quality picture from a video?",
-        "answer": "Pick a frame with little motion, prefer 4K or 60 fps clips, and extract the frame from the file rather than screenshotting. Export as PNG or HEIC to avoid extra compression. Grab a few frames around the moment and keep the sharpest.",
-        "url": "/guides/clear-high-quality-picture-from-video/"
-      },
-      {
-        "question": "Can I convert a video to JPG or PNG on iPhone?",
-        "answer": "Yes. Video To Photo – Grab Frame exports any frame you grab as JPG, PNG or HEIC. JPG is best for sharing, PNG for lossless editing, and HEIC for the smallest files at high quality on Apple devices.",
-        "url": "/guides/video-to-jpg-png-heic-iphone/"
-      },
-      {
-        "question": "How do I turn video frames into a PDF?",
-        "answer": "Grab the frames you need in Video To Photo – Grab Frame, choose PDF as the save format and export. You get a single PDF of your frames — handy for storyboards, lesson notes and reports.",
-        "url": "/guides/video-frames-to-pdf/"
-      },
-      {
-        "question": "How do I make a thumbnail from a video on iPhone?",
-        "answer": "Scrub to an expressive, sharp moment, grab the frame and export it as PNG or high-quality JPG. Then add text in your favourite editor and upload it as a custom thumbnail on YouTube, TikTok or Instagram.",
-        "url": "/blog/create-thumbnails-from-videos/"
-      }
-    ]
   },
   "cta": {
     "title": "Your best photo is hiding in a video.",
@@ -233,19 +169,173 @@
     "application_sub_category": "Photo & Video"
   },
   "footer": {
-    "cta_text": "📱 Download Video To Photo - Grab Frame",
-    "blog_text": "Blog",
     "privacy_text": "Privacy Policy",
     "terms_text": "Terms of Use",
     "support_text": "Support",
     "developer_info": "Made by Vladimir Ivakhnenko (c-basso). Frames are processed on your device — nothing is uploaded.",
     "copyright": "© {year} c-basso. All rights reserved.",
-    "guides_text": "Guides"
+    "guides_text": "Guides",
+    "last_updated_label": "Last updated:"
   },
   "sticky": {
     "text": "Grab HD photos from any video"
   },
   "floating_cta": {
     "text": "📱 Grab perfect frames from video on iPhone"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "How to extract a frame from a video on iPhone",
+    "intro": "Four steps, about a minute, nothing to learn.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Share a video from Photos",
+        "text": "Open the clip in Photos, tap Share and pick the app in the share sheet — or open the app and choose a video. It opens straight into frame-grab mode.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+      },
+      {
+        "name": "Scrub and grab",
+        "text": "Drag along the filmstrip to the exact moment and tap Grab This Frame. Repeat for every moment you want to keep.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+      },
+      {
+        "name": "Keep only the best",
+        "text": "Preview your grabbed frames full screen, zoom in to check sharpness, and delete the misses.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+      },
+      {
+        "name": "Export and share",
+        "text": "Choose JPEG, PNG or HEIC, then save as separate images, one ZIP archive or a PDF — and share them anywhere.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "Export Frames sheet with JPEG, PNG and HEIC formats and Files, ZIP Archive and PDF options"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Video-to-photo guides for iPhone",
+    "subtitle": "Clear answers to the questions people search most — and the fastest way to do each one on your iPhone.",
+    "read_more": "Read the guide",
+    "all_text": "Browse all guides",
+    "hub": {
+      "title": "Video to Photo Guides for iPhone | Grab Frame",
+      "description": "Step-by-step iPhone guides: get a picture from a video, save frames in full quality, batch export, make thumbnails and turn video frames into JPG, PNG or PDF.",
+      "eyebrow": "Guides",
+      "h1": "Video to photo on iPhone: every guide in one place",
+      "intro": "Each guide answers one question people search for, explains what works (and what doesn't) with the built-in iPhone tools, then shows the quickest way to do it with Video To Photo – Grab Frame."
+    },
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "guide_eyebrow": "iPhone guide",
+      "quick_answer": "Quick answer",
+      "by": "By",
+      "updated": "Updated",
+      "min_read": "min read",
+      "faq_title": "Frequently asked questions",
+      "related": "Related guides",
+      "read_guide": "Read the guide",
+      "inline_cta": "Try it on your own video — it takes about a minute.",
+      "app_card_cta": "Get it on the App Store",
+      "app_card_fine": "Free download · in-app purchases · iOS 18.6+",
+      "app_card_bullets": [
+        "Frame-accurate scrubbing",
+        "JPG, PNG or HEIC",
+        "Batch export to ZIP or PDF",
+        "Offline — no upload, no account"
+      ],
+      "final_cta_title": "Your best photo is hiding in a video.",
+      "final_cta_text": "Grab it in full quality, right on your iPhone. No upload, no account, no editing skills.",
+      "ratings": "ratings",
+      "reading_time": "{n} min read"
+    },
+    "default_cta": {
+      "text": "Try it on your own video — it takes about a minute."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "title": "Video to photo on iPhone: FAQ",
+    "learn_more_label": "Learn more"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "How do I get a picture from a video on iPhone?",
+        "answer": "On iOS 27 and later, pause the video in Photos, tap ••• and choose Save Video Frame as Photo to save that one frame. For older iOS, or to grab many frames at once and export JPG, PNG, HEIC, ZIP or PDF, use Video To Photo – Grab Frame.",
+        "guide": "how-to-get-a-picture-from-a-video-on-iphone"
+      },
+      {
+        "question": "How do I screenshot a video on iPhone without losing quality?",
+        "answer": "A screenshot only captures your screen, with player controls and black bars, so a 4K frame shrinks to screen size. Instead, extract the frame from the video file itself: grab it in Video To Photo – Grab Frame and export as PNG or HEIC to keep full quality.",
+        "guide": "screenshot-video-iphone-without-losing-quality"
+      },
+      {
+        "question": "How do I save a single frame from a video to my Photos?",
+        "answer": "On iOS 27, Photos can do it: pause, tap ••• and choose Save Video Frame as Photo. With Video To Photo – Grab Frame you can do it on any supported iOS and save several frames at once: grab them, tap Export and save to Photos or Files. The original video is not changed.",
+        "guide": "save-frame-from-video-iphone"
+      },
+      {
+        "question": "What is the best frame grabber app for iPhone?",
+        "answer": "Look for four things: frame-accurate scrubbing, export at the video's own resolution, on-device processing and batch export. Video To Photo – Grab Frame does all four and adds JPG, PNG and HEIC plus ZIP and PDF export.",
+        "guide": "frame-grabber-app-iphone"
+      },
+      {
+        "question": "Can I extract multiple frames from a video at once?",
+        "answer": "Yes. In Video To Photo – Grab Frame you can tap Grab This Frame as many times as you like in one clip, review them together, and export them all at once as separate images, a ZIP archive or a PDF.",
+        "guide": "extract-multiple-frames-from-video"
+      },
+      {
+        "question": "How do I go frame by frame through a video on iPhone?",
+        "answer": "The Photos player is built for watching, not precise stepping. In Video To Photo – Grab Frame, drag slowly along the filmstrip and watch the large preview to land on the exact moment, then grab it.",
+        "guide": "frame-by-frame-video-iphone"
+      },
+      {
+        "question": "How do I get a clear, high-quality picture from a video?",
+        "answer": "Pick a frame with little motion, prefer 4K or 60 fps clips, and extract the frame from the file rather than screenshotting. Export as PNG or HEIC to avoid extra compression. Grab a few frames around the moment and keep the sharpest.",
+        "guide": "clear-high-quality-picture-from-video"
+      },
+      {
+        "question": "Can I convert a video to JPG or PNG on iPhone?",
+        "answer": "Yes. Video To Photo – Grab Frame exports any frame you grab as JPG, PNG or HEIC. JPG is best for sharing, PNG for lossless editing, and HEIC for the smallest files at high quality on Apple devices.",
+        "guide": "video-to-jpg-png-heic-iphone"
+      },
+      {
+        "question": "How do I turn video frames into a PDF?",
+        "answer": "Grab the frames you need in Video To Photo – Grab Frame, choose PDF as the save format and export. You get a single PDF of your frames — handy for storyboards, lesson notes and reports.",
+        "guide": "video-frames-to-pdf"
+      },
+      {
+        "question": "How do I make a thumbnail from a video on iPhone?",
+        "answer": "Scrub to an expressive, sharp moment, grab the frame and export it as PNG or high-quality JPG. Then add text in your favourite editor and upload it as a custom thumbnail on YouTube, TikTok or Instagram.",
+        "guide": "make-thumbnail-from-video-iphone"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "Video to Photo – frame grabber for iPhone",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "Photo & Video",
+        "offers": {
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Land on the exact moment",
+          "Real frames, not screenshots",
+          "Grab as many as you like",
+          "JPG, PNG, HEIC + ZIP or PDF",
+          "100% on-device",
+          "Projects you can reopen"
+        ]
+      }
+    }
   }
 }

@@ -5,20 +5,14 @@
     "description": "Ta en bild från en video på iPhone i full kvalitet. Ingen skärmdump, utan exakt bildruta som JPG, PNG eller HEIC, eller ZIP och PDF. Fungerar utan nät.",
     "keywords": "bild från video, ta bild från video iphone, spara bild från video, skärmdump video iphone, stillbild från video, ta ut bilder från video, video to pdf",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/sv/",
     "og_title": "Bild från video på iPhone — exakt bildruta, skarpt",
     "og_description": "Hitta ögonblicket och spara en eller dussintals bildrutor som JPG, PNG eller HEIC, eller som ZIP och PDF. Allt på enheten.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "sv_SE",
-    "twitter_url": "https://extractframeapp.com/sv/",
     "twitter_title": "Bild från video — Grab Frame",
     "twitter_description": "HD-bilder från dina iPhone-videor. JPG, PNG, HEIC, ZIP, PDF. Offline, utan uppladdning.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/sv/",
     "geo_region": "SE",
-    "geo_placename": "Sverige"
+    "geo_placename": "Sverige",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "Ikonen för Video To Photo – Grab Frame",
@@ -37,9 +31,6 @@
       "Export till ZIP och PDF",
       "Inget konto"
     ]
-  },
-  "last_updated": {
-    "text": "Senast uppdaterad: 1 oktober 2026"
   },
   "features": {
     "title": "Varför välja video till foto på iPhone",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "Så tar du bild från video på iPhone",
-    "subtitle": "Fyra steg, ungefär en minut. Inget att lära sig."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "Dela videon från Bilder",
-        "text": "Öppna videon i Bilder, tryck på Dela och välj appen. Eller öppna appen och välj videon. Bildrutevyn öppnas direkt."
-      },
-      {
-        "name": "Hitta ögonblicket och spara",
-        "text": "Dra bildruteremsan till den bildruta du vill ha och tryck på spara. Upprepa för varje bildruta du vill ha."
-      },
-      {
-        "name": "Behåll bara de bästa",
-        "text": "Öppna bildrutorna i helskärm, zooma in för att kolla skärpan och radera de suddiga."
-      },
-      {
-        "name": "Exportera och dela",
-        "text": "Välj JPEG, PNG eller HEIC och spara som separata filer, ZIP eller PDF."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "Betyg 5,0 från App Store-användare",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "Frågor och svar",
-    "title": "Bild från video på iPhone: vanliga frågor",
-    "learn_more": "Läs mer",
-    "items": [
-      {
-        "question": "Hur tar man en bild från en video på iPhone?",
-        "answer": "Från iOS 27 öppnar du videon i Bilder, pausar och sparar bildrutan som foto från •••-menyn (en i taget). På äldre iOS, eller om du vill ha många bilder som JPG, PNG, HEIC, ZIP eller PDF, använder du Video To Photo – Grab Frame.",
-        "url": "/sv/guides/ta-bild-fran-video-iphone/"
-      },
-      {
-        "question": "Varför blir en skärmdump av video så dålig?",
-        "answer": "En skärmdump fångar skärmen: en 4K-bildruta krymper till skärmstorlek, uppspelningsreglage eller svarta kanter följer med och HDR-video blir mörk. Spara bildrutan från filen med Bilder i iOS 27 eller Video To Photo – Grab Frame, och exportera som PNG eller HEIC.",
-        "url": "/sv/guides/skarmdump-video-iphone/"
-      },
-      {
-        "question": "Hur sparar jag en bild från en video?",
-        "answer": "Dela videon från Bilder till Video To Photo – Grab Frame, hitta bildrutan, spara den och tryck på Exportera. Den hamnar i Bilder eller Filer. Originalvideon förblir orörd.",
-        "url": "/sv/guides/spara-bild-fran-video-iphone/"
-      },
-      {
-        "question": "Vad ska jag titta efter i en app som tar bilder från video?",
-        "answer": "Fyra saker: exakt val av bildruta, export i videons upplösning, behandling på enheten och massexport. Video To Photo – Grab Frame har allt detta och exporterar till JPG, PNG, HEIC, ZIP eller PDF.",
-        "url": "/sv/guides/app-bild-fran-video/"
-      },
-      {
-        "question": "Kan jag ta ut flera bilder från en video samtidigt?",
-        "answer": "Ja. Spara så många bildrutor du vill från en video och exportera dem tillsammans som filer, ZIP eller PDF. Att välja bara de bildrutor du behöver går snabbare än att sortera hundratals likadana bilder.",
-        "url": "/sv/guides/ta-ut-bilder-fran-video/"
-      },
-      {
-        "question": "Hur stegar jag igenom en video bildruta för bildruta på iPhone?",
-        "answer": "Pausa videon i Bilder och dra bildruteremsan långsamt. I Video To Photo – Grab Frame drar du med en stor förhandsvisning och sparar rätt bildruta direkt.",
-        "url": "/sv/guides/video-bildruta-for-bildruta-iphone/"
-      },
-      {
-        "question": "Hur får jag en skarp bild från en video?",
-        "answer": "Välj en bildruta med lite rörelse, filma helst i 4K eller 60 fps och exportera från filen i stället för att ta en skärmdump. Exportera som PNG eller HEIC och jämför grannrutorna för att behålla den skarpaste.",
-        "url": "/sv/guides/skarp-bild-fran-video/"
-      },
-      {
-        "question": "Hur gör jag om en video till JPG eller PNG på iPhone?",
-        "answer": "Med Video To Photo – Grab Frame sparar du valda bildrutor som JPG, PNG eller HEIC. JPG för delning, PNG för förlustfri redigering, HEIC för små och skarpa filer.",
-        "url": "/sv/guides/video-till-jpg-png/"
-      },
-      {
-        "question": "Hur gör jag en PDF från en video?",
-        "answer": "Spara de viktiga bildrutorna i Video To Photo – Grab Frame och välj PDF vid export. Du får en PDF med bildrutorna, perfekt för storyboard, anteckningar och rapporter.",
-        "url": "/sv/guides/video-till-pdf/"
-      },
-      {
-        "question": "Hur gör jag en YouTube-thumbnail från video på iPhone?",
-        "answer": "Spara en skarp och uttrycksfull bildruta som PNG och lägg till text i din favoritredigerare. Ladda sedan upp den som YouTube-thumbnail eller omslag på TikTok och Instagram.",
-        "url": "/sv/guides/youtube-thumbnail-fran-video/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "Bild från video — bildruteapp för iPhone",
@@ -219,14 +129,13 @@
     "application_sub_category": "Foto och video"
   },
   "footer": {
-    "cta_text": "📱 Hämta Video To Photo - Grab Frame",
     "privacy_text": "Integritetspolicy",
     "terms_text": "Användarvillkor",
     "support_text": "Support",
     "developer_info": "Utvecklare: Vladimir Ivakhnenko (c-basso). Bildrutorna behandlas på enheten och skickas aldrig till en server.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "Guider",
-    "blog_text": "Blogg"
+    "last_updated_label": "Senast uppdaterad:"
   },
   "floating_cta": {
     "text": "📱 Den perfekta bildrutan från vilken video som helst"
@@ -329,15 +238,28 @@
         "description": "Varje video sparas som ett projekt. Öppna det senare och fortsätt."
       }
     ],
-    "meta_labels": {
-      "version": "Version",
-      "size": "Storlek",
-      "requires": "Kräver",
-      "price": "Pris",
-      "price_value": "Gratis · köp i appen",
-      "category": "Kategori",
-      "category_value": "Foto och video"
-    }
+    "meta": [
+      {
+        "label": "Version",
+        "value": "{app_version}"
+      },
+      {
+        "label": "Storlek",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "Kräver",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "Kategori",
+        "value": "Foto och video"
+      },
+      {
+        "label": "Pris",
+        "value": "Gratis · köp i appen"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "Skärmbilder",
@@ -345,31 +267,49 @@
     "subtitle": "Precis som i App Store. Det här är den riktiga appen.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst",
         "title": "Det bästa ögonblicket",
         "caption": "Från vilken video som helst i biblioteket."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "Knapp för att spara bildruta och fack med 4 sparade bildrutor",
         "title": "Spara allt du gillar",
         "caption": "Tryck på Grab This Frame så ofta du vill."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "Förhandsvisning som förstorar en sparad bildruta",
         "title": "Behåll bara de bästa",
         "caption": "Zooma in före export."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "Exportvy med JPEG, PNG, HEIC och Filer, ZIP eller PDF",
         "title": "Välj format",
         "caption": "JPEG, PNG eller HEIC. Filer, ZIP eller PDF."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "iOS Dela-meny med en ZIP-fil med bildrutor",
         "title": "Spara och dela",
         "caption": "Till Filer eller via Dela-menyn."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "Projektlista med längd, antal bildrutor och fps",
         "title": "Flera projekt",
         "caption": "Kom tillbaka senare och fortsätt."
@@ -380,18 +320,166 @@
     "eyebrow": "Så fungerar det",
     "cta": "Hämta gratis"
   },
-  "guides_section": {
-    "eyebrow": "Guider",
-    "title": "Guider: bild från video på iPhone",
-    "subtitle": "Svar på de mest sökta frågorna och det snabbaste sättet på iPhone.",
-    "read_more": "Läs guiden",
-    "all_text": "Alla guider"
-  },
   "cta": {
     "title": "Din bästa bild finns i en video.",
     "text": "Spara den på sekunder, i full kvalitet, bara med iPhone. Utan uppladdning."
   },
   "sticky": {
     "text": "HD-bilder från vilken video som helst"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "Så tar du bild från video på iPhone",
+    "intro": "Fyra steg, ungefär en minut. Inget att lära sig.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Dela videon från Bilder",
+        "text": "Öppna videon i Bilder, tryck på Dela och välj appen. Eller öppna appen och välj videon. Bildrutevyn öppnas direkt.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst"
+      },
+      {
+        "name": "Hitta ögonblicket och spara",
+        "text": "Dra bildruteremsan till den bildruta du vill ha och tryck på spara. Upprepa för varje bildruta du vill ha.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "Knapp för att spara bildruta och fack med 4 sparade bildrutor"
+      },
+      {
+        "name": "Behåll bara de bästa",
+        "text": "Öppna bildrutorna i helskärm, zooma in för att kolla skärpan och radera de suddiga.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "Förhandsvisning som förstorar en sparad bildruta"
+      },
+      {
+        "name": "Exportera och dela",
+        "text": "Välj JPEG, PNG eller HEIC och spara som separata filer, ZIP eller PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "Exportvy med JPEG, PNG, HEIC och Filer, ZIP eller PDF"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guider",
+    "title": "Guider: bild från video på iPhone",
+    "subtitle": "Svar på de mest sökta frågorna och det snabbaste sättet på iPhone.",
+    "read_more": "Läs guiden",
+    "all_text": "Alla guider",
+    "hub": {
+      "title": "Guider: bild från video på iPhone",
+      "description": "Guider för att ta bilder från video på iPhone: skarpare än skärmdump, spara bildrutor, ta ut bilder, video till PDF, thumbnails och JPG eller PNG.",
+      "eyebrow": "Guider",
+      "h1": "Bild från video på iPhone: alla guider",
+      "intro": "Varje guide svarar på en fråga: vad iPhone klarar själv (och vad den inte klarar), och hur du gör det snabbast med Video To Photo – Grab Frame."
+    },
+    "labels": {
+      "home": "Hem",
+      "guides": "Guider",
+      "guide_eyebrow": "iPhone-guide",
+      "quick_answer": "Kort svar",
+      "by": "Av",
+      "updated": "Uppdaterad",
+      "min_read": "min läsning",
+      "faq_title": "Vanliga frågor",
+      "related": "Relaterade guider",
+      "read_guide": "Läs guiden",
+      "inline_cta": "Testa med din egen video. Det tar en minut.",
+      "app_card_cta": "Hämta i App Store",
+      "app_card_fine": "Gratis · köp i appen · iOS 18.6+",
+      "app_card_bullets": [
+        "Exakt val av bildruta",
+        "JPG, PNG, HEIC",
+        "Massexport till ZIP och PDF",
+        "Offline, utan uppladdning och konto"
+      ],
+      "final_cta_title": "Din bästa bild gömmer sig i en video.",
+      "final_cta_text": "Spara den på iPhone i full kvalitet. Utan uppladdning, utan konto, utan redigeringskunskaper.",
+      "ratings": "betyg",
+      "reading_time": "{n} min läsning"
+    },
+    "default_cta": {
+      "text": "Testa med din egen video. Det tar en minut."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "Frågor och svar",
+    "title": "Bild från video på iPhone: vanliga frågor",
+    "learn_more_label": "Läs mer"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "Hur tar man en bild från en video på iPhone?",
+        "answer": "Från iOS 27 öppnar du videon i Bilder, pausar och sparar bildrutan som foto från •••-menyn (en i taget). På äldre iOS, eller om du vill ha många bilder som JPG, PNG, HEIC, ZIP eller PDF, använder du Video To Photo – Grab Frame.",
+        "guide": "ta-bild-fran-video-iphone"
+      },
+      {
+        "question": "Varför blir en skärmdump av video så dålig?",
+        "answer": "En skärmdump fångar skärmen: en 4K-bildruta krymper till skärmstorlek, uppspelningsreglage eller svarta kanter följer med och HDR-video blir mörk. Spara bildrutan från filen med Bilder i iOS 27 eller Video To Photo – Grab Frame, och exportera som PNG eller HEIC.",
+        "guide": "skarmdump-video-iphone"
+      },
+      {
+        "question": "Hur sparar jag en bild från en video?",
+        "answer": "Dela videon från Bilder till Video To Photo – Grab Frame, hitta bildrutan, spara den och tryck på Exportera. Den hamnar i Bilder eller Filer. Originalvideon förblir orörd.",
+        "guide": "spara-bild-fran-video-iphone"
+      },
+      {
+        "question": "Vad ska jag titta efter i en app som tar bilder från video?",
+        "answer": "Fyra saker: exakt val av bildruta, export i videons upplösning, behandling på enheten och massexport. Video To Photo – Grab Frame har allt detta och exporterar till JPG, PNG, HEIC, ZIP eller PDF.",
+        "guide": "app-bild-fran-video"
+      },
+      {
+        "question": "Kan jag ta ut flera bilder från en video samtidigt?",
+        "answer": "Ja. Spara så många bildrutor du vill från en video och exportera dem tillsammans som filer, ZIP eller PDF. Att välja bara de bildrutor du behöver går snabbare än att sortera hundratals likadana bilder.",
+        "guide": "ta-ut-bilder-fran-video"
+      },
+      {
+        "question": "Hur stegar jag igenom en video bildruta för bildruta på iPhone?",
+        "answer": "Pausa videon i Bilder och dra bildruteremsan långsamt. I Video To Photo – Grab Frame drar du med en stor förhandsvisning och sparar rätt bildruta direkt.",
+        "guide": "video-bildruta-for-bildruta-iphone"
+      },
+      {
+        "question": "Hur får jag en skarp bild från en video?",
+        "answer": "Välj en bildruta med lite rörelse, filma helst i 4K eller 60 fps och exportera från filen i stället för att ta en skärmdump. Exportera som PNG eller HEIC och jämför grannrutorna för att behålla den skarpaste.",
+        "guide": "skarp-bild-fran-video"
+      },
+      {
+        "question": "Hur gör jag om en video till JPG eller PNG på iPhone?",
+        "answer": "Med Video To Photo – Grab Frame sparar du valda bildrutor som JPG, PNG eller HEIC. JPG för delning, PNG för förlustfri redigering, HEIC för små och skarpa filer.",
+        "guide": "video-till-jpg-png"
+      },
+      {
+        "question": "Hur gör jag en PDF från en video?",
+        "answer": "Spara de viktiga bildrutorna i Video To Photo – Grab Frame och välj PDF vid export. Du får en PDF med bildrutorna, perfekt för storyboard, anteckningar och rapporter.",
+        "guide": "video-till-pdf"
+      },
+      {
+        "question": "Hur gör jag en YouTube-thumbnail från video på iPhone?",
+        "answer": "Spara en skarp och uttrycksfull bildruta som PNG och lägg till text i din favoritredigerare. Ladda sedan upp den som YouTube-thumbnail eller omslag på TikTok och Instagram.",
+        "guide": "youtube-thumbnail-fran-video"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "Bild från video — bildruteapp för iPhone",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "Foto och video",
+        "offers": {
+          "priceCurrency": "SEK"
+        },
+        "featureList": [
+          "Exakt det ögonblick du vill ha",
+          "Riktiga bildrutor, inte skärmdumpar",
+          "Så många du vill",
+          "JPG, PNG, HEIC + ZIP/PDF",
+          "100 % på enheten",
+          "Projekt"
+        ]
+      }
+    }
   }
 }

@@ -1,3 +1,7 @@
+const fs = require('fs');
+const path = require('path');
+
+const ROOT_DIR = path.join(__dirname, '..');
 const SITE_URL = "https://extractframeapp.com/";
 const DEFAULT_LANGUAGE = 'en';
 
@@ -42,37 +46,24 @@ const LANGUAGES = [
     'ml'
 ];
 
-const URLS = LANGUAGES.map((lang) => {
-    const entry = {
-        lang,
-        url: lang === DEFAULT_LANGUAGE ? SITE_URL : `${SITE_URL}${lang}/`
-    };
-    // Single URL for Chinese; search engines get both script variants via hreflang.
-    if (lang === 'zh') {
-        entry.hreflangs = ['zh-Hans', 'zh-Hant'];
-    }
-    // Norwegian Bokmål — ISO 639-1 code is `nb` (folder stays `/no/`).
-    if (lang === 'no') {
-        entry.hreflangs = ['nb'];
-    }
-    entry.link_label = lang === 'zh' ? '中文' : lang;
-    return entry;
-});
+/** hreflang of a language when it is not the site path code: Simplified Chinese, Norwegian Bokmål (folder stays `/no/`). */
+const HREFLANG_BY_CODE = { zh: 'zh-Hans', no: 'nb' };
+
+/** Home page per language: `code` is the site path, `hreflang` the announced language (also <html lang>). */
+const URLS = LANGUAGES.map((code) => ({
+    code,
+    hreflang: HREFLANG_BY_CODE[code] || code,
+    url: code === DEFAULT_LANGUAGE ? SITE_URL : `${SITE_URL}${code}/`
+}));
 
 const ADDITIONAL_URLS = [
     `${SITE_URL}llms.txt`
 ];
 
-// Expected JSON-LD types that should be present on each generated page.
-// Keep this list in sync with `build/template.html` structured data scripts.
-const EXPECTED_JSON_LD_TYPES = [
-    'SoftwareApplication',
-    'Organization',
-    'WebSite',
-    'HowTo',
-    'FAQPage',
-    'BreadcrumbList'
-];
+// Expected JSON-LD types on each generated page. Keep in sync with the templates in `build/`.
+const EXPECTED_JSON_LD_TYPES = ['SoftwareApplication', 'Organization', 'WebSite', 'HowTo', 'FAQPage', 'BreadcrumbList'];
+const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'BreadcrumbList'];
+const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'ItemList', 'BreadcrumbList'];
 
 const INDEX_NOW_KEY = 'HdTK4Y2gn9Tp9o6kXOQU';
 
@@ -81,144 +72,171 @@ const MS_VALIDATE = 'E15B500A4986A32DDDF23064D5A94A0F';
 
 /** Google Search Console — verified via DNS (domain property). No HTML meta tag needed. */
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
+/** App Store id and listing URL, the same for all locales. */
+const APP_ID = '6743497797';
+const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 
-/** Single App Store product URL for all locales (same app id). */
-const APP_STORE_APP_URL = 'https://apps.apple.com/app/id6743497797';
-
-const SITE_PRIVACY_URL = 'https://extractframeapp.com/privacy.html';
-const SITE_TERMS_URL = 'https://extractframeapp.com/terms.html';
+const FOOTER_PRIVACY_URL = 'https://extractframeapp.com/privacy.html';
+const FOOTER_TERMS_URL = 'https://extractframeapp.com/terms.html';
 const SUPPORT_MAILTO_URL = 'mailto:c-basso@ya.ru';
 
-const FOOTER_PRIVACY_URL = '/privacy.html';
-const FOOTER_TERMS_URL = '/terms.html';
-const FOOTER_BLOG_URL = '/blog/';
-const FOOTER_GUIDES_URL = '/guides/';
-
-/** Minimum iOS version from the App Store listing (keep in sync). */
-const APP_MIN_IOS = '18.6';
-
-/** App Store screenshots (downloaded to appstore/, resized to screenshots/v2/). Order = App Store order. */
-const APP_SCREENSHOTS = [
-    { key: '1-cover', width: 1284, height: 2778 },
-    { key: '2-choose', width: 1284, height: 2778 },
-    { key: '3-preview', width: 1284, height: 2778 },
-    { key: '4-export', width: 1284, height: 2778 },
-    { key: '5-share', width: 1284, height: 2778 },
-    { key: '6-projects', width: 1284, height: 2778 }
-];
-
-const GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'BreadcrumbList'];
-const GUIDES_INDEX_JSON_LD_TYPES = ['CollectionPage', 'BreadcrumbList'];
-const BLOG_POSTS_PER_PAGE = 10;
-const AUTHOR_URL = 'https://apps.apple.com/developer/id1239180595';
-const DEFAULT_OG_LOGO = `${SITE_URL}img/logo.webp`;
-
-const BLOG_INDEX_JSON_LD_TYPES = ['CollectionPage', 'BreadcrumbList'];
-const BLOG_POST_JSON_LD_TYPES = ['BlogPosting', 'BreadcrumbList'];
-
-function getAnalyticsContext() {
-    return { yandex_metrika: '' };
-}
-
 const APP_PUBLISHER = 'c-basso';
+const DEVELOPER_NAME = 'Vladimir Ivakhnenko';
+const AUTHOR_URL = 'https://apps.apple.com/developer/id1239180595';
+
+/** App Store listing facts — update after each release. */
 const APP_VERSION = '1.2.2';
 const APP_FILE_SIZE = '24.9 MB';
+const APP_MIN_IOS = '18.6';
 
 /** JSON-LD AggregateRating — keep in sync with App Store Connect. */
 const SCHEMA_AGGREGATE_RATING_VALUE = 4.6;
 const SCHEMA_AGGREGATE_RATING_COUNT = 12;
-const SCHEMA_AGGREGATE_BEST_RATING = 5;
-const SCHEMA_AGGREGATE_WORST_RATING = 1;
+const SOFTWARE_APPLICATION_AGGREGATE_RATING = {
+    '@type': 'AggregateRating',
+    ratingValue: SCHEMA_AGGREGATE_RATING_VALUE,
+    ratingCount: SCHEMA_AGGREGATE_RATING_COUNT,
+    bestRating: 5,
+    worstRating: 1
+};
+
+const APP_ICON_URL = `${SITE_URL}img/app-icon-512.webp`;
 
 /**
- * ISO 4217 for JSON-LD Offer.priceCurrency — primary market per locale page.
- * Aligned with typical App Store storefronts for that language.
+ * The date the pages stated before automatic dates: the first `website-deploy build` starts from it
+ * (then build/content-dates.json keeps a date per page and this constant is no longer read).
  */
-const PRICE_CURRENCY_BY_LANG = {
-    en: 'USD',
-    ru: 'RUB',
-    es: 'EUR',
-    fr: 'EUR',
-    de: 'EUR',
-    it: 'EUR',
-    pt: 'BRL',
-    ja: 'JPY',
-    ko: 'KRW',
-    nl: 'EUR',
-    pl: 'PLN',
-    ro: 'RON',
-    th: 'THB',
-    tr: 'TRY',
-    uk: 'UAH',
-    vi: 'VND',
-    cs: 'CZK',
-    zh: 'CNY',
-    da: 'DKK',
-    el: 'EUR',
-    fi: 'EUR',
-    fil: 'PHP',
-    he: 'ILS',
-    hr: 'EUR',
-    hu: 'HUF',
-    id: 'IDR',
-    ms: 'MYR',
-    no: 'NOK',
-    sk: 'EUR',
-    sv: 'SEK',
-    bg: 'BGN',
-    sl: 'EUR',
-    ca: 'EUR',
-    hi: 'INR',
-    bn: 'INR',
-    ta: 'INR',
-    te: 'INR',
-    ml: 'INR'
+const SITE_CONTENT_UPDATED_ISO = '2026-10-09';
+
+/** Values every page gets as `meta.<name>` (website-deploy: SHARED_SITE_META). */
+const SHARED_SITE_META = {
+    og_image_width: '1200',
+    og_image_height: '630',
+    app_store_id: APP_ID,
+    ms_validate: MS_VALIDATE,
+    brand_short: 'Grab Frame',
+    support_url: SUPPORT_MAILTO_URL,
+    app_version: APP_VERSION,
+    app_file_size: APP_FILE_SIZE,
+    app_min_ios: APP_MIN_IOS,
+    rating_value: SCHEMA_AGGREGATE_RATING_VALUE,
+    rating_count: SCHEMA_AGGREGATE_RATING_COUNT
 };
+
+/**
+ * JSON-LD shared by every language (website-deploy: STRUCTURED_DATA). The locale JSON adds the localized
+ * part of the app (`seo.structured_data.software_application`: alternateName, category, priceCurrency, featureList).
+ */
+const STRUCTURED_DATA = {
+    organization: {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}#organization`,
+        name: APP_PUBLISHER,
+        url: SITE_URL,
+        logo: APP_ICON_URL,
+        sameAs: [APP_STORE_URL]
+    },
+    software_application: {
+        operatingSystem: `iOS ${APP_MIN_IOS} or later`,
+        image: APP_ICON_URL,
+        offers: { '@type': 'Offer', price: '0', availability: 'https://schema.org/InStock' },
+        author: { '@type': 'Person', name: DEVELOPER_NAME },
+        installUrl: APP_STORE_URL,
+        softwareVersion: APP_VERSION,
+        fileSize: APP_FILE_SIZE
+    },
+    webpage: { primaryImageOfPage: `${SITE_URL}site_preview.png` },
+    howto: { totalTime: 'PT1M' }
+};
+
+/*
+ * Guides. Content: `build/guides/<slug>.json` (en) and `build/guides/<lang>/<slug>.json`; pages are written to
+ * /guides/<slug>/ and /<lang>/guides/<slug>/. A translated guide has its own slug and names the English guide
+ * in `translation_of`: that is what pairs the language versions for hreflang.
+ * The names below are the guide API read by the website-deploy standard generator (same in every site).
+ */
+const GUIDES_PATH = 'guides/';
+const GUIDES_DIR = path.join(__dirname, 'guides');
+const GUIDE_LANGUAGES = LANGUAGES;
+const guidesPathFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_PATH : `${lang}/${GUIDES_PATH}`);
+const guidesDirFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang));
+const guideSlugsCache = new Map();
+/** Slugs of a language = the JSON files in its guides folder (display order is `priority` in the guide). */
+const getGuideSlugs = (lang = DEFAULT_LANGUAGE) => {
+    if (!guideSlugsCache.has(lang)) {
+        const dir = guidesDirFor(lang);
+        const slugs = fs.existsSync(dir) ? fs.readdirSync(dir).filter((name) => name.endsWith('.json')).map((name) => name.slice(0, -5)).sort() : [];
+        guideSlugsCache.set(lang, slugs);
+    }
+    return guideSlugsCache.get(lang);
+};
+const guideHubUrl = (lang = DEFAULT_LANGUAGE) => `${SITE_URL}${guidesPathFor(lang)}`;
+const guideUrlForSlug = (slug, lang = DEFAULT_LANGUAGE) => `${guideHubUrl(lang)}${slug}/`;
+const guideHubOutputPath = (lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), 'index.html');
+const guideOutputPathFor = (slug, lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), slug, 'index.html');
+const GUIDES_HUB_URL = guideHubUrl();
+/** A guide is announced with the same hreflang as the home page of its language. */
+const hreflangOf = (lang) => URLS.find(({ code }) => code === lang).hreflang;
+const getGuideHubAlternates = () =>
+    GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideHubUrl(lang) }));
+let guideGroups = null;
+/** English slug → the versions of that guide, one per language. */
+const getGuideGroups = () => {
+    if (!guideGroups) {
+        guideGroups = new Map();
+        for (const lang of GUIDE_LANGUAGES) {
+            for (const slug of getGuideSlugs(lang)) {
+                const key = lang === DEFAULT_LANGUAGE
+                    ? slug
+                    : JSON.parse(fs.readFileSync(path.join(guidesDirFor(lang), `${slug}.json`), 'utf8')).translation_of;
+                if (!key) continue;
+                if (!guideGroups.has(key)) guideGroups.set(key, []);
+                guideGroups.get(key).push({ lang, slug });
+            }
+        }
+    }
+    return guideGroups;
+};
+const getGuideAlternates = (slug, lang = DEFAULT_LANGUAGE) => {
+    const group = [...getGuideGroups().values()].find((versions) => versions.some((v) => v.lang === lang && v.slug === slug));
+    return (group || [{ lang, slug }]).map((v) => ({ lang: v.lang, hreflang: hreflangOf(v.lang), url: guideUrlForSlug(v.slug, v.lang) }));
+};
+const GUIDE_HUBS = GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0).map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
+const GUIDE_URLS = GUIDE_LANGUAGES.flatMap((lang) =>
+    getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
+);
 
 module.exports = {
     SITE_URL,
     URLS,
     DEFAULT_LANGUAGE,
     LANGUAGES,
-    EXPECTED_JSON_LD_TYPES,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
-    MS_VALIDATE,
     ADDITIONAL_URLS,
-    APP_STORE_APP_URL,
-    SITE_PRIVACY_URL,
-    SITE_TERMS_URL,
-    SUPPORT_MAILTO_URL,
-    APP_PUBLISHER,
-    APP_VERSION,
-    APP_FILE_SIZE,
-    PRICE_CURRENCY_BY_LANG,
-    SCHEMA_AGGREGATE_RATING_VALUE,
-    SCHEMA_AGGREGATE_RATING_COUNT,
-    SCHEMA_AGGREGATE_BEST_RATING,
-    SCHEMA_AGGREGATE_WORST_RATING,
+    EXPECTED_JSON_LD_TYPES,
+    EXPECTED_GUIDE_JSON_LD_TYPES,
+    EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
+    APP_ID,
+    APP_STORE_URL,
+    SOFTWARE_APPLICATION_AGGREGATE_RATING,
+    STRUCTURED_DATA,
     FOOTER_PRIVACY_URL,
     FOOTER_TERMS_URL,
-    FOOTER_BLOG_URL,
-    FOOTER_GUIDES_URL,
-    APP_MIN_IOS,
-    APP_SCREENSHOTS,
-    GUIDE_JSON_LD_TYPES,
-    GUIDES_INDEX_JSON_LD_TYPES,
-    BLOG_POSTS_PER_PAGE,
+    SITE_CONTENT_UPDATED_ISO,
+    SHARED_SITE_META,
+    DEVELOPER_NAME,
     AUTHOR_URL,
-    DEFAULT_OG_LOGO,
-    BLOG_INDEX_JSON_LD_TYPES,
-    BLOG_POST_JSON_LD_TYPES,
-    getAnalyticsContext
+    APP_ICON_URL,
+    GUIDES_DIR,
+    GUIDE_LANGUAGES,
+    GUIDE_HUBS,
+    GUIDE_URLS,
+    GUIDES_HUB_URL,
+    getGuideSlugs,
+    guideHubUrl,
+    guideUrlForSlug,
+    guideHubOutputPath,
+    guideOutputPathFor,
+    getGuideHubAlternates,
+    getGuideAlternates
 };

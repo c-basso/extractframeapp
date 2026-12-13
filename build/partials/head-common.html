@@ -1,3 +1,60 @@
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>{{meta.title}}</title>
+    <meta name="description" content="{{meta.description}}">
+    <meta name="author" content="{{meta.author}}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    {{#if page.home}}
+    <meta name="application-name" content="{{header.app_name}}">
+    <meta name="apple-mobile-web-app-title" content="{{header.app_name}}">
+    <meta name="msvalidate.01" content="{{meta.ms_validate}}" />
+    {{/if}}
+
+    <!-- Open Graph -->
+    {{#if page.guide}}
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="{{guide.published}}">
+    <meta property="article:modified_time" content="{{guide.updated_iso}}">
+    {{/if}}
+    {{#if page.home}}
+    <meta property="og:type" content="website">
+    {{/if}}
+    {{#if page.hub}}
+    <meta property="og:type" content="website">
+    {{/if}}
+    <meta property="og:url" content="{{meta.og_url}}">
+    <meta property="og:title" content="{{meta.og_title}}">
+    <meta property="og:site_name" content="{{meta.og_site_name}}">
+    <meta property="og:locale" content="{{meta.og_locale}}">
+    <meta property="og:description" content="{{meta.og_description}}">
+    <meta property="og:image" content="{{meta.og_image}}">
+    <meta property="og:image:width" content="{{meta.og_image_width}}">
+    <meta property="og:image:height" content="{{meta.og_image_height}}">
+    <meta property="og:image:alt" content="{{meta.og_title}}">
+    <meta property="og:logo" content="{{meta.og_logo}}">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{meta.twitter_url}}">
+    {{#if page.guide}}
+    <meta name="twitter:title" content="{{meta.title}}">
+    {{/if}}
+    {{#if page.home}}
+    <meta name="twitter:title" content="{{meta.twitter_title}}">
+    {{/if}}
+    {{#if page.hub}}
+    <meta name="twitter:title" content="{{meta.title}}">
+    {{/if}}
+    <meta name="twitter:description" content="{{meta.twitter_description}}">
+    <meta name="twitter:image" content="{{meta.twitter_image}}">
+    <meta name="twitter:image:width" content="{{meta.og_image_width}}">
+    <meta name="twitter:image:height" content="{{meta.og_image_height}}">
+
+    <link rel="canonical" href="{{meta.canonical}}">
+    {{#each meta.alternate_languages as |alt|}}
+    <link rel="alternate" hreflang="{{alt.hreflang}}" href="{{alt.url}}" />
+    {{/each}}
+    <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
     <meta name="theme-color" content="#0d0a1c">
     <meta name="color-scheme" content="dark">
     <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">

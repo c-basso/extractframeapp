@@ -1,0 +1,76 @@
+{
+  "priority": 6,
+  "translation_of": "frame-by-frame-video-iphone",
+  "keyword": "frame by frame video iphone",
+  "keywords": "frame by frame video iphone, ఫ్రేమ్ బై ఫ్రేమ్ వీడియో, play video frame by frame iphone, సరైన ఫ్రేమ్ వద్ద వీడియో ఆపడం",
+  "title": "iPhone లో ఫ్రేమ్ బై ఫ్రేమ్ వీడియో: కచ్చితమైన క్షణం",
+  "description": "iPhone లో వీడియోను ఫ్రేమ్ బై ఫ్రేమ్ చూడటం, కచ్చితమైన క్షణం (షాట్, కనురెప్ప, గోల్) కనుగొనడం, దాన్ని స్పష్టమైన ఫోటోగా సేవ్ చేయడం ఎలా.",
+  "h1": "iPhone లో ఫ్రేమ్ బై ఫ్రేమ్ వీడియో",
+  "nav_title": "ఫ్రేమ్ బై ఫ్రేమ్",
+  "eyebrow": "frame by frame video iphone",
+  "card_title": "iPhone లో ఫ్రేమ్ బై ఫ్రేమ్ వీడియో",
+  "card_summary": "సరైన ఫ్రేమ్‌కు కచ్చితంగా చేరి దాన్ని సేవ్ చేయడం ఎలా.",
+  "lead": "30 fps లో ప్రతి సెకనుకు 30 ఫ్రేమ్‌లు, 60 fps లో 60. సరైన క్షణం వాటిలో ఒక్కదానిలోనే ఉంటుంది. అందుకే ఫ్రేమ్ బై ఫ్రేమ్ చూడాలి.",
+  "quick_answer": "ఫోటోలు యాప్‌లో వీడియోను పాజ్ చేసి ఫ్రేమ్ స్ట్రిప్‌ను నెమ్మదిగా లాగండి. Video To Photo – Grab Frame లో మరింత కచ్చితం: పెద్ద ప్రివ్యూ, కచ్చితమైన స్ట్రిప్, ఫ్రేమ్ వెంటనే సేవ్.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>అంతర్నిర్మిత పద్ధతి (iOS 27)</h2><p>iOS 27 నుండి ఫోటోలు యాప్ స్వయంగా ఒక ఫ్రేమ్‌ను సేవ్ చేయగలదు: వీడియోను తెరిచి, సరైన క్షణంలో పాజ్ చేసి, <strong>•••</strong> ట్యాప్ చేసి, <em>Save Video Frame as Photo</em> ఎంచుకోండి. ఫోటో HEIF లేదా JPG గా, వీడియో తేదీతో సేవ్ అవుతుంది. ఒకసారికి ఒక ఫ్రేమ్ మాత్రమే.</p><h2>ఫోటోలు యాపా లేక Grab Frame ఆ?</h2><table><thead><tr><th></th><th>ఫోటోలు</th><th>Grab Frame</th></tr></thead><tbody><tr><td>ఫ్రేమ్ బై ఫ్రేమ్</td><td>స్ట్రిప్ లాగడం</td><td>కచ్చితమైన స్ట్రిప్, పెద్ద ప్రివ్యూ</td></tr><tr><td>సేవ్</td><td>iOS 27, ఒక ఫ్రేమ్</td><td>వెంటనే, అనేక ఫ్రేమ్‌లు</td></tr><tr><td>ఫార్మాట్లు</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
+  "steps": {
+    "heading": "కచ్చితమైన ఫ్రేమ్‌ను కనుగొనడం",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "వీడియో తెరవండి",
+        "text": "ఫోటోలు యాప్ నుండి Video To Photo – Grab Frame కు షేర్ చేయండి.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం"
+      },
+      {
+        "name": "క్షణానికి దగ్గరగా వెళ్లండి",
+        "text": "స్ట్రిప్‌ను వేగంగా లాగి దాదాపు సరైన చోటికి చేరండి.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "ఫ్రేమ్ సేవ్ బటన్, 4 సేవ్ చేసిన ఫ్రేమ్‌లతో ట్రే"
+      },
+      {
+        "name": "నెమ్మదిగా, ఫ్రేమ్ బై ఫ్రేమ్",
+        "text": "నెమ్మదిగా కదిలిస్తూ పెద్ద ప్రివ్యూను గమనించండి.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "JPEG, PNG, HEIC, ఫైల్స్, ZIP, PDF ఉన్న ఎక్స్‌పోర్ట్ వ్యూ"
+      },
+      {
+        "name": "సేవ్ చేయండి",
+        "text": "క్షణం సరిగ్గా ఉన్నప్పుడు సేవ్ ట్యాప్ చేయండి.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "ఫ్రేమ్‌ల ZIP ఫైల్‌తో iOS షేర్ మెనూ"
+      }
+    ]
+  },
+  "body_html": "<h2>చిట్కాలు</h2><ul><li>స్లో-మోషన్ (120/240 fps) వేగవంతమైన కదలికలకు చాలా ఎక్కువ ఫ్రేమ్‌లు ఇస్తుంది.</li><li>60 fps లో కదలిక 30 fps కంటే తక్కువగా మసకబారుతుంది.</li><li>పక్కపక్క కొన్ని ఫ్రేమ్‌లు సేవ్ చేసి పోల్చండి.</li></ul>",
+  "faq": [
+    {
+      "question": "iPhone వీడియోను ఫ్రేమ్ బై ఫ్రేమ్ ప్లే చేయగలదా?",
+      "answer": "ఫోటోలు యాప్‌లో పాజ్ చేసి స్ట్రిప్ లాగవచ్చు. Grab Frame వంటి యాప్‌లు మరింత కచ్చితమైన వ్యూ ఇస్తాయి."
+    },
+    {
+      "question": "సరైన ఫ్రేమ్ వద్ద వీడియోను ఎలా ఆపాలి?",
+      "answer": "క్షణానికి దగ్గరగా పాజ్ చేసి, తర్వాత ఫ్రేమ్ స్ట్రిప్‌ను నెమ్మదిగా లాగండి."
+    },
+    {
+      "question": "స్లో-మోషన్ వీడియోతో పనిచేస్తుందా?",
+      "answer": "అవును. స్లో-మోషన్‌లో ఎక్కువ ఫ్రేమ్‌లు ఉంటాయి కాబట్టి ఎంపిక ఎక్కువ."
+    }
+  ],
+  "related": [
+    "iphone-video-to-photo",
+    "video-to-photo-hd",
+    "video-to-photo-frame-capture"
+  ]
+}

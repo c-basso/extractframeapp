@@ -1,0 +1,76 @@
+{
+  "priority": 4,
+  "translation_of": "frame-grabber-app-iphone",
+  "keyword": "aplikace fotka z videa",
+  "keywords": "aplikace fotka z videa, aplikace na fotky z videa iphone, aplikace snímek z videa, aplikace fotka z videa zdarma",
+  "title": "Aplikace na fotky z videa pro iPhone: jak vybrat",
+  "description": "Na co se dívat při výběru aplikace na fotky z videa: přesnost, rozlišení, soukromí, hromadný export, formáty a cena, plus 2minutový test.",
+  "h1": "Jak vybrat aplikaci na fotky z videa pro iPhone",
+  "nav_title": "Aplikace fotka z videa",
+  "eyebrow": "aplikace fotka z videa",
+  "card_title": "Jak vybrat aplikaci na fotky z videa",
+  "card_summary": "Šest kritérií dobré aplikace na snímky a 2minutový kontrolní seznam.",
+  "lead": "Vyhledejte v App Storu „fotka z videa“ a uvidíte dlouhý seznam podobných aplikací. Základ je stejný; rozdíl je v detailech. Jak přesně vyberete snímek, jak velký je obrázek a jestli video neputuje na internet.",
+  "quick_answer": "Dobrá aplikace umožní vybrat přesný snímek, ukládá ze souboru videa, ne z displeje, pracuje v zařízení, uloží více snímků najednou a exportuje do více formátů. Video To Photo – Grab Frame umí vše, navíc export do ZIP a PDF a projekty, ke kterým se můžete vrátit.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Potřebuji aplikaci, když mám iOS 27?</h2><p>Od iOS 27 Fotky uloží jeden pozastavený snímek. Na starším iOS nebo pro mnoho snímků, PNG a ZIP/PDF je aplikace pohodlnější.</p><h2>Šest kritérií dobré aplikace</h2><ol><li><strong>Přesný výběr snímku.</strong> Pás snímků nebo posuvník, který se trefí přesně do okamžiku.</li><li><strong>Skutečný export.</strong> Ze souboru, ne z displeje. Vyzkoušejte na vodorovném 4K videu a podívejte se na rozměry.</li><li><strong>Zpracování v zařízení.</strong> Rodinná videa nepatří na server. Zkontrolujte štítek soukromí v App Storu a vyzkoušejte v režimu letadlo.</li><li><strong>Hromadný režim.</strong> Storyboardy, sport a návody potřebují mnoho snímků.</li><li><strong>Formáty a export.</strong> JPG, PNG a HEIC stačí. ZIP a PDF jsou vzácné, ale velmi užitečné.</li><li><strong>Jasná cena.</strong> Co je zdarma, jestli je předplatné, jestli jde koupit jednorázově.</li></ol>",
+  "steps": {
+    "heading": "Jak otestovat aplikaci na fotky z videa za 2 minuty",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otevřete skutečné video",
+        "text": "Vyberte vodorovné video s pohybem a nasdílejte ho z Fotek do Video To Photo – Grab Frame. Otevře se obrazovka snímků.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+      },
+      {
+        "name": "Zamiřte na jeden snímek",
+        "text": "Najděte mrknutí nebo míč ve vzduchu. Pás a velký náhled to usnadní. Klepněte na uložení.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+      },
+      {
+        "name": "Uložte několik a porovnejte",
+        "text": "Uložte čtyři až pět a přibližte. Nepovedené snímky byste měli jít smazat před exportem.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Náhled zvětšující uložený snímek"
+      },
+      {
+        "name": "Exportujte a zkontrolujte soubor",
+        "text": "Exportujte jako PNG a podívejte se na informace o fotce. Rozměry musí odpovídat videu, ne displeji.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Obrazovka exportu s JPEG, PNG, HEIC a soubory, ZIP nebo PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Co nabízí Video To Photo – Grab Frame</h2><table><thead><tr><th>Funkce</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Spuštění ze Sdílet ve Fotkách</td><td>Ano, rovnou na obrazovku snímků</td></tr><tr><td>Zdroj</td><td>Soubor videa</td></tr><tr><td>Hromadný režim</td><td>Mnoho snímků v jedné relaci</td></tr><tr><td>Formáty</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Export</td><td>Soubory, ZIP, PDF</td></tr><tr><td>Projekty</td><td>Uložit a pokračovat později</td></tr><tr><td>Soukromí</td><td>100 % v zařízení, bez účtu</td></tr><tr><td>Cena</td><td>Stažení zdarma. Pro přes nákup v aplikaci (zkušební verze zdarma, ročně, jednorázově)</td></tr></tbody></table><h2>Kdy aplikaci nepotřebujete</h2><p>Jedna fotka na iOS 27? Stačí Fotky (pauza → ••• → uložit snímek jako fotku). Rychlá poznámka na starším iOS? Stačí snímek obrazovky.</p>",
+  "faq": [
+    {
+      "question": "Existuje aplikace na fotky z videa zdarma?",
+      "answer": "Video To Photo – Grab Frame se stahuje zdarma. Některé funkce jsou v Pro přes nákup v aplikaci (zkušební verze zdarma, roční plán nebo jednorázový nákup). Aktuální ceny najdete v App Storu."
+    },
+    {
+      "question": "Nahrávají tyto aplikace moje video?",
+      "answer": "Online nástroje ano. Video To Photo – Grab Frame vše zpracuje na iPhonu a funguje offline."
+    },
+    {
+      "question": "Funguje s 4K a zpomaleným videem?",
+      "answer": "Ano. Podporuje 4K, 60 fps a zpomalené video z knihovny. Čím lepší záznam, tím ostřejší snímky."
+    }
+  ],
+  "related": [
+    "jak-udelat-fotku-z-videa-iphone",
+    "snimky-z-videa",
+    "video-do-pdf"
+  ]
+}

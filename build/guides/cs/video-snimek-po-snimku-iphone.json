@@ -1,0 +1,76 @@
+{
+  "priority": 6,
+  "translation_of": "frame-by-frame-video-iphone",
+  "keyword": "video snímek po snímku iPhone",
+  "keywords": "video snímek po snímku iPhone, přehrávání videa po snímcích iphone, video frame by frame iphone, zastavit video na snímku iphone",
+  "title": "Video snímek po snímku na iPhonu a uložení snímku",
+  "description": "Jak na iPhonu procházet video snímek po snímku, najít přesný okamžik (švih, mrknutí, gól) a uložit ho jako ostrou fotku.",
+  "h1": "Jak procházet video snímek po snímku na iPhonu",
+  "nav_title": "Snímek po snímku (iPhone)",
+  "eyebrow": "video snímek po snímku iPhone",
+  "card_title": "Video snímek po snímku na iPhonu",
+  "card_summary": "Najděte přesný okamžik ve videu a uložte ho jako fotku.",
+  "lead": "Švih, gól, trik, mrknutí. Přehráváním a pauzou to neuvidíte; video musíte projít skoro snímek po snímku. Ukážeme, jak na to na iPhonu a jak snímek uložit.",
+  "quick_answer": "Pozastavte video ve Fotkách a pomalu posouvejte pás snímků. Na iOS 27 pak snímek uložte přes •••. Chcete-li posbírat více okamžiků, posouvejte ve Video To Photo – Grab Frame s velkým náhledem a každý okamžik uložte.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Snímek po snímku v aplikaci Fotky</h2><ol><li>Otevřete video a pozastavte ho.</li><li>Dotkněte se pásu snímků dole a pomalu posouvejte doleva nebo doprava.</li><li>Chvíli pás podržte, zvětší se a posun bude přesnější.</li></ol><p>Na iOS 27 a novějším klepněte na <strong>•••</strong> a nalezený snímek uložte jako fotku. Na starším iOS máte jen <a href=\"/cs/guides/screenshot-videa-iphone-bez-ztraty-kvality/\">snímek obrazovky se ztrátou kvality</a>; aplikace uloží více okamžiků na jakékoli verzi.</p><h2>Proč pomalu?</h2><p>Při 30 fps trvá snímek 33 milisekund, při 60 fps 17. Mrknutí, úder do míče nebo výraz tváře se změní během dvou snímků. Rozdíl mezi nejlepší fotkou a nepovedenou je často jediný snímek.</p>",
+  "steps": {
+    "heading": "Jak najít a uložit správný snímek",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otevřete video v aplikaci",
+        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame. Uvidíte velký náhled a pás snímků.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+      },
+      {
+        "name": "Posouvejte pomalu",
+        "text": "Hýbejte prstem po malých krocích a sledujte náhled. Choďte tam a zpět kolem pohybu.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+      },
+      {
+        "name": "Uložte i sousední",
+        "text": "Klepněte na uložení, trochu posuňte a uložte znovu. Porovnejte a nechte nejlepší.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Náhled zvětšující uložený snímek"
+      },
+      {
+        "name": "Exportujte nejlepší",
+        "text": "Exportujte jako PNG nebo HEIC, abyste zachovali detaily, pro analýzu, tréninkové poznámky nebo sítě.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Obrazovka exportu s JPEG, PNG, HEIC a soubory, ZIP nebo PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Kdy se hodí procházení po snímcích</h2><ul><li><strong>Sport</strong>: golfový a tenisový švih, technika, skoky. Uložte klíčové snímky a projděte je jako PDF.</li><li><strong>Děti a zvířata</strong>: ten jediný snímek, kde se všichni dívají do objektivu.</li><li><strong>Návody a záznamy obrazovky</strong>: jeden krok jako referenční obrázek.</li><li><strong>Sporné situace</strong>: co se u toho gólu doopravdy stalo?</li></ul><h2>Natáčejte tak, aby to pak bylo snazší</h2><p>Natáčejte v <strong>60 fps</strong> (Nastavení → Fotoaparát → Záznam videa): dvakrát víc okamžiků a méně rozmazání na snímek. Zpomalené video jich dá ještě víc. Viz také <a href=\"/cs/guides/kvalitni-fotka-z-videa/\">kvalitní fotka z videa</a>.</p>",
+  "faq": [
+    {
+      "question": "Dá se ve Fotkách procházet video po snímcích?",
+      "answer": "Tlačítko na jeden snímek tam není, ale pauza a pomalé posouvání pásu dá téměř totéž. Na iOS 27 snímek uložíte přes •••."
+    },
+    {
+      "question": "Jak uložím nalezený snímek?",
+      "answer": "Na iOS 27 přes ••• ve Fotkách. Na jakékoli verzi najděte stejný okamžik ve Video To Photo – Grab Frame, uložte ho a exportujte jako JPG, PNG nebo HEIC."
+    },
+    {
+      "question": "Mám natáčet v 60 fps?",
+      "answer": "Ano. Snímků je dvakrát víc než při 30 fps a každý je méně rozmazaný, takže ostrý okamžik najdete snáz."
+    }
+  ],
+  "related": [
+    "kvalitni-fotka-z-videa",
+    "snimky-z-videa",
+    "jak-udelat-fotku-z-videa-iphone"
+  ]
+}

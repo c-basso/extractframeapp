@@ -29,8 +29,8 @@ Optimize these keys per locale file (`build/{lang}.json`). Do **not** change str
 | Key | Notes |
 |-----|-------|
 | `faq.title` | Question-style or topic cluster heading |
-| `faq.items[].question` | Match real search queries from Trends (especially **rising**) |
-| `faq.items[].answer` | Direct answer in first sentence (40–80 words); keyword once |
+| `seo.faq[].question` | Match real search queries from Trends (especially **rising**) |
+| `seo.faq[].answer` | Direct answer in first sentence (40–80 words); keyword once |
 
 Add FAQ items only when Trends shows sustained demand; cap ~8–10 per locale.
 
@@ -43,7 +43,7 @@ Add FAQ items only when Trends shows sustained demand; cap ~8–10 per locale.
 | `seo_chapter.title`, `seo_chapter.subtitle`, `seo_chapter.intro` | Pillar content; primary + 2–3 related terms |
 | `seo_chapter.sections[].heading`, `body` | H2/H3 keyword variants |
 | `seo_chapter.bullets[]` | Use-case long-tail phrases |
-| `demo.title`, `howto_steps.items[].name` | How-to / instructional queries |
+| `steps.heading`, `steps.items[].name` | How-to / instructional queries |
 | `comparison.title`, `comparison.intro` | “vs” / alternative intent |
 | `floating_cta.text`, `footer.cta_text` | Short CTA; avoid keyword spam |
 

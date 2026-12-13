@@ -1,0 +1,76 @@
+{
+  "priority": 10,
+  "translation_of": "make-thumbnail-from-video-iphone",
+  "keyword": "youtube thumbnail size",
+  "keywords": "youtube thumbnail size, youtube thumbnail, náhľad na youtube z videa, miniatúra youtube",
+  "title": "YouTube thumbnail z videa na iPhone",
+  "description": "Vytvorte thumbnail na YouTube, Instagram alebo TikTok z najlepšej snímky vlastného videa na iPhone: export do PNG, správna veľkosť a tipy na viac kliknutí.",
+  "h1": "Ako vytvoriť YouTube thumbnail z videa na iPhone",
+  "nav_title": "YouTube thumbnail",
+  "eyebrow": "youtube thumbnail size",
+  "card_title": "YouTube thumbnail z vlastného videa",
+  "card_summary": "Výber a export najlepšej snímky na thumbnail.",
+  "lead": "Thumbnail rozhoduje o tom, či niekto klikne na video. Najlepší základ je často priamo vo videu: výrazná tvár, vrchol, jasný okamih. Stačí ho nájsť a ostro uložiť.",
+  "quick_answer": "Otvorte video vo Video To Photo – Grab Frame, nájdite ostrú a výraznú snímku a exportujte ju do PNG. Text a orezanie (1280×720, 16:9) pridajte v obľúbenom editore a potom nahrajte na YouTube.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Odporúčané rozmery</h2><table><thead><tr><th>Platforma</th><th>Rozmer</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Príspevok na Instagrame</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
+  "steps": {
+    "heading": "Thumbnail krok za krokom",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorte video",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+      },
+      {
+        "name": "Nájdite vrchol",
+        "text": "Prechádzajte snímku po snímke a hľadajte výraznú tvár alebo silný okamih bez rozmazania.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+      },
+      {
+        "name": "Uložte viac kandidátov",
+        "text": "Uložte tri-štyri snímky, aby ste mali z čoho vyberať.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Zobrazenie exportu s JPEG, PNG, HEIC a Súbory, ZIP alebo PDF"
+      },
+      {
+        "name": "Exportujte do PNG",
+        "text": "PNG zachová kvalitu pred pridaním textu a orezaním.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Ponuka Zdieľať v iOS so ZIP súborom snímok"
+      }
+    ]
+  },
+  "body_html": "<h2>Tipy na dobrý thumbnail</h2><ul><li>Veľký, čitateľný text: najviac 3–5 slov.</li><li>Tvár s emóciou: vyniká v zozname.</li><li>Silný kontrast, málo detailov.</li><li>Skontrolujte ho aj v malej veľkosti, ako sa zobrazí v mobile.</li></ul><p>Používajte vlastné videá. Snímky z cudzieho obsahu nezverejňujte bez povolenia.</p>",
+  "faq": [
+    {
+      "question": "Aký veľký má byť YouTube thumbnail?",
+      "answer": "1280×720 pixelov, pomer 16:9, najviac 2 MB (JPG alebo PNG)."
+    },
+    {
+      "question": "Dá sa thumbnail urobiť zo snímky videa?",
+      "answer": "Áno. Uložte snímku pomocou Video To Photo – Grab Frame do PNG a potom pridajte text v editore."
+    },
+    {
+      "question": "Prečo je thumbnail rozmazaný?",
+      "answer": "Vybrali ste snímku v pohybe alebo má video nízke rozlíšenie. Vyberte susednú snímku a natáčajte v 4K."
+    }
+  ],
+  "related": [
+    "ostra-fotka-z-videa",
+    "video-do-jpg-png",
+    "fotka-z-videa-iphone"
+  ]
+}

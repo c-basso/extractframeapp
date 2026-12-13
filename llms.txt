@@ -6,7 +6,7 @@
 
 - [Home](https://extractframeapp.com/): Product overview, screenshots, how it works, FAQ.
 - [Guides](https://extractframeapp.com/guides/): Step-by-step iPhone guides, one per question.
-- [Blog](https://extractframeapp.com/blog/): Longer articles on frame extraction and formats.
+- [Blog](https://extractframeapp.com/guides/): Longer articles on frame extraction and formats.
 - [Privacy Policy](https://extractframeapp.com/privacy.html)
 - [Terms of Use](https://extractframeapp.com/terms.html)
 - [App Store Listing](https://apps.apple.com/us/app/video-to-photo-grab-frame/id6743497797)

@@ -1,0 +1,76 @@
+{
+  "priority": 8,
+  "translation_of": "video-to-jpg-png-heic-iphone",
+  "keyword": "video to jpg",
+  "keywords": "video to jpg, video to jpg hd, video ke jpg, video to png, video to heic",
+  "title": "Video ke JPG, PNG, atau HEIC di iPhone",
+  "description": "Simpan frame dari video dalam JPG, PNG, atau HEIC di iPhone. Kapan memilih format mana, dan cara ekspor ke File, ZIP, atau PDF.",
+  "h1": "Mengubah video ke JPG, PNG, atau HEIC di iPhone",
+  "nav_title": "Video ke JPG/PNG",
+  "eyebrow": "video to jpg",
+  "card_title": "Video ke JPG, PNG, atau HEIC",
+  "card_summary": "Kegunaan setiap format dan cara mengekspor frame.",
+  "lead": "Video tidak bisa langsung diubah menjadi satu JPG: foto selalu berasal dari frame yang dipilih. Pertanyaannya, simpan dalam format apa: JPG, PNG, atau HEIC. Masing-masing punya tempatnya.",
+  "quick_answer": "Pilih frame di Video To Photo – Grab Frame lalu ekspor ke JPG (terbuka di mana saja), PNG (lossless, untuk edit), atau HEIC (file kecil, untuk perangkat Apple). Banyak frame bisa disimpan sekaligus ke File, ZIP, atau PDF.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Format mana yang dipilih?</h2><table><thead><tr><th>Format</th><th>Kelebihan</th><th>Kapan</th></tr></thead><tbody><tr><td>JPG</td><td>Didukung di mana saja</td><td>Berbagi, email, web</td></tr><tr><td>PNG</td><td>Lossless</td><td>Edit, thumbnail, teks di gambar</td></tr><tr><td>HEIC</td><td>File kecil</td><td>Galeri Foto, perangkat Apple</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p><p>App Foto tidak menyediakan PNG maupun simpan massal. Untuk itu perlu aplikasi.</p>",
+  "steps": {
+    "heading": "Ekspor frame ke JPG/PNG/HEIC",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+      },
+      {
+        "name": "Pilih frame",
+        "text": "Geser strip dan simpan frame yang diinginkan. Satu atau puluhan.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+      },
+      {
+        "name": "Pilih format",
+        "text": "Saat ekspor, pilih JPG, PNG, atau HEIC.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Tampilan ekspor dengan JPEG, PNG, HEIC serta File, ZIP, atau PDF"
+      },
+      {
+        "name": "Simpan",
+        "text": "Ke Foto, File, ZIP, atau PDF, atau langsung bagikan.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Bagikan iOS dengan file ZIP berisi frame"
+      }
+    ]
+  },
+  "body_html": "<h2>Membuka HEIC di Windows</h2><p>Windows lama dan beberapa situs web tidak mendukung HEIC. Jika foto tidak dikirim ke perangkat Apple, pilih JPG.</p><h2>Apakah metadata ikut?</h2><p>Foto mendapat resolusi video. Tanggal dan lokasi bergantung pada video sumber dan cara ekspor. Jika penting, periksa info foto di app Foto.</p>",
+  "faq": [
+    {
+      "question": "Bagaimana mengubah video ke JPG di iPhone?",
+      "answer": "Pilih frame di Video To Photo – Grab Frame dan ekspor sebagai JPG. Di iOS 27, app Foto juga menyimpan frame dalam HEIF atau JPG."
+    },
+    {
+      "question": "PNG atau JPG?",
+      "answer": "PNG untuk edit dan gambar berisi teks, JPG untuk berbagi. File PNG lebih besar, tapi tanpa penurunan kualitas."
+    },
+    {
+      "question": "Bisakah menyimpan banyak frame sekaligus?",
+      "answer": "Bisa, di mode massal Grab Frame, lalu ekspor ke ZIP atau PDF."
+    }
+  ],
+  "related": [
+    "cara-menyimpan-foto-dari-video-iphone",
+    "mengubah-video-menjadi-foto",
+    "video-ke-pdf"
+  ]
+}

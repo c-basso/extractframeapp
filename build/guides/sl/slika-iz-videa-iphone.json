@@ -1,0 +1,76 @@
+{
+  "priority": 1,
+  "translation_of": "how-to-get-a-picture-from-a-video-on-iphone",
+  "keyword": "slika iz videa",
+  "keywords": "slika iz videa, slika iz videa iphone, kako narediti sliko iz videa, fotografija iz videa",
+  "title": "Slika iz videa na iPhonu: 3 načini",
+  "description": "Kako narediti sliko iz videa na iPhonu v polni kakovosti: vgrajena funkcija iOS 27, posnetek zaslona in aplikacija za ostre sličice v JPG, PNG ali HEIC.",
+  "h1": "Kako narediti sliko iz videa na iPhonu",
+  "nav_title": "Slika iz videa",
+  "eyebrow": "slika iz videa",
+  "card_title": "Kako narediti sliko iz videa na iPhonu",
+  "card_summary": "Trije načini, od najhitrejšega do najboljše kakovosti, in kdaj izbrati katerega.",
+  "lead": "Najlepši trenutek je pogosto le v videu: nasmeh, skok, upihovanje svečk. Na iPhonu ga lahko spremenite v sliko na tri načine. Razlikujejo se po kakovosti, hitrosti in številu slik, ki jih potrebujete.",
+  "quick_answer": "V iOS 27 ustavite video v Fotografijah, tapnite ••• in shranite sličico kot fotografijo. V starejšem iOS ali za več slik v JPG, PNG ali HEIC odprite video v Video To Photo – Grab Frame, poiščite sličico in jo shranite v polni ločljivosti.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Primerjava načinov</h2><table><thead><tr><th>Način</th><th>Kakovost</th><th>Več sličic</th><th>Formati</th></tr></thead><tbody><tr><td>Posnetek zaslona</td><td>Ločljivost zaslona</td><td>Ne</td><td>PNG</td></tr><tr><td>Fotografije (iOS 27)</td><td>Polna</td><td>Ena za drugo</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Polna</td><td>Da, naenkrat</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
+  "steps": {
+    "heading": "Slika iz videa z Grab Frame",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Odprite video",
+        "text": "V Fotografijah odprite video, tapnite Deli in izberite Video To Photo – Grab Frame. Pogled sličic se odpre takoj.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+      },
+      {
+        "name": "Poiščite trenutek",
+        "text": "Povlecite trak sličic na pravi trenutek in tapnite gumb za shranjevanje.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+      },
+      {
+        "name": "Preverite ostrino",
+        "text": "Odprite sličico čez cel zaslon in jo povečajte. Zamegljene izbrišite.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Predogled, ki poveča shranjeno sličico"
+      },
+      {
+        "name": "Izvozite",
+        "text": "Izberite JPG, PNG ali HEIC in shranite v Fotografije, Datoteke, ZIP ali PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Pogled izvoza z JPEG, PNG, HEIC in Datoteke, ZIP ali PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Zakaj ne le posnetek zaslona?</h2><p>Posnetek zaslona shrani tisto, kar je na zaslonu, ne videa samega. 4K sličica se zmanjša na velikost zaslona, na sliki pa lahko ostanejo kontrolniki predvajanja ali črni robovi. Za hiter zapis zadošča, za spomine ali tisk ne.</p><h2>Nasveti</h2><ul><li>Snemajte v 4K in pri 60 fps za ostrejše sličice.</li><li>Primerjajte sosednje sličice in obdržite najostrejšo.</li><li>Uporabite izvirni video, ne kopije iz Vibra ali WhatsAppa.</li></ul>",
+  "faq": [
+    {
+      "question": "Ali lahko iPhone naredi sliko iz videa brez aplikacije?",
+      "answer": "Da, od iOS 27 lahko Fotografije shranijo ustavljeno sličico kot fotografijo, po eno naenkrat. V starejših različicah potrebujete posnetek zaslona ali aplikacijo."
+    },
+    {
+      "question": "Se kakovost poslabša?",
+      "answer": "Ne, če shranjujete iz datoteke videa. Slika ima ločljivost videa: približno 8 MP iz 4K, približno 2 MP iz 1080p."
+    },
+    {
+      "question": "Se izvirni video spremeni?",
+      "answer": "Ne. Video ostane nespremenjen, sličice pa se shranijo kot nove fotografije."
+    }
+  ],
+  "related": [
+    "posnetek-zaslona-videa-iphone",
+    "shraniti-sliko-iz-videa",
+    "ostra-slika-iz-videa"
+  ]
+}

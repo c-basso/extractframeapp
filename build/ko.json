@@ -5,20 +5,14 @@
     "description": "아이폰 동영상에서 사진을 고화질로 추출하는 앱. 캡쳐가 아니라 원본 동영상 파일에서 원하는 프레임을 한 장이든 여러 장이든 JPG·PNG·HEIC로 저장하고, ZIP이나 PDF로 한꺼번에 내보내세요. 오프라인, 업로드 없이 무료 다운로드.",
     "keywords": "아이폰 동영상 프레임 저장, 아이폰 동영상 프레임 추출, 동영상 사진 추출, 아이폰 동영상 사진 추출, 동영상에서 사진 추출, 동영상 캡쳐 화질, 동영상 프레임 추출, 아이폰 동영상 사진으로 저장, 동영상 사진 추출 앱",
     "author": "Vladimir Ivakhnenko",
-    "og_url": "https://extractframeapp.com/ko/",
     "og_title": "아이폰 동영상에서 사진 추출 — 원하는 한 장면을 고화질로",
     "og_description": "iPhone 동영상에서 결정적 순간을 찾아 한 장이든 수십 장이든 원본 화질로 저장하세요. 스크린샷이 아닌 실제 프레임을 JPG·PNG·HEIC로 내보내고 ZIP·PDF로도 묶을 수 있습니다. 업로드도 계정도 필요 없이 모두 기기 안에서 처리됩니다.",
-    "og_image": "https://extractframeapp.com/site_preview.png",
-    "site_name": "Video To Photo - Grab Frame",
     "og_locale": "ko_KR",
-    "twitter_url": "https://extractframeapp.com/ko/",
     "twitter_title": "동영상에서 사진 추출 — Grab Frame",
     "twitter_description": "아이폰 동영상에서 HD 사진을 저장. JPG·PNG·HEIC·ZIP·PDF. 오프라인, 업로드 없음.",
-    "twitter_image": "https://extractframeapp.com/site_preview.png",
-    "app_store_id": "6743497797",
-    "canonical": "https://extractframeapp.com/ko/",
     "geo_region": "KR",
-    "geo_placename": "대한민국"
+    "geo_placename": "대한민국",
+    "og_site_name": "Video To Photo - Grab Frame"
   },
   "hero": {
     "logo_alt": "Video To Photo – Grab Frame 앱 아이콘",
@@ -37,9 +31,6 @@
       "ZIP·PDF 내보내기",
       "계정 불필요"
     ]
-  },
-  "last_updated": {
-    "text": "최종 업데이트: 2026년 9월 30일"
   },
   "features": {
     "title": "동영상 사진 변환에 이 앱을 선택하는 이유",
@@ -108,30 +99,6 @@
       }
     ]
   },
-  "demo": {
-    "title": "아이폰 동영상에서 사진 추출하는 방법",
-    "subtitle": "4단계, 약 1분. 따로 배울 것이 없습니다."
-  },
-  "howto_steps": {
-    "items": [
-      {
-        "name": "사진 앱에서 동영상 공유",
-        "text": "사진 앱에서 동영상을 열고 공유 버튼에서 앱을 선택하세요. 또는 앱을 열고 동영상을 고릅니다. 바로 프레임 추출 화면이 열립니다."
-      },
-      {
-        "name": "장면을 찾아 저장",
-        "text": "프레임 막대를 밀어 원하는 프레임으로 이동하고 저장 버튼을 탭합니다. 필요한 장수만큼 반복하세요."
-      },
-      {
-        "name": "베스트만 남기기",
-        "text": "저장한 프레임을 전체 화면으로 열고 확대해 초점을 확인합니다. 흔들린 것은 삭제하세요."
-      },
-      {
-        "name": "내보내고 공유",
-        "text": "JPEG·PNG·HEIC를 고르고 개별 파일, ZIP, PDF 중 하나로 저장합니다."
-      }
-    ]
-  },
   "testimonials": {
     "rating_text": "App Store 사용자 평점 5.0",
     "items": [
@@ -155,63 +122,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "자주 묻는 질문",
-    "title": "아이폰 동영상에서 사진: 자주 묻는 질문",
-    "learn_more": "자세히 보기",
-    "items": [
-      {
-        "question": "아이폰 동영상에서 사진을 추출하려면?",
-        "answer": "iOS 27 이상이라면 사진 앱에서 동영상을 열어 일시 정지하고 •••에서 프레임을 사진으로 저장할 수 있습니다(한 번에 한 장). 이전 iOS이거나 여러 장을 JPG·PNG·HEIC·ZIP·PDF로 한꺼번에 저장하려면 Video To Photo – Grab Frame을 사용하세요.",
-        "url": "/ko/guides/iphone-dongyeongsang-sajin-chuchul/"
-      },
-      {
-        "question": "동영상 캡쳐 화질이 나쁜 이유는?",
-        "answer": "캡쳐는 화면을 찍기 때문에 4K 프레임도 화면 크기로 줄어들고 재생 버튼이나 검은 여백도 들어갑니다. iOS 27 사진 앱이나 Video To Photo – Grab Frame으로 동영상 파일에서 프레임을 저장하고 PNG나 HEIC로 내보내면 화질을 지킬 수 있습니다.",
-        "url": "/ko/guides/dongyeongsang-kaepcheo-hwajil/"
-      },
-      {
-        "question": "동영상 장면을 사진으로 저장하려면?",
-        "answer": "사진 앱에서 동영상을 Video To Photo – Grab Frame으로 공유하고, 프레임을 찾아 저장한 뒤 내보내기를 탭하세요. 사진 앱이나 파일 앱에 저장됩니다. 원본 동영상은 그대로입니다.",
-        "url": "/ko/guides/dongyeongsang-sajin-jeojang-iphone/"
-      },
-      {
-        "question": "동영상 사진 추출 앱은 무엇을 봐야 하나요?",
-        "answer": "정확한 프레임 선택, 동영상과 같은 해상도로 내보내기, 기기 내 처리, 일괄 내보내기 네 가지입니다. Video To Photo – Grab Frame은 모두 지원하며 JPG·PNG·HEIC·ZIP·PDF로 내보낼 수 있습니다.",
-        "url": "/ko/guides/dongyeongsang-sajin-chuchul-app/"
-      },
-      {
-        "question": "동영상에서 여러 프레임을 한 번에 추출할 수 있나요?",
-        "answer": "네. 한 동영상에서 원하는 프레임을 몇 장이든 저장하고 파일·ZIP·PDF로 한꺼번에 내보낼 수 있습니다. 필요한 프레임만 고르는 편이 비슷한 프레임 수백 장을 정리하는 것보다 빠릅니다.",
-        "url": "/ko/guides/dongyeongsang-frame-chuchul/"
-      },
-      {
-        "question": "아이폰에서 동영상을 한 프레임씩 넘기려면?",
-        "answer": "사진 앱에서 일시 정지하고 아래 프레임 막대를 천천히 밉니다. Video To Photo – Grab Frame에서는 큰 미리보기를 보며 막대를 밀고 원하는 프레임을 바로 저장할 수 있습니다.",
-        "url": "/ko/guides/dongyeongsang-han-frame-ssik-iphone/"
-      },
-      {
-        "question": "동영상에서 고화질 사진을 얻는 요령은?",
-        "answer": "움직임이 적은 프레임을 고르고, 가능하면 4K·60fps로 촬영하고, 캡쳐가 아니라 파일에서 추출하세요. PNG나 HEIC로 내보내고 앞뒤 프레임을 비교해 가장 선명한 것을 고릅니다.",
-        "url": "/ko/guides/dongyeongsang-sajin-gohwajil/"
-      },
-      {
-        "question": "아이폰에서 동영상을 JPG나 PNG로 변환하려면?",
-        "answer": "Video To Photo – Grab Frame에서 고른 프레임을 JPG·PNG·HEIC로 저장할 수 있습니다. 공유는 JPG, 무손실 편집은 PNG, 가볍고 고화질은 HEIC가 좋습니다.",
-        "url": "/ko/guides/dongyeongsang-jpg-byeonhwan/"
-      },
-      {
-        "question": "동영상을 PDF로 만들려면?",
-        "answer": "Video To Photo – Grab Frame에서 핵심 프레임을 저장하고 저장 방식으로 PDF를 골라 내보내세요. 프레임을 모은 PDF 하나가 되어 콘티, 강의 노트, 보고서에 유용합니다.",
-        "url": "/ko/guides/dongyeongsang-pdf-byeonhwan/"
-      },
-      {
-        "question": "아이폰 동영상으로 유튜브 썸네일을 만들려면?",
-        "answer": "표정이 좋고 초점이 맞은 프레임을 PNG로 저장하고 원하는 편집 앱에서 글자를 넣으세요. 그런 다음 유튜브 썸네일이나 틱톡·인스타그램 커버로 올리면 됩니다.",
-        "url": "/ko/guides/youtube-thumbnail-mandeulgi/"
-      }
-    ]
-  },
   "app_info": {
     "name": "Video To Photo – Grab Frame",
     "alternate_name": "동영상 사진 추출 — 아이폰 프레임 추출 앱",
@@ -219,14 +129,13 @@
     "application_sub_category": "사진 및 비디오"
   },
   "footer": {
-    "cta_text": "📱 Video To Photo - Grab Frame 다운로드",
     "privacy_text": "개인정보 처리방침",
     "terms_text": "이용약관",
     "support_text": "지원",
     "developer_info": "개발: Vladimir Ivakhnenko (c-basso). 프레임은 기기에서 처리되며 업로드되지 않습니다.",
     "copyright": "© {year} c-basso. All rights reserved.",
     "guides_text": "가이드",
-    "blog_text": "블로그"
+    "last_updated_label": "최종 업데이트:"
   },
   "floating_cta": {
     "text": "📱 아이폰 동영상에서 완벽한 프레임을"
@@ -329,15 +238,28 @@
         "description": "동영상마다 프로젝트로 저장됩니다. 나중에 열어 이어서 프레임을 추출하세요."
       }
     ],
-    "meta_labels": {
-      "version": "버전",
-      "size": "크기",
-      "requires": "호환성",
-      "price": "가격",
-      "price_value": "무료 · 앱 내 구입",
-      "category": "카테고리",
-      "category_value": "사진 및 비디오"
-    }
+    "meta": [
+      {
+        "label": "버전",
+        "value": "{app_version}"
+      },
+      {
+        "label": "크기",
+        "value": "{app_file_size}"
+      },
+      {
+        "label": "호환성",
+        "value": "iOS {app_min_ios}+"
+      },
+      {
+        "label": "카테고리",
+        "value": "사진 및 비디오"
+      },
+      {
+        "label": "가격",
+        "value": "무료 · 앱 내 구입"
+      }
+    ]
   },
   "screenshots": {
     "eyebrow": "스크린샷",
@@ -345,31 +267,49 @@
     "subtitle": "App Store에 올라간 화면 그대로. 이것이 실제 앱입니다.",
     "items": [
       {
+        "src": "screenshots/v2/1-cover-780.webp",
+        "src_390": "/screenshots/v2/1-cover-390.webp",
+        "src_780": "/screenshots/v2/1-cover-780.webp",
         "alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을",
         "title": "베스트 순간 추출",
         "caption": "보관함의 어떤 동영상에서든."
       },
       {
+        "src": "screenshots/v2/2-choose-780.webp",
+        "src_390": "/screenshots/v2/2-choose-390.webp",
+        "src_780": "/screenshots/v2/2-choose-780.webp",
         "alt": "프레임 저장 버튼과 저장된 4개 프레임 트레이",
         "title": "마음에 드는 프레임 모두 저장",
         "caption": "Grab This Frame을 원하는 만큼 탭."
       },
       {
+        "src": "screenshots/v2/3-preview-780.webp",
+        "src_390": "/screenshots/v2/3-preview-390.webp",
+        "src_780": "/screenshots/v2/3-preview-780.webp",
         "alt": "저장한 프레임을 확대해 보는 미리보기 화면",
         "title": "베스트만 남기기",
         "caption": "내보내기 전에 미리보기에서 확대 확인."
       },
       {
+        "src": "screenshots/v2/4-export-780.webp",
+        "src_390": "/screenshots/v2/4-export-390.webp",
+        "src_780": "/screenshots/v2/4-export-780.webp",
         "alt": "JPEG·PNG·HEIC와 파일·ZIP·PDF를 고르는 내보내기 화면",
         "title": "형식 선택",
         "caption": "JPEG·PNG·HEIC. 파일, ZIP, PDF로."
       },
       {
+        "src": "screenshots/v2/5-share-780.webp",
+        "src_390": "/screenshots/v2/5-share-390.webp",
+        "src_780": "/screenshots/v2/5-share-780.webp",
         "alt": "프레임 ZIP을 내보내는 iOS 공유 시트",
         "title": "저장하고 공유",
         "caption": "파일 앱에 저장하거나 공유 시트로."
       },
       {
+        "src": "screenshots/v2/6-projects-780.webp",
+        "src_390": "/screenshots/v2/6-projects-390.webp",
+        "src_780": "/screenshots/v2/6-projects-780.webp",
         "alt": "길이·프레임 수·fps가 표시된 프로젝트 목록",
         "title": "여러 프로젝트",
         "caption": "나중에 열어 이어서 작업."
@@ -380,18 +320,166 @@
     "eyebrow": "사용법",
     "cta": "무료 다운로드"
   },
-  "guides_section": {
-    "eyebrow": "가이드",
-    "title": "가이드: 아이폰 동영상에서 사진",
-    "subtitle": "자주 검색되는 질문에 대한 답과 아이폰에서 가장 빠르게 하는 방법.",
-    "read_more": "가이드 읽기",
-    "all_text": "모든 가이드"
-  },
   "cta": {
     "title": "가장 좋은 사진은 동영상 안에 있습니다.",
     "text": "몇 초 만에, 화질 그대로, 아이폰만으로 꺼내세요. 업로드는 필요 없습니다."
   },
   "sticky": {
     "text": "어떤 동영상에서든 HD 사진을"
+  },
+  "header": {
+    "app_name": "Video To Photo – Grab Frame"
+  },
+  "steps": {
+    "heading": "아이폰 동영상에서 사진 추출하는 방법",
+    "intro": "4단계, 약 1분. 따로 배울 것이 없습니다.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "사진 앱에서 동영상 공유",
+        "text": "사진 앱에서 동영상을 열고 공유 버튼에서 앱을 선택하세요. 또는 앱을 열고 동영상을 고릅니다. 바로 프레임 추출 화면이 열립니다.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을"
+      },
+      {
+        "name": "장면을 찾아 저장",
+        "text": "프레임 막대를 밀어 원하는 프레임으로 이동하고 저장 버튼을 탭합니다. 필요한 장수만큼 반복하세요.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_alt": "프레임 저장 버튼과 저장된 4개 프레임 트레이"
+      },
+      {
+        "name": "베스트만 남기기",
+        "text": "저장한 프레임을 전체 화면으로 열고 확대해 초점을 확인합니다. 흔들린 것은 삭제하세요.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_alt": "저장한 프레임을 확대해 보는 미리보기 화면"
+      },
+      {
+        "name": "내보내고 공유",
+        "text": "JPEG·PNG·HEIC를 고르고 개별 파일, ZIP, PDF 중 하나로 저장합니다.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_alt": "JPEG·PNG·HEIC와 파일·ZIP·PDF를 고르는 내보내기 화면"
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "가이드",
+    "title": "가이드: 아이폰 동영상에서 사진",
+    "subtitle": "자주 검색되는 질문에 대한 답과 아이폰에서 가장 빠르게 하는 방법.",
+    "read_more": "가이드 읽기",
+    "all_text": "모든 가이드",
+    "hub": {
+      "title": "가이드: 아이폰 동영상에서 사진 추출하는 방법 모음",
+      "description": "아이폰 동영상에서 사진을 추출하는 가이드 모음. 캡쳐보다 고화질로 저장하는 법, 장면 저장, 프레임 추출, PDF 변환, 썸네일 만들기, JPG·PNG 변환까지.",
+      "eyebrow": "가이드",
+      "h1": "아이폰 동영상에서 사진: 모든 가이드",
+      "intro": "각 가이드는 하나의 질문에 답합니다. 아이폰 기본 기능으로 할 수 있는 것(과 할 수 없는 것), 그리고 Video To Photo – Grab Frame으로 가장 빠르게 하는 방법."
+    },
+    "labels": {
+      "home": "홈",
+      "guides": "가이드",
+      "guide_eyebrow": "아이폰 가이드",
+      "quick_answer": "요약",
+      "by": "작성자:",
+      "updated": "업데이트",
+      "min_read": "분 분량",
+      "faq_title": "자주 묻는 질문",
+      "related": "관련 가이드",
+      "read_guide": "가이드 읽기",
+      "inline_cta": "가지고 있는 동영상으로 직접 해 보세요. 1분이면 됩니다.",
+      "app_card_cta": "App Store에서 다운로드",
+      "app_card_fine": "무료 · 앱 내 구입 · iOS 18.6 이상",
+      "app_card_bullets": [
+        "정확한 프레임 선택",
+        "JPG·PNG·HEIC",
+        "ZIP·PDF 일괄 내보내기",
+        "오프라인, 업로드·계정 불필요"
+      ],
+      "final_cta_title": "가장 좋은 사진은 동영상 안에 있습니다.",
+      "final_cta_text": "화질 그대로 아이폰에 저장하세요. 업로드도, 계정도, 편집 실력도 필요 없습니다.",
+      "ratings": "개 평가",
+      "reading_time": "{n} 분 분량"
+    },
+    "default_cta": {
+      "text": "가지고 있는 동영상으로 직접 해 보세요. 1분이면 됩니다."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "자주 묻는 질문",
+    "title": "아이폰 동영상에서 사진: 자주 묻는 질문",
+    "learn_more_label": "자세히 보기"
+  },
+  "seo": {
+    "faq": [
+      {
+        "question": "아이폰 동영상에서 사진을 추출하려면?",
+        "answer": "iOS 27 이상이라면 사진 앱에서 동영상을 열어 일시 정지하고 •••에서 프레임을 사진으로 저장할 수 있습니다(한 번에 한 장). 이전 iOS이거나 여러 장을 JPG·PNG·HEIC·ZIP·PDF로 한꺼번에 저장하려면 Video To Photo – Grab Frame을 사용하세요.",
+        "guide": "iphone-dongyeongsang-sajin-chuchul"
+      },
+      {
+        "question": "동영상 캡쳐 화질이 나쁜 이유는?",
+        "answer": "캡쳐는 화면을 찍기 때문에 4K 프레임도 화면 크기로 줄어들고 재생 버튼이나 검은 여백도 들어갑니다. iOS 27 사진 앱이나 Video To Photo – Grab Frame으로 동영상 파일에서 프레임을 저장하고 PNG나 HEIC로 내보내면 화질을 지킬 수 있습니다.",
+        "guide": "dongyeongsang-kaepcheo-hwajil"
+      },
+      {
+        "question": "동영상 장면을 사진으로 저장하려면?",
+        "answer": "사진 앱에서 동영상을 Video To Photo – Grab Frame으로 공유하고, 프레임을 찾아 저장한 뒤 내보내기를 탭하세요. 사진 앱이나 파일 앱에 저장됩니다. 원본 동영상은 그대로입니다.",
+        "guide": "dongyeongsang-sajin-jeojang-iphone"
+      },
+      {
+        "question": "동영상 사진 추출 앱은 무엇을 봐야 하나요?",
+        "answer": "정확한 프레임 선택, 동영상과 같은 해상도로 내보내기, 기기 내 처리, 일괄 내보내기 네 가지입니다. Video To Photo – Grab Frame은 모두 지원하며 JPG·PNG·HEIC·ZIP·PDF로 내보낼 수 있습니다.",
+        "guide": "dongyeongsang-sajin-chuchul-app"
+      },
+      {
+        "question": "동영상에서 여러 프레임을 한 번에 추출할 수 있나요?",
+        "answer": "네. 한 동영상에서 원하는 프레임을 몇 장이든 저장하고 파일·ZIP·PDF로 한꺼번에 내보낼 수 있습니다. 필요한 프레임만 고르는 편이 비슷한 프레임 수백 장을 정리하는 것보다 빠릅니다.",
+        "guide": "dongyeongsang-frame-chuchul"
+      },
+      {
+        "question": "아이폰에서 동영상을 한 프레임씩 넘기려면?",
+        "answer": "사진 앱에서 일시 정지하고 아래 프레임 막대를 천천히 밉니다. Video To Photo – Grab Frame에서는 큰 미리보기를 보며 막대를 밀고 원하는 프레임을 바로 저장할 수 있습니다.",
+        "guide": "dongyeongsang-han-frame-ssik-iphone"
+      },
+      {
+        "question": "동영상에서 고화질 사진을 얻는 요령은?",
+        "answer": "움직임이 적은 프레임을 고르고, 가능하면 4K·60fps로 촬영하고, 캡쳐가 아니라 파일에서 추출하세요. PNG나 HEIC로 내보내고 앞뒤 프레임을 비교해 가장 선명한 것을 고릅니다.",
+        "guide": "dongyeongsang-sajin-gohwajil"
+      },
+      {
+        "question": "아이폰에서 동영상을 JPG나 PNG로 변환하려면?",
+        "answer": "Video To Photo – Grab Frame에서 고른 프레임을 JPG·PNG·HEIC로 저장할 수 있습니다. 공유는 JPG, 무손실 편집은 PNG, 가볍고 고화질은 HEIC가 좋습니다.",
+        "guide": "dongyeongsang-jpg-byeonhwan"
+      },
+      {
+        "question": "동영상을 PDF로 만들려면?",
+        "answer": "Video To Photo – Grab Frame에서 핵심 프레임을 저장하고 저장 방식으로 PDF를 골라 내보내세요. 프레임을 모은 PDF 하나가 되어 콘티, 강의 노트, 보고서에 유용합니다.",
+        "guide": "dongyeongsang-pdf-byeonhwan"
+      },
+      {
+        "question": "아이폰 동영상으로 유튜브 썸네일을 만들려면?",
+        "answer": "표정이 좋고 초점이 맞은 프레임을 PNG로 저장하고 원하는 편집 앱에서 글자를 넣으세요. 그런 다음 유튜브 썸네일이나 틱톡·인스타그램 커버로 올리면 됩니다.",
+        "guide": "youtube-thumbnail-mandeulgi"
+      }
+    ],
+    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "structured_data": {
+      "software_application": {
+        "name": "Video To Photo – Grab Frame",
+        "alternateName": "동영상 사진 추출 — 아이폰 프레임 추출 앱",
+        "applicationCategory": "PhotoApplication",
+        "applicationSubCategory": "사진 및 비디오",
+        "offers": {
+          "priceCurrency": "KRW"
+        },
+        "featureList": [
+          "원하는 순간에 정확히",
+          "캡쳐가 아닌 진짜 프레임",
+          "몇 장이든 저장",
+          "JPG·PNG·HEIC + ZIP/PDF",
+          "100% 기기 내 처리",
+          "프로젝트 저장"
+        ]
+      }
+    }
   }
 }

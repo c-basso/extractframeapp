@@ -1,0 +1,76 @@
+{
+  "priority": 5,
+  "translation_of": "extract-multiple-frames-from-video",
+  "keyword": "video til bilde iphone",
+  "keywords": "video til bilde iphone, video til bilde, flere bilder fra video, video til bilder",
+  "title": "Video til bilder på iPhone: flere bilder samtidig",
+  "description": "Ta ut flere bilder fra en video samtidig på iPhone, uten datamaskin og ffmpeg. Lagre bare bildene du trenger som foto, ZIP eller PDF.",
+  "h1": "Video til bilder på iPhone",
+  "nav_title": "Video til bilder",
+  "eyebrow": "video til bilde iphone",
+  "card_title": "Video til bilder: flere samtidig",
+  "card_summary": "Mange bilder samtidig, bare de du trenger.",
+  "lead": "Noen ganger holder ikke ett bilde: hele hoppet, hvert trinn i oppskriften, alle scenene til et storyboard. Å gjøre hele videoen om til hundrevis av bilder skaper bare rot. Bedre å velge ut det du trenger.",
+  "quick_answer": "Åpne videoen i Video To Photo – Grab Frame, lagre så mange bilder du vil og eksporter dem samlet: som filer, ZIP eller PDF. Bilder i iOS 27 lagrer bare ett bilde om gangen.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Måter å få mange bilder på</h2><table><thead><tr><th>Måte</th><th>Fordel</th><th>Ulempe</th></tr></thead><tbody><tr><td>Skjermbilde etter skjermbilde</td><td>Ingen app</td><td>Tregt, lav oppløsning</td></tr><tr><td>Bilder (iOS 27)</td><td>Innebygd</td><td>Ett bilde om gangen</td></tr><tr><td>ffmpeg på datamaskin</td><td>Alle bilder</td><td>Tusenvis av bilder, krever datamaskin</td></tr><tr><td>Grab Frame</td><td>Bare de valgte, masseeksport</td><td>Noen funksjoner er Pro</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
+  "steps": {
+    "heading": "Flere bilder fra én video",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åpne videoen",
+        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+      },
+      {
+        "name": "Lagre bildene i rekkefølge",
+        "text": "Dra til hvert øyeblikk og trykk på lagre. Bildene samles i brettet.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+      },
+      {
+        "name": "Gå gjennom og rydd",
+        "text": "Slett like eller uskarpe bilder.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Eksportvisning med JPEG, PNG, HEIC og Filer, ZIP eller PDF"
+      },
+      {
+        "name": "Eksporter alt samtidig",
+        "text": "Som separate filer, ZIP-arkiv eller PDF.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "iOS-delemenyen med en ZIP-fil med bilder"
+      }
+    ]
+  },
+  "body_html": "<h2>Nyttig til</h2><ul><li>Sport: bevegelsens faser.</li><li>Oppskrifter og veiledninger: hvert trinn.</li><li>Storyboard: hovedscenene.</li><li>Familie: de beste øyeblikkene fra bursdagen.</li></ul><p>Prosjektene lagres, så du kan fortsette senere.</p>",
+  "faq": [
+    {
+      "question": "Kan jeg ta ut alle bildene fra en video?",
+      "answer": "På datamaskin, med ffmpeg. På iPhone er det mer praktisk å velge bare bildene du trenger i Grab Frame."
+    },
+    {
+      "question": "Hvor mange bilder kan jeg lagre?",
+      "answer": "Så mange du vil. For mange bilder kan du eksportere som ZIP eller PDF."
+    },
+    {
+      "question": "Kan jeg fortsette senere?",
+      "answer": "Ja. Hver video lagres som et prosjekt."
+    }
+  ],
+  "related": [
+    "app-bilde-fra-video",
+    "video-bilde-for-bilde-iphone",
+    "video-til-pdf"
+  ]
+}

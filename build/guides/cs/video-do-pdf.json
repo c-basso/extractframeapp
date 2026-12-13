@@ -1,0 +1,76 @@
+{
+  "priority": 9,
+  "translation_of": "video-frames-to-pdf",
+  "keyword": "video do PDF",
+  "keywords": "video do PDF, video do pdf, převod videa do pdf, storyboard z videa",
+  "title": "Video do PDF na iPhonu: snímky v jednom souboru",
+  "description": "Převeďte video do PDF na iPhonu: vyberte klíčové snímky a spojte je do jednoho PDF pro storyboard, poznámky nebo schvalování. Offline, bez nahrávání.",
+  "h1": "Jak převést video do PDF na iPhonu",
+  "nav_title": "Video do PDF",
+  "eyebrow": "video do PDF",
+  "card_title": "Snímky z videa v jednom PDF",
+  "card_summary": "Důležité okamžiky videa v jednom PDF: storyboard, poznámky, schvalování.",
+  "lead": "PDF s klíčovými snímky je nejrychlejší způsob, jak ukázat obsah videa někomu, kdo se na něj dívat nebude. Klientovi, který schvaluje střih, studentovi, který opakuje přednášku, týmu, který schvaluje storyboard.",
+  "quick_answer": "Otevřete video ve Video To Photo – Grab Frame a v každém důležitém okamžiku uložte snímek. Klepněte na Exportovat, zvolte formát obrázku a pak PDF. Dostanete jedno PDF se snímky, připravené k odeslání přes AirDrop, WhatsApp, e-mail nebo Soubory.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Co znamená „video do PDF“?</h2><p>PDF video nepřehraje. Převést video do PDF znamená uložit <strong>statické obrázky</strong> a spojit je do jednoho dokumentu. Klíčové je, <em>které snímky vyberete</em>: PDF s 900 podobnými snímky je k ničemu, PDF s 12 klíčovými je k nezaplacení.</p><h2>Hodí se pro</h2><ul><li><strong>Storyboard nebo seznam záběrů</strong>: jeden snímek na scénu, pro prezentace.</li><li><strong>Poznámky z přednášky</strong>: slidy a tabule z nahrané hodiny.</li><li><strong>Schvalování s klientem</strong>: komentáře v PDF jsou jednodušší než hledání časů.</li><li><strong>Sportovní analýzu</strong>: fáze pohybu po sobě.</li><li><strong>Návody</strong>: záznam obrazovky jako postup krok za krokem.</li></ul>",
+  "steps": {
+    "heading": "Jak spojit snímky z videa do PDF na iPhonu",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otevřete video",
+        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame, nebo ho vyberte v aplikaci.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+      },
+      {
+        "name": "Uložte klíčové snímky",
+        "text": "Projděte video a u každé scény, slidu nebo kroku klepněte na uložení.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+      },
+      {
+        "name": "Při exportu zvolte PDF",
+        "text": "Klepněte na Exportovat, zvolte JPEG, PNG nebo HEIC a pak PDF.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Obrazovka exportu s JPEG, PNG, HEIC a soubory, ZIP nebo PDF"
+      },
+      {
+        "name": "Sdílejte nebo uložte PDF",
+        "text": "Uložte do Souborů nebo pošlete přes AirDrop, WhatsApp či e-mail z nabídky Sdílet.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Nabídka Sdílet v iOS exportuje ZIP se snímky"
+      }
+    ]
+  },
+  "body_html": "<h2>Tipy pro úhledné PDF</h2><ul><li>Ukládejte snímky popořadě, od začátku do konce.</li><li>Vybírejte snímky, kde je vidět celý text a nejsou uprostřed přechodu.</li><li>Na slidy a drobný text použijte PNG.</li><li>Projekt zůstává uložený, snímky můžete později přidat a exportovat znovu.</li></ul><h2>PDF, nebo ZIP?</h2><p><strong>PDF</strong> na čtení popořadě a komentování, <strong>ZIP</strong>, když potřebujete samostatné soubory, třeba na grafiku. Obojí popisuje návod <a href=\"/cs/guides/snimky-z-videa/\">snímky z videa</a>.</p>",
+  "faq": [
+    {
+      "question": "Můžu převést video do PDF bez nahrání na internet?",
+      "answer": "Ano. Video To Photo – Grab Frame vytvoří PDF na iPhonu z uložených snímků; video zařízení neopustí."
+    },
+    {
+      "question": "V jakém pořadí jsou snímky v PDF?",
+      "answer": "PDF obsahuje snímky, které jste uložili. Ukládejte je od začátku do konce a dokument bude odpovídat videu."
+    },
+    {
+      "question": "Jak udělat storyboard z videa na telefonu?",
+      "answer": "Uložte jeden snímek na záběr nebo scénu a exportujte jako PDF: to je jednoduchý storyboard. Poznámky přidáte přes Značky nebo PDF aplikaci."
+    }
+  ],
+  "related": [
+    "snimky-z-videa",
+    "video-na-jpg-png",
+    "aplikace-fotka-z-videa"
+  ]
+}

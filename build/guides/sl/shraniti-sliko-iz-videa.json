@@ -1,0 +1,76 @@
+{
+  "priority": 3,
+  "translation_of": "save-frame-from-video-iphone",
+  "keyword": "kako shraniti sliko iz videa",
+  "keywords": "kako shraniti sliko iz videa, shraniti sliko iz videa, zajem slike iz videa, sličica iz videa",
+  "title": "Kako shraniti sliko iz videa na iPhonu",
+  "description": "Shranite eno sličico iz videa kot fotografijo na iPhonu: poiščite trenutek, ga shranite v polni ločljivosti in izvozite v Fotografije ali Datoteke.",
+  "h1": "Kako shraniti sliko iz videa na iPhonu",
+  "nav_title": "Shraniti sliko",
+  "eyebrow": "kako shraniti sliko iz videa",
+  "card_title": "Kako shraniti sliko iz videa",
+  "card_summary": "Ena sličica, polna ločljivost, shranjena v Fotografije ali Datoteke.",
+  "lead": "Včasih potrebujete le eno sliko: za profil, voščilnico ali sporočilo. Tako shranite sliko iz videa na iPhonu, točno tja, kjer jo potrebujete.",
+  "quick_answer": "Delite video iz Fotografij v Video To Photo – Grab Frame, poiščite sličico, jo shranite in tapnite Izvozi. Slika gre v Fotografije ali Datoteke. V iOS 27 zmorejo to tudi Fotografije: ustavite video, ••• → shrani sličico kot fotografijo.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><h2>Kam se slika shrani?</h2><table><thead><tr><th>Cilj</th><th>Za kaj</th></tr></thead><tbody><tr><td>Fotografije (Nedavno)</td><td>Deljenje, albumi, iCloud</td></tr><tr><td>Datoteke</td><td>Delo, tisk, računalnik</td></tr><tr><td>Deli</td><td>Neposredno v Viber, WhatsApp, e-pošto</td></tr></tbody></table>",
+  "steps": {
+    "heading": "Shranjevanje slike iz videa",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Odprite video v aplikaciji",
+        "text": "V Fotografijah tapnite Deli → Video To Photo – Grab Frame ali odprite aplikacijo in izberite video.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+      },
+      {
+        "name": "Poiščite sličico",
+        "text": "Vlecite trak sličic, dokler ne pridete do pravega trenutka.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+      },
+      {
+        "name": "Shranite sličico",
+        "text": "Tapnite gumb za shranjevanje. Sličica se pojavi v pladnju.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Pogled izvoza z JPEG, PNG, HEIC in Datoteke, ZIP ali PDF"
+      },
+      {
+        "name": "Izvozite",
+        "text": "Izberite format in cilj: Fotografije, Datoteke ali Deli.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Meni Deli v iOS z datoteko ZIP s sličicami"
+      }
+    ]
+  },
+  "body_html": "<h2>Se datum ohrani?</h2><p>V iOS 27 Fotografije shranijo sličico z datumom videa. Po izvozu iz aplikacije preverite podatke o fotografiji, če vam je datum pomemben.</p><h2>Pogoste napake</h2><ul><li>Sličica v gibanju: izberite sosednjo.</li><li>Stisnjena kopija: uporabite izvirni video.</li></ul>",
+  "faq": [
+    {
+      "question": "Kam se shrani slika iz videa?",
+      "answer": "V Fotografije med nedavne ali v Datoteke, če to izberete."
+    },
+    {
+      "question": "Lahko shranim v PNG?",
+      "answer": "Da, v Video To Photo – Grab Frame. Fotografije v iOS 27 shranjujejo v HEIF ali JPG."
+    },
+    {
+      "question": "Potrebujem internet?",
+      "answer": "Ne. Vse poteka na iPhonu."
+    }
+  ],
+  "related": [
+    "slika-iz-videa-iphone",
+    "video-v-slike",
+    "video-v-jpg-png"
+  ]
+}

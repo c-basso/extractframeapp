@@ -1,0 +1,76 @@
+{
+  "priority": 9,
+  "translation_of": "video-frames-to-pdf",
+  "keyword": "video to pdf",
+  "keywords": "video to pdf, video to pdf gratis, video ke pdf, storyboard dari video",
+  "title": "Video ke PDF di iPhone: Storyboard, Panduan, Catatan",
+  "description": "Simpan frame dari video ke satu PDF di iPhone: untuk storyboard, panduan langkah demi langkah, catatan kuliah, atau laporan. Tanpa komputer.",
+  "h1": "Frame video ke satu PDF di iPhone",
+  "nav_title": "Video ke PDF",
+  "eyebrow": "video to pdf",
+  "card_title": "Frame video ke satu PDF",
+  "card_summary": "Storyboard, panduan, atau catatan dalam satu PDF, langsung dari video.",
+  "lead": "Kadang yang dibutuhkan bukan foto, tapi dokumen: langkah resep, panduan perakitan, slide kuliah, atau storyboard. Paling praktis jika frame-nya masuk ke satu PDF secara berurutan.",
+  "quick_answer": "Buka video di Video To Photo – Grab Frame, simpan frame penting, lalu ekspor ke PDF. Frame tersusun sesuai urutan waktu dalam satu file yang bisa dikirim atau dicetak.",
+  "published": "2026-10-01",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Untuk apa PDF dari video?</h2><table><thead><tr><th>Kegunaan</th><th>Contoh</th></tr></thead><tbody><tr><td>Panduan</td><td>Resep, merakit furnitur, tutorial aplikasi</td></tr><tr><td>Storyboard</td><td>Film, iklan, video media sosial</td></tr><tr><td>Catatan</td><td>Slide kuliah atau webinar</td></tr><tr><td>Laporan</td><td>Dokumentasi kerusakan, bug, atau pekerjaan</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p><p>App Foto menyimpan satu per satu dan tidak membuat PDF.</p>",
+  "steps": {
+    "heading": "Ekspor frame ke PDF",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka video",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+      },
+      {
+        "name": "Simpan frame penting",
+        "text": "Telusuri video dan simpan langkah atau adegannya. Sebagai proyek, bisa dilanjutkan nanti.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+      },
+      {
+        "name": "Periksa urutan",
+        "text": "Tinjau frame dan hapus yang tidak perlu.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Tampilan ekspor dengan JPEG, PNG, HEIC serta File, ZIP, atau PDF"
+      },
+      {
+        "name": "Ekspor ke PDF",
+        "text": "Pilih ekspor PDF lalu simpan ke File atau bagikan.",
+        "image": "screenshots/v2/5-share-780.webp",
+        "image_390": "/screenshots/v2/5-share-390.webp",
+        "image_alt": "Menu Bagikan iOS dengan file ZIP berisi frame"
+      }
+    ]
+  },
+  "body_html": "<h2>Tips</h2><ul><li>Satu langkah, satu frame: jangan simpan gambar yang hampir sama.</li><li>Untuk tutorial dari rekaman layar, teks harus terbaca: hindari frame yang sedang bergerak.</li><li>Jika PDF terlalu besar, kirim ZIP atau kurangi frame.</li></ul>",
+  "faq": [
+    {
+      "question": "Bisakah video diubah ke PDF?",
+      "answer": "Videonya tidak, tapi frame-nya bisa. Video To Photo – Grab Frame membuat satu PDF dari frame yang dipilih."
+    },
+    {
+      "question": "Perlu komputer?",
+      "answer": "Tidak. Semuanya di iPhone, tanpa internet."
+    },
+    {
+      "question": "Berapa frame yang muat dalam satu PDF?",
+      "answer": "Sebanyak yang Anda pilih. Dengan banyak frame, file bisa besar, jadi sebaiknya disaring."
+    }
+  ],
+  "related": [
+    "mengubah-video-menjadi-foto",
+    "video-ke-jpg-png",
+    "aplikasi-mengambil-foto-dari-video"
+  ]
+}

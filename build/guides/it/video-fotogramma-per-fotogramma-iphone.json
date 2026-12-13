@@ -1,0 +1,76 @@
+{
+  "priority": 6,
+  "translation_of": "frame-by-frame-video-iphone",
+  "keyword": "video fotogramma per fotogramma su iPhone",
+  "keywords": "video fotogramma per fotogramma su iPhone, vedere video fotogramma per fotogramma iphone, fermo immagine video iphone, avanzare video fotogramma iphone",
+  "title": "Vedere un video fotogramma per fotogramma su iPhone",
+  "description": "Come vedere un video fotogramma per fotogramma su iPhone per trovare il momento esatto (uno swing, un battito di ciglia, un gol) e salvarlo come foto.",
+  "h1": "Come vedere un video fotogramma per fotogramma su iPhone",
+  "nav_title": "Video fotogramma per fotogramma",
+  "eyebrow": "video fotogramma per fotogramma su iPhone",
+  "card_title": "Video fotogramma per fotogramma su iPhone",
+  "card_summary": "Trova il momento esatto in un video e salvalo come foto.",
+  "lead": "Controllare uno swing, un arrivo, un trick o un battito di ciglia non si fa con play e pausa. Bisogna scorrere il video quasi fotogramma per fotogramma. Ecco come su iPhone, e come salvare il fotogramma trovato.",
+  "quick_answer": "In Foto metti in pausa e scorri lentamente la striscia dei fotogrammi; da iOS 27 puoi poi salvare il fotogramma con «•••». Per raccogliere più momenti in un passaggio, apri il video in Video To Photo – Grab Frame, scorri la striscia guardando l'anteprima grande e cattura ogni momento.",
+  "published": "2026-09-30",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Fotogramma per fotogramma in Foto</h2><ol><li>Apri il video e metti in pausa.</li><li>Tocca la striscia dei fotogrammi in basso e scorri lentamente a sinistra o a destra.</li><li>Tieni il dito sulla striscia un momento per ingrandirla e avere più precisione.</li></ol><p>Trovato il momento su iOS 27 o successivi, tocca <strong>«•••»</strong> e salva il fotogramma come foto. Su iOS più vecchi resta solo lo <a href=\"/it/guides/screenshot-video-iphone-senza-perdere-qualita/\">screenshot, che perde qualità</a>, mentre con un'app puoi salvare più momenti su qualsiasi versione.</p><h2>Perché andare piano</h2><p>A 30 fps ogni fotogramma dura 33 ms; a 60 fps, 17 ms. Un battito di ciglia, il contatto con la palla o un'espressione cambiano in un paio di fotogrammi: tra una foto splendida e una sbagliata spesso c'è un solo fotogramma.</p>",
+  "steps": {
+    "heading": "Come scorrere un video e salvare il fotogramma giusto",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Apri il video nell'app",
+        "text": "Condividilo da Foto con Video To Photo – Grab Frame. Vedrai un'anteprima grande e la striscia dei fotogrammi.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+      },
+      {
+        "name": "Scorri lentamente la striscia",
+        "text": "Muovi il dito a piccoli passi guardando l'anteprima. Vai avanti e indietro intorno all'azione.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+      },
+      {
+        "name": "Cattura il fotogramma e i vicini",
+        "text": "Tocca cattura, spostati un poco e cattura ancora. Confronta nell'anteprima e tieni il migliore.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Anteprima del fotogramma con zoom"
+      },
+      {
+        "name": "Esporta il migliore",
+        "text": "Esporta in PNG o HEIC per conservare i dettagli per analisi, note di allenamento o social.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Schermata di esportazione con JPEG, PNG, HEIC e opzioni File, ZIP, PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>A cosa serve il fotogramma per fotogramma</h2><ul><li><strong>Sport</strong>: swing di golf o tennis, tecnica di corsa, salti. Salva le fasi chiave e fai un PDF per l'analisi.</li><li><strong>Bambini e animali</strong>: quel fotogramma in cui tutti guardano in camera.</li><li><strong>Tutorial e registrazioni dello schermo</strong>: fissa il passaggio esatto come immagine di riferimento.</li><li><strong>Rivedere un'azione</strong>: cosa è successo davvero all'arrivo.</li></ul><h2>Riprendi pensando a dopo</h2><p>Registrare a <strong>60 fps</strong> (Impostazioni → Fotocamera → Registra video) ti dà il doppio dei momenti e meno mosso in ogni fotogramma. Il rallentatore ancora di più. Vedi <a href=\"/it/guides/foto-da-video-alta-qualita/\">foto da video in alta qualità</a>.</p>",
+  "faq": [
+    {
+      "question": "L'app Foto permette di vedere un video fotogramma per fotogramma?",
+      "answer": "Non ci sono tasti per avanzare di un fotogramma, ma mettere in pausa e scorrere lentamente la striscia ci si avvicina molto. Da iOS 27 puoi poi salvare il fotogramma con «•••»."
+    },
+    {
+      "question": "Come salvo il fotogramma trovato?",
+      "answer": "Su iOS 27 con «•••» in Foto. Su qualsiasi versione apri il video in Video To Photo – Grab Frame, ritrova il momento, catturalo ed esportalo in JPG, PNG o HEIC."
+    },
+    {
+      "question": "Conviene registrare a 60 fps?",
+      "answer": "Sì: il doppio dei fotogrammi rispetto ai 30 fps e ognuno meno mosso, quindi è più facile trovare un momento nitido."
+    }
+  ],
+  "related": [
+    "foto-da-video-alta-qualita",
+    "estrarre-fotogrammi-da-video",
+    "estrarre-foto-da-video-iphone"
+  ]
+}

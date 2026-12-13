@@ -1,0 +1,76 @@
+{
+  "priority": 6,
+  "translation_of": "frame-by-frame-video-iphone",
+  "keyword": "video frame voor frame iPhone",
+  "keywords": "video frame voor frame iPhone, video frame by frame iphone, video beeld voor beeld afspelen iphone, iphone video vertragen frame",
+  "title": "Video frame voor frame bekijken op iPhone en frames bewaren",
+  "description": "Zo loop je op je iPhone frame voor frame door een video om het exacte moment te vinden (swing, knipoog, doelpunt) en bewaar je dat frame als scherpe foto.",
+  "h1": "Een video frame voor frame bekijken op iPhone",
+  "nav_title": "Frame voor frame (iPhone)",
+  "eyebrow": "video frame voor frame iPhone",
+  "card_title": "Video frame voor frame op iPhone",
+  "card_summary": "Het exacte moment in een video vinden en als foto bewaren.",
+  "lead": "Een swing, een doelpunt, een trick, een knipoog. Met afspelen en pauzeren zie je het niet; je moet vrijwel frame voor frame door de video. Zo doe je dat op iPhone, en zo bewaar je het frame.",
+  "quick_answer": "Pauzeer in Foto's en schuif langzaam over de framestrook. Op iOS 27 bewaar je het frame daarna via •••. Wil je meerdere momenten verzamelen, schuif dan in Video To Photo – Grab Frame met een grote voorbeeldweergave en bewaar elk moment.",
+  "published": "2026-09-30",
+  "screenshot": {
+    "src": "screenshots/v2/1-cover-780.webp",
+    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "hide_in_article": true
+  },
+  "intro_html": "<h2>Frame voor frame in de Foto's-app</h2><ol><li>Open de video en pauzeer.</li><li>Raak de framestrook onderaan aan en schuif langzaam naar links of rechts.</li><li>Houd de strook even vast om in te zoomen en nauwkeuriger te schuiven.</li></ol><p>Op iOS 27 of later tik je op <strong>•••</strong> om het gevonden frame als foto te bewaren. Op oudere iOS heb je alleen <a href=\"/nl/guides/screenshot-video-iphone-zonder-kwaliteitsverlies/\">een screenshot met kwaliteitsverlies</a>; met een app bewaar je op elke versie meerdere momenten.</p><h2>Waarom langzaam schuiven?</h2><p>Bij 30 fps duurt een frame 33 milliseconden, bij 60 fps 17. Een knipoog, het moment dat de bal geraakt wordt of een gezichtsuitdrukking verandert binnen twee frames. Het verschil tussen de beste foto en een mislukte is vaak één frame.</p>",
+  "steps": {
+    "heading": "Frame voor frame zoeken en het juiste frame bewaren",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open de video in de app",
+        "text": "Deel hem vanuit Foto's met Video To Photo – Grab Frame. Je ziet een grote voorbeeldweergave en de framestrook.",
+        "image": "screenshots/v2/1-cover-780.webp",
+        "image_390": "/screenshots/v2/1-cover-390.webp",
+        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+      },
+      {
+        "name": "Schuif langzaam",
+        "text": "Beweeg je vinger in kleine stapjes en kijk naar de voorbeeldweergave. Ga heen en weer rond de beweging.",
+        "image": "screenshots/v2/2-choose-780.webp",
+        "image_390": "/screenshots/v2/2-choose-390.webp",
+        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+      },
+      {
+        "name": "Bewaar ook de buren",
+        "text": "Tik op bewaren, schuif een beetje en bewaar opnieuw. Vergelijk ze en houd de beste.",
+        "image": "screenshots/v2/3-preview-780.webp",
+        "image_390": "/screenshots/v2/3-preview-390.webp",
+        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+      },
+      {
+        "name": "Exporteer de beste",
+        "text": "Exporteer als PNG of HEIC om de details te behouden, voor analyse, trainingsnotities of social media.",
+        "image": "screenshots/v2/4-export-780.webp",
+        "image_390": "/screenshots/v2/4-export-390.webp",
+        "image_alt": "Exportscherm met JPEG, PNG, HEIC en bestanden, ZIP of PDF"
+      }
+    ]
+  },
+  "body_html": "<h2>Wanneer frame voor frame handig is</h2><ul><li><strong>Sport</strong>: golf- en tennisswing, techniek, sprongen. Bewaar de sleutelframes en bekijk ze als PDF.</li><li><strong>Kinderen en huisdieren</strong>: dat ene frame waarop iedereen in de camera kijkt.</li><li><strong>Tutorials en schermopnames</strong>: één stap als referentiebeeld.</li><li><strong>Twijfelgevallen</strong>: wat gebeurde er echt bij dat doelpunt?</li></ul><h2>Film zo dat het later makkelijk is</h2><p>Film op <strong>60 fps</strong> (Instellingen → Camera → Video-opname): dubbel zoveel momenten en minder bewegingsonscherpte per frame. Slow motion geeft er nog meer. Zie ook <a href=\"/nl/guides/scherpe-foto-uit-video/\">een scherpe foto uit een video halen</a>.</p>",
+  "faq": [
+    {
+      "question": "Kan ik in de Foto's-app frame voor frame door een video?",
+      "answer": "Er is geen knop voor één frame, maar door te pauzeren en langzaam over de strook te schuiven kom je er heel dicht bij. Op iOS 27 bewaar je dat frame via •••."
+    },
+    {
+      "question": "Hoe bewaar ik het frame dat ik gevonden heb?",
+      "answer": "Op iOS 27 via ••• in Foto's. Op elke versie zoek je hetzelfde moment in Video To Photo – Grab Frame, bewaar je het en exporteer je als JPG, PNG of HEIC."
+    },
+    {
+      "question": "Moet ik op 60 fps filmen?",
+      "answer": "Ja. Je krijgt twee keer zoveel frames als bij 30 fps en elk frame is minder wazig, dus je vindt makkelijker een scherp moment."
+    }
+  ],
+  "related": [
+    "scherpe-foto-uit-video",
+    "frames-uit-video-halen",
+    "foto-uit-video-halen-iphone"
+  ]
+}
