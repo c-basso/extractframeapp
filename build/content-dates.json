@@ -1,2297 +1,2297 @@
 {
   "pages": {
     "guide:bg:kachestvena-snimka-ot-video": {
-      "hash": "72c88c467f6d3e19f6ab5cf6acbe2fd0a9e4034a",
+      "hash": "5a028f5aca360f046604bdecd8d96f0becdaa896",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:prilozhenie-snimka-ot-video": {
-      "hash": "6d48325313debc678dcf7780e5ad3976ae25f53f",
+      "hash": "36ee09c5f230d07f8acc34f20965c8ee5fb60070",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:skrijnshot-na-video-iphone": {
-      "hash": "9292921b9e0bd30990fb4770ed7afaa580969168",
+      "hash": "6694ada07fe36fbc945cd339905e82b895491306",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:snimka-ot-video-iphone": {
-      "hash": "8419f9b2713d502f04d5355267fc452844d11eb2",
+      "hash": "72904f69ff9c910a07b69ca9e0a27ee75a65170a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:video-kadar-po-kadar-iphone": {
-      "hash": "fa536f5c48633a6db728a532b99d6cc6be00b491",
+      "hash": "d6c96e506a21fd00c6baa2655cf1b0ff3555d988",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:video-v-jpg-png": {
-      "hash": "501327a4d585b265d551dffd6a5105907ccb41fb",
+      "hash": "0396f7b8437f49c273b867d1ba9dd33c3f8415d5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:video-v-pdf": {
-      "hash": "f6036a9a4503da02cf66441cdb9808c59fa32231",
+      "hash": "40c84f79238229933291f619545081ea3ee37b6a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:video-v-snimki": {
-      "hash": "4220ea1995639eed29adc4b6e894eb3e12b415f0",
+      "hash": "345cf9867626d03d0557bfb6c76e637102b2d17f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:youtube-thumbnail-ot-video": {
-      "hash": "ec03a52f3ea1ec1014a679e170ca828c6641f96f",
+      "hash": "90adb1f94dd316e399b33c52f4032380506dcf79",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bg:zapazvane-na-snimka-ot-video": {
-      "hash": "be384e8c5c1ca98145776698f192f65bf70a31fd",
+      "hash": "420eb31bf80ddabcf00ebc31547b10854f33ba16",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:frame-by-frame-video-iphone": {
-      "hash": "7fba62d28ec454865323a9801788a991fb83d2b0",
+      "hash": "f909fe1f75d756f64a45a7cd6056a68962abbaa2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-screenshot-iphone": {
-      "hash": "929003e3a10eb885e9b42044eab3757c48547e4d",
+      "hash": "7f4c8146fda7bc8e0db2b92036d9670be618da4c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-theke-chobi-app": {
-      "hash": "42b56aaa6119c323a0919d19de7599f87086e779",
+      "hash": "c61ebfed8f08ebf5463d02e8ae2ceee06fbea6d8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-theke-chobi-iphone": {
-      "hash": "fe969119dddbcb588738da79f91db8c4390fdd9f",
+      "hash": "ce5a2d22ce5ee22c9bcb8fa0d72ef50ac85756d4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-theke-chobi-tolar-niyom": {
-      "hash": "8a0fc4b5c7d5f668fc96ffcf03b9d8ab9362f28d",
+      "hash": "8d98b0e9900d66e8a98b35cdf5a05dfacdc7d69f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-theke-hd-chobi": {
-      "hash": "fb1b96d98818b88e97956dec976e8c66b74b28de",
+      "hash": "6516d828527e8507c47f6a0c62ad421c07e91887",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-theke-onek-chobi": {
-      "hash": "dd13fbb0d2b2786b0e19af0539ffb1e11abc6583",
+      "hash": "61082860adda94601d9d46c7fc916aab2ba722e6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-to-jpg-png": {
-      "hash": "530b89f138de316b8e8fa5b52e16749facecc29e",
+      "hash": "52eca5c3139f148279a6492f81b71f200da08f71",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:video-to-pdf": {
-      "hash": "2b9748384d9ddfd37fcad0583e66f813f510572d",
+      "hash": "a25403b1e6380747681279e28327fc5943b2fc31",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:bn:youtube-thumbnail-video-theke": {
-      "hash": "56ca4a5611e9c84efef5f911eab7c9447a2727b3",
+      "hash": "032d1ef28982cf9dd22f50888dcda07da64610a9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:app-foto-dun-video": {
-      "hash": "dfc3aad2bd0607472a9a0be829c3db181c85503b",
+      "hash": "e526e97d077d05f6152958daa3c04f30615a9257",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:captura-pantalla-video-iphone": {
-      "hash": "828fa64e175e0bc93b8ae06a6c52f09a1f8c1ba1",
+      "hash": "279b521217a8c40911be1dad97d7cef96e29f621",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:desar-foto-dun-video": {
-      "hash": "192d8a74cfd2bd1efbc7b3fe174707bfa2abe01c",
+      "hash": "acdce106c57ff8712ced961c567d34eb748bc7fd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:foto-nitida-dun-video": {
-      "hash": "d434606bd0c284cfc8a35d73e7f22870d8703d28",
+      "hash": "d741ececb43059d4dc7fd95925a3daa4b0e4b4b1",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:miniatura-youtube-dun-video": {
-      "hash": "6b3ed63553466e475c4719f8fdf52e1638efb63a",
+      "hash": "a37f0d2738db716bed5338659e131b5db10e6760",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:treure-foto-dun-video-iphone": {
-      "hash": "d9ef6235a5bfa61c9e3e9939164fea9b8ed85499",
+      "hash": "b4b0690dddbf478c0e5a0cb8b98cac515502e26d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:video-a-fotogrames": {
-      "hash": "b1f68e4d431d178ebc6ba5bc6c2fd6d9fdbc4607",
+      "hash": "f992f7486530089b9a31c1ddc9d3bd0572db8223",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:video-a-jpg-png": {
-      "hash": "aacaebfabf4525ddeaa7d7771094e8ad9426ccdf",
+      "hash": "8be515e66dbedbfcf69a98309e1b8d3923f05e5a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:video-a-pdf": {
-      "hash": "56826f56d4f01071e486764eea5a9312b3f61fd1",
+      "hash": "5d865877abddee895ab3e096b4577e2cb5c0bc41",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ca:video-fotograma-a-fotograma-iphone": {
-      "hash": "656ddf49887bb94be0c53ca960bad0459630fb10",
+      "hash": "1517876116f6c8d739f9fc0bb0d416007dfce018",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:aplikace-fotka-z-videa": {
-      "hash": "d5ab60ae8a2ad7167ac2f01fede770ab3ea21cee",
+      "hash": "430dd7b32f1ea7bf4540dc57aba2a9250b18d794",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:jak-udelat-fotku-z-videa-iphone": {
-      "hash": "ae0bd78cdf10a7ae44e01c83165c6e2adff8b76f",
+      "hash": "d19eb549d28f6ce6a645a2170fc28677a226eda0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:kvalitni-fotka-z-videa": {
-      "hash": "56ac96f05241df7cb2a17a75239a38c0c80bc8a9",
+      "hash": "72aa1d1efbe2892b4657389d20fac900db5e5be5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:nahledovy-obrazek-youtube": {
-      "hash": "4f787f998c0633314ba7eaa9664e5f504638d08a",
+      "hash": "b2e5970556a1b0fcb2c16081aa26826dd198029e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:screenshot-videa-iphone-bez-ztraty-kvality": {
-      "hash": "57a220acea5eb8c940851b9a17e832e56ba9900e",
+      "hash": "7c4fdd13f4db37d409ff2ab3cbae279050679da7",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:snimky-z-videa": {
-      "hash": "faf4d116ce360aeef8488dd9e8de745787b133b8",
+      "hash": "f58ab9bbe9ca3eeb3121d722c5c7bdbbd788d9b0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:ulozit-snimek-z-videa-iphone": {
-      "hash": "48362eeb8637a64c040cd5d8c3d7fda86a7f4b42",
+      "hash": "c206fb95cd599924ae0491d00a114d84070f4e64",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:video-do-pdf": {
-      "hash": "7637105d6579cf22222d7bd6b7c1f915aa26debd",
+      "hash": "89550e55195d0b2be5d03f649749111b0aa40292",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:video-na-jpg-png": {
-      "hash": "ce2818ce59725695fd3aae5567296622e64899ee",
+      "hash": "dcdd6a20f3c522abf7af2200c4e745f7177f8ba5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:cs:video-snimek-po-snimku-iphone": {
-      "hash": "49a60566de2ee3e43e8eae603b1a34bfd67df0cf",
+      "hash": "7a2d97605db8e9b2ff5536a5b0db1102d3ee1d1d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:app-billede-fra-video": {
-      "hash": "c9fe95d5c64eae73b57a46fb81ba74a3f47d856c",
+      "hash": "ab8bf87458f871e91673f8d722ca4212196ef2b2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:billede-fra-video-iphone": {
-      "hash": "52d5d448367cf1829480ca178becad79cf705889",
+      "hash": "9a10da09e1fc18fdc44685139f4ba1686b22b755",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:billeder-fra-video": {
-      "hash": "40e298d842bcf5e545b94a48142ec052e19e7ea6",
+      "hash": "38c167ad4415139d56cea8bf8d35a219e71c239e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:gem-billede-fra-video-iphone": {
-      "hash": "10728a531d1a10d3ea8ece5d9b90e9f5673ac56e",
+      "hash": "0b226fa08413206421d297378f6612f34a2a3831",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:skaermbillede-af-video-iphone": {
-      "hash": "e0c66801181a59f40e622b2bc8c94b955c2b8a1f",
+      "hash": "78021f4df8df9200952de4748d4cd1e0c13e1f99",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:skarpt-billede-fra-video": {
-      "hash": "3090d983321824d9fd203af6d26000de85355d64",
+      "hash": "7c6da582a4b372a8935cd735e8c70b93dbea9c92",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:video-billede-for-billede-iphone": {
-      "hash": "5506d8ec6929e3f98f448909d75093a4663a7a3c",
+      "hash": "2195bfa9b5cce7c0c27bd0754da6236e6ff92289",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:video-til-jpg-png": {
-      "hash": "993086ae47f394e25691a8a78315f041684a512a",
+      "hash": "0f0d71b644c398212a640e95da93468cb66e907f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:video-til-pdf": {
-      "hash": "18a59e338775982e81e28280ba2c52306fd03d6a",
+      "hash": "2118ffb73e8a3cfb61ed8cc12af6f7b7a4d2c13a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:da:youtube-thumbnail-fra-video": {
-      "hash": "480f3d88c1955e93dafbc2e0a3197731bdaa6181",
+      "hash": "8a7e154eec35dd13e5d91640ce1f4f69ca887ac5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:de:app-foto-aus-video": {
-      "hash": "1526cac9afc5f8ad8568e2783a0de7268688ea71",
+      "hash": "b947cafb53feee959a009bce55b38386e932fa9f",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:bilder-aus-video-extrahieren": {
-      "hash": "2b58cc5dd70c81c4e3ad263519907ac8712bebcf",
+      "hash": "97c7baecfbef6cc3e130ac2ce78eba80cf4bcd33",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:foto-aus-video-gute-qualitaet": {
-      "hash": "0ee2675775c5f1506304d7e7042f2af942c47140",
+      "hash": "8f0b384bfd7add391df30e1d6e4a8433dba2dddc",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:foto-aus-video-iphone": {
-      "hash": "8edc38cf0a44a2836356f4e708908bb778e1ccd3",
+      "hash": "ba53c64d7b6eaf27ecd4ceb61175e9769df5a01f",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:screenshot-video-iphone-ohne-qualitaetsverlust": {
-      "hash": "39c6d905593ccf93e8cf8574a00e7323b2c6fdac",
+      "hash": "f77f0952ebc1c745faa388c7b1361e6b632a2c15",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:standbild-aus-video-speichern-iphone": {
-      "hash": "c2eb4961e73d81aeae14c5b620358617b00b277e",
+      "hash": "e45477415016920a36babd15acc85bf279edbd83",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:thumbnail-aus-video-erstellen": {
-      "hash": "72585658526638754cb4d449afb0e5868a5f6ccc",
+      "hash": "feac76dff5ccad498cc0aadda21b21d714f8791b",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:video-bild-fuer-bild-iphone": {
-      "hash": "ec73bc908e0a099ba5210e849c14d1bfffc2beee",
+      "hash": "c9e5f2fc76489d6e0c65b9daa69644765bf06b44",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:video-in-jpg-umwandeln": {
-      "hash": "dba5f9a986c9f3266e635e156c1e1efd326d3b61",
+      "hash": "8fb474b7ad869a08398760e0d449c882dfa91701",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:de:video-in-pdf-umwandeln": {
-      "hash": "2ca3de63d74f24939ef09a12422b3893b5e14d9b",
+      "hash": "a2ad86203bf50e6f7075a52b1fab4fbb780f42f8",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:el:apothikeusi-kare-apo-video-iphone": {
-      "hash": "ef7967428f1cebcb2008125dc2b9a7e519fac340",
+      "hash": "625f6891096d74a65a6d9f8da1633694f9598675",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:efarmogi-fotografia-apo-video": {
-      "hash": "8eb2c53ca83b8c52a30d847557cc77de09efc0e1",
+      "hash": "4d487914a8837c9beb7509863b39248fc4c2dce1",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:fotografia-apo-video-iphone": {
-      "hash": "181b4ee9fae8ac5862d91868d95310caef3f4395",
+      "hash": "a7281a6747aedd172ab55216d3f25000a84c1842",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:kare-apo-video": {
-      "hash": "00242bccdcec4ed3e610d92280a2403bf46b667a",
+      "hash": "db6565dae13472a9d2308cef4c7380557cbd62e4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:kathari-fotografia-apo-video": {
-      "hash": "2be9dfe499b91377375f6c8359e2cef250361500",
+      "hash": "b5f48261c27589a79d0e184db14b9623b1ad110d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:metatropi-video-se-jpg": {
-      "hash": "5e1831d46c5f18f436295e758cd79344ba80a395",
+      "hash": "0bb4f00343db5f5d8357670d23a2e89b235cdbbd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:screenshot-video-iphone-xoris-apoleia-poiotitas": {
-      "hash": "95036825ebc82f7dcb64bc3f2a7110f45dac6186",
+      "hash": "b8fb1fc3bfd4ae6e16f2e8d25f58c9135e47a5d0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:video-kare-kare-iphone": {
-      "hash": "f45c1e253ae83f397656f182ae0b930b21ae6a1f",
+      "hash": "aa86f0a33e0c3cd6a71a2fb06ddb4e66e61fd6b3",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:video-se-pdf": {
-      "hash": "5b7b4f3b6349ceb61b6de34005d7e34db9cdf7b5",
+      "hash": "089f2eb3790d3cf9f9c44b4ad71d6ab34c2c8cba",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:el:youtube-thumbnail-apo-video": {
-      "hash": "3362fee2643bd12e3dd928e22450a2af77cce553",
+      "hash": "4c3d565199ea032e547a30e8e989e6e818761537",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:en:clear-high-quality-picture-from-video": {
-      "hash": "f3aa9f2cc64b1dcc73face22e53f4e6cfe00971d",
+      "hash": "d582a514102a5ff317112373ba4beab50f1284f3",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:convert-live-photos-to-still-images": {
-      "hash": "d9146a9e47cf961f4498edacefd44cb2be975f9d",
+      "hash": "beede9bd821f4bd77da658e5a3aff5c7784b0351",
       "date": "2026-12-13",
       "published": "2026-06-22"
     },
     "guide:en:extract-multiple-frames-from-video": {
-      "hash": "e899e7607ffc5ca2070883df8a8e6a713d82408e",
+      "hash": "e5387c443dd797cffc1a828510a5eac179ed7310",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:frame-by-frame-video-iphone": {
-      "hash": "b3e2420c9b49906986c1977738b7fea3e193e39a",
+      "hash": "17c8892e0dda032a5a4476ccc8df5d42c2862521",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:frame-grabber-app-iphone": {
-      "hash": "8d5a3bed48c289d968587b6149e75ac369ffaa97",
+      "hash": "1f6731a64ff6dd451cd56f00b37c61e72ebd5cef",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:heic-vs-jpg-exporting-frames": {
-      "hash": "02290989384dc2df189da4b5d94b76bdcef00f45",
+      "hash": "835019d200ba97f29aaf39e432ee5623ab944f4c",
       "date": "2026-12-13",
       "published": "2026-06-20"
     },
     "guide:en:how-to-get-a-picture-from-a-video-on-iphone": {
-      "hash": "068812a26b9d52f71ef79f1499fcb3187f9d57a9",
+      "hash": "c66ad2c3654f47bb5f6494b225c715e37e9089ac",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:make-thumbnail-from-video-iphone": {
-      "hash": "6cbd0ae0019a1d3f016a6d3a502d62e2cb1ee21a",
+      "hash": "0d0f15fe84bf8b203c5840c350866c7c1f649cbf",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:save-frame-from-video-iphone": {
-      "hash": "9fa973501d317ab21aa7e6c86d1b4115ce091cc4",
+      "hash": "2bd1bf43a83b23b994e13c6608859406fe2e208e",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:save-still-image-from-video": {
-      "hash": "df8dfacf51d5735d42f88fb0b1d378d697be0b62",
+      "hash": "9512b7d25b97375be9518acbc3454684e3c3d1f9",
       "date": "2026-12-13",
       "published": "2026-06-18"
     },
     "guide:en:screenshot-video-iphone-without-losing-quality": {
-      "hash": "4653b0d2489dfe18dffb8ca816d847da26938ddc",
+      "hash": "60f89e84ab215044e5e0b142966d30a496b582a2",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:video-frames-to-pdf": {
-      "hash": "3d4159d09a34f89ffc471c79840bfbd8ec56bb67",
+      "hash": "4b9bc58ab4306de34277bfb05ecdf7d5d37b19a3",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:en:video-to-jpg-png-heic-iphone": {
-      "hash": "95e6c9db213d689e7b1c2ea87a86cc61d761dd4b",
+      "hash": "b51a05bfe23e2191c482cebf12fa1376a1feca35",
       "date": "2026-12-13",
       "published": "2026-09-28"
     },
     "guide:es:app-para-sacar-fotos-de-videos": {
-      "hash": "77b91c9c3a6086d8f35c59c19739870abf12729b",
+      "hash": "15484b78d4390dfb325120e7eca44fa26f877724",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:captura-de-video-iphone-sin-perder-calidad": {
-      "hash": "c39f9783a39daf39bc9c0ae6b3e5f2e6990f8717",
+      "hash": "edd42f77c13a1ca247517b85c1232ca4f186c4ed",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:como-sacar-una-foto-de-un-video-en-iphone": {
-      "hash": "ff9fca7c9845ae4c828ba74fd26d9edaa8ccea80",
+      "hash": "d82eb5ee91be088916addfab201e8ec587864e6a",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:convertir-video-a-jpg-png": {
-      "hash": "b2d59700275c75ba907a43b20696e316707267ca",
+      "hash": "4459d1a5c77b1374d423ec3bb771ec354d334101",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:extraer-fotogramas-de-un-video": {
-      "hash": "b33266cef5cf0c32e3aa9d48e24efc7f5c3a2a29",
+      "hash": "89b7ab1d733dac50e8415add21bef20171703ae0",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:foto-de-un-video-en-buena-calidad": {
-      "hash": "e32ee231685c923527365764386fba6ec88e5ed8",
+      "hash": "5ba6d63604242852e95aa1512f453c54889329ac",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:guardar-fotograma-de-un-video-iphone": {
-      "hash": "c43351a89e6bd391a87c8a84e9d94b55378bd2e8",
+      "hash": "486e69031f9df4f2fe216cba84b91f033001acab",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:portada-miniatura-de-un-video-iphone": {
-      "hash": "e0a8a61f5b70fdd3383e651accff94d0f0745f75",
+      "hash": "f489f5ac6adc6ffedefe172d91304ba221bafa9c",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:video-a-pdf": {
-      "hash": "759135abcf87b3ac76742c9a2e134bd978b3d12d",
+      "hash": "1a90f280c60f14dd0a52eeb06a8213a563833532",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:es:video-fotograma-a-fotograma-iphone": {
-      "hash": "f540116bd4536285008e6cb7a9a188819ba13db5",
+      "hash": "52785d5db233eaf49bd0ea5e5f0f92bcd1075201",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fi:kuva-videosta-iphone": {
-      "hash": "01407203ad8a9c99f36953192e4c32d88cd453ee",
+      "hash": "51cbf30fc0c515d4436c2dd6cf374afcd5903180",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:kuvia-videosta": {
-      "hash": "f82cfca4d9fd670aafeb954dd870bfa8a1b5a938",
+      "hash": "aafb3c9fffc55722f798727b3bd6149595d2cb12",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:nayttokuva-videosta-iphone": {
-      "hash": "ef4c79296deece117b78cce4b4718e0e5104c0f3",
+      "hash": "19c491d5ff2ba52ef3826da7f084e936d5218005",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:sovellus-kuva-videosta": {
-      "hash": "f3e2daff18c61e0585f17dbbb003a8ff43794ce4",
+      "hash": "11c2b53bcf75b5277015b678a3dae33bb0333b17",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:still-kuva-videosta-iphone": {
-      "hash": "8d1fe09b8ab85ef8fc5b88469c7308644086f984",
+      "hash": "44b5d26c3838c36cf8348c29b5c83a0f2a384f12",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:tarkka-kuva-videosta": {
-      "hash": "05ff46ab5f8ce6ce2cc1937036d33aa00044620d",
+      "hash": "855a94b94cb278f35bdae086c48ab5d99f2c9535",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:video-jpg-png": {
-      "hash": "8e7b343e9794c93c52acd0db7ec9a49fdf5d4d9f",
+      "hash": "e4021b13ca9119b58162688b56761aaf328fc420",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:video-kuva-kuvalta-iphone": {
-      "hash": "2222682982172604497f288fdc588fc213a80b6f",
+      "hash": "8f604aa497ef5b1218d1a8e588607e99b2418711",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:video-pdf": {
-      "hash": "e99b83d8412738c5773c1b29d9454126b62b562b",
+      "hash": "df05bb5fb6f99ceceb95d522b3c9a7db9fb8d389",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fi:youtube-thumbnail-videosta": {
-      "hash": "55a1015970b374b262b3c06b2c579bcc7b8e5d15",
+      "hash": "4d9090db5c8ca30306a128360658908075592557",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:app-para-kumuha-ng-picture-sa-video": {
-      "hash": "32f47547a9dd2e6b8b2e7d528fb50585aca1188e",
+      "hash": "a54c9cbcbd4b3db3ffb6f2ccc816ce7434dbdc19",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:i-save-ang-frame-ng-video-iphone": {
-      "hash": "dbb21db33a34bd71770a2e159e8e95959727c48c",
+      "hash": "6ae36f40d69bb6c19df8557b6aa73b68df793ef2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:malinaw-na-picture-mula-sa-video": {
-      "hash": "5cff6fe183e20950588fea5ec19949c87d25355d",
+      "hash": "99ce1658fc11937efb23ec201b0c0e4c39f8cef5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:maraming-frame-mula-sa-video": {
-      "hash": "23ef2f2f779ced0e100086c44819775b426c1a79",
+      "hash": "cec2b991b961d9c597693e8eed88797b6fb5d420",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:paano-kumuha-ng-picture-sa-video-iphone": {
-      "hash": "cc7fda184ee71b00a5c0db694f18b2f1bd04776c",
+      "hash": "9f9e831fefc4b2b186bbad270213148d2763df89",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:paano-mag-screenshot-ng-video-sa-iphone": {
-      "hash": "b1212478ed0292f17ddd4351d2e474d9d6756216",
+      "hash": "05b6a2664b5c2bc57c23b9ba17901689ed025930",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:video-frame-by-frame-iphone": {
-      "hash": "0339a853d1b8a0aacd2ba63f78996ac2d134f4ed",
+      "hash": "68376c9b716a34fe1f3bf3860cbb2f9e1e04b20d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:video-to-jpg-png": {
-      "hash": "3290bb9629080c51343707718994443f6082db6b",
+      "hash": "daaf205b3d65d973d915ff596c0e00550d0241a8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:video-to-pdf": {
-      "hash": "5b688cd7f0b9de8d48e42e27609cbcf176eb578f",
+      "hash": "b1e05d7d2ea90641c92d1c2294d49d63ac53814f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fil:youtube-thumbnail-mula-sa-video": {
-      "hash": "47211db531fdc20c085d667a7dea364c5c5d29d8",
+      "hash": "77fc6b9dffa311fdc97efce398b468f966e2b110",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:fr:application-extraire-photo-video": {
-      "hash": "8b4a0b221c8455c1dd8dbe94eee9a860f944b993",
+      "hash": "a18a4f2a5d1fa4f006717610da0874353de7fa22",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:capture-ecran-video-iphone-sans-perte": {
-      "hash": "4b490fa1fe9b452376871b7b8710bf236ec48190",
+      "hash": "4b1ffd20322a77d38a7a58f34eba6267c9315371",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:convertir-video-en-jpg-png": {
-      "hash": "c85cd9d366d155b2194d84cac6605e1a7f0ed4f3",
+      "hash": "6e516b97fba333cf38c0ff9a42d1e0a8bc601ce3",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:enregistrer-une-image-d-une-video-iphone": {
-      "hash": "694aa3dc261f6a87cb9a2be6ab07e137cc781ca8",
+      "hash": "af67b7e57af8f8718f97a71ac8271f4feb2b76cc",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:extraire-toutes-les-images-d-une-video": {
-      "hash": "8b130129c22744322c0206763bba2f210e671135",
+      "hash": "be6d031f041d70136892149fcfcd682ecf588221",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:extraire-une-photo-d-une-video-iphone": {
-      "hash": "e9432431d49241d959da44e8af253cacfcd067e8",
+      "hash": "e3754b11bc4e68f719adab0538b43af0a8211654",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:miniature-video-youtube-iphone": {
-      "hash": "e67f8b8fe95117a7eccbf5105abe7c0868972aed",
+      "hash": "8d1712b4a495831b438dae0b672db21895f1c9b8",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:photo-de-qualite-depuis-une-video": {
-      "hash": "6accfac1df0a8690e47ef8f9d1ee06073b350082",
+      "hash": "f936062149d4cd13bd85d5d13a931957376ae781",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:video-en-pdf": {
-      "hash": "874c931f29ca9a6e429c51d736b729d7b0a1bd06",
+      "hash": "55f7f0b847de2152df9387ef194a10645e6658f7",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:fr:video-image-par-image-iphone": {
-      "hash": "e85290ee06379dbd3f567d908210254a2db5dcb7",
+      "hash": "877e19b2707508b925f7d10ef6b571900c811ba8",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:he:aplikatzia-tmuna-mesirton": {
-      "hash": "7b568184a4e9792e46d17ff40bb2195ddd0b3fc9",
+      "hash": "c591a9c82997aeb184eb87fca1d95e5d173438bf",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:eich-lehotzi-tmuna-mesirton-iphone": {
-      "hash": "ac685f1e4d7f45f9c94bea39e3442022258ecf75",
+      "hash": "6a2c3d8e0f93c27127129220d4f0422e613313ba",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:hamarat-video-le-jpg": {
-      "hash": "2748bb16a703ab903a5a9ef3448d4ef2d720a7b4",
+      "hash": "231a5cd5e59b312200bd7d9229d8253dc813a5de",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:hamarat-video-le-pdf": {
-      "hash": "f37ad397f5a78fb1e1674ebe2ad1d4b5fe2c7dad",
+      "hash": "28754c9b471b8d741920ace641cbee1057becabb",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:pirok-sirton-letmunot": {
-      "hash": "64609da87920f659eb1173067255f9b8cbce8471",
+      "hash": "e6b82d4feda722658331973f76ea82cb1879b49c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:shmirat-frame-mesirton-iphone": {
-      "hash": "cee2a1fe28d8e1b773bbce67d6fd87fa3dbbb56b",
+      "hash": "f581743435fd1a53cd2a8291b9d98470491c83b4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:sirton-frame-frame-iphone": {
-      "hash": "c3653e96bba511bd23e60d8f95f4ef3ad1c8d77c",
+      "hash": "e8c848067dde0e038f55895cd9fdb294174ba2d1",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:thumbnail-youtube-mesirton": {
-      "hash": "2e43a659de10b883ec1a12104113d3930493b105",
+      "hash": "b94fe39fb0304e90f459ce051ec52be6f71e99ad",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:tmuna-chada-mesirton": {
-      "hash": "9e279c453007be5aaa48c6d7f1ae3c64fb19824b",
+      "hash": "14debe4d626bd5661cfc123b9ff6585d8ed2cacd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:he:tzilum-masach-mesirton-iphone": {
-      "hash": "fbd16145b4b70115630c350e5c4825bbd6bf2f73",
+      "hash": "b9968afa05376915f3249bcdb1f9ede199d879f2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:frame-by-frame-video-iphone": {
-      "hash": "fa3217fb13cdc768499d2c3eb90a07720fc4b46a",
+      "hash": "1314c93be001384b29c1119a90acec094c6705fc",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-ka-screenshot-iphone": {
-      "hash": "bb817744f31a243c7de3e0846e758134e951219a",
+      "hash": "b69d930b85c1550febf5d7bcfaff1c3c7815e2a9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-se-hd-photo": {
-      "hash": "1bb40f227e432ce23338515c354871377c5d16b9",
+      "hash": "ffba18bacc1f584d6a1d165ae3ea6d8ec23b50cc",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-se-image-frames": {
-      "hash": "17b24d4fff5d923691f47efc256bf8b6f1cea9fb",
+      "hash": "998c433c89ca8106664a1943b00bb654e75a629d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-se-photo-kaise-nikale-iphone": {
-      "hash": "87e6c6e749349e9d6d48deff0750852ff580fb48",
+      "hash": "94f41256ea2b5d7b763ab915699509da26e93cd7",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-se-photo-nikalne-wala-app": {
-      "hash": "9504e80eb132d39aa3c511b3a04c99a3685a8bb0",
+      "hash": "b6667230adef9b4e7646ce45ac9ab9d744bb5e2e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-se-photo-save-kare": {
-      "hash": "a3a4db83998f6dedb96aa4823cee55a4d348977f",
+      "hash": "131734d12a8a21257f18b3017c46bd3c8abeab5b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-to-jpg-png": {
-      "hash": "c7e5eb13b48b8a579e48aea59942e376f997a34e",
+      "hash": "ec900bf1853ae9133910b687ced35f35f7d67ac8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:video-to-pdf": {
-      "hash": "b614887b23e3dbdd7e7f0ae95fd28dfcfcea8dc6",
+      "hash": "a171d7b6bd18e8c2247f7830d72d44afea8779ca",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hi:youtube-thumbnail-video-se": {
-      "hash": "a91d30985897da109b0aa631609be6b864fb698d",
+      "hash": "c104fc21b61a4dbe945dd79a4501b286ac842418",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:aplikacija-slika-iz-videa": {
-      "hash": "28e6372549e9ea1b32953d54f14f03a4e3c4331e",
+      "hash": "4e308251f4259e0e2917029ce07ec83d33f67f8d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:kako-izvuci-sliku-iz-videa-iphone": {
-      "hash": "14bbbc79e3ec42f50b2d0a9151be97070cdb6da8",
+      "hash": "666932fc7d754e8db31ea6780fcfe1f70ad217b6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:kvalitetna-slika-iz-videa": {
-      "hash": "5df7e81866c5cbb04ab7e87457731a9b2245f76c",
+      "hash": "7119feb687457e714e46fa945c96bf5e97f251a2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:snimka-zaslona-videa-iphone": {
-      "hash": "0ea54cac029b27b43fe512e92493776590b4ed3a",
+      "hash": "ff9da0188d0f0823a0e3a4bd4ba62a6b5a6c7687",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:spremiti-sliku-iz-videa-iphone": {
-      "hash": "c75ba743b28a56038c8e041531e5e0f7a509c389",
+      "hash": "d40bc01517141358de6f71db34778b79973a6026",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:video-frame-po-frame-iphone": {
-      "hash": "7e9e040b03221d7a701ed9ac49693ecd02e87d30",
+      "hash": "dd183b58ef31c2571881167983f4609039951ca0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:video-u-jpg-png": {
-      "hash": "fe6701a34ff497e214d2444d18ff44c5243a4bb8",
+      "hash": "4260b51e3197f99dc521bec7f4ed18b8b40816a0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:video-u-pdf": {
-      "hash": "89ff779a045cc77c5ea8ce8d058b9283f3001995",
+      "hash": "c17ace754ed426269aa04124d550fad51b09c61a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:video-u-slike": {
-      "hash": "0fae59370d0945f81c066d20d2b77d2771395202",
+      "hash": "77aef8bad024a87c1390156b42efaf173fd809cc",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hr:youtube-thumbnail-iz-videa": {
-      "hash": "0087397054b17a809d10dab88129cb7bdd56ce10",
+      "hash": "76b2540fc4c7d8e1c0e86082f1ab5bf6be425935",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:alkalmazas-kep-videobol": {
-      "hash": "a54b363e6159f8a1c491cee196deae909e5cec69",
+      "hash": "31b4d372153a1003fe74aa79466472e4ab4eefb9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:eles-kep-videobol": {
-      "hash": "a78ad0e1965fc46af1fdee70e835a63f852426b9",
+      "hash": "a1618a8308bc4b79ee70f8f4f133359842dcaf32",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:kep-kivagasa-videobol-iphone": {
-      "hash": "fc8781f8dc330897d37c7ff0e6cac1a4d44ef74b",
+      "hash": "fd9ddb54746dd72a8b749824f02bebc1ff461577",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:kep-mentese-videobol-iphone": {
-      "hash": "b066b4a84177e1efc63cedae095a31f4f0dd4abc",
+      "hash": "eefdd9f5cea5cb90901047fd435c349dc7f09b6d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:kepernyokep-videorol-iphone": {
-      "hash": "bc81ca117ade4080610f8c1a6d7a20d5624be004",
+      "hash": "50bfc9660e0b8b884aca8dbeb8509bfc059f56ba",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:kepkockak-videobol": {
-      "hash": "e90a92285bfaa6f166be16660472e6e746d30cf0",
+      "hash": "47a3731d4be643e31623cf9809c516d7d3e33976",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:video-jpg-png": {
-      "hash": "8cedaeefe1761d4bf820be3103d089cf95884e13",
+      "hash": "ec33bf8ab17a4d26413ecfe38ae3bb4ba5afd96c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:video-kepkockankent-iphone": {
-      "hash": "d08cc9cb2e27c0cb07d7b74c6313697d62ef1f1c",
+      "hash": "6ba084653d9442c8db3a3127f442b2309c5456ba",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:video-pdf": {
-      "hash": "17766d8ba55566fd0c83834e3e2291d12ea43860",
+      "hash": "85e64925aa94d835a06a5a4a607a18c3990debc1",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:hu:youtube-belyegkep-videobol": {
-      "hash": "f3876a11d606cdfc1b2981126e998b57837daee7",
+      "hash": "ef63d8b639b38f88446c489c0ef0764f8aab6679",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:aplikasi-mengambil-foto-dari-video": {
-      "hash": "309a191f69a0d4f4aabca63a6df9e8767f30d21c",
+      "hash": "7e97542ea5ce1f4837f4ae5134e64020efd028d6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:cara-mengambil-foto-dari-video-iphone": {
-      "hash": "57e506dd0ee2ffe7c6c60deac67e94bf040e108e",
+      "hash": "193deddd8f69f239cde4409af9dd463746e908a9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:cara-menyimpan-foto-dari-video-iphone": {
-      "hash": "d959c6dc69f73be5742abfbbf53a90eb381a7f1f",
+      "hash": "609817f301066d16d70f3b079b1a45f456f64ceb",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:cara-screenshot-video-iphone": {
-      "hash": "440354680c8082bb6fa7fa82cea5b5d4e23977d7",
+      "hash": "ab9284f7e86cdd0b0540379de590eb2a63e0250c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:foto-hd-dari-video": {
-      "hash": "d3ba11c156de641ce2772ab0f640dcdad6917a09",
+      "hash": "5131da50f65a36b7dc3640da2032af3d13425459",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:mengubah-video-menjadi-foto": {
-      "hash": "4a95aad355f400a39ec8070316830e4db02b232c",
+      "hash": "c1fe7a7bdbb94115121179455ac1753c57eb97fa",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:thumbnail-youtube-dari-video": {
-      "hash": "54a449d07ab7526ad679e81f9ee2655bfd89ee99",
+      "hash": "e300b43e4b2b52f8a234c4ee93478ba21d2e9dfd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:video-frame-by-frame-iphone": {
-      "hash": "82b9193efea403522f1eea6ce7e7bfe7c143dd38",
+      "hash": "390e46c9552768b6da7297dd3dd04c2b4b9cf865",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:video-ke-jpg-png": {
-      "hash": "bf0e4f678cbb6547702ee421cd7d011e2c16bfd2",
+      "hash": "5cae16453b5b3cc8fdcc587964596fa4b2cca61b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:id:video-ke-pdf": {
-      "hash": "277eb97258bc7bf97b5a2db8b713844b0f781946",
+      "hash": "6188e8485bc57deec39c46dee08160a6cba0af7c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:it:app-per-estrarre-foto-da-video": {
-      "hash": "d40a3862ec9b209091d5e89dabc9d0aae051901b",
+      "hash": "cf6443332fdeb1fb30f99a7e03d6fd9a1f23b97f",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:convertire-video-in-jpg": {
-      "hash": "43bd9c47d8f62eefc41b910b805bce1ecc63f784",
+      "hash": "7674615d2dbd1d73bed9aad37aedb8c6ec70b521",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:estrarre-foto-da-video-iphone": {
-      "hash": "a7cd3d6df91f732c80459865ebf7a440d5785846",
+      "hash": "ab8b824f87cead72afc859a6e90e098865c631f7",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:estrarre-fotogrammi-da-video": {
-      "hash": "43e268207280deb21bdf58ea4ca8572c4dbefbd6",
+      "hash": "2a18ea727ae95c3fae398a628374abcb615c9ccf",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:foto-da-video-alta-qualita": {
-      "hash": "7143de85ddd4088fe9ec5c3144e8e003b9717c67",
+      "hash": "2c1a97b1d0f6d6a74050ac3bd71cda129f043d0b",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:miniatura-copertina-video-youtube": {
-      "hash": "6f24cd61b83024ef98a60ea864b18427705a768e",
+      "hash": "9b43a5877bf163a554d411f7ac19e49a8b2bfa4b",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:salvare-fotogramma-video-iphone": {
-      "hash": "794b992c932d2104e982781ed6eeb4cae55889db",
+      "hash": "01197244416dbfdb34ff43c9f8e2dbadb46194ca",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:screenshot-video-iphone-senza-perdere-qualita": {
-      "hash": "0360606960d851cbe5c71e2f4ae83125f0f4f669",
+      "hash": "fec0e896089a5d5d912f6d0e1d519f6ac19d56c9",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:video-fotogramma-per-fotogramma-iphone": {
-      "hash": "b0e5f6386481210718112994ab6b8dbcbb570300",
+      "hash": "99d2d5f7efdcfaf7e8733ab9957c632842d15fa6",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:it:video-in-pdf": {
-      "hash": "13558aab4a3b0462c3675692eb754d36bb9c0996",
+      "hash": "ef278478b894127091cb45d7870e86b3f86b1291",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-frame-chushutsu": {
-      "hash": "b620be55a4a7730b9f236e54f975639d264832aa",
+      "hash": "2ff300cce6fe92aef47db0a0aebe6cf723f5f439",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-jpg-henkan": {
-      "hash": "c3cbf71ab6561dde504648d27210f6a76652dc22",
+      "hash": "b75e5cc06fc04bfe3f194d9542eadca87bf3f830",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-kara-shashin-app": {
-      "hash": "8ef60210564fe606b869f740d235dc6b1a768b60",
+      "hash": "f47d7d819306c1d05a9ef4e8c316ec91b1e84f3b",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-kara-shashin-kougashitsu": {
-      "hash": "c983bc3e8616cc879d3bf18341d0457f5ab5d701",
+      "hash": "92b1d9633b288d95e2b861701b4f3daf2a195072",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-komaokuri-iphone": {
-      "hash": "f9f0b290563c2b360a54c083f0a77fbe49eec4c5",
+      "hash": "f2dd301868c3c882588ed1cda2481e5d0c20c0dd",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-pdf-henkan": {
-      "hash": "d931a260afbc2d9bf8f8e16aadec32870ebf05cb",
+      "hash": "133e879af6a1a38f43c046686f9d6b8c5edbda12",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-seishiga-hozon-iphone": {
-      "hash": "9f4b1cb0cef30d3e0f03f2ab81edb18068d1f646",
+      "hash": "75e5ee4f9de96300b4545b0bd8d7687f1888a8ed",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:douga-sukusho-kougashitsu": {
-      "hash": "1e824a8ea2e99308c1412b0aeb1b3552459e3c8b",
+      "hash": "fe71858c8c46b89ee97a2e1d2d87799b540834ba",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:iphone-douga-kara-shashin": {
-      "hash": "4e05f01386ea2495e704be5e3bf20f6106ac5a52",
+      "hash": "f7d86daa8022a0fd1cb1cdbb9f91847499db8f04",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ja:youtube-thumbnail-douga-kara": {
-      "hash": "5b0bf9a6223c576ef0f52effd6a3ff77e527031b",
+      "hash": "56f4d253fbcd97558a9e774895df9a30ae996290",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-frame-chuchul": {
-      "hash": "ac6ed674ba1b01cd6385f0ab658f5768116c1f31",
+      "hash": "e8acc5397baf8ec67068de27aa5bf5bdbd7001ad",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-han-frame-ssik-iphone": {
-      "hash": "63484cee9738afdf95bc9e6b832712375d0b7341",
+      "hash": "ec848ef6de466d63220e0c9040473fbe1dc01aca",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-jpg-byeonhwan": {
-      "hash": "366149e9cce5eb641d6c21bca674614e59c0b450",
+      "hash": "94d172063e73d629730bb73f8a880a971d9649ab",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-kaepcheo-hwajil": {
-      "hash": "7ce4a519233bce817487febad5d437bcf2484944",
+      "hash": "e238b633eeefc0d09b5f6db9546fd66afba52435",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-pdf-byeonhwan": {
-      "hash": "39ad7e3fd91557a33330ec2ab1b092fee0ad6074",
+      "hash": "30021f17a9bf5d11b2539416e757c55499478c9a",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-sajin-chuchul-app": {
-      "hash": "e063fd265b046a39503a1205ebea5b8a7c788f18",
+      "hash": "1fa2a6915dcbc3640cba91e7618df743b31213ef",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-sajin-gohwajil": {
-      "hash": "e8e00319bd2dbb39c8ca936bcdfe3ca3d0ca8349",
+      "hash": "566ac6bc128214656351c650fd386eeb34d106ab",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:dongyeongsang-sajin-jeojang-iphone": {
-      "hash": "5c97538e12dad2e58269cd2f165478fe44988e2b",
+      "hash": "84b1b2948e263975bbc85bcbeb845e859375af75",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:iphone-dongyeongsang-sajin-chuchul": {
-      "hash": "d2e38b8d420673b1031305d0a7a8b43555364a98",
+      "hash": "eaeef16051653cbfe8f850df5c9d68f52d60e0ac",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ko:youtube-thumbnail-mandeulgi": {
-      "hash": "a1bc88be1700ab31acf58c13954384bf24a05faf",
+      "hash": "b96b0c732e3320ab1c9ebba47e1fec9234dd6243",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ml:frame-by-frame-video-iphone": {
-      "hash": "3176d1f327a0f49bc75616b8b15eb0faf46e1ecd",
+      "hash": "dc0b9540c92f10195f372aabd179d0887258b266",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:iphone-video-to-photo": {
-      "hash": "0718db7b93d9007d7a2dbed592a890bf94d7140c",
+      "hash": "ae8c443f4c4002a5a4d866b1114876ecc2a217df",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-frame-to-photo-iphone": {
-      "hash": "285f54f7fc8afe1337f6d9fb0ee2b9e07f117efd",
+      "hash": "48bc5422bdf42ed28ebddde0cbeba64643492078",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-screenshot-iphone": {
-      "hash": "c0bc8343afc6b74ba41e637ca05eea31ff80625d",
+      "hash": "cb5e838a28bb5df1ba4f57a54645ffbd0db1005f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-to-jpg-png": {
-      "hash": "850f1a8237a321deca410e47e08254a4689279df",
+      "hash": "adf2fdbd91566a6694a1300a9008fa995e40947a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-to-pdf": {
-      "hash": "557e3a5f9c4b99df388cdb111558708cec023d49",
+      "hash": "595ac4396c17a9ad3bb1cd94e3b27d79b5c2e687",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-to-photo-app": {
-      "hash": "122f5af56e9b0f6719337ca5a458c1aa07747b85",
+      "hash": "197e5d38085a869262a4e6b1a07b0db327a39024",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-to-photo-frame-capture": {
-      "hash": "af30cb9708546def6119f493443af16b65a137d0",
+      "hash": "3aa0a60c6ded310159448c22649538632db7a960",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:video-to-photo-hd": {
-      "hash": "48b8c72e089bf4362052d709696467ec3b6ce250",
+      "hash": "2f082be0c204afd5995ab374407c5acf24ca55e1",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ml:youtube-thumbnail-from-video": {
-      "hash": "f47e744fa08e6ea2c349b9f7edd852859bb14667",
+      "hash": "a9293441ad08d1dc66b370abc75c4f5fc78e4b4e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:aplikasi-ambil-gambar-dari-video": {
-      "hash": "6e73b4ee853030b5f639a427484f5804c2915c7f",
+      "hash": "c16509429485e406eaf5acf7322345d026a1d49b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:cara-ambil-gambar-dari-video-iphone": {
-      "hash": "30bf662a3ec936467ecc4b38525e28026acc9fbe",
+      "hash": "655d3148bea8130e7bc295b4636c261d342b5d51",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:cara-screenshot-video-iphone": {
-      "hash": "50a3932cf093bc82b32082e0b8f425ca85ed42f8",
+      "hash": "faabd9c8ba12158b2d27aff40426e11edcc76aed",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:cara-simpan-gambar-dari-video-iphone": {
-      "hash": "ccc895b2dd48274049ef70b919c60930707a7ba3",
+      "hash": "32a4a3b122cb7c06369d96282bf73b6cf38344c4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:gambar-hd-dari-video": {
-      "hash": "c574a3d00450a39e30f6a0e7c3aa3a151ee6918e",
+      "hash": "8c2c62619a33de3bfea6aa695fda26e80aa8d976",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:thumbnail-youtube-dari-video": {
-      "hash": "5d94599f541868790c1084a7df554e7d8daca725",
+      "hash": "5f7a7c209f5d245fce24639ca71bfe8c040714fb",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:tukar-video-ke-gambar": {
-      "hash": "3ea305b21d74803ba740eb3c658d9a68cdc1a8b3",
+      "hash": "a3f05f35265964ce1ae1df5fbfcea52a6e36ab4a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:video-frame-demi-frame-iphone": {
-      "hash": "83c409f1a4ce8abbc3008805c54bea4c666c0400",
+      "hash": "f5202a4b39d42aaf9481daaec8d48acd52e91b0f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:video-ke-jpg-png": {
-      "hash": "43534b4137843f8610aa6c460bcba11f98c9c051",
+      "hash": "a8c504fbdb140805de4157d3bbe6825ae083f04e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ms:video-ke-pdf": {
-      "hash": "f3da7942d61d42f82aa0cb63d199cf80cc6b6ca2",
+      "hash": "c9929ed90f280359e94a99ce2dbee8a403b7bdf8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:nl:app-foto-uit-video-halen": {
-      "hash": "a3a86ca3bcbac1a9c53bd2d72ad83875b5907209",
+      "hash": "b3d2eb768982d76a669fe0cb1da038a4af82d82d",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:foto-uit-video-halen-iphone": {
-      "hash": "a4e57713f488af584a1fca26e57d91afa213f9aa",
+      "hash": "e47741d5ea04238ea042bb945ff798725e6d2382",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:frames-uit-video-halen": {
-      "hash": "4408ac902e3f2ed2dcc8d0c3ff88bc015a90ddfd",
+      "hash": "5dac527c4f531328cc00221f925465cf27389131",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:scherpe-foto-uit-video": {
-      "hash": "45870b2441ef7e8eba6215c60b5f22b4f289f786",
+      "hash": "cc559d6e0767a417983e97c23fc91c980f2acaff",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:screenshot-video-iphone-zonder-kwaliteitsverlies": {
-      "hash": "140fcdc7210c6d310ac3846ecda68d48ab939c49",
+      "hash": "67d4d05bda876e2e106874d179ce63d967ba86fc",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:still-uit-video-opslaan-iphone": {
-      "hash": "8feaf68126146de354c2c4c0c942c40af093370c",
+      "hash": "0b262dc7afb04010a76dd2dbb75b20976f71e0b3",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:thumbnail-maken-van-video": {
-      "hash": "b7f54a58c89190ae11113938b77cf6052b3b0272",
+      "hash": "7cc48a53c6283f321d973b93df222be898729ed2",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:video-frame-voor-frame-iphone": {
-      "hash": "e5893f4d477dfe21fce85dacb064a11556b92619",
+      "hash": "54acee09c30327900e77ff349952621b35b03370",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:video-naar-jpg-png": {
-      "hash": "ba95764bb9464d6d0b43a415f2bee1429f5c1d86",
+      "hash": "1ce6bd1f7dcc2c85cf115343b822548727c3ca03",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:nl:video-naar-pdf": {
-      "hash": "276010de7a31732f84e17b8fdf4c3f6ddbdf1e9d",
+      "hash": "1b9f3cf0759b70a23e3c7cb529976763cc7641f8",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:no:app-bilde-fra-video": {
-      "hash": "23aec151ba256a2e06ced1ab64ed5672ff185003",
+      "hash": "8005d10beac14596c771c807781ddab436720b0c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:lagre-bilde-fra-video-iphone": {
-      "hash": "082f967fb6e85178cf7b40994d4bc9c93fba4872",
+      "hash": "ee6a76a4d3ee8abf32e2b3f5004cdfdea9d662e9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:skarpt-bilde-fra-video": {
-      "hash": "9d3f9c5f44c952084f72eecbe2d24b71a4534ab5",
+      "hash": "21ab1d24bc496dbac26ea5dd0112c15326079016",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:skjermbilde-video-iphone": {
-      "hash": "263150ee7578320fd282cf0c88a237b3a19a0078",
+      "hash": "ada437ff7597964bc78523fea9c2842ae554ed9b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:ta-bilde-fra-video-iphone": {
-      "hash": "a1e2efd2d11470dadc0fdb4f53aaba96ab9491df",
+      "hash": "da27e0121ef70e6c789ccac3ad167a925d0c3cea",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:video-bilde-for-bilde-iphone": {
-      "hash": "21414e77b4d3f985f17092d963e4b99174849378",
+      "hash": "2544f74b90bc85ddd3805eb65ff0a3e96c2deb70",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:video-til-bilder": {
-      "hash": "c20289eff7120fb55b99cd175976e94e0a3f3a60",
+      "hash": "589ed0703e0d210cb66c9c3c56e1cb15d5ca09c6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:video-til-jpg-png": {
-      "hash": "8c972b1529cc172b04ade0b03cbe824e4d35ea6c",
+      "hash": "0e1b3afce3e5ce02bb31ca8cb379770cdf500d19",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:video-til-pdf": {
-      "hash": "69c0b743910f3ac9dc83ea729b36f94c9102f8eb",
+      "hash": "e128d2a3c5f36522ef7b62f45a7c043d29a4cada",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:no:youtube-thumbnail-fra-video": {
-      "hash": "cc8ff2c970a6bf133031ab2aba2caa5d24b79cf7",
+      "hash": "26edec02a91587606b0000cd6dfe8dd5c114bf77",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:aplikacja-zdjecie-z-filmu": {
-      "hash": "a4cf3d13b437f12a42b5505ccb61685bab6cf939",
+      "hash": "df8cf3c57cc43f975e85ffb2ecabe10accb9d5fd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:film-do-pdf": {
-      "hash": "6a79339b4af261b81271a73a89559b0ef3fa0550",
+      "hash": "0e8714b8c9a9ad42d9ba7e6fe2f87988b4242460",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:film-klatka-po-klatce-iphone": {
-      "hash": "32c10ed8e35be2c302ddab3a192177a437359997",
+      "hash": "8e8ba94dba8a87c4412210c3087ec30b9596b42a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:film-na-jpg-png": {
-      "hash": "5985d3f211c67afb16af7295f8b561b4ee40ab7d",
+      "hash": "f3bd0fe9402c8ca24aeac76af3cc743e5f6b4d6f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:jak-zrobic-zdjecie-z-filmu-iphone": {
-      "hash": "b03686c1d8259fc0cf61171c46c3f78c2a072ed3",
+      "hash": "1faeaf9acb1eb3cfdc6bc58e30042dcbc343957a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:miniatura-youtube-z-filmu": {
-      "hash": "a25641918493065dbb55df45a4fd80f77f0a439b",
+      "hash": "a34229f3661fe2ab7329c3575d31a48fce0c0dc8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:ostre-zdjecie-z-filmu": {
-      "hash": "380e88de587cfa615080fbe485599ceee856edad",
+      "hash": "85bf7d6ce557620462599671d2ec6cf6e654b8c5",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:wycinanie-klatek-z-filmu": {
-      "hash": "bd88924b013e2ad00c0c5747a183eef45a528ce8",
+      "hash": "0f04497eaa7ac61da27bf2978fdf16bd7d0fdf6a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:zapisac-klatke-z-filmu-iphone": {
-      "hash": "86eaa08d91f70699a0edae0047c914d79a3b0908",
+      "hash": "9c05a7e66669ef2e0f58e71fc76b1d7649939463",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pl:zrzut-ekranu-z-filmu-iphone-bez-utraty-jakosci": {
-      "hash": "2a95e9b688447dddf46d0b75069ca356fb4fa809",
+      "hash": "4698ee564f6b2fd35828fa1eb9deff0f495821c9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:pt:app-para-tirar-foto-de-video": {
-      "hash": "6865a4f441da54e8959ea8952c90d811ccda140d",
+      "hash": "878be58cc066777bec8a3291446969e46e48be97",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:capa-thumbnail-de-video-youtube": {
-      "hash": "53a71d065fcac91309ba4927914731d805d546fc",
+      "hash": "91be37177ced043ac0513c65452844155e541368",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:como-tirar-foto-de-video-no-iphone": {
-      "hash": "507361d09cd46c927291c4c1adfa2bd2b5ac237e",
+      "hash": "04ea0f42277b223b35177c59c69aec2f780f3949",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:converter-video-para-jpg": {
-      "hash": "bcf32018431e6c507d74edf612ca1a0b98180fe4",
+      "hash": "57fdb6a561c9119d75aabc8a571c997fd42e4124",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:extrair-frames-de-video": {
-      "hash": "cd563e2b3d758b9525960262f1fa296d6a1f91ac",
+      "hash": "7ea6c1ceba980d10efccaeb02ea43f3f8af85497",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:print-de-video-iphone-sem-perder-qualidade": {
-      "hash": "ef97f8e5a42665f12ac442afaa6d381be85909ab",
+      "hash": "c3b8d13ff09f2fec4a97d47639cacc981c337745",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:salvar-frame-de-video-iphone": {
-      "hash": "25424847e5a16bd3d5d647fbd4ee993a039f8a1f",
+      "hash": "4336c60d20f0a24d644816fa30f40cf2afafe006",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:tirar-foto-de-video-com-qualidade": {
-      "hash": "5061a7ddf04bce600e1bb692b82c00d9d92ba297",
+      "hash": "bca7841d8bcbde3b80ad2231118b3d6adfba65a2",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:video-frame-a-frame-iphone": {
-      "hash": "bfb45aa19086e681a2846f6124a43ef3e550abe7",
+      "hash": "9a229452e2df70640c2ccc01cb571ee1147108f1",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:pt:video-para-pdf": {
-      "hash": "39b52903a616cfb7e3245505a5f296dd4465726a",
+      "hash": "cb12b32d3b9af0efb644ed2c1801436e3cbfd879",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ro:aplicatie-poza-din-video": {
-      "hash": "2872b42f9e27ff0ec1daae89b197237d27217b79",
+      "hash": "fcd82fd38608f2a837d5c38248e16156d461b920",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:extragere-cadre-din-video": {
-      "hash": "e152883f2650cf848f8adb233106d752abab1820",
+      "hash": "c736c7443f2b83edda8b40d9df27cec6df0f5d89",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:poza-clara-din-video": {
-      "hash": "0de18ca4c926652e55df264a27f39ced0ae78f81",
+      "hash": "7aa9df23bb55d1694c10233985ad84e8404ea021",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:poza-din-video-iphone": {
-      "hash": "453198bfac3cbd93d735d8fb0c7d78b782f8d9b1",
+      "hash": "8d2ecab2c41c210981583af799a62536277358b4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:salvare-cadru-din-video-iphone": {
-      "hash": "08198929e5395a534a65d2a63d37cb109e6b7a23",
+      "hash": "37fdfd3f27184545113875370ebb7f6bc3ee5fba",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:screenshot-video-iphone-fara-pierderea-calitatii": {
-      "hash": "302ebcecd710b55f27274a90f78da39d09cab254",
+      "hash": "c509ee98e86e6d37619fcfbfdc937cce6c7a213a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:thumbnail-youtube-din-video": {
-      "hash": "c562da40179f257027418f741ddc56270da4f634",
+      "hash": "ec249cd78f971825d809953c192e7154c955c37e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:video-cadru-cu-cadru-iphone": {
-      "hash": "5e24f37942ec3f5038e41d54d3c7a30683fb2103",
+      "hash": "78f65697bdcb5e1378bff2a49df1a12bf75eeabb",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:video-in-jpg-png": {
-      "hash": "fdec3cafb73444b9296dd08505a7f771aa2224ea",
+      "hash": "d6a443553e6937e7dd340e5154d4778145e81241",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ro:video-in-pdf": {
-      "hash": "dcfa56c51a1c126c061389061058102d5b561956",
+      "hash": "791bb896bf3e2f4790fa6f1dcbdc4618f1f2f966",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ru:foto-iz-video-v-horoshem-kachestve": {
-      "hash": "bb701dc8c3a7e73a806ba990d7c1cc86933e37f2",
+      "hash": "2baeef3e4b3b0c48c32e9949bb4ed274df39fc48",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:kak-sdelat-foto-iz-video-na-iphone": {
-      "hash": "85928986d540cd8f377ec9b89b7fc5b722a83981",
+      "hash": "3a5af4c0642ef8741992b20adba8687bc53682a7",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:oblozhka-iz-video-iphone": {
-      "hash": "505b6cc07644da871feb408a3e258739158bea81",
+      "hash": "3bfc5572ff089ac93a16bcdd5bd0c6a5534c6ca3",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:pokadrovo-video-iphone": {
-      "hash": "f50910152bb0b92e8f050f25aa7b05b1ad1d8b84",
+      "hash": "a2f7f12e57a78e664a11608910e3a9f1a365dde1",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:prilozhenie-foto-iz-video": {
-      "hash": "4acdb5677521fe5553fb680c3a5658296661fee8",
+      "hash": "54dcb12c63c45317d644f01ce1073b34c8644d97",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:raskadrovka-video-v-pdf": {
-      "hash": "5d1812cb5cd48473dde2110b646f20457d6f7132",
+      "hash": "bfe2a486f34ff2c78f65bb5884c62a850f1a353b",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:skrinshot-video-iphone-bez-poteri-kachestva": {
-      "hash": "c852e51c101fac869b18f257086eb3465b7c33e5",
+      "hash": "ddaee8c436a74859969f3fa8fc1f6786cc737fee",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:sohranit-kadr-iz-video-iphone": {
-      "hash": "12eb287d0a07819af1a6b9137eafdbc9841ef4cc",
+      "hash": "2b6d7eb08961861060f2077ae79ffc3d4f68610f",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:video-v-jpg-png-heic": {
-      "hash": "430196489a91b485ebe8fe82490dd3c59e9d614c",
+      "hash": "d7c6b3dc2a44cf45d17823bd9d282a6871b7174c",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:ru:vse-kadry-iz-video": {
-      "hash": "36c965126debb0b92074bb71c28442940d629098",
+      "hash": "47bf665a260e1b67bcd2685acbcba1a2881a26ec",
       "date": "2026-12-13",
       "published": "2026-09-30"
     },
     "guide:sk:ako-ulozit-fotku-z-videa": {
-      "hash": "03547abdbdb1d512211a39e5ac3f91eb44bd0d1d",
+      "hash": "f0ce3a7ca90fdcf305c98f4379a6034086a05747",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:aplikacia-fotka-z-videa": {
-      "hash": "6160a5b421b02189584f39da2a1aec1fa73e6e4e",
+      "hash": "21b41d2596ebc279873adff5040b54dd83d92ab8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:fotka-z-videa-iphone": {
-      "hash": "587c39c454de21da31d42375d04c4984f8629025",
+      "hash": "3ddda6376870e0a2507e668e810f238506882573",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:ostra-fotka-z-videa": {
-      "hash": "18d94915b930de3d11ec52619bc59e3fe5f10ffe",
+      "hash": "3921c504c80c11a86f0b693f6ae528d2f9f79b68",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:screenshot-z-videa-iphone": {
-      "hash": "f4db34e262745bd7e8e1c09baa34d5f3a5c66476",
+      "hash": "4930c88902a759bfcd572948f51f9865d8c7f6a3",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:video-do-jpg-png": {
-      "hash": "9cd09e2706d5153ddf95327d29ad905f4d4df5c1",
+      "hash": "bef8edee0a03f1c7e15688f32ad4c4865a57c1aa",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:video-do-pdf": {
-      "hash": "65b971b3f5092487d872b09004ca818b4952956d",
+      "hash": "422200473b46257142dbeddbb6dbebce58d01d44",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:video-na-fotky": {
-      "hash": "00b4015e3a4ec37d98254b34e0cdecbecec0b286",
+      "hash": "1a273c94f6b1d7656c8c94b9be242a79ce043447",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:video-snimku-po-snimke-iphone": {
-      "hash": "d2245f9ca19e1f7db0103c02190df85c3571ba68",
+      "hash": "c59d3890b0aac7506fb4d59376e99659f7abf118",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sk:youtube-thumbnail-z-videa": {
-      "hash": "af60c96f647be5f7d8d66f679bc3be73e0042354",
+      "hash": "1cff84fa3e7501f8fa975accdfd4483ac0d0bb8d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:aplikacija-slika-iz-videa": {
-      "hash": "27c61497e861303e28fba63dd1759adf19ba1e4b",
+      "hash": "afbf54922877f9219b428a746eb2dbeace2cad88",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:ostra-slika-iz-videa": {
-      "hash": "f22a72afbae82feabe5ff633b64876d816953fab",
+      "hash": "cce0e5d678d4629cda106ab224d5a937ea96efb2",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:posnetek-zaslona-videa-iphone": {
-      "hash": "ce30133985cfe44b29d52d6c9a3ea7ba133cf058",
+      "hash": "8f3f1f8c29964c0594e16441c3ecfcdb4faba548",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:shraniti-sliko-iz-videa": {
-      "hash": "ec44bf36f819b5987f701c96fd9c3e486bdeaa1b",
+      "hash": "ae386edbfc6a1bf6edbc23787a1dd4bd11c16d3b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:slika-iz-videa-iphone": {
-      "hash": "d5a0a7cfa5f3d50184454a35bdf53b01d8beccd8",
+      "hash": "149d7538bbc3b125103ddd62dd14d3d9bce54532",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:video-slicica-za-slicico-iphone": {
-      "hash": "6261c8bd746b46283641f20535b2bcdee8460ea1",
+      "hash": "071983dcc98bf78cf89b953599f829cd5c6afac0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:video-v-jpg-png": {
-      "hash": "cbcbb52dc61fef0917d91ddbd8a4ee9e47b7a20c",
+      "hash": "aaf55ba36d4a331c71d384c24a36f9970944650a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:video-v-pdf": {
-      "hash": "d8164fdbbf010d7c4b62edde993befeaf1dc5c40",
+      "hash": "d62e704dc43096c787d0599d993731159a1094f6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:video-v-slike": {
-      "hash": "a1125a419d290758fa02b3f459a43bd8c22b6961",
+      "hash": "ba65deb2a9b896495a097962d5df82a83bbe3d3e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sl:youtube-thumbnail-iz-videa": {
-      "hash": "61463f05ead74537affe5ad9161813890e446686",
+      "hash": "cc094ea2b0fef8096737d92d7f86a2dc301d9947",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:app-bild-fran-video": {
-      "hash": "3c2b2efbe4f6d703a95b02f818f7ef0e2666d481",
+      "hash": "dfa3732b037a840e4b12a642bbede04ac2aa885f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:skarmdump-video-iphone": {
-      "hash": "05265203c58b4e59f405548dec79517cc354cc0c",
+      "hash": "8edd6f57c1578ee55a6dcbdebe910106cf9282fe",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:skarp-bild-fran-video": {
-      "hash": "56b77957911689417bef2de39fc209d2b6abe8b4",
+      "hash": "822a5f579a92afff60c8b28120f8a00cbee15186",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:spara-bild-fran-video-iphone": {
-      "hash": "b7e976d8ad16fac4cc9809007c56c18aefaef504",
+      "hash": "2c66a23522115ae3c83f9d926f0c6041ccfe38a8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:ta-bild-fran-video-iphone": {
-      "hash": "fdca2d3506a88d7a3b45427497c931a7ab19bde3",
+      "hash": "9ce548f4c234b6d5bbc0a2ea598c7bb596743fb9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:ta-ut-bilder-fran-video": {
-      "hash": "c03b8192b8d8d90d383c8a2162ba15627001973b",
+      "hash": "b83fe14513fa1566ced3d630d1603524b00a00d3",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:video-bildruta-for-bildruta-iphone": {
-      "hash": "ffc7ad013df46ba8ec20fbdd17e63eba0dbebdb8",
+      "hash": "995fc0a63534e3f878b25770272c8016bc1d53a4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:video-till-jpg-png": {
-      "hash": "7f771014436a074341a22da99e4506c3ed3b94a9",
+      "hash": "aa5f11660810157f24640a2a8c77604adee1f947",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:video-till-pdf": {
-      "hash": "aec2b67c91cc1d7179cc0926eaeafa5beb650ca7",
+      "hash": "fba6e5a02709a2debea4b48285209989ce27dc43",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:sv:youtube-thumbnail-fran-video": {
-      "hash": "b49d925173fbc10a78742a51a1b3106b13bded21",
+      "hash": "1928eb3dcc3e64b7d505f135761d9b0e948fb71e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:frame-by-frame-video-iphone": {
-      "hash": "1824b15f306a6a9a95cee0a4cbed0dd0700cf80f",
+      "hash": "5354a73cb6a77199cf133be210da410c05b4f602",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:iphone-video-to-photo": {
-      "hash": "ca66751dc114ffc0249319f10ddf64062d6e4c09",
+      "hash": "484f71845c970433b63af7c347ba88c90c9be788",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-frame-to-photo-iphone": {
-      "hash": "498ccfea023eb416cc8c1c366021b89bc64b9315",
+      "hash": "c53adaf37cc4b1025875833b26eed7809d8d5a20",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-screenshot-iphone": {
-      "hash": "70718921039722f76927a77d98ff8f375225dcd2",
+      "hash": "cd11c8aa61ab68a274ad16614760274cc951a6cc",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-to-jpg-png": {
-      "hash": "1aa77b154ad0178135f37ad37060d4158913eaad",
+      "hash": "eaa44129e9e1c6edd0cd8cdcf41853be2df10601",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-to-pdf": {
-      "hash": "cf032d19615471dbc00827281c3d71a895dc5311",
+      "hash": "83322fe90c21e4312d59bbe2aa16b4313757dc6a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-to-photo-app": {
-      "hash": "15406f8fd40ddfa25c5d8401654bf682505fe644",
+      "hash": "5159ddf3cb5825fba794452f3e95b9f35ac9d6a0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-to-photo-frame-capture": {
-      "hash": "dec6a8511facf916d998e8e7cd76c6559d9fc1ac",
+      "hash": "deed95d16b3de77e28dad543e7acabd3898f47da",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:video-to-photo-hd": {
-      "hash": "6d96ae5b448aeae76948152e76ff970e71f8d563",
+      "hash": "45c991cd1358e558446af05c2210c1d97b2c2d1b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:ta:youtube-thumbnail-from-video": {
-      "hash": "564b29da9a1160a7668b73e176326d1db31b0138",
+      "hash": "e5248ab3960e93439c703b897de99c10a570d283",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:frame-by-frame-video-iphone": {
-      "hash": "a5e2364f33507bebf8fb5e335a93069050b51918",
+      "hash": "49afc19f89eaf0eba6f5cdfe6d4b7ad0f0598683",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:iphone-video-to-photo": {
-      "hash": "fd41cb86c3411662886a08da55a52fe1c3f9a557",
+      "hash": "3c290f56b059a2c0b998cca20c47e7c52ad1f721",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-frame-to-photo-iphone": {
-      "hash": "ee2a81678614e39ff3f504cbd5f5098e1eafc0ce",
+      "hash": "c2e07eb2e7e2af07f49a6c36aca9df0c6e39bccb",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-screenshot-iphone": {
-      "hash": "65c87254fba659c74f5eac3489d7118b766b54ba",
+      "hash": "4694fead0bb1fde9e86f3ecc6122ccd4ee4a0a1c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-to-jpg-png": {
-      "hash": "5766a27619eb913123f7801824347d4d716d3b48",
+      "hash": "c1b3c70cd6ec98e492b2cf35da3498a2e324955f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-to-pdf": {
-      "hash": "21885f320bacec3e1f5d832f64f5b3aea3205652",
+      "hash": "4a5328c27ecd4c8054f671d62608696f6cb3175d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-to-photo-app": {
-      "hash": "208576b9f07bbfeec2039ffa743d63ccf19f2616",
+      "hash": "6472ab46134cfcc2517c9a989f82b317d94f3d8d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-to-photo-frame-capture": {
-      "hash": "53410bce33160fbfea3714617bfc0c8fb4f38533",
+      "hash": "1e9ec555eba0a4341623bd32d3bae338e107356f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:video-to-photo-hd": {
-      "hash": "3f854865d28a827b7739e4ca2bcafc122f20b587",
+      "hash": "c4d94e48799b0fec373bb5df9a9c3a4cea8f1e1e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:te:youtube-thumbnail-from-video": {
-      "hash": "10ff6ab53f9381e69742b598d691f5bc81faf7f8",
+      "hash": "970d183489a999eb65822f0dc85ab1a4904a63a9",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:app-cap-roop-jak-video": {
-      "hash": "348367ecc1627d4e9f3016bb9b4d7851d83a9c5f",
+      "hash": "d16f64a83318c86181b79e5f65e9bef663470291",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:cap-na-jor-video-iphone": {
-      "hash": "02bf4a21d98325268947a0adf6352b1b1d98817a",
+      "hash": "7ed3236e82e6de039845e6a351b5d1d1f31a4f0d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:cap-roop-jak-video-hai-chad": {
-      "hash": "5954bc438aad1a1481158236a04429b4bf1b9ca6",
+      "hash": "71d075e7ee343d0da7b075c66c10bfde95cec99c",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:cap-roop-jak-video-iphone": {
-      "hash": "1aee317f80bbf6f5f0f41f8888ad3c2423b7504f",
+      "hash": "e2e4901b278f98650d3027f484001f7ef9202a72",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:dueng-frame-jak-video": {
-      "hash": "596991afaaf14571ac4731232f4929e488b0db95",
+      "hash": "de3c6ab061b8ebb2a1144176ef51486940e9cadd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:plaeng-video-pen-jpg": {
-      "hash": "e59a80bbd690f32e5fc6da962761d4745747ba1d",
+      "hash": "c133d61a3ee14b2469a369d560265c3b244196a3",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:plaeng-video-pen-pdf": {
-      "hash": "141d03a4ccdf0fe4a1242a3f0e03f973d7e81a1e",
+      "hash": "a46c738a1ab87f12608e09665d443317a1b2c95f",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:save-phap-jak-video-iphone": {
-      "hash": "a9b73782dfafe13e1fc5b97343424a4d97123b78",
+      "hash": "83d9b7aede4aceeca3d39d58897e63032b9a9600",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:tham-pok-youtube-jak-video": {
-      "hash": "8b3159aaf8c8d1409caf77aac7cc944cb48577a1",
+      "hash": "ab4c71f2454773b5159954333b543020a3f6d83a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:th:video-tee-la-frame-iphone": {
-      "hash": "d0233309f5cff0688a0a2f9026f83150f8c06fb0",
+      "hash": "3878e5b028b8d5db90e18a24e9e44edf2978af63",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:video-jpg-cevirme": {
-      "hash": "72b6becac9d9a8626628f42e415ed80ce7efe092",
+      "hash": "d320ded7464e8e88babde272b7770862fdcd0746",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:video-kare-kare-izleme-iphone": {
-      "hash": "af988adabd318bfaa1a55b0838e18d478eb4b1b6",
+      "hash": "24550f1179376fb99a8a9fdf146036489cdb9665",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:video-pdf-donusturme": {
-      "hash": "e1b399c6d246416999203c20b3c06da4897b5be7",
+      "hash": "bb8c85de4167a3d897d7212036ccd720a8364aa0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-ekran-goruntusu-alma-iphone": {
-      "hash": "dfb630e6ab783ceca14ef8b60a860871f2dac59b",
+      "hash": "312594686a896a23c51e35399d8643ea6e13dfda",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-fotograf-alma-iphone": {
-      "hash": "da0cdff5e074cb3711e421269e6fb72dae3cbc39",
+      "hash": "cff9590c6ec6ad95b276275fb092b0525cc42b5e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-fotograf-alma-uygulamasi": {
-      "hash": "78502e4437679e82b632b26cda958c48ff376fcf",
+      "hash": "ad4d27f9d2586b7db86ea14391a16336095afa7d",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-fotograf-cikarma": {
-      "hash": "abc518f3cdccd8cf38603f66cee84d92ec674a95",
+      "hash": "eb7366b511eeaedba8996356b283c2e1fc9ca142",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-kaliteli-fotograf-alma": {
-      "hash": "51b2881814d5a6c03badc85cacbd959fbf16c844",
+      "hash": "e9ee5d8ffd78e5f580e266c6817f4210fb698769",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:videodan-kare-alma-iphone": {
-      "hash": "499e02bbf809f521ebdedfc77bcd1aadb25bfc68",
+      "hash": "082397edb6ae4a3be0dd943cf57821ff4b8a9ee7",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:tr:youtube-kapak-fotografi-yapma": {
-      "hash": "53d4fc37bbe2cda96a4f1d9f79e0df5cf8046709",
+      "hash": "beef4075cf16a572ff3aa4c55bab8c153d292456",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:obkladynka-youtube-z-video": {
-      "hash": "45ccb50fb100c294329bc09074f74843e03966c8",
+      "hash": "da9c5beaf37d5f62b50a6a2dde125b8a7625fcbd",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:prohrama-foto-z-video": {
-      "hash": "e2b36b6a7f79ea60e16c60465ed3de1de956bf79",
+      "hash": "7788716cc016664b228d1d1674cc7e313a1a1194",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:rozkadrovka-video-na-foto": {
-      "hash": "bea013e6a4d7a73d5355fb4f3b2c39aa92d148a5",
+      "hash": "fed516204a597c07461681d8709a228e11937830",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:skrinshot-video-iphone-bez-vtraty-yakosti": {
-      "hash": "9dbad4c5edb82ab926077b5d28509a0e1a64f558",
+      "hash": "f1e27744f4ba31b3eb04fa9b01cabbc2cc2cc2d4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:video-pokadrovo-iphone": {
-      "hash": "43968acf450250a279bcd679486f63b74257b842",
+      "hash": "6d117bf14addb2079ad7dd3a20af840969c1bf8a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:video-v-jpg-png": {
-      "hash": "0932604f88116fa56c5fa4c5a9a92a2abb1a4e17",
+      "hash": "ddee9cce4967e77fa1dc008d32f9323a473fe33a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:video-v-pdf": {
-      "hash": "ea7c35ddaab272def5cc304fc7f02f039fd67fae",
+      "hash": "5c72f315f3402fa25111335ba66d753cda0c1735",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:yak-zrobyty-foto-z-video-na-aifoni": {
-      "hash": "ebfdb32e87ef27e4295cbd4a3093ae47bc7c2325",
+      "hash": "6b658e2fad2120ee86609d746594f66db4484aff",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:yakisne-foto-z-video": {
-      "hash": "49d40c60cef701357535b5d610a0e6f6d4ef36db",
+      "hash": "87c8fc6b311e187e5ef8f53ac0d6d3421c0f9b31",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:uk:zberehty-kadr-z-video-iphone": {
-      "hash": "dfc0b341c67365fa914648f54e6f097728e71e70",
+      "hash": "9d37ad42ff0dadc900d7d0aabb32ca0ffa96a102",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:app-cat-anh-tu-video": {
-      "hash": "150e9006e26078cbe393a1c760559f34db3db437",
+      "hash": "3f396359f907e9ac6dda400e96b1c6752ba67d46",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:cat-anh-tu-video-net": {
-      "hash": "f00cc11d4e504f1f9165906cc2064090f30464cd",
+      "hash": "31971958a0c737c032e48f07a7d27f320e1042fe",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:cat-anh-tu-video-tren-iphone": {
-      "hash": "80473959bb4ffc58d39c3e67b560487845a50239",
+      "hash": "f6304486f554abc0caaedb3aefca18cfb21803ea",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:chup-anh-tu-video-iphone": {
-      "hash": "21d20158f1f2019940de33febcfc7df0990b9777",
+      "hash": "65cb380f562b66eefaa9379701b6a39438af315b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:chup-man-hinh-video-iphone": {
-      "hash": "3d42395e36e925ed6161b296620d34d5ff932c31",
+      "hash": "7b8b2116b5fea59419320863a835a60f3a2d7fb4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:chuyen-video-sang-jpg": {
-      "hash": "b78e71ac553fcba724c999150d5cfba368fa279f",
+      "hash": "39296b887ea306ad4dc5a3c677dc7030fffaa3a8",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:chuyen-video-sang-pdf": {
-      "hash": "8fb43a4099e43451766e88de7223eeb5f0ca8004",
+      "hash": "0562173f13ff98a840d32af6588f4d5a4ab1a543",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:lam-thumbnail-youtube": {
-      "hash": "76b02b1a18e53cc0bf9daf3f52a744da78def669",
+      "hash": "c8377e79b61f5541ef4027ca9175dd5e27bb0e52",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:tach-anh-tu-video": {
-      "hash": "b927aa0ac4b52ce0ded2a51d9ba12cd291f94803",
+      "hash": "92dad3aca365fedd6f258d91042db88ee4b4fae6",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:vi:xem-video-tung-khung-hinh-iphone": {
-      "hash": "b7d6f8924eb68f0c5e3d2b69f0e112ad676c8b8d",
+      "hash": "77f6750071321a07b14ad500dbc2c423f01649ae",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:iphone-shipin-jiequ-zhaopian": {
-      "hash": "0818dcc63508e6f28a99d0c965fd830880d4833c",
+      "hash": "e2f8880b9ecde9193e81f516d8ae67fa20bf9fa4",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:iphone-shipin-jietu": {
-      "hash": "645761dca670d423f6b41527b8d951d3166e159d",
+      "hash": "3c823c9c605b8395689c65f50b6e89fb19b8ad9b",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-baocun-zhen-iphone": {
-      "hash": "40090d9c5613edb9d9eb3e3c01e5187fbaf1a1d6",
+      "hash": "287eea5ae1ff5453d3e9a72b552d31537d71a7c0",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-fengmian-zhizuo": {
-      "hash": "fecb10e6da4d38e48f98977945eba1458404c2d3",
+      "hash": "113e6385a0b58c66771dfaa1b07d7cb2509e1865",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-tiqu-gaoqing-tupian": {
-      "hash": "d2b3274935973b14cf2674cbfc489f2d9c59f320",
+      "hash": "42f18044aa8dd0a52ce12be117a4ea94d07e7e00",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-tiqu-tupian-app": {
-      "hash": "402a4f0cec087211c92ece5e8f928567cc2e502a",
+      "hash": "a17eb1c0aafc96a5f80694759e0e925b4a65057a",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-tiqu-zhen": {
-      "hash": "173a006b29e3bacd205d9b9756a36c8ca27ed03c",
+      "hash": "03df20c19266783f3162940a6be474e6ce29c96e",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-zhuan-pdf": {
-      "hash": "03bc415b40066cfd5660bc655b83aac9dd09c4fb",
+      "hash": "44df145bd45e7a039d82db45261caaebf4b75a39",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-zhuan-tupian": {
-      "hash": "b18db4e73c2711a4179323ba314f4f38142e8249",
+      "hash": "b6c864969c40c54d20b65412ce36bd51feda5a76",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "guide:zh:shipin-zhuzhen-iphone": {
-      "hash": "625e24dbe7d94ce8e7dfef75a6308a258dc460f6",
+      "hash": "29ac460aee7568424230b11ac1166470ee51dc65",
       "date": "2026-12-13",
       "published": "2026-10-01"
     },
     "home:bg": {
-      "hash": "9ff3cb35a6ec0880fde641f91f03fd9ce8a5d3ba",
+      "hash": "ebc43e4193010c4554b62066d48752d543147e06",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:bn": {
-      "hash": "a1a3d6d0bc9db74393fb197a059ccdbb31912cb6",
+      "hash": "5314de51d876a6761fa83b7095d25d68420c61b4",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ca": {
-      "hash": "216c94ec9cab4e7da582f0ac3f91ad0d12f7aa7a",
+      "hash": "ce7ba485d2ce38360f9e18b68f87650bc948f20c",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:cs": {
-      "hash": "f8495f54a74acb5ee63d5a7ed39031920b65ee8f",
+      "hash": "abccabd8cc683815a4c4739bf36bdfdb6989f68c",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:da": {
-      "hash": "90593e6cfc33aeffb229599d5443f8c4253418f6",
+      "hash": "93a6147abc9631fe91aa0c32a9dc2acd69058fa6",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:de": {
-      "hash": "533630f1273da4224ccde32c523f0dc17abeedb3",
+      "hash": "0d1751d29544343b718771fa1d215ba0be05b195",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:el": {
-      "hash": "c0c8dd8220bb2b8e2dd4db3dcaa401bff23643a6",
+      "hash": "fcf1373655964bd0fc6f10bfd485a2265f5dc6da",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:en": {
-      "hash": "8c6334780370487006d42b27df136c8f824edaf1",
+      "hash": "4376e8cf749c6cd5448a2764becc2c31f41c7c2a",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:es": {
-      "hash": "99d6633e2f77947b65f8df46589138292570424d",
+      "hash": "06dc5512308100d92c7205d94a7fbd9353ca320f",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:fi": {
-      "hash": "37c0ca4490f011ce544b0ac801eb8ef06d285524",
+      "hash": "816fc17c760e1150fcaeff2cc30769e6bd240a1e",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:fil": {
-      "hash": "d034e7721dc0c3f6a9ad82a224be17a14d02666c",
+      "hash": "eeac481dd02a67789bc2889f79a5b8bff0d33add",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:fr": {
-      "hash": "ce31073a0f5ba7e4a0723c232e5714148ba65f40",
+      "hash": "7ec8ef2840cf5c2ac56b22189cbcfecdfaff5b3c",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:he": {
-      "hash": "dd7238a8d74ed7a434cb8d0519ce0198c7487f16",
+      "hash": "f285602bf352da716bae7bad88cffb9fcaae9bd3",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:hi": {
-      "hash": "7dd9aba45770575b1a73d908964a236699c1ff5d",
+      "hash": "a65860596a0cead22e0d744ee1d71034f5922390",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:hr": {
-      "hash": "bb06e6530dcc4ed88d2cdd22e2ab3027faca142e",
+      "hash": "a3a07618c502fe2977546ce985a3f375b0a10cc5",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:hu": {
-      "hash": "c69c917858f5cab4d6040d4d2603dab4ba0c9ab8",
+      "hash": "0876e6cf1c7356497f06734bbc3a750c97c1c8ce",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:id": {
-      "hash": "f7fd2f5f2a9cd1e0500b54e24dbba79d0ce9ff14",
+      "hash": "64c6c82e3d8acb0967e2555f3ed84c3e2804d107",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:it": {
-      "hash": "7d75965c8ff993e8ada7f36c285b9f98a59b14c7",
+      "hash": "a3e6753e8942c7e7081324389e582cf943f384e7",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ja": {
-      "hash": "88db8755203101a38e1810d054919a61a577a316",
+      "hash": "e011f2ba78e98a5f32cab7c5712f3a61b8983e85",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ko": {
-      "hash": "94efe19947e5b828cca24f33d14a068172f281dc",
+      "hash": "a2d5cff4f49beb1ae7ee8410d8e068e95f71cf44",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ml": {
-      "hash": "fff16257afddd63e13268206bd385a0fdb626761",
+      "hash": "97b21548962b48b4a88669908d048ef4ac528c72",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ms": {
-      "hash": "a400b695032e9568886483f79973fe0597f4a193",
+      "hash": "df83936582dbec1645480c7f94835fec8477bbe9",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:nl": {
-      "hash": "c8b6ba3d74184de7a24bafc6717852f2fd7212a9",
+      "hash": "f701c8349caf331497a1cfd500acc8a6aae6cfc2",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:no": {
-      "hash": "395a9cae498940e395eef662d277ea6882a822c0",
+      "hash": "02203907ab0cb7b21c3af522bf2aa2df09e83339",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:pl": {
-      "hash": "370176a5c98dd11c3559dd36d5740740137cec75",
+      "hash": "5b7fd2beb49617f5d5add8fe78b5ada77daf241f",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:pt": {
-      "hash": "57264f6440effd6945d9a83c37b2d03326413e03",
+      "hash": "ec840ad883c46d5604366a685cd4999ba40b0696",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ro": {
-      "hash": "4d5344cb48d28ecd9d23bde42fb10d004964b2ae",
+      "hash": "9903d38f1a16400ee21ce85943e3fdf15124b210",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ru": {
-      "hash": "c48ed2d2ffaf03f70115526e845c57e3f61079f0",
+      "hash": "ebb36a5cf209010379f24a8faec36094fcf571c4",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:sk": {
-      "hash": "b50eac228a2922972b0a6dcc097babf03337d5b1",
+      "hash": "8943b0e32403982591ac39e70274206b2d6f76fe",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:sl": {
-      "hash": "f3ff95fc8d94150be1b7d037d6248d4e409d6905",
+      "hash": "c0666a5e18f28ff029a46063e0f0c7cea69f90d2",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:sv": {
-      "hash": "27c756c5ad4cf61349b553c0dec398b53fb3b926",
+      "hash": "a8db5483a0014b6891de78961521a69d2573c8ed",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:ta": {
-      "hash": "91d9e615e91c2341db83c98b1be1545ddef0a5d5",
+      "hash": "09df57b208226eb36ef534fbd229eaaeac7cd954",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:te": {
-      "hash": "4cfa7eeef6c420f8473bd6baee49d3b9b2c34d2b",
+      "hash": "4c38b21b5a9f76523f004e5c1a770bae0a86c442",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:th": {
-      "hash": "c3f597c0699c0890e7658c6a64a2baef2eb30145",
+      "hash": "e071a86158866de48c5d896d03efd891aa0236e1",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:tr": {
-      "hash": "dacd4de849017890fb940f09218281f3aa68c10d",
+      "hash": "e5a5a076995a23fae1e6b074b998c75a719268d9",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:uk": {
-      "hash": "a53c6fa18a14482eaab2aa46a58f8d817a04c387",
+      "hash": "a9cf51c5ed075126a2b0e281144b37028c77560b",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:vi": {
-      "hash": "fe56ea95112f027c92c817f96d0ad441ef15f74b",
+      "hash": "47061ca820d92325d621c11ea8242daad487c843",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "home:zh": {
-      "hash": "eb751d5696760727d8749f5bc309b02042dd5d89",
+      "hash": "4484a7a1da8a77bb12d076e500d62347c8aa2bd3",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:bg": {
-      "hash": "672e297bd6c351ed98a06d385fbaeee8117675d4",
+      "hash": "1739a15f9f0a24edd5d37b7bc6cef78d3dbab6b1",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:bn": {
-      "hash": "1ff785271a195147a1e21c6c2defa302091d2b25",
+      "hash": "59abd86fb50621a7ea0f8a2da4e544c5182202da",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ca": {
-      "hash": "f4c2639e5145e1e0aca9febfc6214ece0b0212d7",
+      "hash": "96228b502c60811facddae759a56386e91fab610",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:cs": {
-      "hash": "e1b2a91077b23ec8a2bce8dea0f5165394384806",
+      "hash": "4cc20dc98f4538777182282f3f513fefe2b17a5d",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:da": {
-      "hash": "84a087237923ece806d973400d2901bfaaeab3ef",
+      "hash": "a20057c169e345c7c7b70d741ef8c636dc051dc3",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:de": {
-      "hash": "20bd941d26abde203533a3728297d7079954f563",
+      "hash": "a8946c384e08bc8263535b0f1191cb969432ee01",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:el": {
-      "hash": "2856281fc2b3aa7d0ac55860621e0a3929ba20f6",
+      "hash": "90dcc4777a704631e2c263347c0b201f5b96ba67",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:en": {
-      "hash": "2149945e6ad483b121bd6d8908893a0b1614e4fd",
+      "hash": "9adf0790c040a6714d7281e082d7bf77b031e5e1",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:es": {
-      "hash": "fdd173f4fadf890addc524220cd308121d5751a0",
+      "hash": "dd566e9e05c352b7fff98ea1a03d18c7c6d8dd0b",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:fi": {
-      "hash": "63909dcf6cb47dde53ee09bd74e0cfabc763f4a2",
+      "hash": "69b9e8742ff172d207dbf163c3db0c6d00070289",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:fil": {
-      "hash": "f157ea0bc4dabb56a645b3b3eff746a30c9ea090",
+      "hash": "5fa413932c50841911d107ee466a4f209baf3dd0",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:fr": {
-      "hash": "c71945bdeac8abea5da140273e74b54e486c76be",
+      "hash": "110a83094dabb6ac63d0423dfec5de3f7d832e72",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:he": {
-      "hash": "52d629ff8182e07883899946cb45290726f7536f",
+      "hash": "a8b747f0e72bb8265a0534e9dfe3e819ec278ebd",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:hi": {
-      "hash": "e3b0965e8e3c7be7872acfba457391acda1944ed",
+      "hash": "c2d26c6005d287079938fe8a30fe5dfa4c1c02ef",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:hr": {
-      "hash": "d29359766fb9a43023c78da4a81ef745ee85bfdd",
+      "hash": "4e596211e2238edff30501e83d1ab754552ba214",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:hu": {
-      "hash": "ba013f0a4e03622d82657378bc94fd610a432ba1",
+      "hash": "90af5584bd1d8b95564932998cef1322f664f528",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:id": {
-      "hash": "fd169bbb943ebe322ee3ca7778a84b1f40a6c731",
+      "hash": "9bad5f451fc4b22d49bcc1b61461d93dee4144d2",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:it": {
-      "hash": "6260d51a88faa54bb9442bdfeb26f90074afdcb3",
+      "hash": "bfeb1bcf06fdab68c3d456b266a91577280aae8d",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ja": {
-      "hash": "a176356b4aaf718121a5bed7907d2144a83873d8",
+      "hash": "aaf9ce27b40ee62f8ae3acaaa00d21cd93d0a68e",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ko": {
-      "hash": "c27b58f421180eb39cf149add73fa72309c4f358",
+      "hash": "18b193a5f736f5b3332e63d9c2738668479a4fba",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ml": {
-      "hash": "b43592ef0bda1c4f50d00dc4647ca699b138fe45",
+      "hash": "ad24f86503d8bb4a5394740dcf9b77e7295e5d5e",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ms": {
-      "hash": "8c5e80be8e77b9dca65efc1c0472929380ccb785",
+      "hash": "ea0409a9be76e67711e9bb0d5a0d8069192d1a5e",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:nl": {
-      "hash": "32cca2890e80951bc3f03fd8fab6291a581459c4",
+      "hash": "233c5faadfe9934ca7f95dfa862162d3fe23bf41",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:no": {
-      "hash": "2ae69452f51ab86a270f01325161659ca1688e23",
+      "hash": "253b6f92806c743754bc72b80b4c24c7bdeeefa9",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:pl": {
-      "hash": "42f31c7cbf6bfa62cb46e468769407557be11166",
+      "hash": "2af65df31ef181119fbb2e0a73b042b2657b4b0c",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:pt": {
-      "hash": "b2ca214adbc9828b1983ba44a3270e81e158bf29",
+      "hash": "9d24e2c273a122020476f968fc0ec8c20c888e28",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ro": {
-      "hash": "87b7f34219a6eb5fc9208d2c6313f1e0b8b9e78d",
+      "hash": "18308fd1224cc6d66ebde8061386dc401b8deccd",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ru": {
-      "hash": "b8adee04c638a513ec41623e5764ee794bad6ad3",
+      "hash": "d147f414b8b6e558c964b2a15e1ddb2e86ff1abe",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:sk": {
-      "hash": "d0e479c0cd3dab26f976b0aa23d1662b4bec65cf",
+      "hash": "15284cd7cc0296cc8f44208afc521dcdc9902ef9",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:sl": {
-      "hash": "f2014296e29ea48cf1f24da503e221cc08ee64d3",
+      "hash": "83daae3672d4cf3f3f6aad4d750eb8adc85de5fe",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:sv": {
-      "hash": "ce6f146c06980cbaca0ee1ffcd04209c013c1bc4",
+      "hash": "d9494d1570a7baa2980aeec4913155f40bd07fcc",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:ta": {
-      "hash": "6fcddbdd485713aef49ea26a914529f4cce293f2",
+      "hash": "d22bbebaf272d49b70d8580c3959a101c92390c6",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:te": {
-      "hash": "8a86051b582cea0fb4feff7266650ea1dfc6e89d",
+      "hash": "62d6361b450dcede091f94106d6f6faa045fbb59",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:th": {
-      "hash": "f7185aa5b74616b22d9fc14200b0f457f5881771",
+      "hash": "2a047b7b5d87bb6e29e8c21b6288e10805d50ccc",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:tr": {
-      "hash": "b0f653d01ccaa48c494607bc65e7520773c9f422",
+      "hash": "9048acee1a0a6dc4ac2d6d4d27499159360a5dd0",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:uk": {
-      "hash": "9edcf0257830b08777cf2db1bb2aa28f6984b495",
+      "hash": "2a818712df7a9ce0eec1166fec4fff2df04203ee",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:vi": {
-      "hash": "ae5570cbbc00577045fb8d1a3a94572961cee3c1",
+      "hash": "3452c001848ef20ee186c6d79bc85730ffa78659",
       "date": "2026-12-13",
       "published": "2026-10-09"
     },
     "hub:zh": {
-      "hash": "1a1ede2e37c9b9aa0868658d93c2f3e28f1ea628",
+      "hash": "e7140d853721dbfcb09de0c33ac0d10d0353a02d",
       "date": "2026-12-13",
       "published": "2026-10-09"
     }

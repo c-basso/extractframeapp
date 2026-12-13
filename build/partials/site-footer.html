@@ -33,7 +33,7 @@
         {{#if meta.language_links}}
         <nav class="langs" aria-label="Languages">
             {{#each meta.language_links as |lang|}}
-            <a href="{{lang.url}}" hreflang="{{lang.hreflang}}">{{lang.code}}</a>
+            <a href="{{lang.url}}" hreflang="{{lang.hreflang}}" title="{{lang.name}}">{{lang.code}}</a>
             {{/each}}
         </nav>
         {{/if}}

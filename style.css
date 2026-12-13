@@ -502,8 +502,9 @@ strong { color: #fff; }
 .site-footer a { color: var(--text-2); text-decoration: none; }
 .site-footer a:hover { color: #fff; }
 .site-footer p { color: var(--text-3); font-size: 0.9rem; margin-top: 10px; }
-.langs { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
-.langs a { font-size: 0.85rem; color: var(--text-3); text-decoration: none; }
+/* Language codes are two letters: every link gets a 44×44 touch target (WCAG 2.5.5), the text stays small. */
+.langs { display: flex; flex-wrap: wrap; gap: 2px 4px; margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); }
+.langs a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 6px; border-radius: 10px; font-size: 0.85rem; color: var(--text-3); text-decoration: none; }
 .langs a:hover { color: #fff; }
 .legal { margin-top: 24px; font-size: 0.85rem; }
 
