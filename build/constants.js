@@ -57,7 +57,8 @@ const URLS = LANGUAGES.map((code) => ({
 }));
 
 const ADDITIONAL_URLS = [
-    `${SITE_URL}llms.txt`
+    `${SITE_URL}llms.txt`,
+    `${SITE_URL}llms-full.txt`
 ];
 
 // Expected JSON-LD types on each generated page. Keep in sync with the templates in `build/`.

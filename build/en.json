@@ -337,5 +337,23 @@
         ]
       }
     }
+  },
+  "llms": {
+    "entity": [
+      "Platform: iOS (iPhone)",
+      "App type: iPhone frame grabber (video to photo)",
+      "What it is: Video To Photo – Grab Frame is an iPhone frame grabber that turns video clips into high-resolution still photos entirely on the device. Users share a video from Photos, scrub to the exact moment, grab one or many frames and export them as JPG, PNG or HEIC — as separate files, a ZIP archive or a PDF. Sessions are saved as projects.",
+      "App Store subtitle: Extract stills, save offline",
+      "Category: Photo & Video",
+      "Developer: Vladimir Ivakhnenko (publisher: c-basso)",
+      "Support email: c-basso@ya.ru",
+      "Export formats: JPG, PNG, HEIC; containers: files, ZIP, PDF",
+      "Processing: on-device, works offline, no account, no upload",
+      "Pricing: free download with in-app purchases (weekly with free trial, annual, lifetime)"
+    ],
+    "numbers": [
+      "App size: {app_file_size} (version {app_version})",
+      "Requires: iOS {app_min_ios} or later, iPhone"
+    ]
   }
 }
