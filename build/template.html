@@ -102,9 +102,9 @@
             </div>
             {{/if}}
             <div class="shots-wrap">
-                <div class="shots" tabindex="0" role="list" data-shots>
+                <div class="shots" tabindex="0" role="region" aria-label="{{nav.screenshots}}" data-shots>
                     {{#each screenshots.items as |shot|}}
-                    <figure class="shot" role="listitem">
+                    <figure class="shot">
                         <div class="phone">
                             <img src="{{shot.src_390}}" srcset="{{shot.src_390}} 390w, {{shot.src_780}} 780w" sizes="(min-width: 1180px) 250px, (min-width: 640px) 224px, 66vw" alt="{{shot.alt}}" width="390" height="844" loading="lazy" decoding="async">
                         </div>
