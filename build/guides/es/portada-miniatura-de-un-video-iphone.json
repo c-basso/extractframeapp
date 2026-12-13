@@ -12,11 +12,11 @@
   "card_title": "Portada o miniatura de tu video en iPhone",
   "card_summary": "Encuentra el fotograma que consigue clics, guárdalo nítido y conviértelo en portada para YouTube, TikTok o Reels.",
   "lead": "La mejor portada suele estar ya en tu video: una emoción real, un momento real. El truco es encontrar ese fotograma y sacarlo lo bastante nítido para aguantar texto, recortes y compresión.",
-  "quick_answer": "Abre tu video en Video To Photo – Grab Frame, busca un momento nítido y expresivo, captura dos o tres opciones y exporta la mejor en PNG. Añade texto grande en cualquier editor (1280 × 720 para YouTube, 9:16 para Shorts, TikTok y Reels) y súbela como miniatura o portada.",
+  "quick_answer": "Abre tu video en Grab Frame from Video Clips, busca un momento nítido y expresivo, captura dos o tres opciones y exporta la mejor en PNG. Añade texto grande en cualquier editor (1280 × 720 para YouTube, 9:16 para Shorts, TikTok y Reels) y súbela como miniatura o portada.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+    "alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cómo debe ser el fotograma de la portada</h2><ul><li><strong>Cara o sujeto claros</strong>: cerca, nítido y mejor mirando a cámara.</li><li><strong>Emoción</strong>: sorpresa, risa o concentración funcionan mejor que una cara neutra.</li><li><strong>Espacio para texto</strong>: una zona tranquila donde quepan unas palabras.</li><li><strong>Nitidez</strong>: las miniaturas son pequeñas y cualquier desenfoque se nota.</li></ul><h2>Tamaños de portada</h2><table><thead><tr><th>Plataforma</th><th>Formato</th><th>Tamaño</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280 × 720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080 × 1920</td></tr><tr><td>Cuadrícula de Instagram</td><td>Se recorta a 1:1 / 4:5</td><td>Deja el sujeto centrado</td></tr></tbody></table><p>Un fotograma de un video 1080p o 4K ya supera estos tamaños; lo importante es extraerlo del archivo y no hacer captura.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abre tu video terminado",
-        "text": "Compártelo desde Fotos con Video To Photo – Grab Frame o elígelo dentro de la app.",
+        "text": "Compártelo desde Fotos con Grab Frame from Video Clips o elígelo dentro de la app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+        "image_alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video"
       },
       {
         "name": "Captura 3 opciones",
         "text": "Busca momentos fuertes y captúralos. Las expresiones cambian rápido: guarda también los fotogramas vecinos.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+        "image_alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame"
       },
       {
         "name": "Elige el más nítido",
         "text": "Amplía las caras en la vista previa y borra los que estén movidos o con ojos cerrados.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Pantalla de vista previa del fotograma con zoom"
+        "image_alt": "Panel con dos fotogramas capturados y botón de exportar"
       },
       {
         "name": "Exporta en PNG y añade texto",

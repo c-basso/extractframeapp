@@ -12,11 +12,11 @@
   "card_title": "Thumbnail o cover mula sa video",
   "card_summary": "Hanapin ang frame na nagdadala ng click, i-save nang malinaw at gamitin bilang cover sa YouTube, TikTok o Reels.",
   "lead": "Ang pinakamagandang thumbnail ay kadalasang nasa video mo na: totoong ekspresyon, totoong sandali. Ang sikreto ay hanapin ang frame at kunin ito nang sapat na malinaw para kayanin ang text, crop at compression.",
-  "quick_answer": "Buksan ang video sa Video To Photo – Grab Frame, mag-save ng 2–3 malinaw at ekspresibong sandali, at i-export ang pinakamaganda bilang PNG. Lagyan ng malaking text sa paborito mong editor (1280×720 para sa YouTube, 9:16 para sa Shorts, TikTok at Reels) at i-upload bilang thumbnail o cover.",
+  "quick_answer": "Buksan ang video sa Grab Frame from Video Clips, mag-save ng 2–3 malinaw at ekspresibong sandali, at i-export ang pinakamaganda bilang PNG. Lagyan ng malaking text sa paborito mong editor (1280×720 para sa YouTube, 9:16 para sa Shorts, TikTok at Reels) at i-upload bilang thumbnail o cover.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Anong frame ang bagay sa thumbnail?</h2><ul><li><strong>Malinaw na mukha o subject</strong>: malapit, matalas, mas maganda kung nakatingin sa camera.</li><li><strong>Emosyon</strong>: gulat, ngiti o konsentrasyon ay mas epektibo kaysa blangkong mukha.</li><li><strong>Puwang para sa text</strong>: tahimik na bahagi para sa ilang salita.</li><li><strong>Linaw</strong>: maliit ang thumbnail, kita ang kahit kaunting labo.</li></ul><h2>Mga sukat ng thumbnail</h2><table><thead><tr><th>Platform</th><th>Ratio</th><th>Sukat</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagram grid</td><td>naka-crop sa 1:1 / 4:5</td><td>Subject sa gitna</td></tr></tbody></table><p>Mas malaki na rito ang frame mula sa 1080p o 4K na video. Ang mahalaga ay mag-export mula sa file, hindi mag-screenshot.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Buksan ang tapos na video",
-        "text": "I-share mula sa Photos papunta sa Video To Photo – Grab Frame, o piliin ito sa app.",
+        "text": "I-share mula sa Photos papunta sa Grab Frame from Video Clips, o piliin ito sa app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "Mag-save ng tatlong kandidato",
         "text": "Hanapin ang pinakamalalakas na sandali at i-save. Mabilis magbago ang ekspresyon, kaya i-save din ang katabing frame.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Piliin ang pinakamalinaw",
         "text": "I-zoom ang mukha sa preview at burahin ang malabo o nakapikit na frame.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Preview na nagpapalaki ng na-save na frame"
+        "image_alt": "Panel na may dalawang nakuhang frame at Export button"
       },
       {
         "name": "I-export ang PNG at lagyan ng text",

@@ -12,11 +12,11 @@
   "card_title": "Ostra slika iz videa: zakaj je zamegljena",
   "card_summary": "Vzroki za zameglitev, temne slike in nizko ločljivost ter rešitve.",
   "lead": "Slika iz videa je pogosto mehkejša od običajne fotografije. Za to obstaja razlog: video je narejen za neprekinjeno gibanje, ne za posamezne sličice. Z nekaj nastavitvami in pravo sličico pa lahko dobite precej ostrejši rezultat.",
-  "quick_answer": "Izberite sličico z najmanj gibanja, shranite jo iz datoteke videa (ne s posnetkom zaslona) in snemajte v 4K pri 60 fps ob dobri svetlobi. Če je slika temna ali bleda, je vzrok HDR-video. Video To Photo – Grab Frame shrani sličico iz datoteke v polni ločljivosti.",
+  "quick_answer": "Izberite sličico z najmanj gibanja, shranite jo iz datoteke videa (ne s posnetkom zaslona) in snemajte v 4K pri 60 fps ob dobri svetlobi. Če je slika temna ali bleda, je vzrok HDR-video. Grab Frame from Video Clips shrani sličico iz datoteke v polni ločljivosti.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Zakaj je slika zamegljena?</h2><table><thead><tr><th>Vzrok</th><th>Znak</th><th>Rešitev</th></tr></thead><tbody><tr><td>Zameglitev zaradi gibanja</td><td>Razmazana roka, žoga</td><td>Sosednja sličica, več svetlobe, 60 fps</td></tr><tr><td>Posnetek zaslona</td><td>Ločljivost zaslona, kontrolniki</td><td>Shranjevanje iz datoteke</td></tr><tr><td>Stiskanje</td><td>Kockasta področja</td><td>Izvirni video, ne iz Vibra ali WhatsAppa</td></tr><tr><td>HDR-video</td><td>Temna ali bleda slika</td><td>Glejte spodaj</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite izvirni video",
-        "text": "V Fotografijah tapnite Deli in izberite Video To Photo – Grab Frame. Uporabite izvirno datoteko.",
+        "text": "V Fotografijah tapnite Deli in izberite Grab Frame from Video Clips. Uporabite izvirno datoteko.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Poiščite najostrejšo sličico",
         "text": "Premikajte se sličico za sličico okoli trenutka. Prejšnja ali naslednja je pogosto precej ostrejša.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Primerjajte s povečavo",

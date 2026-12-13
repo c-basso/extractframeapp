@@ -12,11 +12,11 @@
   "card_title": "Náhledový obrázek nebo obálka z videa",
   "card_summary": "Najděte snímek, který přinese kliknutí, uložte ho ostře a použijte jako obálku na YouTube, TikToku či Reels.",
   "lead": "Nejlepší náhledový obrázek už obvykle je ve vašem videu: skutečný výraz, skutečný okamžik. Trik je najít ten snímek a dostat ho dost ostrý, aby vydržel text, ořez i kompresi.",
-  "quick_answer": "Otevřete video ve Video To Photo – Grab Frame, uložte 2–3 ostré a výrazné okamžiky a nejlepší vyexportujte jako PNG. V oblíbeném editoru přidejte velký text (1280×720 pro YouTube, 9:16 pro Shorts, TikTok a Reels) a nahrajte jako náhled nebo obálku.",
+  "quick_answer": "Otevřete video ve Grab Frame from Video Clips, uložte 2–3 ostré a výrazné okamžiky a nejlepší vyexportujte jako PNG. V oblíbeném editoru přidejte velký text (1280×720 pro YouTube, 9:16 pro Shorts, TikTok a Reels) a nahrajte jako náhled nebo obálku.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Jaký snímek se hodí na náhled?</h2><ul><li><strong>Jasná tvář nebo objekt</strong>: zblízka, ostře, ideálně s pohledem do kamery.</li><li><strong>Emoce</strong>: překvapení, úsměv nebo soustředění fungují lépe než neutrální tvář.</li><li><strong>Místo na text</strong>: klidná plocha na pár slov.</li><li><strong>Ostrost</strong>: náhledy jsou malé, každé rozmazání je vidět.</li></ul><h2>Velikosti náhledů</h2><table><thead><tr><th>Platforma</th><th>Poměr</th><th>Velikost</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Mřížka Instagramu</td><td>ořez na 1:1 / 4:5</td><td>Objekt uprostřed</td></tr></tbody></table><p>Snímek z 1080p nebo 4K videa je už větší. Hlavní je exportovat ze souboru, ne dělat screenshot.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Otevřete hotové video",
-        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame, nebo ho vyberte v aplikaci.",
+        "text": "Nasdílejte ho z Fotek do Grab Frame from Video Clips, nebo ho vyberte v aplikaci.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Uložte tři kandidáty",
         "text": "Najděte nejsilnější okamžiky a uložte je. Výrazy se mění rychle, uložte i sousední snímky.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Vyberte nejostřejší",
         "text": "V náhledu přibližte obličej a smažte rozmazané snímky nebo zavřené oči.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Náhled zvětšující uložený snímek"
+        "image_alt": "Panel se dvěma vybranými snímky a tlačítkem exportu"
       },
       {
         "name": "Exportujte PNG a přidejte text",

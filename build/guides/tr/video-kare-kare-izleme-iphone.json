@@ -12,11 +12,11 @@
   "card_title": "iPhone'da videoyu kare kare izleme",
   "card_summary": "Videodaki tam anı bul ve fotoğraf olarak kaydet.",
   "lead": "Bir vuruş, bir gol, bir hareket, bir göz kırpma. Oynat ve duraklatla göremezsin; videoda neredeyse kare kare ilerlemen gerekir. iPhone'da nasıl yapılır ve kare nasıl kaydedilir, anlatıyoruz.",
-  "quick_answer": "Videoyu Fotoğraflar'da duraklat ve kare şeridinde yavaşça kaydır. iOS 27'de ardından kareyi ••• ile kaydedebilirsin. Birden fazla an toplamak istiyorsan Video To Photo – Grab Frame'de büyük önizlemeyle kaydır ve her anı kaydet.",
+  "quick_answer": "Videoyu Fotoğraflar'da duraklat ve kare şeridinde yavaşça kaydır. iOS 27'de ardından kareyi ••• ile kaydedebilirsin. Birden fazla an toplamak istiyorsan Grab Frame from Video Clips'de büyük önizlemeyle kaydır ve her anı kaydet.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>Fotoğraflar uygulamasında kare kare</h2><ol><li>Videoyu aç ve duraklat.</li><li>Alttaki kare şeridine dokun ve yavaşça sağa sola kaydır.</li><li>Şeride bir an basılı tut; şerit büyür, daha hassas kaydırırsın.</li></ol><p>iOS 27 ve sonrasında bulduğun kareyi fotoğraf olarak kaydetmek için <strong>•••</strong> simgesine dokun. Eski iOS'ta sadece <a href=\"/tr/guides/videodan-ekran-goruntusu-alma-iphone/\">kalite kaybettiren ekran görüntüsü</a> var; uygulama her sürümde birden fazla anı kaydeder.</p><h2>Neden yavaş?</h2><p>30 fps'de bir kare 33 milisaniye, 60 fps'de 17 milisaniye sürer. Göz kırpma, topa vuruş ya da bir ifade iki karede değişir. En iyi fotoğrafla kötüsü arasındaki fark çoğu zaman tek karedir.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Videoyu uygulamada aç",
-        "text": "Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş. Büyük bir önizleme ve kare şeridi görürsün.",
+        "text": "Fotoğraflar'dan Grab Frame from Video Clips ile paylaş. Büyük bir önizleme ve kare şeridi görürsün.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Yavaşça kaydır",
         "text": "Parmağını küçük adımlarla oynat ve önizlemeyi izle. Hareketin etrafında ileri geri git.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "Komşuları da kaydet",
         "text": "Kaydet'e dokun, biraz kaydır ve yeniden kaydet. Karşılaştır ve en iyisini tut.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "En iyisini dışa aktar",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Bulduğum kareyi nasıl kaydederim?",
-      "answer": "iOS 27'de Fotoğraflar'daki ••• ile. Her sürümde aynı anı Video To Photo – Grab Frame'de bul, kaydet ve JPG, PNG veya HEIC olarak aktar."
+      "answer": "iOS 27'de Fotoğraflar'daki ••• ile. Her sürümde aynı anı Grab Frame from Video Clips'de bul, kaydet ve JPG, PNG veya HEIC olarak aktar."
     },
     {
       "question": "60 fps mi çekmeliyim?",

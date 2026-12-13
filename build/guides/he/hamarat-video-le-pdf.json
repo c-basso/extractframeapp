@@ -12,11 +12,11 @@
   "card_title": "פריימים מסרטון ב-PDF אחד",
   "card_summary": "הרגעים החשובים של סרטון ב-PDF אחד: סטוריבורד, סיכומים, אישור.",
   "lead": "PDF עם פריימי המפתח הוא הדרך המהירה ביותר להראות מה יש בסרטון למי שלא יצפה בו. ללקוח שמאשר עריכה, לסטודנט שחוזר על הרצאה, לצוות שמאשר סטוריבורד.",
-  "quick_answer": "פתחו את הסרטון ב-Video To Photo – Grab Frame ושמרו פריים בכל רגע חשוב. הקישו על 'ייצוא', בחרו פורמט תמונה ואז PDF. מקבלים PDF אחד עם הפריימים, מוכן לשליחה ב-AirDrop, ב-WhatsApp, במייל או ב'קבצים'.",
+  "quick_answer": "פתחו את הסרטון ב-Grab Frame from Video Clips ושמרו פריים בכל רגע חשוב. הקישו על 'ייצוא', בחרו פורמט תמונה ואז PDF. מקבלים PDF אחד עם הפריימים, מוכן לשליחה ב-AirDrop, ב-WhatsApp, במייל או ב'קבצים'.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון",
+    "alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון",
     "hide_in_article": true
   },
   "intro_html": "<h2>מה זה 'וידאו ל-PDF'?</h2><p>PDF לא מנגן וידאו. להמיר וידאו ל-PDF זה לשמור <strong>תמונות סטילס</strong> ולאחד אותן למסמך אחד. העיקר הוא <em>אילו פריימים בוחרים</em>: PDF של 900 פריימים דומים חסר תועלת, ו-PDF של 12 פריימי מפתח שווה זהב.</p><h2>שימושי ל</h2><ul><li><strong>סטוריבורד או רשימת שוטים</strong>: פריים אחד לכל סצנה, למצגות ולפיצ'ים.</li><li><strong>סיכומי הרצאה</strong>: שקפים ולוח משיעור מוקלט.</li><li><strong>אישור לקוח</strong>: הערות על PDF קלות יותר מחיפוש קודי זמן.</li><li><strong>ניתוח ספורט</strong>: שלבי התנועה לפי הסדר.</li><li><strong>מדריכים</strong>: הקלטת מסך שהופכת להוראות שלב-אחר-שלב.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "פתחו את הסרטון",
-        "text": "שתפו אותו מ'תמונות' ל-Video To Photo – Grab Frame או בחרו אותו באפליקציה.",
+        "text": "שתפו אותו מ'תמונות' ל-Grab Frame from Video Clips או בחרו אותו באפליקציה.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון"
+        "image_alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון"
       },
       {
         "name": "שמרו את פריימי המפתח",
         "text": "עברו על הסרטון והקישו על שמירה בכל סצנה, שקופית או שלב.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "כפתור שמירת פריים ומגש עם 4 פריימים שמורים"
+        "image_alt": "בורר פריימים עם תצוגה מקדימה של הסרטון, רצועת פריימים וכפתור Grab Frame"
       },
       {
         "name": "בחרו PDF בייצוא",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "אפשר להמיר וידאו ל-PDF בלי להעלות אותו לאינטרנט?",
-      "answer": "כן. Video To Photo – Grab Frame יוצרת את ה-PDF באייפון מהפריימים ששמרתם; הסרטון לא יוצא מהמכשיר."
+      "answer": "כן. Grab Frame from Video Clips יוצרת את ה-PDF באייפון מהפריימים ששמרתם; הסרטון לא יוצא מהמכשיר."
     },
     {
       "question": "באיזה סדר הפריימים ב-PDF?",

@@ -12,11 +12,11 @@
   "card_title": "Videó képkockánként iPhone-on",
   "card_summary": "Találja meg a pontos pillanatot a videóban, és mentse fotóként.",
   "lead": "Egy ütés, egy gól, egy trükk, egy pislogás. Lejátszással és megállítással nem látja; szinte kockánként kell végigmenni a videón. Így megy ez iPhone-on, és így menti a kockát.",
-  "quick_answer": "Állítsa meg a videót a Fotókban, és húzza lassan a képkockasávot. iOS 27-en ezután a ••• menüben mentse a kockát. Ha több pillanatot gyűjtene, húzza a Video To Photo – Grab Frame-ben nagy előnézettel, és mentsen minden pillanatot.",
+  "quick_answer": "Állítsa meg a videót a Fotókban, és húzza lassan a képkockasávot. iOS 27-en ezután a ••• menüben mentse a kockát. Ha több pillanatot gyűjtene, húzza a Grab Frame from Video Clips-ben nagy előnézettel, és mentsen minden pillanatot.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
+    "alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból",
     "hide_in_article": true
   },
   "intro_html": "<h2>Képkockánként a Fotók appban</h2><ol><li>Nyissa meg a videót, és állítsa meg.</li><li>Érintse meg alul a képkockasávot, és húzza lassan balra vagy jobbra.</li><li>Tartsa egy pillanatig az ujját a sávon: kinagyobbodik, és pontosabban húzhatja.</li></ol><p>iOS 27-en vagy újabbon koppintson a <strong>•••</strong> gombra, hogy a megtalált kockát fotóként mentse. Régebbi iOS-en csak <a href=\"/hu/guides/kepernyokep-videorol-iphone/\">minőségvesztéssel járó képernyőkép</a> van; az app bármely verzión több pillanatot ment.</p><h2>Miért lassan?</h2><p>30 fps-nél egy kocka 33 ezredmásodperc, 60 fps-nél 17. Egy pislogás, a labda megütése vagy egy arckifejezés két kockán belül változik. A legjobb fotó és a rossz között gyakran csak egy kocka a különbség.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Nyissa meg a videót az appban",
-        "text": "Ossza meg a Fotókból a Video To Photo – Grab Frame-mel. Nagy előnézetet és képkockasávot lát.",
+        "text": "Ossza meg a Fotókból a Grab Frame from Video Clips-mel. Nagy előnézetet és képkockasávot lát.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+        "image_alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból"
       },
       {
         "name": "Húzza lassan",
         "text": "Mozgassa az ujját apró lépésekben, és figyelje az előnézetet. Menjen előre-hátra a mozgás körül.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+        "image_alt": "Képkockaválasztó videóelőnézettel, filmszalaggal és Grab Frame gombbal"
       },
       {
         "name": "Mentse a szomszédokat is",
         "text": "Koppintson a mentésre, húzza egy kicsit, és mentse újra. Hasonlítsa össze, és tartsa meg a legjobbat.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Előnézet, amely nagyítja a mentett kockát"
+        "image_alt": "Panel két kimentett képkockával és exportálás gombbal"
       },
       {
         "name": "Exportálja a legjobbat",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Hogyan mentem a megtalált kockát?",
-      "answer": "iOS 27-en a Fotók ••• menüjével. Bármely verzión keresse meg ugyanazt a pillanatot a Video To Photo – Grab Frame-ben, mentse, és exportálja JPG-be, PNG-be vagy HEIC-be."
+      "answer": "iOS 27-en a Fotók ••• menüjével. Bármely verzión keresse meg ugyanazt a pillanatot a Grab Frame from Video Clips-ben, mentse, és exportálja JPG-be, PNG-be vagy HEIC-be."
     },
     {
       "question": "Érdemes 60 fps-sel felvenni?",

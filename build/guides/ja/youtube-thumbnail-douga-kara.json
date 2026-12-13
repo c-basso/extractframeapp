@@ -12,11 +12,11 @@
   "card_title": "動画からサムネイル・カバーを作る",
   "card_summary": "クリックされるコマを見つけ、シャープに保存して、YouTube・TikTok・リールのカバーに。",
   "lead": "最高のサムネイルは、たいてい動画の中にもうあります。本物の表情、本物の瞬間。コツは、そのコマを見つけて、文字入れやトリミング、圧縮に耐えるほどシャープに取り出すことです。",
-  "quick_answer": "Video To Photo – Grab Frameで動画を開き、ピントの合った表情豊かな瞬間を2〜3コマ保存し、ベストをPNGで書き出します。好きな編集アプリで大きな文字を入れ（YouTubeは1280×720、ショート・TikTok・リールは9:16）、サムネイルやカバーとしてアップロードします。",
+  "quick_answer": "Grab Frame from Video Clipsで動画を開き、ピントの合った表情豊かな瞬間を2〜3コマ保存し、ベストをPNGで書き出します。好きな編集アプリで大きな文字を入れ（YouTubeは1280×720、ショート・TikTok・リールは9:16）、サムネイルやカバーとしてアップロードします。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>サムネイルに向くコマ</h2><ul><li><strong>顔や被写体がはっきり</strong>：近く、シャープで、できればカメラ目線。</li><li><strong>感情</strong>：驚き、笑顔、集中した表情は無表情より効果的。</li><li><strong>文字のスペース</strong>：数文字入れられる、すっきりした部分。</li><li><strong>シャープさ</strong>：サムネイルは小さいので、少しのボケも目立ちます。</li></ul><h2>サムネイルのサイズ</h2><table><thead><tr><th>プラットフォーム</th><th>比率</th><th>サイズ</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>ショート、TikTok、リール</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagramのグリッド</td><td>1:1 / 4:5に切り抜き</td><td>被写体を中央に</td></tr></tbody></table><p>1080pや4Kの動画のコマなら、すでにこのサイズを超えています。大事なのはスクショではなくファイルから切り出すことです。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "完成した動画を開く",
-        "text": "「写真」からVideo To Photo – Grab Frameに共有するか、アプリで動画を選びます。",
+        "text": "「写真」からGrab Frame from Video Clipsに共有するか、アプリで動画を選びます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "候補を3コマ保存",
         "text": "印象的な瞬間を探して保存。表情はすぐ変わるので、前後のコマも保存しておきます。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "いちばんシャープなものを選ぶ",
         "text": "プレビューで顔を拡大し、ブレたコマや目をつぶったコマを削除します。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "PNGで書き出して文字入れ",

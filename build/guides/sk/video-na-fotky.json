@@ -12,11 +12,11 @@
   "card_title": "Video na fotky: viac snímok naraz",
   "card_summary": "Veľa snímok naraz, len tie, ktoré potrebujete.",
   "lead": "Niekedy jedna fotka nestačí: celý skok, každý krok receptu, všetky scény do storyboardu. Rozložiť celé video na stovky fotiek len narobí neporiadok. Lepšie je vybrať len to, čo potrebujete.",
-  "quick_answer": "Otvorte video vo Video To Photo – Grab Frame, uložte toľko snímok, koľko chcete, a exportujte ich spolu: ako súbory, ZIP alebo PDF. Fotky v iOS 27 ukladajú vždy len jednu snímku.",
+  "quick_answer": "Otvorte video vo Grab Frame from Video Clips, uložte toľko snímok, koľko chcete, a exportujte ich spolu: ako súbory, ZIP alebo PDF. Fotky v iOS 27 ukladajú vždy len jednu snímku.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Spôsoby, ako získať veľa fotiek</h2><table><thead><tr><th>Spôsob</th><th>Výhoda</th><th>Nevýhoda</th></tr></thead><tbody><tr><td>Screenshot za screenshotom</td><td>Bez aplikácie</td><td>Pomalé, nízke rozlíšenie</td></tr><tr><td>Fotky (iOS 27)</td><td>Vstavané</td><td>Vždy jedna snímka</td></tr><tr><td>ffmpeg na počítači</td><td>Všetky snímky</td><td>Tisíce fotiek, treba počítač</td></tr><tr><td>Grab Frame</td><td>Len vybrané, hromadný export</td><td>Niektoré funkcie Pro</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorte video",
-        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Ukladajte snímky postupne",
         "text": "Posuňte sa ku každému okamihu a ťuknite na uložiť. Snímky sa zbierajú v zásobníku.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Prezrite a upracte",

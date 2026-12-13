@@ -15,7 +15,7 @@
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Why pictures from videos look blurry</h2><ul><li><strong>Motion blur.</strong> Each video frame is exposed for a fraction of a second. If the subject moves during that time, it smears.</li><li><strong>Screen capture.</strong> Screenshots scale the video down to your screen and add another save. See <a href=\"/guides/screenshot-video-iphone-without-losing-quality/\">why screenshots lose quality</a>.</li><li><strong>Video compression.</strong> Videos are heavily compressed; in-between frames can carry less detail than others.</li><li><strong>Low light.</strong> In dim scenes the camera uses longer exposures and more noise reduction, which softens detail.</li></ul><h2>What you can fix after recording</h2><table><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody><tr><td>Blurry subject</td><td>Grab several neighbouring frames and pick the sharpest</td></tr><tr><td>Small or cropped image</td><td>Extract the frame from the file instead of screenshotting</td></tr><tr><td>Blocky artifacts</td><td>Export PNG or HEIC, not low-quality JPG; avoid re-saving</td></tr><tr><td>Moment between blinks</td><td>Scrub slowly — the right frame often sits 1–2 frames away</td></tr></tbody></table>",
@@ -25,24 +25,24 @@
     "items": [
       {
         "name": "Open the clip",
-        "text": "Share the video from Photos to Video To Photo – Grab Frame so the frame is read from the file, not your screen.",
+        "text": "Share the video from Photos to Grab Frame from Video Clips so the frame is read from the file, not your screen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Hunt for the still moment",
         "text": "Scrub around the action. Look for peaks — the top of a jump, the pause before a laugh — where movement is smallest.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Grab a burst and compare",
         "text": "Grab 3–5 neighbouring frames, then zoom into eyes, edges or text in the preview and delete the soft ones.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+        "image_alt": "Sheet with two grabbed frames and an Export button"
       },
       {
         "name": "Export without extra compression",

@@ -12,11 +12,11 @@
   "card_title": "Jak wybrać aplikację do zdjęć z filmu",
   "card_summary": "Sześć kryteriów dobrej aplikacji do klatek i 2-minutowa lista kontrolna.",
   "lead": "Wpisz w App Store „zdjęcie z filmu” i dostaniesz długą listę podobnych aplikacji. Podstawy są takie same; różnica tkwi w szczegółach. Jak precyzyjnie wybierasz klatkę, jak duży jest obraz i czy film trafia do internetu.",
-  "quick_answer": "Dobra aplikacja pozwala wybrać dokładną klatkę, zapisuje z pliku wideo zamiast z ekranu, działa na urządzeniu, zapisuje wiele klatek naraz i eksportuje w kilku formatach. Video To Photo – Grab Frame robi to wszystko, a do tego eksport ZIP i PDF oraz projekty, do których wracasz później.",
+  "quick_answer": "Dobra aplikacja pozwala wybrać dokładną klatkę, zapisuje z pliku wideo zamiast z ekranu, działa na urządzeniu, zapisuje wiele klatek naraz i eksportuje w kilku formatach. Grab Frame from Video Clips robi to wszystko, a do tego eksport ZIP i PDF oraz projekty, do których wracasz później.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+    "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
     "hide_in_article": true
   },
   "intro_html": "<h2>Czy z iOS 27 aplikacja jest jeszcze potrzebna?</h2><p>Od iOS 27 Zdjęcia zapisują jedną zatrzymaną klatkę. Na starszym iOS albo przy wielu klatkach, PNG i ZIP/PDF aplikacja jest wygodniejsza.</p><h2>Sześć kryteriów dobrej aplikacji</h2><ol><li><strong>Precyzyjny wybór klatki.</strong> Pasek klatek lub suwak, który trafia dokładnie w moment.</li><li><strong>Prawdziwy eksport.</strong> Z pliku, nie z ekranu. Sprawdź na poziomym filmie 4K i zobacz wymiary.</li><li><strong>Przetwarzanie na urządzeniu.</strong> Rodzinne filmy nie powinny trafiać na serwer. Sprawdź etykietę prywatności w App Store i przetestuj w trybie samolotowym.</li><li><strong>Tryb zbiorczy.</strong> Storyboardy, sport i poradniki wymagają wielu klatek.</li><li><strong>Formaty i eksport.</strong> JPG, PNG i HEIC wystarczą. ZIP i PDF są rzadkie, ale bardzo przydatne.</li><li><strong>Jasna cena.</strong> Co jest za darmo, czy jest subskrypcja, czy można kupić raz.</li></ol>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Otwórz prawdziwy film",
-        "text": "Wybierz poziomy film z ruchem i udostępnij go ze Zdjęć aplikacji Video To Photo – Grab Frame. Otworzy się ekran klatek.",
+        "text": "Wybierz poziomy film z ruchem i udostępnij go ze Zdjęć aplikacji Grab Frame from Video Clips. Otworzy się ekran klatek.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Wyceluj w jedną klatkę",
         "text": "Znajdź mrugnięcie albo piłkę w powietrzu. Pasek i duży podgląd to ułatwiają. Stuknij zapis.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Zapisz kilka i porównaj",
         "text": "Zapisz cztery lub pięć i powiększ. Powinieneś móc usunąć nieudane klatki przed eksportem.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Podgląd powiększający zapisaną klatkę"
+        "image_alt": "Panel z dwiema wybranymi klatkami i przyciskiem eksportu"
       },
       {
         "name": "Wyeksportuj i sprawdź plik",
@@ -54,15 +54,15 @@
       }
     ]
   },
-  "body_html": "<h2>Co oferuje Video To Photo – Grab Frame</h2><table><thead><tr><th>Funkcja</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Start z Udostępnij w Zdjęciach</td><td>Tak, prosto do ekranu klatek</td></tr><tr><td>Źródło</td><td>Plik wideo</td></tr><tr><td>Tryb zbiorczy</td><td>Wiele klatek w jednej sesji</td></tr><tr><td>Formaty</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Eksport</td><td>Pliki, ZIP, PDF</td></tr><tr><td>Projekty</td><td>Zapis i powrót później</td></tr><tr><td>Prywatność</td><td>100% na urządzeniu, bez konta</td></tr><tr><td>Cena</td><td>Pobieranie za darmo. Pro przez zakup w aplikacji (darmowy okres próbny, rocznie, jednorazowo)</td></tr></tbody></table><h2>Kiedy aplikacja nie jest potrzebna</h2><p>Jedno zdjęcie na iOS 27? Wystarczą Zdjęcia (pauza → ••• → zapis klatki jako zdjęcia). Szybka notatka na starszym iOS? Wystarczy zrzut ekranu.</p>",
+  "body_html": "<h2>Co oferuje Grab Frame from Video Clips</h2><table><thead><tr><th>Funkcja</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Start z Udostępnij w Zdjęciach</td><td>Tak, prosto do ekranu klatek</td></tr><tr><td>Źródło</td><td>Plik wideo</td></tr><tr><td>Tryb zbiorczy</td><td>Wiele klatek w jednej sesji</td></tr><tr><td>Formaty</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Eksport</td><td>Pliki, ZIP, PDF</td></tr><tr><td>Projekty</td><td>Zapis i powrót później</td></tr><tr><td>Prywatność</td><td>100% na urządzeniu, bez konta</td></tr><tr><td>Cena</td><td>Pobieranie za darmo. Pro przez zakup w aplikacji (darmowy okres próbny, rocznie, jednorazowo)</td></tr></tbody></table><h2>Kiedy aplikacja nie jest potrzebna</h2><p>Jedno zdjęcie na iOS 27? Wystarczą Zdjęcia (pauza → ••• → zapis klatki jako zdjęcia). Szybka notatka na starszym iOS? Wystarczy zrzut ekranu.</p>",
   "faq": [
     {
       "question": "Czy jest darmowa aplikacja do zdjęć z filmu?",
-      "answer": "Video To Photo – Grab Frame można pobrać za darmo. Niektóre funkcje są w Pro, przez zakup w aplikacji (darmowy okres próbny, plan roczny lub zakup jednorazowy). Aktualne ceny sprawdzisz w App Store."
+      "answer": "Grab Frame from Video Clips można pobrać za darmo. Niektóre funkcje są w Pro, przez zakup w aplikacji (darmowy okres próbny, plan roczny lub zakup jednorazowy). Aktualne ceny sprawdzisz w App Store."
     },
     {
       "question": "Czy takie aplikacje wysyłają mój film?",
-      "answer": "Narzędzia online tak. Video To Photo – Grab Frame przetwarza wszystko na iPhonie i działa offline."
+      "answer": "Narzędzia online tak. Grab Frame from Video Clips przetwarza wszystko na iPhonie i działa offline."
     },
     {
       "question": "Czy działa z filmami 4K i w zwolnionym tempie?",

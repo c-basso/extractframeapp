@@ -12,11 +12,11 @@
   "card_title": "ভিডিও থেকে একসাথে অনেক ছবি",
   "card_summary": "একসাথে অনেক ফ্রেম, শুধু যেগুলো দরকার।",
   "lead": "কখনো একটা ছবি যথেষ্ট নয়: পুরো লাফ, রেসিপির প্রতিটি ধাপ, স্টোরিবোর্ডের সব দৃশ্য। পুরো ভিডিওকে শত শত ছবিতে বদলালে শুধু জট পাকে। যা দরকার শুধু সেটাই বাছাই করা ভালো।",
-  "quick_answer": "Video To Photo – Grab Frame-এ ভিডিও খুলুন, যত খুশি ফ্রেম সেভ করুন, তারপর একসাথে এক্সপোর্ট করুন: ফাইল, ZIP বা PDF হিসেবে। iOS 27-এর ফটো অ্যাপ একবারে একটাই ফ্রেম সেভ করে।",
+  "quick_answer": "Grab Frame from Video Clips-এ ভিডিও খুলুন, যত খুশি ফ্রেম সেভ করুন, তারপর একসাথে এক্সপোর্ট করুন: ফাইল, ZIP বা PDF হিসেবে। iOS 27-এর ফটো অ্যাপ একবারে একটাই ফ্রেম সেভ করে।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
+    "alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
     "hide_in_article": true
   },
   "intro_html": "<h2>অনেক ছবি পাওয়ার উপায়</h2><table><thead><tr><th>উপায়</th><th>সুবিধা</th><th>অসুবিধা</th></tr></thead><tbody><tr><td>একটার পর একটা স্ক্রিনশট</td><td>অ্যাপ লাগে না</td><td>ধীর, কম রেজোলিউশন</td></tr><tr><td>ফটো (iOS 27)</td><td>বিল্ট-ইন</td><td>একবারে একটি ফ্রেম</td></tr><tr><td>কম্পিউটারে ffmpeg</td><td>সব ফ্রেম</td><td>হাজার হাজার ছবি, কম্পিউটার লাগে</td></tr><tr><td>Grab Frame</td><td>শুধু বাছাই করা, ব্যাচ এক্সপোর্ট</td><td>কিছু ফিচার Pro</td></tr></tbody></table><h2>বিল্ট-ইন উপায় (iOS 27)</h2><p>iOS 27 থেকে ফটো অ্যাপ নিজেই একটি ফ্রেম সেভ করতে পারে: ভিডিও খুলুন, ঠিক মুহূর্তে পজ করুন, <strong>•••</strong> ট্যাপ করুন এবং <em>Save Video Frame as Photo</em> বেছে নিন। ছবিটি HEIF বা JPG ফরম্যাটে, ভিডিওর তারিখসহ সেভ হয়। একবারে একটি ফ্রেম।</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "ভিডিও খুলুন",
-        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Video To Photo – Grab Frame বেছে নিন।",
+        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Grab Frame from Video Clips বেছে নিন।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
+        "image_alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
       },
       {
         "name": "ক্রমানুসারে ফ্রেম সেভ করুন",
         "text": "প্রতিটি মুহূর্তে টেনে নিয়ে সেভ ট্যাপ করুন। ফ্রেমগুলো ট্রেতে জমা হয়।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ফ্রেম সেভ বাটন আর ৪টি সেভ করা ফ্রেমসহ ট্রে"
+        "image_alt": "ভিডিও প্রিভিউ, ফিল্মস্ট্রিপ ও Grab Frame বোতামসহ ফ্রেম বাছাইয়ের স্ক্রিন"
       },
       {
         "name": "দেখে গুছিয়ে নিন",

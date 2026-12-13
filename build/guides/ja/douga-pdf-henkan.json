@@ -12,11 +12,11 @@
   "card_title": "動画のコマをPDFにまとめる",
   "card_summary": "動画の要所を1つのPDFに。絵コンテ、授業メモ、確認用資料に。",
   "lead": "要所のコマをまとめたPDFは、動画を見ない人に中身を伝えるいちばん早い方法です。編集を確認するクライアント、授業を復習する学生、絵コンテを承認するチーム。",
-  "quick_answer": "Video To Photo – Grab Frameで動画を開き、要所ごとにコマを保存。「書き出し」で画像形式を選び、保存形式に「PDF」を選びます。選んだコマのPDFができあがり、AirDrop・LINE・メール・「ファイル」ですぐ共有できます。",
+  "quick_answer": "Grab Frame from Video Clipsで動画を開き、要所ごとにコマを保存。「書き出し」で画像形式を選び、保存形式に「PDF」を選びます。選んだコマのPDFができあがり、AirDrop・LINE・メール・「ファイル」ですぐ共有できます。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>「動画をPDFに」とは？</h2><p>PDFでは動画は再生できません。動画をPDFにするとは、<strong>静止画</strong>を保存して1つの資料にまとめることです。大事なのは<em>どのコマを選ぶか</em>。似たコマ900枚のPDFは役に立ちませんが、要所12コマのPDFは宝物です。</p><h2>こんなときに便利</h2><ul><li><strong>絵コンテ・カット表</strong>：シーンごとに1コマで、企画やプレゼンに。</li><li><strong>授業メモ</strong>：録画した授業のスライドや板書。</li><li><strong>クライアント確認</strong>：動画を探すよりPDFにコメントするほうが簡単。</li><li><strong>スポーツ分析</strong>：動きの要所を順番に。</li><li><strong>マニュアル</strong>：画面収録を手順書に。</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "動画を開く",
-        "text": "「写真」からVideo To Photo – Grab Frameに共有するか、アプリで動画を選びます。",
+        "text": "「写真」からGrab Frame from Video Clipsに共有するか、アプリで動画を選びます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "要所のコマを保存",
         "text": "動画を送りながら、シーンやスライド、手順ごとに保存ボタンをタップします。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "書き出しでPDFを選ぶ",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "アップロードせずに動画をPDFにできる？",
-      "answer": "できます。Video To Photo – Grab Frameは保存したコマからiPhone内でPDFを作るので、動画は端末から出ません。"
+      "answer": "できます。Grab Frame from Video Clipsは保存したコマからiPhone内でPDFを作るので、動画は端末から出ません。"
     },
     {
       "question": "PDFのコマの並び順は？",

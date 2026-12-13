@@ -12,11 +12,11 @@
   "card_title": "Cadrele dintr-un video într-un PDF",
   "card_summary": "Momentele importante ale unui video într-un singur PDF: storyboard, notițe, revizuire.",
   "lead": "Un PDF cu cadrele-cheie e cel mai rapid mod de a arăta ce e într-un video cuiva care nu-l va urmări. Unui client care aprobă montajul, unui student care recapitulează cursul, unei echipe care aprobă un storyboard.",
-  "quick_answer": "Deschide clipul în Video To Photo – Grab Frame și salvează un cadru la fiecare moment important. Atinge Exportă, alege formatul imaginii și apoi PDF. Primești un singur PDF cu cadrele, gata de trimis prin AirDrop, WhatsApp, e-mail sau Fișiere.",
+  "quick_answer": "Deschide clipul în Grab Frame from Video Clips și salvează un cadru la fiecare moment important. Atinge Exportă, alege formatul imaginii și apoi PDF. Primești un singur PDF cu cadrele, gata de trimis prin AirDrop, WhatsApp, e-mail sau Fișiere.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+    "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ce înseamnă „video în PDF”?</h2><p>Un PDF nu redă video. A transforma un video în PDF înseamnă a salva <strong>imagini fixe</strong> și a le pune într-un singur document. Totul ține de <em>ce cadre alegi</em>: un PDF cu 900 de cadre aproape identice nu folosește la nimic, unul cu 12 cadre-cheie e aur.</p><h2>Util pentru</h2><ul><li><strong>Storyboard sau listă de cadre</strong>: un cadru pe scenă, pentru pitch-uri și prezentări.</li><li><strong>Notițe de curs</strong>: slide-uri și tablă dintr-un curs înregistrat.</li><li><strong>Revizuire cu clientul</strong>: comentariile într-un PDF sunt mai simple decât căutarea minutajelor.</li><li><strong>Analiză sportivă</strong>: fazele unei mișcări în ordine.</li><li><strong>Manuale</strong>: o înregistrare de ecran transformată în pași.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Deschide clipul",
-        "text": "Partajează-l din Poze cu Video To Photo – Grab Frame sau alege-l în aplicație.",
+        "text": "Partajează-l din Poze cu Grab Frame from Video Clips sau alege-l în aplicație.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Salvează cadrele-cheie",
         "text": "Parcurge clipul și atinge salvarea la fiecare scenă, slide sau pas.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Alege PDF la export",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Pot transforma un video în PDF fără să-l încarc pe internet?",
-      "answer": "Da. Video To Photo – Grab Frame creează PDF-ul pe iPhone din cadrele salvate; clipul nu părăsește dispozitivul."
+      "answer": "Da. Grab Frame from Video Clips creează PDF-ul pe iPhone din cadrele salvate; clipul nu părăsește dispozitivul."
     },
     {
       "question": "În ce ordine sunt cadrele în PDF?",

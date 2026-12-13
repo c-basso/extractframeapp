@@ -12,11 +12,11 @@
   "card_title": "Video til JPG, PNG eller HEIC",
   "card_summary": "Hva hvert format passer til, og hvordan du eksporterer bildene.",
   "lead": "En video kan ikke gjøres om til én JPG direkte: bildet kommer alltid fra et valgt bilde i videoen. Spørsmålet er hvilket format du lagrer i: JPG, PNG eller HEIC. Hvert har sin plass.",
-  "quick_answer": "Velg bildet i Video To Photo – Grab Frame og eksporter som JPG (åpnes overalt), PNG (tapsfritt, til redigering) eller HEIC (små filer, til Apple-enheter). Flere bilder kan lagres samtidig i Filer, ZIP eller PDF.",
+  "quick_answer": "Velg bildet i Grab Frame from Video Clips og eksporter som JPG (åpnes overalt), PNG (tapsfritt, til redigering) eller HEIC (små filer, til Apple-enheter). Flere bilder kan lagres samtidig i Filer, ZIP eller PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Hvilket format bør du velge?</h2><table><thead><tr><th>Format</th><th>Fordel</th><th>Når</th></tr></thead><tbody><tr><td>JPG</td><td>Fungerer overalt</td><td>Deling, e-post, nett</td></tr><tr><td>PNG</td><td>Tapsfritt</td><td>Redigering, thumbnail, tekst på bildet</td></tr><tr><td>HEIC</td><td>Liten fil</td><td>Bilder-biblioteket, Apple-enheter</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p><p>Bilder tilbyr verken PNG eller masselagring. Til det trenger du en app.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åpne videoen",
-        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "text": "Trykk på Del i Bilder og velg Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Velg bildene",
         "text": "Dra stripen og lagre bildene du vil ha. Ett eller dusinvis.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Velg format",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Hvordan gjør jeg video om til JPG på iPhone?",
-      "answer": "Velg et bilde i Video To Photo – Grab Frame og eksporter som JPG. På iOS 27 lagrer også Bilder et bilde som HEIF eller JPG."
+      "answer": "Velg et bilde i Grab Frame from Video Clips og eksporter som JPG. På iOS 27 lagrer også Bilder et bilde som HEIF eller JPG."
     },
     {
       "question": "PNG eller JPG?",

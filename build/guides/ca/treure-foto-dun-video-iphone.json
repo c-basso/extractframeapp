@@ -12,38 +12,38 @@
   "card_title": "Com treure una foto d’un vídeo a l’iPhone",
   "card_summary": "Tres maneres, de la més ràpida a la de més qualitat, i quan triar cadascuna.",
   "lead": "El millor moment sovint només és al vídeo: un somriure, un salt, bufar les espelmes. A l’iPhone el pots convertir en foto de tres maneres. Canvien la qualitat, la rapidesa i quantes fotos necessites.",
-  "quick_answer": "A iOS 27, posa el vídeo en pausa a Fotos, toca ••• i desa el fotograma com a foto. En un iOS més antic, o per a moltes fotos en JPG, PNG o HEIC, obre el vídeo a Video To Photo – Grab Frame, troba el fotograma i desa’l a resolució completa.",
+  "quick_answer": "A iOS 27, posa el vídeo en pausa a Fotos, toca ••• i desa el fotograma com a foto. En un iOS més antic, o per a moltes fotos en JPG, PNG o HEIC, obre el vídeo a Grab Frame from Video Clips, troba el fotograma i desa’l a resolució completa.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Comparació</h2><table><thead><tr><th>Manera</th><th>Qualitat</th><th>Diversos fotogrames</th><th>Formats</th></tr></thead><tbody><tr><td>Captura de pantalla</td><td>Resolució de la pantalla</td><td>No</td><td>PNG</td></tr><tr><td>Fotos (iOS 27)</td><td>Completa</td><td>D’un en un</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Completa</td><td>Sí, alhora</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
+  "intro_html": "<h2>Comparació</h2><table><thead><tr><th>Manera</th><th>Qualitat</th><th>Diversos fotogrames</th><th>Formats</th></tr></thead><tbody><tr><td>Captura de pantalla</td><td>Resolució de la pantalla</td><td>No</td><td>PNG</td></tr><tr><td>Fotos (iOS 27)</td><td>Completa</td><td>D’un en un</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Completa</td><td>Sí, alhora</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
   "steps": {
     "heading": "Treure una foto d’un vídeo amb Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "A Fotos, obre el vídeo, toca Comparteix i tria Video To Photo – Grab Frame. La vista de fotogrames s’obre de seguida.",
+        "text": "A Fotos, obre el vídeo, toca Comparteix i tria Grab Frame from Video Clips. La vista de fotogrames s’obre de seguida.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Troba el moment",
         "text": "Arrossega la tira de fotogrames fins al moment exacte i toca el botó de desar.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Comprova la nitidesa",
         "text": "Obre el fotograma a pantalla completa i amplia’l. Elimina els que estiguin borrosos.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Vista prèvia que amplia un fotograma desat"
+        "image_alt": "Panell amb dos fotogrames capturats i botó d'exportar"
       },
       {
         "name": "Exporta",

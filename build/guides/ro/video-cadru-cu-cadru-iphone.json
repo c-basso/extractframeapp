@@ -12,11 +12,11 @@
   "card_title": "Video cadru cu cadru pe iPhone",
   "card_summary": "Găsește momentul exact dintr-un video și salvează-l ca poză.",
   "lead": "O lovitură, un gol, un truc, o clipire. Cu redare și pauză nu le vezi; trebuie să treci prin clip aproape cadru cu cadru. Iată cum faci pe iPhone și cum salvezi cadrul.",
-  "quick_answer": "Pune pauză în Poze și glisează încet pe banda de cadre. Pe iOS 27 salvezi apoi cadrul prin •••. Dacă vrei să aduni mai multe momente, glisează în Video To Photo – Grab Frame cu previzualizare mare și salvează fiecare moment.",
+  "quick_answer": "Pune pauză în Poze și glisează încet pe banda de cadre. Pe iOS 27 salvezi apoi cadrul prin •••. Dacă vrei să aduni mai multe momente, glisează în Grab Frame from Video Clips cu previzualizare mare și salvează fiecare moment.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+    "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cadru cu cadru în aplicația Poze</h2><ol><li>Deschide clipul și pune pauză.</li><li>Atinge banda de cadre de jos și glisează încet la stânga sau la dreapta.</li><li>Ține puțin degetul pe bandă ca să se mărească și să glisezi mai precis.</li></ol><p>Pe iOS 27 sau mai nou atinge <strong>•••</strong> ca să salvezi cadrul găsit ca poză. Pe iOS mai vechi ai doar <a href=\"/ro/guides/screenshot-video-iphone-fara-pierderea-calitatii/\">o captură de ecran cu pierdere de calitate</a>; o aplicație salvează mai multe momente pe orice versiune.</p><h2>De ce încet?</h2><p>La 30 fps un cadru durează 33 de milisecunde, la 60 fps 17. O clipire, lovirea mingii sau o expresie se schimbă în două cadre. Diferența dintre cea mai bună poză și una ratată e adesea un singur cadru.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Deschide clipul în aplicație",
-        "text": "Partajează-l din Poze cu Video To Photo – Grab Frame. Vezi o previzualizare mare și banda de cadre.",
+        "text": "Partajează-l din Poze cu Grab Frame from Video Clips. Vezi o previzualizare mare și banda de cadre.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Glisează încet",
         "text": "Mișcă degetul în pași mici și urmărește previzualizarea. Du-te înainte și înapoi în jurul mișcării.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Salvează și vecinii",
         "text": "Atinge salvarea, glisează puțin și salvează din nou. Compară și păstrează-l pe cel mai bun.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Previzualizare care mărește un cadru salvat"
+        "image_alt": "Panou cu două cadre salvate și buton de export"
       },
       {
         "name": "Exportă-l pe cel mai bun",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Cum salvez cadrul găsit?",
-      "answer": "Pe iOS 27 prin ••• în Poze. Pe orice versiune găsești același moment în Video To Photo – Grab Frame, îl salvezi și îl exporți ca JPG, PNG sau HEIC."
+      "answer": "Pe iOS 27 prin ••• în Poze. Pe orice versiune găsești același moment în Grab Frame from Video Clips, îl salvezi și îl exporți ca JPG, PNG sau HEIC."
     },
     {
       "question": "Să filmez la 60 fps?",

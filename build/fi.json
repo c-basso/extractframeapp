@@ -12,18 +12,18 @@
     "twitter_description": "HD-kuvat iPhone-videoistasi. JPG, PNG, HEIC, ZIP, PDF. Offline, ei latausta.",
     "geo_region": "FI",
     "geo_placename": "Suomi",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frame -sovelluksen kuvake",
+    "logo_alt": "Grab Frame from Video Clips -sovelluksen kuvake",
     "title": "Kuva videosta iPhonella — tarkka ruutu, terävänä",
     "title_html": "Ota <span class=\"grad-text\">kuva videosta</span>. Juuri oikea ruutu, veitsenterävänä.",
     "subtitle": "Vedä hetkeen ja tallenna yksi tai kymmeniä ruutuja. Vie JPG-, PNG- tai HEIC-muodossa. Kaikki tapahtuu iPhonella: ei latausta, ei tiliä.",
-    "entity_definition": "Video To Photo – Grab Frame on iPhone-sovellus, joka ottaa ruutuja videoista ja tallentaa ne korkearesoluutioisina valokuvina. Kaikki käsittely tapahtuu laitteella.",
+    "entity_definition": "Grab Frame from Video Clips on iPhone-sovellus, joka ottaa ruutuja videoista ja tallentaa ne korkearesoluutioisina valokuvina. Kaikki käsittely tapahtuu laitteella.",
     "subheadline": "Jaa Kuvista, etsi hetki, tallenna. Valmis.",
-    "download_alt": "Lataa Video To Photo – Grab Frame App Storesta",
+    "download_alt": "Lataa Grab Frame from Video Clips App Storesta",
     "phone_text": "Napauta ottaaksesi kuvan videosta",
-    "qr_alt": "QR-koodi Video To Photo – Grab Framen lataamiseen",
+    "qr_alt": "QR-koodi Grab Frame from Video Clipsn lataamiseen",
     "qr_text": "Skannaa iPhonen kameralla asentaaksesi",
     "bullets": [
       "Toimii offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Kuva videosta — ruutusovellus iPhonelle",
     "application_category": "PhotoApplication",
     "application_sub_category": "Kuvat ja video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+        "alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta",
         "title": "Paras hetki",
         "caption": "Mistä tahansa kirjaston videosta."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua",
-        "title": "Tallenna kaikki mistä pidät",
-        "caption": "Napauta Grab This Frame niin usein kuin haluat."
+        "alt": "Kuvanvalitsin, jossa videon esikatselu, filminauha ja Grab Frame -painike",
+        "title": "Parhaat kuvat automaattisesti",
+        "caption": "Etsi hetki itse tai anna sovelluksen valita parhaat kuvat."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Esikatselu, joka suurentaa tallennetun ruudun",
-        "title": "Säilytä vain parhaat",
-        "caption": "Zoomaa ennen vientiä."
+        "alt": "Paneeli, jossa kaksi poimittua kuvaa ja vientipainike",
+        "title": "Jokainen kuva veitsenterävä",
+        "caption": "Tarkista poimimasi kuvat ja vie ne täydellä laadulla."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD-kuvat mistä tahansa videosta"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Näin otat kuvan videosta iPhonella",
@@ -192,19 +192,19 @@
         "name": "Jaa video Kuvista",
         "text": "Avaa video Kuvissa, napauta Jaa ja valitse sovellus. Tai avaa sovellus ja valitse video. Ruutunäkymä aukeaa heti.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+        "image_alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta"
       },
       {
         "name": "Etsi hetki ja tallenna",
         "text": "Vedä ruutunauha oikeaan ruutuun ja napauta tallenna. Toista jokaiselle haluamallesi ruudulle.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+        "image_alt": "Kuvanvalitsin, jossa videon esikatselu, filminauha ja Grab Frame -painike"
       },
       {
         "name": "Säilytä vain parhaat",
         "text": "Avaa ruudut koko näytölle, zoomaa tarkistaaksesi terävyyden ja poista epätarkat.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Esikatselu, joka suurentaa tallennetun ruudun"
+        "image_alt": "Paneeli, jossa kaksi poimittua kuvaa ja vientipainike"
       },
       {
         "name": "Vie ja jaa",
@@ -225,7 +225,7 @@
       "description": "Oppaat kuvien ottamiseen videosta iPhonella: näyttökuvaa tarkemmin, ruudun tallennus, monta kuvaa kerralla, video PDF:ksi, pikkukuvat ja JPG tai PNG.",
       "eyebrow": "Oppaat",
       "h1": "Kuva videosta iPhonella: kaikki oppaat",
-      "intro": "Jokainen opas vastaa yhteen kysymykseen: mitä iPhone osaa itse (ja mitä ei), ja miten se onnistuu nopeimmin Video To Photo – Grab Framella."
+      "intro": "Jokainen opas vastaa yhteen kysymykseen: mitä iPhone osaa itse (ja mitä ei), ja miten se onnistuu nopeimmin Grab Frame from Video Clipslla."
     },
     "labels": {
       "home": "Etusivu",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Miten saa kuvan videosta iPhonella?",
-        "answer": "iOS 27:stä alkaen avaa video Kuvissa, pysäytä ja tallenna ruutu •••-valikosta kuvana (yksi kerrallaan). Vanhemmassa iOS:ssä tai kun haluat monta kuvaa JPG-, PNG-, HEIC-, ZIP- tai PDF-muodossa, käytä Video To Photo – Grab Framea.",
+        "answer": "iOS 27:stä alkaen avaa video Kuvissa, pysäytä ja tallenna ruutu •••-valikosta kuvana (yksi kerrallaan). Vanhemmassa iOS:ssä tai kun haluat monta kuvaa JPG-, PNG-, HEIC-, ZIP- tai PDF-muodossa, käytä Grab Frame from Video Clipsa.",
         "guide": "kuva-videosta-iphone"
       },
       {
         "question": "Miksi näyttökuva videosta on niin huono?",
-        "answer": "Näyttökuva tallentaa näytön: 4K-ruutu pienenee näytön kokoon, mukana on toistopainike tai mustat reunat, ja HDR-video muuttuu tummaksi. Tallenna ruutu tiedostosta iOS 27:n Kuvilla tai Video To Photo – Grab Framella ja vie PNG- tai HEIC-muodossa.",
+        "answer": "Näyttökuva tallentaa näytön: 4K-ruutu pienenee näytön kokoon, mukana on toistopainike tai mustat reunat, ja HDR-video muuttuu tummaksi. Tallenna ruutu tiedostosta iOS 27:n Kuvilla tai Grab Frame from Video Clipslla ja vie PNG- tai HEIC-muodossa.",
         "guide": "nayttokuva-videosta-iphone"
       },
       {
         "question": "Miten tallennan still-kuvan videosta?",
-        "answer": "Jaa video Kuvista Video To Photo – Grab Frameen, etsi ruutu, tallenna se ja napauta Vie. Se päätyy Kuviin tai Tiedostoihin. Alkuperäinen video ei muutu.",
+        "answer": "Jaa video Kuvista Grab Frame from Video Clipsen, etsi ruutu, tallenna se ja napauta Vie. Se päätyy Kuviin tai Tiedostoihin. Alkuperäinen video ei muutu.",
         "guide": "still-kuva-videosta-iphone"
       },
       {
         "question": "Mitä katsoa sovelluksessa, joka ottaa kuvia videosta?",
-        "answer": "Neljää asiaa: tarkka ruudun valinta, vienti videon tarkkuudella, käsittely laitteella ja joukkovienti. Video To Photo – Grab Frame hoitaa kaikki ja vie JPG-, PNG-, HEIC-, ZIP- tai PDF-muotoon.",
+        "answer": "Neljää asiaa: tarkka ruudun valinta, vienti videon tarkkuudella, käsittely laitteella ja joukkovienti. Grab Frame from Video Clips hoitaa kaikki ja vie JPG-, PNG-, HEIC-, ZIP- tai PDF-muotoon.",
         "guide": "sovellus-kuva-videosta"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Miten katson videota ruutu ruudulta iPhonella?",
-        "answer": "Pysäytä video Kuvissa ja vedä ruutunauhaa hitaasti. Video To Photo – Grab Framessa vedät ison esikatselun kanssa ja tallennat oikean ruudun heti.",
+        "answer": "Pysäytä video Kuvissa ja vedä ruutunauhaa hitaasti. Grab Frame from Video Clipsssa vedät ison esikatselun kanssa ja tallennat oikean ruudun heti.",
         "guide": "video-kuva-kuvalta-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Miten muunnan videon JPG- tai PNG-kuviksi iPhonella?",
-        "answer": "Video To Photo – Grab Framella tallennat valitut ruudut JPG-, PNG- tai HEIC-muodossa. JPG jakamiseen, PNG häviöttömään muokkaukseen, HEIC pieniin ja tarkkoihin tiedostoihin.",
+        "answer": "Grab Frame from Video Clipslla tallennat valitut ruudut JPG-, PNG- tai HEIC-muodossa. JPG jakamiseen, PNG häviöttömään muokkaukseen, HEIC pieniin ja tarkkoihin tiedostoihin.",
         "guide": "video-jpg-png"
       },
       {
         "question": "Miten teen videosta PDF:n?",
-        "answer": "Tallenna avainruudut Video To Photo – Grab Framessa ja valitse viennissä PDF. Saat yhden PDF:n ruuduista, kätevä kuvakäsikirjoituksiin, muistiinpanoihin ja raportteihin.",
+        "answer": "Tallenna avainruudut Grab Frame from Video Clipsssa ja valitse viennissä PDF. Saat yhden PDF:n ruuduista, kätevä kuvakäsikirjoituksiin, muistiinpanoihin ja raportteihin.",
         "guide": "video-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-videosta"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Kuva videosta — ruutusovellus iPhonelle",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Kuvat ja video",

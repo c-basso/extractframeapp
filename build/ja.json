@@ -14,14 +14,14 @@
     "geo_placename": "日本"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frameのアプリアイコン",
+    "logo_alt": "Grab Frame from Video Clipsのアプリアイコン",
     "title": "iPhoneで動画から写真を切り出す — 狙った1コマを高画質で",
     "subtitle": "決定的瞬間までスクロールして、1枚でも数十枚でも保存。JPG・PNG・HEICで書き出せます。すべてiPhoneの中で完結、アップロードもアカウントも不要です。",
-    "entity_definition": "Video To Photo – Grab Frameは、動画からフレームを切り出して高解像度の写真として保存するiPhoneアプリです。処理はすべて端末内で行われます。",
+    "entity_definition": "Grab Frame from Video Clipsは、動画からフレームを切り出して高解像度の写真として保存するiPhoneアプリです。処理はすべて端末内で行われます。",
     "subheadline": "「写真」から共有して、瞬間を探して、保存するだけ。",
-    "download_alt": "Video To Photo – Grab FrameをApp Storeでダウンロード",
+    "download_alt": "Grab Frame from Video ClipsをApp Storeでダウンロード",
     "phone_text": "タップして動画からフレームを取得",
-    "qr_alt": "Video To Photo – Grab FrameをダウンロードするQRコード",
+    "qr_alt": "Grab Frame from Video ClipsをダウンロードするQRコード",
     "qr_text": "iPhoneのカメラで読み取ってインストール",
     "title_html": "iPhoneで<span class=\"grad-text\">動画から写真</span>を。狙った1コマを高画質で。",
     "bullets": [
@@ -32,7 +32,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "動画から写真 — iPhone用フレーム切り出しアプリ",
     "application_category": "PhotoApplication",
     "application_sub_category": "写真とビデオ"
@@ -122,7 +122,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+        "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
         "title": "ベストな瞬間を切り出す",
         "caption": "ライブラリのどの動画からでも。"
       },
@@ -130,17 +130,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "フレーム保存ボタンと保存済み4コマのトレイ",
-        "title": "気に入ったコマを全部保存",
-        "caption": "「Grab This Frame」を何回でもタップ。"
+        "alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面",
+        "title": "ベストなフレームを自動で選択",
+        "caption": "自分で瞬間を探すことも、アプリにベストなフレームを選ばせることもできます。"
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "保存したフレームを拡大表示するプレビュー画面",
-        "title": "ベストだけを残す",
-        "caption": "書き出し前にプレビューで拡大チェック。"
+        "alt": "取り出した2枚のフレームと書き出しボタンのあるシート",
+        "title": "どのフレームもくっきり",
+        "caption": "取り出したフレームを確認して、フル画質で書き出せます。"
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -180,7 +180,7 @@
     "text": "どんな動画からもHD写真を"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "iPhoneで動画から写真を切り出す方法",
@@ -191,19 +191,19 @@
         "name": "「写真」から動画を共有",
         "text": "「写真」アプリで動画を開き、共有ボタンからアプリを選択。またはアプリを開いて動画を選びます。すぐにフレーム切り出し画面が開きます。",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "瞬間を探して保存",
         "text": "フレームの帯をなぞって狙ったコマまで移動し、保存ボタンをタップ。欲しいコマの数だけ繰り返します。",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "ベストだけを残す",
         "text": "保存したコマを全画面で開き、拡大してピントを確認。ブレたものは削除します。",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "書き出して共有",
@@ -224,7 +224,7 @@
       "description": "iPhoneで動画から写真を切り出すためのガイド集。スクショより高画質に保存する方法、静止画の保存、動画のPDF化、サムネイル作成、JPG・PNGへの変換まで。",
       "eyebrow": "ガイド",
       "h1": "iPhoneで動画から写真：すべてのガイド",
-      "intro": "各ガイドはひとつの疑問に答えます。iPhoneの標準機能でできること（とできないこと）、そしてVideo To Photo – Grab Frameでいちばん早くやる方法。"
+      "intro": "各ガイドはひとつの疑問に答えます。iPhoneの標準機能でできること（とできないこと）、そしてGrab Frame from Video Clipsでいちばん早くやる方法。"
     },
     "labels": {
       "home": "ホーム",
@@ -264,22 +264,22 @@
     "faq": [
       {
         "question": "iPhoneで動画から写真を切り出すには？",
-        "answer": "iOS 27以降なら「写真」で動画を開いて一時停止し、「•••」からフレームを写真として保存できます（1枚ずつ）。それ以前のiOS、または複数枚をJPG・PNG・HEIC・ZIP・PDFでまとめて保存したい場合はVideo To Photo – Grab Frameを使います。",
+        "answer": "iOS 27以降なら「写真」で動画を開いて一時停止し、「•••」からフレームを写真として保存できます（1枚ずつ）。それ以前のiOS、または複数枚をJPG・PNG・HEIC・ZIP・PDFでまとめて保存したい場合はGrab Frame from Video Clipsを使います。",
         "guide": "iphone-douga-kara-shashin"
       },
       {
         "question": "動画のスクショの画質が悪いのはなぜ？",
-        "answer": "スクショは画面を撮るため、4Kのフレームも画面サイズに縮小され、再生ボタンや黒帯も入ります。iOS 27の「写真」やVideo To Photo – Grab Frameで動画ファイルからフレームを保存し、PNGかHEICで書き出せば画質を保てます。",
+        "answer": "スクショは画面を撮るため、4Kのフレームも画面サイズに縮小され、再生ボタンや黒帯も入ります。iOS 27の「写真」やGrab Frame from Video Clipsで動画ファイルからフレームを保存し、PNGかHEICで書き出せば画質を保てます。",
         "guide": "douga-sukusho-kougashitsu"
       },
       {
         "question": "動画の静止画を写真として保存するには？",
-        "answer": "「写真」から動画をVideo To Photo – Grab Frameに共有し、コマを探して保存、「書き出し」をタップ。「写真」または「ファイル」に保存します。元の動画は変わりません。",
+        "answer": "「写真」から動画をGrab Frame from Video Clipsに共有し、コマを探して保存、「書き出し」をタップ。「写真」または「ファイル」に保存します。元の動画は変わりません。",
         "guide": "douga-seishiga-hozon-iphone"
       },
       {
         "question": "動画から写真を切り出すおすすめアプリは？",
-        "answer": "選ぶポイントは、正確なコマ選び、動画と同じ解像度での書き出し、端末内処理、まとめて書き出しの4つ。Video To Photo – Grab Frameはすべてに対応し、JPG・PNG・HEIC・ZIP・PDFでの書き出しもできます。",
+        "answer": "選ぶポイントは、正確なコマ選び、動画と同じ解像度での書き出し、端末内処理、まとめて書き出しの4つ。Grab Frame from Video Clipsはすべてに対応し、JPG・PNG・HEIC・ZIP・PDFでの書き出しもできます。",
         "guide": "douga-kara-shashin-app"
       },
       {
@@ -289,7 +289,7 @@
       },
       {
         "question": "iPhoneで動画をコマ送りするには？",
-        "answer": "「写真」で一時停止し、下のフレームの帯をゆっくりなぞります。Video To Photo – Grab Frameなら大きなプレビューを見ながら帯をなぞり、狙ったコマをそのまま保存できます。",
+        "answer": "「写真」で一時停止し、下のフレームの帯をゆっくりなぞります。Grab Frame from Video Clipsなら大きなプレビューを見ながら帯をなぞり、狙ったコマをそのまま保存できます。",
         "guide": "douga-komaokuri-iphone"
       },
       {
@@ -299,12 +299,12 @@
       },
       {
         "question": "iPhoneで動画をJPGやPNGに変換するには？",
-        "answer": "Video To Photo – Grab Frameで選んだコマをJPG・PNG・HEICで保存できます。共有ならJPG、劣化なしで編集するならPNG、軽くて高画質ならHEICが向いています。",
+        "answer": "Grab Frame from Video Clipsで選んだコマをJPG・PNG・HEICで保存できます。共有ならJPG、劣化なしで編集するならPNG、軽くて高画質ならHEICが向いています。",
         "guide": "douga-jpg-henkan"
       },
       {
         "question": "動画をPDFにするには？",
-        "answer": "Video To Photo – Grab Frameで要所のコマを保存し、保存形式に「PDF」を選んで書き出します。コマをまとめた1つのPDFになり、絵コンテや授業メモ、報告書に便利です。",
+        "answer": "Grab Frame from Video Clipsで要所のコマを保存し、保存形式に「PDF」を選んで書き出します。コマをまとめた1つのPDFになり、絵コンテや授業メモ、報告書に便利です。",
         "guide": "douga-pdf-henkan"
       },
       {
@@ -313,10 +313,10 @@
         "guide": "youtube-thumbnail-douga-kara"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "動画から写真 — iPhone用フレーム切り出しアプリ",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "写真とビデオ",

@@ -12,11 +12,11 @@
   "card_title": "Com desar una foto d’un vídeo",
   "card_summary": "Un fotograma, resolució completa, desat a Fotos o Fitxers.",
   "lead": "De vegades només necessites una foto: per al perfil, una felicitació o un missatge. Així desaràs una foto d’un vídeo a l’iPhone, just on la necessites.",
-  "quick_answer": "Comparteix el vídeo des de Fotos amb Video To Photo – Grab Frame, troba el fotograma, desa’l i toca Exporta. La foto va a Fotos o Fitxers. A iOS 27 també ho fa Fotos: pausa, ••• → desa el fotograma com a foto.",
+  "quick_answer": "Comparteix el vídeo des de Fotos amb Grab Frame from Video Clips, troba el fotograma, desa’l i toca Exporta. La foto va a Fotos o Fitxers. A iOS 27 també ho fa Fotos: pausa, ••• → desa el fotograma com a foto.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p><h2>On es desa la foto?</h2><table><thead><tr><th>Destí</th><th>Per a</th></tr></thead><tbody><tr><td>Fotos (Recents)</td><td>Compartir, àlbums, iCloud</td></tr><tr><td>Fitxers</td><td>Feina, impressió, ordinador</td></tr><tr><td>Comparteix</td><td>Directament a WhatsApp, Telegram, correu</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo a l’app",
-        "text": "A Fotos, toca Comparteix → Video To Photo – Grab Frame, o obre l’app i tria el vídeo.",
+        "text": "A Fotos, toca Comparteix → Grab Frame from Video Clips, o obre l’app i tria el vídeo.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Troba el fotograma",
         "text": "Arrossega la tira fins al moment exacte.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Desa el fotograma",
@@ -62,7 +62,7 @@
     },
     {
       "question": "La puc desar en PNG?",
-      "answer": "Sí, a Video To Photo – Grab Frame. Fotos a iOS 27 desa en HEIF o JPG."
+      "answer": "Sí, a Grab Frame from Video Clips. Fotos a iOS 27 desa en HEIF o JPG."
     },
     {
       "question": "Cal internet?",

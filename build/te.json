@@ -12,18 +12,18 @@
     "twitter_description": "మీ iPhone వీడియోల నుండి HD ఫోటోలు. JPG, PNG, HEIC, ZIP, PDF. ఆఫ్‌లైన్, అప్‌లోడ్ లేదు.",
     "geo_region": "IN",
     "geo_placename": "భారతదేశం",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frame యాప్ ఐకాన్",
+    "logo_alt": "Grab Frame from Video Clips యాప్ ఐకాన్",
     "title": "iPhone లో వీడియో నుండి ఫోటో — కచ్చితమైన ఫ్రేమ్, స్పష్టంగా",
     "title_html": "<span class=\"grad-text\">వీడియో నుండి ఫోటో</span> తీయండి. మీకు కావలసిన ఫ్రేమ్, చాలా స్పష్టంగా.",
     "subtitle": "క్షణానికి లాగి ఒకటి లేదా డజన్ల ఫ్రేమ్‌లు సేవ్ చేయండి. JPG, PNG, HEIC గా ఎక్స్‌పోర్ట్ చేయండి. అంతా iPhone లోనే: అప్‌లోడ్ లేదు, ఖాతా లేదు.",
-    "entity_definition": "Video To Photo – Grab Frame అనేది వీడియోల నుండి ఫ్రేమ్‌లు తీసి హై-రిజల్యూషన్ ఫోటోలుగా సేవ్ చేసే iPhone యాప్. ప్రాసెసింగ్ అంతా పరికరంలోనే.",
+    "entity_definition": "Grab Frame from Video Clips అనేది వీడియోల నుండి ఫ్రేమ్‌లు తీసి హై-రిజల్యూషన్ ఫోటోలుగా సేవ్ చేసే iPhone యాప్. ప్రాసెసింగ్ అంతా పరికరంలోనే.",
     "subheadline": "ఫోటోలు యాప్ నుండి షేర్ చేయండి, క్షణాన్ని కనుగొనండి, సేవ్ చేయండి. అంతే.",
-    "download_alt": "App Store లో Video To Photo – Grab Frame డౌన్‌లోడ్ చేయండి",
+    "download_alt": "App Store లో Grab Frame from Video Clips డౌన్‌లోడ్ చేయండి",
     "phone_text": "ట్యాప్ చేసి వీడియో నుండి ఫోటో తీయండి",
-    "qr_alt": "Video To Photo – Grab Frame డౌన్‌లోడ్ QR కోడ్",
+    "qr_alt": "Grab Frame from Video Clips డౌన్‌లోడ్ QR కోడ్",
     "qr_text": "ఇన్‌స్టాల్ చేయడానికి iPhone కెమెరాతో స్కాన్ చేయండి",
     "bullets": [
       "ఆఫ్‌లైన్‌లో పనిచేస్తుంది",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "వీడియో నుండి ఫోటో — iPhone ఫ్రేమ్ యాప్",
     "application_category": "PhotoApplication",
     "application_sub_category": "ఫోటో & వీడియో"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం",
+        "alt": "Grab Frame from Video Clips: ఏ వీడియో నుండైనా ఉత్తమ క్షణం",
         "title": "ఉత్తమ క్షణం",
         "caption": "లైబ్రరీలోని ఏ వీడియో నుండైనా."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "ఫ్రేమ్ సేవ్ బటన్, 4 సేవ్ చేసిన ఫ్రేమ్‌లతో ట్రే",
-        "title": "నచ్చినవన్నీ సేవ్ చేయండి",
-        "caption": "Grab This Frame ఎన్నిసార్లైనా ట్యాప్ చేయండి."
+        "alt": "వీడియో ప్రివ్యూ, ఫిల్మ్‌స్ట్రిప్, Grab Frame బటన్ ఉన్న ఫ్రేమ్ ఎంపిక స్క్రీన్",
+        "title": "ఉత్తమ ఫ్రేమ్‌లు, ఆటోమేటిక్‌గా ఎంపిక",
+        "caption": "క్షణాన్ని మీరే వెతకండి లేదా ఉత్తమ ఫ్రేమ్‌లను యాప్ ఎంచుకోనివ్వండి."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "సేవ్ చేసిన ఫ్రేమ్‌ను పెద్దగా చూపే ప్రివ్యూ",
-        "title": "ఉత్తమమైనవి మాత్రమే ఉంచుకోండి",
-        "caption": "ఎక్స్‌పోర్ట్‌కు ముందు జూమ్ చేయండి."
+        "alt": "తీసుకున్న రెండు ఫ్రేమ్‌లు, ఎక్స్‌పోర్ట్ బటన్ ఉన్న ప్యానెల్",
+        "title": "ప్రతి ఫ్రేమ్ స్పష్టంగా",
+        "caption": "తీసుకున్న ఫ్రేమ్‌లను చూసి, పూర్తి నాణ్యతతో ఎక్స్‌పోర్ట్ చేయండి."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "ఏ వీడియో నుండైనా HD ఫోటోలు"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "iPhone లో వీడియో నుండి ఫోటో ఎలా తీయాలి",
@@ -192,19 +192,19 @@
         "name": "ఫోటోలు యాప్ నుండి వీడియో షేర్ చేయండి",
         "text": "ఫోటోలు యాప్‌లో వీడియో తెరిచి, షేర్ ట్యాప్ చేసి, యాప్ ఎంచుకోండి. లేదా యాప్ తెరిచి వీడియో ఎంచుకోండి. ఫ్రేమ్ వ్యూ వెంటనే తెరుచుకుంటుంది.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం"
+        "image_alt": "Grab Frame from Video Clips: ఏ వీడియో నుండైనా ఉత్తమ క్షణం"
       },
       {
         "name": "క్షణాన్ని కనుగొని సేవ్ చేయండి",
         "text": "ఫ్రేమ్ స్ట్రిప్‌ను కావలసిన ఫ్రేమ్‌కు లాగి సేవ్ ట్యాప్ చేయండి. కావలసిన ప్రతి ఫ్రేమ్‌కూ మళ్లీ చేయండి.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "ఫ్రేమ్ సేవ్ బటన్, 4 సేవ్ చేసిన ఫ్రేమ్‌లతో ట్రే"
+        "image_alt": "వీడియో ప్రివ్యూ, ఫిల్మ్‌స్ట్రిప్, Grab Frame బటన్ ఉన్న ఫ్రేమ్ ఎంపిక స్క్రీన్"
       },
       {
         "name": "ఉత్తమమైనవి మాత్రమే ఉంచుకోండి",
         "text": "ఫ్రేమ్‌లను ఫుల్ స్క్రీన్‌లో తెరిచి, స్పష్టత కోసం జూమ్ చేసి, మసకబారినవి తొలగించండి.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "సేవ్ చేసిన ఫ్రేమ్‌ను పెద్దగా చూపే ప్రివ్యూ"
+        "image_alt": "తీసుకున్న రెండు ఫ్రేమ్‌లు, ఎక్స్‌పోర్ట్ బటన్ ఉన్న ప్యానెల్"
       },
       {
         "name": "ఎక్స్‌పోర్ట్ చేసి షేర్ చేయండి",
@@ -225,7 +225,7 @@
       "description": "iPhone లో వీడియో నుండి ఫోటో తీసే గైడ్‌లు: స్క్రీన్‌షాట్ కంటే స్పష్టం, ఫ్రేమ్ సేవ్, అనేక ఫోటోలు, PDF, థంబ్‌నెయిల్, JPG లేదా PNG.",
       "eyebrow": "గైడ్‌లు",
       "h1": "iPhone లో వీడియో నుండి ఫోటో: అన్ని గైడ్‌లు",
-      "intro": "ప్రతి గైడ్ ఒక ప్రశ్నకు సమాధానం ఇస్తుంది: iPhone స్వయంగా ఏం చేయగలదు (ఏం చేయలేదు), Video To Photo – Grab Frame తో దాన్ని వేగంగా ఎలా చేయాలి."
+      "intro": "ప్రతి గైడ్ ఒక ప్రశ్నకు సమాధానం ఇస్తుంది: iPhone స్వయంగా ఏం చేయగలదు (ఏం చేయలేదు), Grab Frame from Video Clips తో దాన్ని వేగంగా ఎలా చేయాలి."
     },
     "labels": {
       "home": "హోమ్",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "iPhone లో వీడియో నుండి ఫోటో ఎలా తీయాలి?",
-        "answer": "iOS 27 నుండి ఫోటోలు యాప్‌లో వీడియో తెరిచి, పాజ్ చేసి, ••• మెనూ నుండి ఫ్రేమ్‌ను ఫోటోగా సేవ్ చేయండి (ఒకసారికి ఒకటి). పాత iOS లో, లేదా JPG, PNG, HEIC, ZIP, PDF లో అనేక ఫోటోలు కావాలంటే Video To Photo – Grab Frame వాడండి.",
+        "answer": "iOS 27 నుండి ఫోటోలు యాప్‌లో వీడియో తెరిచి, పాజ్ చేసి, ••• మెనూ నుండి ఫ్రేమ్‌ను ఫోటోగా సేవ్ చేయండి (ఒకసారికి ఒకటి). పాత iOS లో, లేదా JPG, PNG, HEIC, ZIP, PDF లో అనేక ఫోటోలు కావాలంటే Grab Frame from Video Clips వాడండి.",
         "guide": "iphone-video-to-photo"
       },
       {
         "question": "వీడియో స్క్రీన్‌షాట్ ఎందుకు అంత చెడ్డగా వస్తుంది?",
-        "answer": "స్క్రీన్‌షాట్ స్క్రీన్‌ను పట్టుకుంటుంది: 4K ఫ్రేమ్ స్క్రీన్ సైజుకు కుంచించుకుపోతుంది, ప్లేబ్యాక్ కంట్రోల్స్ లేదా నల్లని అంచులు మిగులుతాయి, HDR వీడియో చీకటిగా మారుతుంది. iOS 27 ఫోటోలు యాప్ లేదా Video To Photo – Grab Frame తో ఫైల్ నుండి ఫ్రేమ్ సేవ్ చేసి PNG లేదా HEIC గా ఎక్స్‌పోర్ట్ చేయండి.",
+        "answer": "స్క్రీన్‌షాట్ స్క్రీన్‌ను పట్టుకుంటుంది: 4K ఫ్రేమ్ స్క్రీన్ సైజుకు కుంచించుకుపోతుంది, ప్లేబ్యాక్ కంట్రోల్స్ లేదా నల్లని అంచులు మిగులుతాయి, HDR వీడియో చీకటిగా మారుతుంది. iOS 27 ఫోటోలు యాప్ లేదా Grab Frame from Video Clips తో ఫైల్ నుండి ఫ్రేమ్ సేవ్ చేసి PNG లేదా HEIC గా ఎక్స్‌పోర్ట్ చేయండి.",
         "guide": "video-screenshot-iphone"
       },
       {
         "question": "వీడియో ఫ్రేమ్‌ను ఫోటోగా ఎలా సేవ్ చేయాలి?",
-        "answer": "ఫోటోలు యాప్ నుండి వీడియోను Video To Photo – Grab Frame కు షేర్ చేసి, ఫ్రేమ్ కనుగొని సేవ్ చేసి, ఎక్స్‌పోర్ట్ ట్యాప్ చేయండి. ఫోటో ఫోటోలు లేదా ఫైల్స్‌కు వెళ్తుంది. అసలు వీడియో మారదు.",
+        "answer": "ఫోటోలు యాప్ నుండి వీడియోను Grab Frame from Video Clips కు షేర్ చేసి, ఫ్రేమ్ కనుగొని సేవ్ చేసి, ఎక్స్‌పోర్ట్ ట్యాప్ చేయండి. ఫోటో ఫోటోలు లేదా ఫైల్స్‌కు వెళ్తుంది. అసలు వీడియో మారదు.",
         "guide": "video-frame-to-photo-iphone"
       },
       {
         "question": "Video to photo యాప్‌లో ఏమి చూడాలి?",
-        "answer": "నాలుగు విషయాలు: కచ్చితమైన ఫ్రేమ్ ఎంపిక, వీడియో రిజల్యూషన్‌లో ఎక్స్‌పోర్ట్, పరికరంలో ప్రాసెసింగ్, బ్యాచ్ ఎక్స్‌పోర్ట్. Video To Photo – Grab Frame ఇవన్నీ చేసి JPG, PNG, HEIC, ZIP, PDF కు ఎక్స్‌పోర్ట్ చేస్తుంది.",
+        "answer": "నాలుగు విషయాలు: కచ్చితమైన ఫ్రేమ్ ఎంపిక, వీడియో రిజల్యూషన్‌లో ఎక్స్‌పోర్ట్, పరికరంలో ప్రాసెసింగ్, బ్యాచ్ ఎక్స్‌పోర్ట్. Grab Frame from Video Clips ఇవన్నీ చేసి JPG, PNG, HEIC, ZIP, PDF కు ఎక్స్‌పోర్ట్ చేస్తుంది.",
         "guide": "video-to-photo-app"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "iPhone లో వీడియోను ఫ్రేమ్ బై ఫ్రేమ్ ఎలా చూడాలి?",
-        "answer": "ఫోటోలు యాప్‌లో వీడియో పాజ్ చేసి ఫ్రేమ్ స్ట్రిప్‌ను నెమ్మదిగా లాగండి. Video To Photo – Grab Frame లో పెద్ద ప్రివ్యూతో లాగి సరైన ఫ్రేమ్‌ను వెంటనే సేవ్ చేయవచ్చు.",
+        "answer": "ఫోటోలు యాప్‌లో వీడియో పాజ్ చేసి ఫ్రేమ్ స్ట్రిప్‌ను నెమ్మదిగా లాగండి. Grab Frame from Video Clips లో పెద్ద ప్రివ్యూతో లాగి సరైన ఫ్రేమ్‌ను వెంటనే సేవ్ చేయవచ్చు.",
         "guide": "frame-by-frame-video-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "iPhone లో వీడియోను JPG లేదా PNG గా ఎలా మార్చాలి?",
-        "answer": "Video To Photo – Grab Frame తో ఎంచుకున్న ఫ్రేమ్‌లను JPG, PNG లేదా HEIC గా సేవ్ చేయవచ్చు. షేరింగ్‌కు JPG, నష్టం లేని ఎడిటింగ్‌కు PNG, చిన్న స్పష్టమైన ఫైల్స్‌కు HEIC.",
+        "answer": "Grab Frame from Video Clips తో ఎంచుకున్న ఫ్రేమ్‌లను JPG, PNG లేదా HEIC గా సేవ్ చేయవచ్చు. షేరింగ్‌కు JPG, నష్టం లేని ఎడిటింగ్‌కు PNG, చిన్న స్పష్టమైన ఫైల్స్‌కు HEIC.",
         "guide": "video-to-jpg-png"
       },
       {
         "question": "వీడియో నుండి PDF ఎలా తయారు చేయాలి?",
-        "answer": "Video To Photo – Grab Frame లో ముఖ్యమైన ఫ్రేమ్‌లు సేవ్ చేసి ఎక్స్‌పోర్ట్‌లో PDF ఎంచుకోండి. ఫ్రేమ్‌లతో ఒక PDF వస్తుంది, స్టోరీబోర్డ్, నోట్స్, రిపోర్ట్‌లకు అనువైనది.",
+        "answer": "Grab Frame from Video Clips లో ముఖ్యమైన ఫ్రేమ్‌లు సేవ్ చేసి ఎక్స్‌పోర్ట్‌లో PDF ఎంచుకోండి. ఫ్రేమ్‌లతో ఒక PDF వస్తుంది, స్టోరీబోర్డ్, నోట్స్, రిపోర్ట్‌లకు అనువైనది.",
         "guide": "video-to-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-from-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "వీడియో నుండి ఫోటో — iPhone ఫ్రేమ్ యాప్",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "ఫోటో & వీడియో",

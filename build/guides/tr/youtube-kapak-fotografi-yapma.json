@@ -12,11 +12,11 @@
   "card_title": "Videodan kapak fotoğrafı yapma",
   "card_summary": "Tıklama getiren kareyi bul, net kaydet ve YouTube, TikTok veya Reels kapağı olarak kullan.",
   "lead": "En iyi kapak fotoğrafı çoğu zaman zaten videonda: gerçek bir ifade, gerçek bir an. Püf noktası o kareyi bulmak ve yazıya, kırpmaya ve sıkıştırmaya dayanacak kadar net çıkarmak.",
-  "quick_answer": "Videoyu Video To Photo – Grab Frame'de aç, 2–3 net ve etkileyici anı kaydet ve en iyisini PNG olarak aktar. Sevdiğin düzenleyicide büyük yazı ekle (YouTube için 1280×720, Shorts, TikTok ve Reels için 9:16) ve kapak olarak yükle.",
+  "quick_answer": "Videoyu Grab Frame from Video Clips'de aç, 2–3 net ve etkileyici anı kaydet ve en iyisini PNG olarak aktar. Sevdiğin düzenleyicide büyük yazı ekle (YouTube için 1280×720, Shorts, TikTok ve Reels için 9:16) ve kapak olarak yükle.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>Kapak için iyi bir kare nasıl olur?</h2><ul><li><strong>Net bir yüz veya özne</strong>: yakın, keskin, mümkünse kameraya bakan.</li><li><strong>Duygu</strong>: şaşkınlık, gülümseme veya odaklanma, nötr bir yüzden daha iyi çalışır.</li><li><strong>Yazı için boşluk</strong>: birkaç kelimelik sakin bir alan.</li><li><strong>Netlik</strong>: kapaklar küçüktür, her bulanıklık göze batar.</li></ul><h2>Kapak fotoğrafı boyutları</h2><table><thead><tr><th>Platform</th><th>Oran</th><th>Boyut</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagram ızgarası</td><td>1:1 / 4:5'e kırpılır</td><td>Özne ortada</td></tr></tbody></table><p>1080p veya 4K videodan bir kare zaten daha büyük. Önemli olan ekran görüntüsü değil, dosyadan aktarmak.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Bitmiş videoyu aç",
-        "text": "Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş veya uygulamada seç.",
+        "text": "Fotoğraflar'dan Grab Frame from Video Clips ile paylaş veya uygulamada seç.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Üç aday kaydet",
         "text": "En güçlü anları bul ve kaydet. İfadeler hızla değişir, komşu kareleri de kaydet.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "En netini seç",
         "text": "Önizlemede yüze yakınlaştır ve bulanık veya gözleri kapalı kareleri sil.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "PNG aktar ve yazı ekle",

@@ -12,11 +12,11 @@
   "card_title": "Skarp bild från video: varför suddig",
   "card_summary": "Orsaker till suddighet, mörka bilder och låg upplösning, och lösningarna.",
   "lead": "En bild från en video är ofta mjukare än ett vanligt foto. Det finns en anledning: video är gjord för kontinuerlig rörelse, inte för enskilda bildrutor. Med några inställningar och rätt bildruta kan du få ett mycket skarpare resultat.",
-  "quick_answer": "Välj bildrutan med minst rörelse, spara den från videofilen (inte som skärmdump) och filma i 4K med 60 fps i bra ljus. Blir bilden mörk eller blek är HDR-video orsaken. Video To Photo – Grab Frame sparar bildrutan från filen i full upplösning.",
+  "quick_answer": "Välj bildrutan med minst rörelse, spara den från videofilen (inte som skärmdump) och filma i 4K med 60 fps i bra ljus. Blir bilden mörk eller blek är HDR-video orsaken. Grab Frame from Video Clips sparar bildrutan från filen i full upplösning.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst",
+    "alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst",
     "hide_in_article": true
   },
   "intro_html": "<h2>Varför är bilden suddig?</h2><table><thead><tr><th>Orsak</th><th>Tecken</th><th>Lösning</th></tr></thead><tbody><tr><td>Rörelseoskärpa</td><td>Utsmetad hand, boll</td><td>Grannrutan, mer ljus, 60 fps</td></tr><tr><td>Skärmdump</td><td>Skärmupplösning, reglage</td><td>Spara från filen</td></tr><tr><td>Komprimering</td><td>Fyrkantiga partier</td><td>Originalvideon, inte från Messenger eller Snapchat</td></tr><tr><td>HDR-video</td><td>Mörk eller blek bild</td><td>Se nedan</td></tr></tbody></table><h2>Det inbyggda sättet (iOS 27)</h2><p>Från iOS 27 kan appen Bilder själv spara en bildruta: öppna videon, pausa vid rätt ögonblick, tryck på <strong>•••</strong> och välj <em>Save Video Frame as Photo</em>. Bilden sparas som HEIF eller JPG, med videons datum. En bildruta i taget.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Öppna originalvideon",
-        "text": "Tryck på Dela i Bilder och välj Video To Photo – Grab Frame. Använd originalfilen.",
+        "text": "Tryck på Dela i Bilder och välj Grab Frame from Video Clips. Använd originalfilen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst"
+        "image_alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst"
       },
       {
         "name": "Hitta den skarpaste bildrutan",
         "text": "Stega bildruta för bildruta runt ögonblicket. Rutan före eller efter är ofta mycket skarpare.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp för att spara bildruta och fack med 4 sparade bildrutor"
+        "image_alt": "Bildväljare med videoförhandsvisning, filmremsa och knappen Grab Frame"
       },
       {
         "name": "Jämför med zoom",

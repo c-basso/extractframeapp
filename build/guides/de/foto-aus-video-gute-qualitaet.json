@@ -16,7 +16,7 @@
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video",
+    "alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Warum Fotos aus Videos unscharf werden</h2><ul><li><strong>Bewegungsunschärfe.</strong> Jedes Bild wird einen Sekundenbruchteil belichtet; bewegt sich das Motiv, verwischt es.</li><li><strong>Screenshot.</strong> Das Video wird auf Displaygröße verkleinert und neu gespeichert. Siehe <a href=\"/de/guides/screenshot-video-iphone-ohne-qualitaetsverlust/\">warum Screenshots Qualität verlieren</a>.</li><li><strong>Videokompression.</strong> Videos sind stark komprimiert, manche Bilder enthalten weniger Details.</li><li><strong>Wenig Licht.</strong> Im Dunkeln belichtet die Kamera länger und entrauscht stärker – Details gehen verloren.</li></ul><h2>Was sich nachträglich lösen lässt</h2><table><thead><tr><th>Problem</th><th>Lösung</th></tr></thead><tbody><tr><td>Verwackeltes Motiv</td><td>Mehrere Nachbarbilder speichern, das scharfe wählen</td></tr><tr><td>Kleines oder beschnittenes Foto</td><td>Aus der Datei extrahieren, kein Screenshot</td></tr><tr><td>Kompressionsblöcke</td><td>Als PNG oder HEIC exportieren, nicht mehrfach speichern</td></tr><tr><td>Geschlossene Augen</td><td>Langsam wischen – das richtige Bild liegt oft 1–2 Bilder daneben</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Video öffnen",
-        "text": "Teile es aus Fotos mit Video To Photo – Grab Frame, damit das Bild aus der Datei kommt, nicht vom Bildschirm.",
+        "text": "Teile es aus Fotos mit Grab Frame from Video Clips, damit das Bild aus der Datei kommt, nicht vom Bildschirm.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video"
+        "image_alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video"
       },
       {
         "name": "Den ruhigen Moment suchen",
         "text": "Wische rund um die Aktion und such die Höhepunkte: höchster Punkt eines Sprungs, die Pause vor dem Lachen.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Aufnahme-Button und Leiste mit vier gespeicherten Einzelbildern"
+        "image_alt": "Bildauswahl mit Videovorschau, Filmstreifen und Grab-Frame-Button"
       },
       {
         "name": "Serie aufnehmen und vergleichen",
         "text": "Nimm 3–5 Nachbarbilder auf, zoome in der Vorschau auf Augen, Kanten oder Text und lösche die weichen.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Vorschau eines Einzelbilds mit Zoom"
+        "image_alt": "Übersicht mit zwei gespeicherten Einzelbildern und Export-Button"
       },
       {
         "name": "Ohne Zusatzkompression exportieren",

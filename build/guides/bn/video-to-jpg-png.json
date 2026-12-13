@@ -12,11 +12,11 @@
   "card_title": "Video to JPG, PNG বা HEIC",
   "card_summary": "কোন ফরম্যাট কীসের জন্য আর কীভাবে ফ্রেম এক্সপোর্ট করবেন।",
   "lead": "ভিডিওকে সরাসরি একটা JPG বানানো যায় না: ছবি সবসময় বাছাই করা একটা ফ্রেম থেকে আসে। প্রশ্ন হলো কোন ফরম্যাটে সেভ করবেন: JPG, PNG নাকি HEIC। প্রতিটির নিজস্ব জায়গা আছে।",
-  "quick_answer": "Video To Photo – Grab Frame-এ ফ্রেম বেছে JPG (সব জায়গায় খোলে), PNG (লসলেস, এডিটিংয়ের জন্য) বা HEIC (ছোট ফাইল, Apple ডিভাইসের জন্য)-এ এক্সপোর্ট করুন। অনেক ফ্রেম একসাথে ফাইল, ZIP বা PDF-এ সেভ করা যায়।",
+  "quick_answer": "Grab Frame from Video Clips-এ ফ্রেম বেছে JPG (সব জায়গায় খোলে), PNG (লসলেস, এডিটিংয়ের জন্য) বা HEIC (ছোট ফাইল, Apple ডিভাইসের জন্য)-এ এক্সপোর্ট করুন। অনেক ফ্রেম একসাথে ফাইল, ZIP বা PDF-এ সেভ করা যায়।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
+    "alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
     "hide_in_article": true
   },
   "intro_html": "<h2>কোন ফরম্যাট বাছবেন?</h2><table><thead><tr><th>ফরম্যাট</th><th>সুবিধা</th><th>কখন</th></tr></thead><tbody><tr><td>JPG</td><td>সব জায়গায় চলে</td><td>শেয়ার, ইমেইল, ওয়েব</td></tr><tr><td>PNG</td><td>লসলেস</td><td>এডিটিং, থাম্বনেইল, ছবিতে লেখা</td></tr><tr><td>HEIC</td><td>ছোট ফাইল</td><td>ফটো লাইব্রেরি, Apple ডিভাইস</td></tr></tbody></table><h2>বিল্ট-ইন উপায় (iOS 27)</h2><p>iOS 27 থেকে ফটো অ্যাপ নিজেই একটি ফ্রেম সেভ করতে পারে: ভিডিও খুলুন, ঠিক মুহূর্তে পজ করুন, <strong>•••</strong> ট্যাপ করুন এবং <em>Save Video Frame as Photo</em> বেছে নিন। ছবিটি HEIF বা JPG ফরম্যাটে, ভিডিওর তারিখসহ সেভ হয়। একবারে একটি ফ্রেম।</p><p>ফটো অ্যাপে PNG বা ব্যাচ সেভ নেই। এর জন্য অ্যাপ লাগবে।</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "ভিডিও খুলুন",
-        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Video To Photo – Grab Frame বেছে নিন।",
+        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Grab Frame from Video Clips বেছে নিন।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
+        "image_alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
       },
       {
         "name": "ফ্রেম বাছুন",
         "text": "স্ট্রিপ টেনে পছন্দের ফ্রেম সেভ করুন। একটা বা কয়েক ডজন।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ফ্রেম সেভ বাটন আর ৪টি সেভ করা ফ্রেমসহ ট্রে"
+        "image_alt": "ভিডিও প্রিভিউ, ফিল্মস্ট্রিপ ও Grab Frame বোতামসহ ফ্রেম বাছাইয়ের স্ক্রিন"
       },
       {
         "name": "ফরম্যাট বাছুন",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "iPhone-এ ভিডিওকে JPG কীভাবে বানাব?",
-      "answer": "Video To Photo – Grab Frame-এ ফ্রেম বেছে JPG হিসেবে এক্সপোর্ট করুন। iOS 27-এ ফটো অ্যাপও HEIF বা JPG-তে ফ্রেম সেভ করে।"
+      "answer": "Grab Frame from Video Clips-এ ফ্রেম বেছে JPG হিসেবে এক্সপোর্ট করুন। iOS 27-এ ফটো অ্যাপও HEIF বা JPG-তে ফ্রেম সেভ করে।"
     },
     {
       "question": "PNG নাকি JPG?",

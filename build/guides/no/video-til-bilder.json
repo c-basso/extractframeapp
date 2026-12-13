@@ -12,11 +12,11 @@
   "card_title": "Video til bilder: flere samtidig",
   "card_summary": "Mange bilder samtidig, bare de du trenger.",
   "lead": "Noen ganger holder ikke ett bilde: hele hoppet, hvert trinn i oppskriften, alle scenene til et storyboard. Å gjøre hele videoen om til hundrevis av bilder skaper bare rot. Bedre å velge ut det du trenger.",
-  "quick_answer": "Åpne videoen i Video To Photo – Grab Frame, lagre så mange bilder du vil og eksporter dem samlet: som filer, ZIP eller PDF. Bilder i iOS 27 lagrer bare ett bilde om gangen.",
+  "quick_answer": "Åpne videoen i Grab Frame from Video Clips, lagre så mange bilder du vil og eksporter dem samlet: som filer, ZIP eller PDF. Bilder i iOS 27 lagrer bare ett bilde om gangen.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Måter å få mange bilder på</h2><table><thead><tr><th>Måte</th><th>Fordel</th><th>Ulempe</th></tr></thead><tbody><tr><td>Skjermbilde etter skjermbilde</td><td>Ingen app</td><td>Tregt, lav oppløsning</td></tr><tr><td>Bilder (iOS 27)</td><td>Innebygd</td><td>Ett bilde om gangen</td></tr><tr><td>ffmpeg på datamaskin</td><td>Alle bilder</td><td>Tusenvis av bilder, krever datamaskin</td></tr><tr><td>Grab Frame</td><td>Bare de valgte, masseeksport</td><td>Noen funksjoner er Pro</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åpne videoen",
-        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "text": "Trykk på Del i Bilder og velg Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Lagre bildene i rekkefølge",
         "text": "Dra til hvert øyeblikk og trykk på lagre. Bildene samles i brettet.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Gå gjennom og rydd",

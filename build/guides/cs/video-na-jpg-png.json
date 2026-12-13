@@ -12,11 +12,11 @@
   "card_title": "Snímky z videa na JPG, PNG nebo HEIC",
   "card_summary": "Správný formát pro snímky a export bez online převodníku.",
   "lead": "Online převodníky „video na JPG“ chtějí nahrát celý soubor, čekat a stáhnout hromadu obrázků. Na iPhonu to uděláte v zařízení, jen s potřebnými snímky a ve formátu, který se hodí.",
-  "quick_answer": "Otevřete video ve Video To Photo – Grab Frame, uložte požadované snímky, klepněte na Exportovat a zvolte JPEG, PNG nebo HEIC. JPG na posílání, PNG na bezeztrátové úpravy, HEIC pro malé a ostré soubory. Převod probíhá na iPhonu, bez nahrávání.",
+  "quick_answer": "Otevřete video ve Grab Frame from Video Clips, uložte požadované snímky, klepněte na Exportovat a zvolte JPEG, PNG nebo HEIC. JPG na posílání, PNG na bezeztrátové úpravy, HEIC pro malé a ostré soubory. Převod probíhá na iPhonu, bez nahrávání.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG a HEIC: rozdíly</h2><table><thead><tr><th>Formát</th><th>Kvalita</th><th>Velikost</th><th>Nejlepší pro</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Velmi dobrá (ztrátová)</td><td>Malá</td><td>WhatsApp, sítě, e-mail, web. Otevře se všude</td></tr><tr><td><strong>PNG</strong></td><td>Bezeztrátová</td><td>Největší</td><td>Úpravy, náhledy s textem, koláže</td></tr><tr><td><strong>HEIC</strong></td><td>Výborná</td><td>Nejmenší při stejné kvalitě</td><td>Knihovna Apple, iPhone a Mac</td></tr></tbody></table><p>Nevíte? <strong>JPG</strong> na posílání, <strong>PNG</strong> na úpravy.</p><h2>Proč ne online převodník?</h2><ul><li>Musíte nahrát celé video: pomalé na mobilních datech a nevhodné pro soukromá videa.</li><li>Mnoho webů řeže v pevných intervalech: stovky obrázků, ale možná bez vašeho okamžiku.</li><li>Bezplatné verze mívají limit nebo vodoznak.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otevřete video",
-        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame, nebo ho vyberte v aplikaci.",
+        "text": "Nasdílejte ho z Fotek do Grab Frame from Video Clips, nebo ho vyberte v aplikaci.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Uložte snímky",
         "text": "V každém okamžiku klepněte na uložení. Převádějí se jen vybrané snímky.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Zvolte JPEG, PNG nebo HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Dá se na iPhonu převést video na JPG zdarma?",
-      "answer": "Video To Photo – Grab Frame se stahuje zdarma; funkce Pro jsou nákupem v aplikaci. Snímky se převádějí na iPhonu a video se nikam nenahrává."
+      "answer": "Grab Frame from Video Clips se stahuje zdarma; funkce Pro jsou nákupem v aplikaci. Snímky se převádějí na iPhonu a video se nikam nenahrává."
     },
     {
       "question": "Můžu uložit snímek z videa jako PNG?",

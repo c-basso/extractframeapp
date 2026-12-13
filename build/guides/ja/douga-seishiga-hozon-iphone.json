@@ -12,16 +12,16 @@
   "card_title": "動画の1コマを静止画として保存",
   "card_summary": "狙ったコマを「写真」や「ファイル」に書き出す。元の動画には手を加えません。",
   "lead": "欲しいコマははっきりしている。あとはそれを普通の写真として、ほかの写真と並べて保存したいだけ。iPhoneでのやり方です。",
-  "quick_answer": "iOS 27以降：「写真」で動画を開いて一時停止し、「•••」からフレームを写真として保存。古いiOS、または複数枚・PNG・ZIP・PDFが必要なら：動画をVideo To Photo – Grab Frameに共有してコマを保存し、「書き出し」から「写真」か「ファイル」に保存します。",
+  "quick_answer": "iOS 27以降：「写真」で動画を開いて一時停止し、「•••」からフレームを写真として保存。古いiOS、または複数枚・PNG・ZIP・PDFが必要なら：動画をGrab Frame from Video Clipsに共有してコマを保存し、「書き出し」から「写真」か「ファイル」に保存します。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>方法1：iOS 27の標準機能</h2><ol><li>「写真」で動画を開き、狙ったコマで一時停止（帯をなぞると細かく合わせられます）。</li><li>右上の<strong>「•••」</strong>をタップ。</li><li>フレームを写真として保存（<em>Save Video Frame as Photo</em>）を選ぶ。</li></ol><p>動画と同じ解像度で、HEIFまたはJPG（カメラの設定による）で保存されます。注意点は、<strong>1回に1枚</strong>であることと、写真に<strong>元動画の日付</strong>が付くこと。「最近の項目」の先頭ではなく、動画の近くを探してください。</p><h2>方法2：複数枚、またはiOS 26以前</h2><p>以前のバージョンには標準の保存機能がなく、画面を撮るスクショしか選択肢がありません（<a href=\"/ja/guides/douga-sukusho-kougashitsu/\">スクショの画質が落ちる理由</a>）。iOS 27でも、連続したコマ、PNG、ZIP・PDFが欲しいならアプリのほうが早いです。</p>",
   "steps": {
-    "heading": "Video To Photo – Grab Frameで動画の静止画を保存する手順",
+    "heading": "Grab Frame from Video Clipsで動画の静止画を保存する手順",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "動画を開いて共有ボタンからアプリを選ぶと、すぐに切り出し画面が開きます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "コマを探して保存",
         "text": "帯をなぞって狙った瞬間に合わせ、保存ボタンをタップ。カウンターに保存した枚数が表示されます。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "形式を選ぶ",

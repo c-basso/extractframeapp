@@ -95,13 +95,13 @@ const DEVELOPER_NAME = 'Vladimir Ivakhnenko';
 const AUTHOR_URL = 'https://apps.apple.com/developer/id1239180595';
 
 /** App Store listing facts — update after each release. */
-const APP_VERSION = '1.2.2';
-const APP_FILE_SIZE = '24.9 MB';
+const APP_VERSION = '1.3.0';
+const APP_FILE_SIZE = '25.7 MB';
 const APP_MIN_IOS = '18.6';
 
 /** JSON-LD AggregateRating — keep in sync with App Store Connect. */
-const SCHEMA_AGGREGATE_RATING_VALUE = 4.6;
-const SCHEMA_AGGREGATE_RATING_COUNT = 12;
+const SCHEMA_AGGREGATE_RATING_VALUE = 4.5;
+const SCHEMA_AGGREGATE_RATING_COUNT = 16;
 const SOFTWARE_APPLICATION_AGGREGATE_RATING = {
     '@type': 'AggregateRating',
     ratingValue: SCHEMA_AGGREGATE_RATING_VALUE,

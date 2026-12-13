@@ -12,11 +12,11 @@
   "card_title": "Klatki z filmu na JPG, PNG lub HEIC",
   "card_summary": "Właściwy format dla klatek i eksport bez konwertera online.",
   "lead": "Konwertery online „film na JPG” każą wysłać cały plik, czekać i pobrać stos obrazów. Na iPhonie zrobisz to na urządzeniu, tylko z potrzebnymi klatkami i w formacie pasującym do celu.",
-  "quick_answer": "Otwórz film w Video To Photo – Grab Frame, zapisz potrzebne klatki, stuknij Eksportuj i wybierz JPEG, PNG lub HEIC. JPG do wysyłania, PNG do bezstratnej edycji, HEIC dla małych i ostrych plików. Konwersja odbywa się na iPhonie, bez wysyłania.",
+  "quick_answer": "Otwórz film w Grab Frame from Video Clips, zapisz potrzebne klatki, stuknij Eksportuj i wybierz JPEG, PNG lub HEIC. JPG do wysyłania, PNG do bezstratnej edycji, HEIC dla małych i ostrych plików. Konwersja odbywa się na iPhonie, bez wysyłania.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+    "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG i HEIC: różnice</h2><table><thead><tr><th>Format</th><th>Jakość</th><th>Rozmiar</th><th>Najlepszy do</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Bardzo dobra (stratna)</td><td>Mały</td><td>Messenger, WhatsApp, social media, e-mail, web. Otwiera się wszędzie</td></tr><tr><td><strong>PNG</strong></td><td>Bezstratna</td><td>Największy</td><td>Edycja, miniatury z tekstem, kolaże</td></tr><tr><td><strong>HEIC</strong></td><td>Świetna</td><td>Najmniejszy przy tej samej jakości</td><td>Biblioteka Apple, iPhone i Mac</td></tr></tbody></table><p>Nie wiesz? <strong>JPG</strong> do wysyłania, <strong>PNG</strong> do edycji.</p><h2>Dlaczego nie konwerter online?</h2><ul><li>Musisz wysłać cały film: wolno na komórce i niezbyt dobrze dla prywatnych nagrań.</li><li>Wiele stron tnie w stałych odstępach: setki obrazów, ale może bez twojego momentu.</li><li>Darmowe wersje często mają limit lub znak wodny.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otwórz film",
-        "text": "Udostępnij go ze Zdjęć aplikacji Video To Photo – Grab Frame albo wybierz w aplikacji.",
+        "text": "Udostępnij go ze Zdjęć aplikacji Grab Frame from Video Clips albo wybierz w aplikacji.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Zapisz klatki",
         "text": "Stuknij zapis przy każdym momencie. Konwertowane są tylko wybrane klatki.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Wybierz JPEG, PNG lub HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Czy mogę za darmo zamienić film na JPG na iPhonie?",
-      "answer": "Video To Photo – Grab Frame można pobrać za darmo; funkcje Pro to zakup w aplikacji. Klatki są konwertowane na iPhonie, a film nie jest wysyłany."
+      "answer": "Grab Frame from Video Clips można pobrać za darmo; funkcje Pro to zakup w aplikacji. Klatki są konwertowane na iPhonie, a film nie jest wysyłany."
     },
     {
       "question": "Czy mogę zapisać klatkę z filmu jako PNG?",

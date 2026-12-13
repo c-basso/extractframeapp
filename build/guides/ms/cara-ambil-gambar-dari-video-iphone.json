@@ -12,38 +12,38 @@
   "card_title": "Cara ambil gambar dari video di iPhone",
   "card_summary": "Tiga cara, dari yang terpantas hingga kualiti terbaik, dan bila guna setiap satu.",
   "lead": "Detik terbaik selalunya hanya ada dalam video: senyuman, lompatan, tiup lilin hari jadi. Di iPhone, anda boleh jadikannya gambar dengan tiga cara. Bezanya pada kualiti, kepantasan dan berapa banyak gambar yang anda perlukan.",
-  "quick_answer": "Di iOS 27, jeda video dalam apl Foto, ketik ••• dan simpan bingkai sebagai foto. Di iOS lama, atau untuk banyak gambar dalam JPG, PNG atau HEIC, buka video dalam Video To Photo – Grab Frame, cari bingkainya dan simpan dalam resolusi penuh.",
+  "quick_answer": "Di iOS 27, jeda video dalam apl Foto, ketik ••• dan simpan bingkai sebagai foto. Di iOS lama, atau untuk banyak gambar dalam JPG, PNG atau HEIC, buka video dalam Grab Frame from Video Clips, cari bingkainya dan simpan dalam resolusi penuh.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Perbandingan cara</h2><table><thead><tr><th>Cara</th><th>Kualiti</th><th>Banyak bingkai</th><th>Format</th></tr></thead><tbody><tr><td>Tangkapan skrin</td><td>Resolusi skrin</td><td>Tidak</td><td>PNG</td></tr><tr><td>Foto (iOS 27)</td><td>Penuh</td><td>Satu demi satu</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Penuh</td><td>Ya, serentak</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
+  "intro_html": "<h2>Perbandingan cara</h2><table><thead><tr><th>Cara</th><th>Kualiti</th><th>Banyak bingkai</th><th>Format</th></tr></thead><tbody><tr><td>Tangkapan skrin</td><td>Resolusi skrin</td><td>Tidak</td><td>PNG</td></tr><tr><td>Foto (iOS 27)</td><td>Penuh</td><td>Satu demi satu</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Penuh</td><td>Ya, serentak</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
   "steps": {
     "heading": "Ambil gambar dari video dengan Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Buka video",
-        "text": "Dalam apl Foto, buka video, ketik Kongsi dan pilih Video To Photo – Grab Frame. Paparan bingkai terus dibuka.",
+        "text": "Dalam apl Foto, buka video, ketik Kongsi dan pilih Grab Frame from Video Clips. Paparan bingkai terus dibuka.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Cari detiknya",
         "text": "Seret jalur bingkai ke detik yang dikehendaki dan ketik butang simpan.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Semak ketajaman",
         "text": "Buka bingkai dalam skrin penuh dan zum. Padam bingkai yang kabur.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Pratonton yang membesarkan bingkai yang disimpan"
+        "image_alt": "Panel dengan dua bingkai yang diambil dan butang Eksport"
       },
       {
         "name": "Eksport",

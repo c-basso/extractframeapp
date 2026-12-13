@@ -16,7 +16,7 @@
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을",
+    "alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을",
     "hide_in_article": true
   },
   "intro_html": "<h2>동영상에서 추출한 사진이 흐릿한 이유</h2><ul><li><strong>피사체 흔들림.</strong> 한 프레임은 수십 분의 1초 노출입니다. 피사체가 움직이면 흔들립니다.</li><li><strong>캡쳐.</strong> 동영상이 화면 크기로 줄고 다시 저장됩니다. <a href=\"/ko/guides/dongyeongsang-kaepcheo-hwajil/\">캡쳐 화질이 떨어지는 이유</a>도 참고하세요.</li><li><strong>동영상 압축.</strong> 동영상은 강하게 압축되어 디테일이 적은 프레임도 있습니다.</li><li><strong>어두움.</strong> 어두운 곳에서는 노출이 길어지고 노이즈 처리도 강해져 디테일이 사라집니다.</li></ul><h2>촬영 후에 할 수 있는 것</h2><table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>피사체가 흔들림</td><td>앞뒤 프레임을 여러 장 저장해 선명한 것 선택</td></tr><tr><td>사진이 작거나 잘림</td><td>캡쳐 대신 파일에서 추출</td></tr><tr><td>압축 블록 노이즈</td><td>PNG나 HEIC로 내보내고 다시 저장하지 않기</td></tr><tr><td>눈을 감음</td><td>천천히 넘기기. 1~2프레임 옆에 정답이 있는 경우가 많음</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "동영상 열기",
-        "text": "사진 앱에서 Video To Photo – Grab Frame으로 공유합니다. 화면이 아니라 파일에서 프레임을 꺼냅니다.",
+        "text": "사진 앱에서 Grab Frame from Video Clips으로 공유합니다. 화면이 아니라 파일에서 프레임을 꺼냅니다.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을"
+        "image_alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을"
       },
       {
         "name": "움직임이 멈추는 순간 찾기",
         "text": "동작 앞뒤를 밀며 점프의 정점이나 웃기 직전의 '멈춤'을 찾습니다.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "프레임 저장 버튼과 저장된 4개 프레임 트레이"
+        "image_alt": "동영상 미리보기, 필름 스트립, Grab Frame 버튼이 있는 프레임 선택 화면"
       },
       {
         "name": "연속 저장해 비교",
         "text": "앞뒤 3~5장을 저장하고 미리보기에서 눈, 윤곽, 글자를 확대합니다. 흐린 프레임은 삭제합니다.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "저장한 프레임을 확대해 보는 미리보기 화면"
+        "image_alt": "추출한 프레임 두 장과 내보내기 버튼이 있는 시트"
       },
       {
         "name": "압축 없이 내보내기",

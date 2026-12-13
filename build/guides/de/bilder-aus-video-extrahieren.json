@@ -12,11 +12,11 @@
   "card_title": "Mehrere Bilder aus einem Video extrahieren",
   "card_summary": "Eine ganze Bildserie aus einem Video holen und gemeinsam exportieren – als Bilder, ZIP oder PDF.",
   "lead": "Storyboards, Sportsequenzen, Vorher-nachher, Reaktionen – manchmal reicht ein Bild nicht. So holst du so viele heraus, wie du brauchst, direkt auf dem iPhone.",
-  "quick_answer": "Öffne das Video in Video To Photo – Grab Frame und tippe bei jedem gewünschten Moment auf Aufnehmen. Prüfe die Serie, lösche Überflüssiges und exportiere alles auf einmal: einzelne JPG, PNG oder HEIC, ein ZIP-Archiv oder ein PDF.",
+  "quick_answer": "Öffne das Video in Grab Frame from Video Clips und tippe bei jedem gewünschten Moment auf Aufnehmen. Prüfe die Serie, lösche Überflüssiges und exportiere alles auf einmal: einzelne JPG, PNG oder HEIC, ein ZIP-Archiv oder ein PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video",
+    "alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Alle Bilder – oder die richtigen?</h2><p>Ein 30-Sekunden-Video mit 30 fps hat 900 Bilder. Alle zu exportieren (wie ffmpeg oder VLC am Computer) ergibt Hunderte fast identische Dateien. Auf dem Handy ist es fast immer schneller, <strong>die wichtigen Bilder auszuwählen</strong> und nur diese zu exportieren.</p><table><thead><tr><th>Ziel</th><th>Bester Ansatz</th></tr></thead><tbody><tr><td>Storyboard oder Tutorial-Schritte</td><td>Ein Bild pro Szene oder Schritt</td></tr><tr><td>Sport, Bewegung</td><td>Bilder in gleichmäßigen Abständen</td></tr><tr><td>Das perfekte Foto finden</td><td>3–5 Nachbarbilder, das schärfste behalten</td></tr><tr><td>Jedes Bild für Animation oder Analyse</td><td>Besser Software am Computer (ffmpeg)</td></tr></tbody></table><p>Die integrierte Funktion in iOS 27 speichert ein Bild pro Vorgang – für Serien unpraktisch.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Video öffnen",
-        "text": "Teile es aus Fotos mit der App oder wähle es in Video To Photo – Grab Frame.",
+        "text": "Teile es aus Fotos mit der App oder wähle es in Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video"
+        "image_alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video"
       },
       {
         "name": "Jeden Moment aufnehmen",
         "text": "Wische über den Streifen und tippe bei jedem Moment auf Aufnehmen. Der Zähler zeigt die Größe der Serie.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Aufnahme-Button und Leiste mit vier gespeicherten Einzelbildern"
+        "image_alt": "Bildauswahl mit Videovorschau, Filmstreifen und Grab-Frame-Button"
       },
       {
         "name": "Serie prüfen",
         "text": "Öffne die Bilder im Vollbild, prüfe die Schärfe und lösche Doppelte oder Verwackelte.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Vorschau eines Einzelbilds mit Zoom"
+        "image_alt": "Übersicht mit zwei gespeicherten Einzelbildern und Export-Button"
       },
       {
         "name": "Gemeinsam exportieren",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Kann ich automatisch alle Frames extrahieren?",
-      "answer": "Video To Photo – Grab Frame ist für die Auswahl von Bildern gemacht. Wenn du wirklich jedes Bild für Animation oder Analyse brauchst, ist Software am Computer wie ffmpeg besser."
+      "answer": "Grab Frame from Video Clips ist für die Auswahl von Bildern gemacht. Wenn du wirklich jedes Bild für Animation oder Analyse brauchst, ist Software am Computer wie ffmpeg besser."
     },
     {
       "question": "Wie verschicke ich viele Bilder auf einmal?",

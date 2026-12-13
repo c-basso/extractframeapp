@@ -12,11 +12,11 @@
   "card_title": "Converter frames de vídeo para JPG, PNG ou HEIC",
   "card_summary": "Qual formato escolher para seus frames e como exportar no iPhone sem conversor online.",
   "lead": "Os conversores online de «vídeo para JPG» pedem para subir o arquivo inteiro, esperar e baixar uma pilha de imagens. No iPhone dá para fazer tudo no aparelho, escolher só os frames que você quer e o formato certo.",
-  "quick_answer": "Abra o vídeo no Video To Photo – Grab Frame, capture os frames que quiser, toque em Exportar e escolha JPEG, PNG ou HEIC. JPG para compartilhar, PNG para editar sem perda, HEIC para arquivos leves com alta qualidade. Tudo é convertido no iPhone, sem upload.",
+  "quick_answer": "Abra o vídeo no Grab Frame from Video Clips, capture os frames que quiser, toque em Exportar e escolha JPEG, PNG ou HEIC. JPG para compartilhar, PNG para editar sem perda, HEIC para arquivos leves com alta qualidade. Tudo é convertido no iPhone, sem upload.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo",
+    "alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG ou HEIC para os seus frames</h2><table><thead><tr><th>Formato</th><th>Qualidade</th><th>Tamanho</th><th>Ideal para</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Muito boa (com perda)</td><td>Pequeno</td><td>WhatsApp, redes sociais, e-mail, sites: abre em qualquer lugar</td></tr><tr><td><strong>PNG</strong></td><td>Sem perda</td><td>O maior</td><td>Edição, thumbnails com texto, colagens</td></tr><tr><td><strong>HEIC</strong></td><td>Excelente</td><td>O menor para a qualidade</td><td>Fototeca Apple, iPhone ↔ Mac</td></tr></tbody></table><p>Na dúvida: <strong>JPG</strong> para mandar, <strong>PNG</strong> para editar.</p><h2>Por que não um conversor online?</h2><ul><li>Você precisa subir o vídeo inteiro: lento no 4G/5G e nada recomendável para vídeos pessoais.</li><li>Muitos cortam em intervalos fixos: centenas de imagens, mas talvez não o momento que você queria.</li><li>As versões grátis costumam limitar o tamanho ou colocar marca d'água.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Abra o vídeo",
-        "text": "Compartilhe pelo Fotos com o Video To Photo – Grab Frame ou escolha no app.",
+        "text": "Compartilhe pelo Fotos com o Grab Frame from Video Clips ou escolha no app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo"
+        "image_alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo"
       },
       {
         "name": "Capture os frames",
         "text": "Vá a cada momento e toque em capturar. Só os frames escolhidos são convertidos.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botão de captura e faixa com quatro frames salvos"
+        "image_alt": "Seletor de frames com prévia do vídeo, tira de frames e botão Grab Frame"
       },
       {
         "name": "Escolha JPEG, PNG ou HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Dá para converter vídeo para JPG de graça no iPhone?",
-      "answer": "O Video To Photo – Grab Frame tem download grátis e recursos Pro opcionais por compra dentro do app. Ele converte os frames no iPhone sem subir o vídeo."
+      "answer": "O Grab Frame from Video Clips tem download grátis e recursos Pro opcionais por compra dentro do app. Ele converte os frames no iPhone sem subir o vídeo."
     },
     {
       "question": "Dá para tirar frames de vídeo em PNG?",

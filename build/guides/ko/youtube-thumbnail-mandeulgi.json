@@ -12,11 +12,11 @@
   "card_title": "동영상으로 썸네일·커버 만들기",
   "card_summary": "클릭을 부르는 프레임을 찾아 선명하게 저장하고 유튜브·틱톡·릴스 커버로.",
   "lead": "최고의 썸네일은 대개 이미 동영상 안에 있습니다. 진짜 표정, 진짜 순간. 요령은 그 프레임을 찾아서, 글자 넣기와 자르기, 압축을 견딜 만큼 선명하게 꺼내는 것입니다.",
-  "quick_answer": "Video To Photo – Grab Frame에서 동영상을 열고 초점이 맞고 표정이 살아 있는 순간을 2~3장 저장한 뒤 베스트를 PNG로 내보냅니다. 원하는 편집 앱에서 큰 글자를 넣고(유튜브는 1280×720, 쇼츠·틱톡·릴스는 9:16) 썸네일이나 커버로 업로드하세요.",
+  "quick_answer": "Grab Frame from Video Clips에서 동영상을 열고 초점이 맞고 표정이 살아 있는 순간을 2~3장 저장한 뒤 베스트를 PNG로 내보냅니다. 원하는 편집 앱에서 큰 글자를 넣고(유튜브는 1280×720, 쇼츠·틱톡·릴스는 9:16) 썸네일이나 커버로 업로드하세요.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을",
+    "alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을",
     "hide_in_article": true
   },
   "intro_html": "<h2>썸네일에 어울리는 프레임</h2><ul><li><strong>얼굴이나 피사체가 뚜렷하게</strong>: 가깝고 선명하며, 가능하면 카메라를 보는.</li><li><strong>감정</strong>: 놀람, 웃음, 집중한 표정이 무표정보다 효과적입니다.</li><li><strong>글자 넣을 공간</strong>: 몇 글자를 넣을 수 있는 깔끔한 부분.</li><li><strong>선명함</strong>: 썸네일은 작아서 약간의 흐림도 눈에 띕니다.</li></ul><h2>썸네일 크기</h2><table><thead><tr><th>플랫폼</th><th>비율</th><th>크기</th></tr></thead><tbody><tr><td>유튜브</td><td>16:9</td><td>1280×720</td></tr><tr><td>쇼츠, 틱톡, 릴스</td><td>9:16</td><td>1080×1920</td></tr><tr><td>인스타그램 그리드</td><td>1:1 / 4:5로 잘림</td><td>피사체를 가운데에</td></tr></tbody></table><p>1080p나 4K 동영상의 프레임이라면 이미 이 크기를 넘습니다. 중요한 것은 캡쳐가 아니라 파일에서 추출하는 것입니다.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "완성된 동영상 열기",
-        "text": "사진 앱에서 Video To Photo – Grab Frame으로 공유하거나 앱에서 동영상을 고릅니다.",
+        "text": "사진 앱에서 Grab Frame from Video Clips으로 공유하거나 앱에서 동영상을 고릅니다.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을"
+        "image_alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을"
       },
       {
         "name": "후보 3장 저장",
         "text": "인상적인 순간을 찾아 저장합니다. 표정은 금방 바뀌니 앞뒤 프레임도 저장하세요.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "프레임 저장 버튼과 저장된 4개 프레임 트레이"
+        "image_alt": "동영상 미리보기, 필름 스트립, Grab Frame 버튼이 있는 프레임 선택 화면"
       },
       {
         "name": "가장 선명한 것 고르기",
         "text": "미리보기에서 얼굴을 확대해 흔들렸거나 눈을 감은 프레임을 삭제합니다.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "저장한 프레임을 확대해 보는 미리보기 화면"
+        "image_alt": "추출한 프레임 두 장과 내보내기 버튼이 있는 시트"
       },
       {
         "name": "PNG로 내보내고 글자 넣기",

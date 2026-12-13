@@ -12,11 +12,11 @@
   "card_title": "Video snímek po snímku na iPhonu",
   "card_summary": "Najděte přesný okamžik ve videu a uložte ho jako fotku.",
   "lead": "Švih, gól, trik, mrknutí. Přehráváním a pauzou to neuvidíte; video musíte projít skoro snímek po snímku. Ukážeme, jak na to na iPhonu a jak snímek uložit.",
-  "quick_answer": "Pozastavte video ve Fotkách a pomalu posouvejte pás snímků. Na iOS 27 pak snímek uložte přes •••. Chcete-li posbírat více okamžiků, posouvejte ve Video To Photo – Grab Frame s velkým náhledem a každý okamžik uložte.",
+  "quick_answer": "Pozastavte video ve Fotkách a pomalu posouvejte pás snímků. Na iOS 27 pak snímek uložte přes •••. Chcete-li posbírat více okamžiků, posouvejte ve Grab Frame from Video Clips s velkým náhledem a každý okamžik uložte.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Snímek po snímku v aplikaci Fotky</h2><ol><li>Otevřete video a pozastavte ho.</li><li>Dotkněte se pásu snímků dole a pomalu posouvejte doleva nebo doprava.</li><li>Chvíli pás podržte, zvětší se a posun bude přesnější.</li></ol><p>Na iOS 27 a novějším klepněte na <strong>•••</strong> a nalezený snímek uložte jako fotku. Na starším iOS máte jen <a href=\"/cs/guides/screenshot-videa-iphone-bez-ztraty-kvality/\">snímek obrazovky se ztrátou kvality</a>; aplikace uloží více okamžiků na jakékoli verzi.</p><h2>Proč pomalu?</h2><p>Při 30 fps trvá snímek 33 milisekund, při 60 fps 17. Mrknutí, úder do míče nebo výraz tváře se změní během dvou snímků. Rozdíl mezi nejlepší fotkou a nepovedenou je často jediný snímek.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Otevřete video v aplikaci",
-        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame. Uvidíte velký náhled a pás snímků.",
+        "text": "Nasdílejte ho z Fotek do Grab Frame from Video Clips. Uvidíte velký náhled a pás snímků.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Posouvejte pomalu",
         "text": "Hýbejte prstem po malých krocích a sledujte náhled. Choďte tam a zpět kolem pohybu.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Uložte i sousední",
         "text": "Klepněte na uložení, trochu posuňte a uložte znovu. Porovnejte a nechte nejlepší.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Náhled zvětšující uložený snímek"
+        "image_alt": "Panel se dvěma vybranými snímky a tlačítkem exportu"
       },
       {
         "name": "Exportujte nejlepší",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Jak uložím nalezený snímek?",
-      "answer": "Na iOS 27 přes ••• ve Fotkách. Na jakékoli verzi najděte stejný okamžik ve Video To Photo – Grab Frame, uložte ho a exportujte jako JPG, PNG nebo HEIC."
+      "answer": "Na iOS 27 přes ••• ve Fotkách. Na jakékoli verzi najděte stejný okamžik ve Grab Frame from Video Clips, uložte ho a exportujte jako JPG, PNG nebo HEIC."
     },
     {
       "question": "Mám natáčet v 60 fps?",

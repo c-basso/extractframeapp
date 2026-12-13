@@ -12,11 +12,11 @@
   "card_title": "Mga frame ng video sa isang PDF",
   "card_summary": "Ang mahahalagang sandali ng video sa iisang PDF: storyboard, notes, review.",
   "lead": "Ang PDF ng mga key frame ang pinakamabilis na paraan para ipakita ang laman ng video sa taong hindi ito panonoorin. Sa client na nag-aapruba ng edit, sa estudyanteng nagre-review ng lecture, sa team na nag-aapruba ng storyboard.",
-  "quick_answer": "Buksan ang video sa Video To Photo – Grab Frame at mag-save ng frame sa bawat mahalagang sandali. I-tap ang Export, piliin ang image format, tapos PDF. Makakakuha ka ng isang PDF ng mga frame, handang ipadala sa AirDrop, Messenger, email o Files.",
+  "quick_answer": "Buksan ang video sa Grab Frame from Video Clips at mag-save ng frame sa bawat mahalagang sandali. I-tap ang Export, piliin ang image format, tapos PDF. Makakakuha ka ng isang PDF ng mga frame, handang ipadala sa AirDrop, Messenger, email o Files.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ano ang ibig sabihin ng \"video to PDF\"?</h2><p>Hindi nagpe-play ng video ang PDF. Ang pag-convert ng video sa PDF ay pag-save ng mga <strong>still image</strong> at pagsasama-sama nito sa isang dokumento. Ang susi ay <em>kung aling frame ang pipiliin mo</em>: walang silbi ang PDF ng 900 magkakamukhang frame, pero ginto ang PDF ng 12 key frame.</p><h2>Kapaki-pakinabang para sa</h2><ul><li><strong>Storyboard o shot list</strong>: isang frame bawat eksena, para sa pitch at presentasyon.</li><li><strong>Lecture notes</strong>: slides at board mula sa na-record na klase.</li><li><strong>Review ng client</strong>: mas madaling mag-comment sa PDF kaysa maghanap ng timecode.</li><li><strong>Sports analysis</strong>: mga yugto ng galaw nang sunod-sunod.</li><li><strong>Manual</strong>: screen recording na ginawang step-by-step na gabay.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buksan ang video",
-        "text": "I-share mula sa Photos papunta sa Video To Photo – Grab Frame, o piliin ito sa app.",
+        "text": "I-share mula sa Photos papunta sa Grab Frame from Video Clips, o piliin ito sa app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "I-save ang key frame",
         "text": "Daanan ang video at i-tap ang save sa bawat eksena, slide o hakbang.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Piliin ang PDF sa export",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Puwede bang i-convert ang video sa PDF nang hindi ina-upload?",
-      "answer": "Oo. Ginagawa ng Video To Photo – Grab Frame ang PDF sa iPhone mula sa mga na-save mong frame; hindi umaalis ang video sa device."
+      "answer": "Oo. Ginagawa ng Grab Frame from Video Clips ang PDF sa iPhone mula sa mga na-save mong frame; hindi umaalis ang video sa device."
     },
     {
       "question": "Anong pagkakasunod ng mga frame sa PDF?",

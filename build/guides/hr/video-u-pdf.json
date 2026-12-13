@@ -12,11 +12,11 @@
   "card_title": "Kadrovi iz videa u jedan PDF",
   "card_summary": "Storyboard, upute ili bilješke u jednom PDF-u, izravno iz videa.",
   "lead": "Ponekad ne trebate sliku, nego dokument: korake recepta, upute za sastavljanje, slajdove s predavanja ili storyboard. Tada je najpraktičnije da kadrovi završe u jednom PDF-u, redom.",
-  "quick_answer": "Otvorite video u aplikaciji Video To Photo – Grab Frame, spremite važne kadrove i izvezite u PDF. Kadrovi su kronološki, u jednoj datoteci koju možete poslati ili ispisati.",
+  "quick_answer": "Otvorite video u aplikaciji Grab Frame from Video Clips, spremite važne kadrove i izvezite u PDF. Kadrovi su kronološki, u jednoj datoteci koju možete poslati ili ispisati.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa",
+    "alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Za što služi PDF iz videa?</h2><table><thead><tr><th>Upotreba</th><th>Primjer</th></tr></thead><tbody><tr><td>Upute</td><td>Recept, sastavljanje namještaja, softverski tutorial</td></tr><tr><td>Storyboard</td><td>Film, reklama, video za društvene mreže</td></tr><tr><td>Bilješke</td><td>Slajdovi s predavanja ili webinara</td></tr><tr><td>Izvještaj</td><td>Dokumentiranje štete, greške ili rada</td></tr></tbody></table><h2>Ugrađeni način (iOS 27)</h2><p>Od iOS-a 27 aplikacija Foto može sama spremiti kadar: otvorite video, zaustavite ga na željenom trenutku, dodirnite <strong>•••</strong> i odaberite <em>Save Video Frame as Photo</em>. Slika se sprema u formatu HEIF ili JPG, s datumom videa. Sprema se jedan kadar odjednom.</p><p>Foto sprema jedan po jedan i ne izrađuje PDF.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorite video",
-        "text": "U aplikaciji Foto dodirnite Podijeli i odaberite Video To Photo – Grab Frame.",
+        "text": "U aplikaciji Foto dodirnite Podijeli i odaberite Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa"
+        "image_alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa"
       },
       {
         "name": "Spremite važne kadrove",
         "text": "Prođite kroz video i spremite korake ili scene. Kao projekt možete nastaviti kasnije.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za spremanje kadra i traka s 4 spremljena kadra"
+        "image_alt": "Birač kadrova s pregledom videa, filmskom trakom i gumbom Grab Frame"
       },
       {
         "name": "Provjerite redoslijed",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Mogu li pretvoriti video u PDF?",
-      "answer": "Sam video ne, ali njegove kadrove da. Video To Photo – Grab Frame od odabranih kadrova izrađuje PDF."
+      "answer": "Sam video ne, ali njegove kadrove da. Grab Frame from Video Clips od odabranih kadrova izrađuje PDF."
     },
     {
       "question": "Treba li računalo?",

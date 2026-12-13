@@ -12,11 +12,11 @@
   "card_title": "Video ke JPG, PNG atau HEIC",
   "card_summary": "Kegunaan setiap format dan cara mengeksport bingkai.",
   "lead": "Video tidak boleh terus ditukar menjadi satu JPG: gambar sentiasa datang daripada bingkai yang dipilih. Persoalannya, simpan dalam format apa: JPG, PNG atau HEIC. Setiap satu ada tempatnya.",
-  "quick_answer": "Pilih bingkai dalam Video To Photo – Grab Frame dan eksport ke JPG (dibuka di mana-mana), PNG (tanpa kehilangan, untuk suntingan) atau HEIC (fail kecil, untuk peranti Apple). Banyak bingkai boleh disimpan serentak ke Fail, ZIP atau PDF.",
+  "quick_answer": "Pilih bingkai dalam Grab Frame from Video Clips dan eksport ke JPG (dibuka di mana-mana), PNG (tanpa kehilangan, untuk suntingan) atau HEIC (fail kecil, untuk peranti Apple). Banyak bingkai boleh disimpan serentak ke Fail, ZIP atau PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Format mana yang dipilih?</h2><table><thead><tr><th>Format</th><th>Kelebihan</th><th>Bila</th></tr></thead><tbody><tr><td>JPG</td><td>Disokong di mana-mana</td><td>Berkongsi, e-mel, web</td></tr><tr><td>PNG</td><td>Tanpa kehilangan</td><td>Suntingan, thumbnail, teks pada gambar</td></tr><tr><td>HEIC</td><td>Fail kecil</td><td>Pustaka Foto, peranti Apple</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p><p>Apl Foto tidak menyediakan PNG atau simpanan pukal. Untuk itu perlukan apl.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Pilih bingkai",
         "text": "Seret jalur dan simpan bingkai yang dikehendaki. Satu atau berpuluh-puluh.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Pilih format",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Bagaimana menukar video ke JPG di iPhone?",
-      "answer": "Pilih bingkai dalam Video To Photo – Grab Frame dan eksport sebagai JPG. Di iOS 27, apl Foto juga menyimpan bingkai dalam HEIF atau JPG."
+      "answer": "Pilih bingkai dalam Grab Frame from Video Clips dan eksport sebagai JPG. Di iOS 27, apl Foto juga menyimpan bingkai dalam HEIF atau JPG."
     },
     {
       "question": "PNG atau JPG?",

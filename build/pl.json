@@ -12,18 +12,18 @@
     "twitter_description": "Zdjęcia HD z filmów na iPhonie. JPG, PNG, HEIC, ZIP, PDF. Offline, bez wysyłania.",
     "geo_region": "PL",
     "geo_placename": "Polska",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikona aplikacji Video To Photo – Grab Frame",
+    "logo_alt": "Ikona aplikacji Grab Frame from Video Clips",
     "title": "Zdjęcie z filmu na iPhonie — dokładna klatka, ostro",
     "title_html": "Zrób <span class=\"grad-text\">zdjęcie z filmu</span>. Dokładna klatka, idealnie ostra.",
     "subtitle": "Przesuń do momentu i zapisz jedną lub dziesiątki klatek. Eksportuj jako JPG, PNG lub HEIC. Wszystko dzieje się na iPhonie: bez wysyłania, bez konta.",
-    "entity_definition": "Video To Photo – Grab Frame to aplikacja na iPhone’a, która wyciąga klatki z filmów i zapisuje je jako zdjęcia w wysokiej rozdzielczości. Całe przetwarzanie odbywa się na urządzeniu.",
+    "entity_definition": "Grab Frame from Video Clips to aplikacja na iPhone’a, która wyciąga klatki z filmów i zapisuje je jako zdjęcia w wysokiej rozdzielczości. Całe przetwarzanie odbywa się na urządzeniu.",
     "subheadline": "Udostępnij ze Zdjęć, znajdź moment, zapisz. Gotowe.",
-    "download_alt": "Pobierz Video To Photo – Grab Frame z App Store",
+    "download_alt": "Pobierz Grab Frame from Video Clips z App Store",
     "phone_text": "Stuknij, aby wyciągnąć klatkę z filmu",
-    "qr_alt": "Kod QR do pobrania Video To Photo – Grab Frame",
+    "qr_alt": "Kod QR do pobrania Grab Frame from Video Clips",
     "qr_text": "Zeskanuj aparatem iPhone’a, aby zainstalować",
     "bullets": [
       "Działa offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Zdjęcie z filmu — aplikacja do klatek na iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Zdjęcia i wideo"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+        "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
         "title": "Najlepszy moment",
         "caption": "Z każdego filmu w bibliotece."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami",
-        "title": "Zapisz wszystko, co lubisz",
-        "caption": "Stukaj Grab This Frame, ile chcesz."
+        "alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame",
+        "title": "Najlepsze klatki wybrane automatycznie",
+        "caption": "Znajdź moment samodzielnie albo pozwól aplikacji wybrać najlepsze klatki."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Podgląd powiększający zapisaną klatkę",
-        "title": "Zostaw tylko najlepsze",
-        "caption": "Powiększ przed eksportem."
+        "alt": "Panel z dwiema wybranymi klatkami i przyciskiem eksportu",
+        "title": "Każda klatka ostra jak brzytwa",
+        "caption": "Sprawdź wybrane klatki i wyeksportuj je w pełnej jakości."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Zdjęcia HD z każdego filmu"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Jak zrobić zdjęcie z filmu na iPhonie",
@@ -192,19 +192,19 @@
         "name": "Udostępnij film ze Zdjęć",
         "text": "Otwórz film w Zdjęciach, stuknij Udostępnij i wybierz aplikację. Albo otwórz aplikację i wybierz film. Ekran klatek otwiera się od razu.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Znajdź moment i zapisz",
         "text": "Przesuń pasek klatek do właściwej klatki i stuknij zapis. Powtórz dla każdej klatki, którą chcesz.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Zostaw tylko najlepsze",
         "text": "Otwórz klatki na pełnym ekranie, powiększ, by sprawdzić ostrość, i usuń rozmazane.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Podgląd powiększający zapisaną klatkę"
+        "image_alt": "Panel z dwiema wybranymi klatkami i przyciskiem eksportu"
       },
       {
         "name": "Eksportuj i udostępnij",
@@ -225,7 +225,7 @@
       "description": "Poradniki, jak zrobić zdjęcie z filmu na iPhonie: ostrzej niż zrzut ekranu, zapis klatki, wycinanie klatek, film do PDF, miniatury i konwersja na JPG lub PNG.",
       "eyebrow": "Poradniki",
       "h1": "Zdjęcie z filmu na iPhonie: wszystkie poradniki",
-      "intro": "Każdy poradnik odpowiada na jedno pytanie: co potrafi sam iPhone (a czego nie) i jak zrobić to najszybciej w Video To Photo – Grab Frame."
+      "intro": "Każdy poradnik odpowiada na jedno pytanie: co potrafi sam iPhone (a czego nie) i jak zrobić to najszybciej w Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Strona główna",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Jak zrobić zdjęcie z filmu na iPhonie?",
-        "answer": "Od iOS 27 otwórz film w Zdjęciach, zatrzymaj i zapisz klatkę przez ••• jako zdjęcie (jedną naraz). Na starszym iOS albo gdy chcesz wielu zdjęć jako JPG, PNG, HEIC, ZIP lub PDF, użyj Video To Photo – Grab Frame.",
+        "answer": "Od iOS 27 otwórz film w Zdjęciach, zatrzymaj i zapisz klatkę przez ••• jako zdjęcie (jedną naraz). Na starszym iOS albo gdy chcesz wielu zdjęć jako JPG, PNG, HEIC, ZIP lub PDF, użyj Grab Frame from Video Clips.",
         "guide": "jak-zrobic-zdjecie-z-filmu-iphone"
       },
       {
         "question": "Dlaczego zrzut ekranu z filmu jest taki słaby?",
-        "answer": "Zrzut ekranu zapisuje ekran: klatka 4K jest pomniejszona do rozmiaru ekranu, z przyciskiem odtwarzania lub czarnymi pasami. Zapisz klatkę z pliku wideo w Zdjęciach na iOS 27 lub w Video To Photo – Grab Frame i wyeksportuj jako PNG lub HEIC.",
+        "answer": "Zrzut ekranu zapisuje ekran: klatka 4K jest pomniejszona do rozmiaru ekranu, z przyciskiem odtwarzania lub czarnymi pasami. Zapisz klatkę z pliku wideo w Zdjęciach na iOS 27 lub w Grab Frame from Video Clips i wyeksportuj jako PNG lub HEIC.",
         "guide": "zrzut-ekranu-z-filmu-iphone-bez-utraty-jakosci"
       },
       {
         "question": "Jak zapisać klatkę z filmu jako zdjęcie?",
-        "answer": "Udostępnij film ze Zdjęć aplikacji Video To Photo – Grab Frame, znajdź klatkę, zapisz ją i stuknij Eksportuj. Trafi do Zdjęć lub Plików. Oryginalny film pozostaje bez zmian.",
+        "answer": "Udostępnij film ze Zdjęć aplikacji Grab Frame from Video Clips, znajdź klatkę, zapisz ją i stuknij Eksportuj. Trafi do Zdjęć lub Plików. Oryginalny film pozostaje bez zmian.",
         "guide": "zapisac-klatke-z-filmu-iphone"
       },
       {
         "question": "Na co zwrócić uwagę przy aplikacji do zdjęć z filmu?",
-        "answer": "Na cztery rzeczy: precyzyjny wybór klatki, eksport w rozdzielczości filmu, przetwarzanie na urządzeniu i eksport zbiorczy. Video To Photo – Grab Frame spełnia wszystkie i eksportuje do JPG, PNG, HEIC, ZIP lub PDF.",
+        "answer": "Na cztery rzeczy: precyzyjny wybór klatki, eksport w rozdzielczości filmu, przetwarzanie na urządzeniu i eksport zbiorczy. Grab Frame from Video Clips spełnia wszystkie i eksportuje do JPG, PNG, HEIC, ZIP lub PDF.",
         "guide": "aplikacja-zdjecie-z-filmu"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Jak oglądać film klatka po klatce na iPhonie?",
-        "answer": "Zatrzymaj film w Zdjęciach i powoli przesuwaj pasek klatek. W Video To Photo – Grab Frame przesuwasz z dużym podglądem i od razu zapisujesz właściwą klatkę.",
+        "answer": "Zatrzymaj film w Zdjęciach i powoli przesuwaj pasek klatek. W Grab Frame from Video Clips przesuwasz z dużym podglądem i od razu zapisujesz właściwą klatkę.",
         "guide": "film-klatka-po-klatce-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Jak zmienić film na JPG lub PNG na iPhonie?",
-        "answer": "W Video To Photo – Grab Frame zapiszesz wybrane klatki jako JPG, PNG lub HEIC. JPG do wysyłania, PNG do bezstratnej edycji, HEIC dla małych i ostrych plików.",
+        "answer": "W Grab Frame from Video Clips zapiszesz wybrane klatki jako JPG, PNG lub HEIC. JPG do wysyłania, PNG do bezstratnej edycji, HEIC dla małych i ostrych plików.",
         "guide": "film-na-jpg-png"
       },
       {
         "question": "Jak zrobić PDF z filmu?",
-        "answer": "Zapisz kluczowe klatki w Video To Photo – Grab Frame i przy eksporcie wybierz PDF. Dostajesz jeden PDF z klatkami, przydatny do storyboardów, notatek i raportów.",
+        "answer": "Zapisz kluczowe klatki w Grab Frame from Video Clips i przy eksporcie wybierz PDF. Dostajesz jeden PDF z klatkami, przydatny do storyboardów, notatek i raportów.",
         "guide": "film-do-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "miniatura-youtube-z-filmu"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Zdjęcie z filmu — aplikacja do klatek na iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Zdjęcia i wideo",

@@ -12,11 +12,11 @@
   "card_title": "YouTube-thumbnail fra din egen video",
   "card_summary": "Velg og eksporter det beste bildet til thumbnail.",
   "lead": "Thumbnailen avgjør om noen klikker på videoen. Det beste utgangspunktet ligger ofte i selve videoen: et uttrykksfullt ansikt, høydepunktet, et tydelig øyeblikk. Du må bare finne det og lagre det skarpt.",
-  "quick_answer": "Åpne videoen i Video To Photo – Grab Frame, finn et skarpt og uttrykksfullt bilde og eksporter som PNG. Legg til tekst og beskjær (1280×720, 16:9) i favorittredigeringsappen din, og last opp til YouTube.",
+  "quick_answer": "Åpne videoen i Grab Frame from Video Clips, finn et skarpt og uttrykksfullt bilde og eksporter som PNG. Legg til tekst og beskjær (1280×720, 16:9) i favorittredigeringsappen din, og last opp til YouTube.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Anbefalte størrelser</h2><table><thead><tr><th>Plattform</th><th>Størrelse</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Instagram-innlegg</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åpne videoen",
-        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "text": "Trykk på Del i Bilder og velg Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Finn høydepunktet",
         "text": "Gå bilde for bilde og se etter et uttrykksfullt ansikt eller et sterkt øyeblikk, uten uskarphet.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Lagre flere kandidater",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Kan jeg lage thumbnail fra et bilde i videoen?",
-      "answer": "Ja. Lagre bildet med Video To Photo – Grab Frame som PNG, og legg til tekst i en redigeringsapp."
+      "answer": "Ja. Lagre bildet med Grab Frame from Video Clips som PNG, og legg til tekst i en redigeringsapp."
     },
     {
       "question": "Hvorfor er thumbnailen uskarp?",

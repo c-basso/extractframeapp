@@ -12,11 +12,11 @@
   "card_title": "Convertire fotogrammi in JPG, PNG o HEIC",
   "card_summary": "Quale formato scegliere per i fotogrammi e come esportarli su iPhone senza convertitori online.",
   "lead": "I convertitori online «video in JPG» chiedono di caricare tutto il file, aspettare e scaricare una montagna di immagini. Su iPhone puoi farlo in locale, scegliere solo i fotogrammi che vuoi e il formato giusto.",
-  "quick_answer": "Apri il video in Video To Photo – Grab Frame, cattura i fotogrammi che vuoi, tocca Esporta e scegli JPEG, PNG o HEIC. JPG per condividere, PNG per modificare senza perdite, HEIC per file leggeri di alta qualità. Tutto viene convertito sull'iPhone, senza caricare nulla.",
+  "quick_answer": "Apri il video in Grab Frame from Video Clips, cattura i fotogrammi che vuoi, tocca Esporta e scegli JPEG, PNG o HEIC. JPG per condividere, PNG per modificare senza perdite, HEIC per file leggeri di alta qualità. Tutto viene convertito sull'iPhone, senza caricare nulla.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG o HEIC per i fotogrammi</h2><table><thead><tr><th>Formato</th><th>Qualità</th><th>Dimensione</th><th>Ideale per</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Molto buona (con perdita)</td><td>Piccola</td><td>Chat, social, email, web: si apre ovunque</td></tr><tr><td><strong>PNG</strong></td><td>Senza perdita</td><td>La più grande</td><td>Modifica, miniature con testo, collage</td></tr><tr><td><strong>HEIC</strong></td><td>Eccellente</td><td>La più piccola a parità di qualità</td><td>Libreria Apple, iPhone ↔ Mac</td></tr></tbody></table><p>Nel dubbio: <strong>JPG</strong> per inviare, <strong>PNG</strong> per modificare.</p><h2>Perché non un convertitore online?</h2><ul><li>Devi caricare tutto il video: lento con i dati mobili e poco consigliabile per video privati.</li><li>Molti tagliano a intervalli fissi: centinaia di immagini, ma forse non il momento che cercavi.</li><li>Le versioni gratuite spesso limitano la dimensione o aggiungono una filigrana.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Apri il video",
-        "text": "Condividilo da Foto con Video To Photo – Grab Frame o sceglilo nell'app.",
+        "text": "Condividilo da Foto con Grab Frame from Video Clips o sceglilo nell'app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+        "image_alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video"
       },
       {
         "name": "Cattura i fotogrammi",
         "text": "Vai a ogni momento e tocca cattura. Vengono convertiti solo i fotogrammi scelti.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+        "image_alt": "Selettore di fotogrammi con anteprima del video, striscia e pulsante Grab Frame"
       },
       {
         "name": "Scegli JPEG, PNG o HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Posso convertire un video in JPG gratis su iPhone?",
-      "answer": "Video To Photo – Grab Frame si scarica gratis e ha funzioni Pro opzionali con acquisto in-app. Converte i fotogrammi sull'iPhone senza caricare il video."
+      "answer": "Grab Frame from Video Clips si scarica gratis e ha funzioni Pro opzionali con acquisto in-app. Converte i fotogrammi sull'iPhone senza caricare il video."
     },
     {
       "question": "Posso estrarre fotogrammi da un video in PNG?",

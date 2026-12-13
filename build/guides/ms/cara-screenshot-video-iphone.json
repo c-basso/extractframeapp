@@ -12,11 +12,11 @@
   "card_title": "Screenshot video tanpa hilang kualiti",
   "card_summary": "Kenapa screenshot lebih teruk daripada bingkai sebenar dan cara mengelaknya.",
   "lead": "Cara terpantas menyimpan detik daripada video ialah screenshot: butang sisi dan naikkan kelantangan serentak. Tetapi hasilnya selalu mengecewakan. Inilah sebabnya, dan apa yang patut dibuat.",
-  "quick_answer": "Screenshot menyimpan skrin, bukan video: resolusi jatuh, kawalan turut terakam dan video HDR jadi gelap. Untuk kualiti penuh, simpan bingkai daripada fail: di iOS 27 melalui apl Foto (••• → simpan bingkai), atau dalam Video To Photo – Grab Frame dalam PNG atau HEIC.",
+  "quick_answer": "Screenshot menyimpan skrin, bukan video: resolusi jatuh, kawalan turut terakam dan video HDR jadi gelap. Untuk kualiti penuh, simpan bingkai daripada fail: di iOS 27 melalui apl Foto (••• → simpan bingkai), atau dalam Grab Frame from Video Clips dalam PNG atau HEIC.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Screenshot atau bingkai sebenar?</h2><table><thead><tr><th></th><th>Screenshot</th><th>Bingkai daripada fail</th></tr></thead><tbody><tr><td>Resolusi</td><td>Skrin</td><td>Video (hingga 4K)</td></tr><tr><td>Kawalan, jalur</td><td>Kerap</td><td>Tidak pernah</td></tr><tr><td>Detik tepat</td><td>Sukar</td><td>Bingkai demi bingkai</td></tr><tr><td>Video HDR</td><td>Gelap atau pudar</td><td>Penukaran betul</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Kongsi video",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Berhenti pada bingkai",
         "text": "Seret jalur bingkai. Pratonton besar menunjukkan tepat apa yang akan disimpan.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Simpan",

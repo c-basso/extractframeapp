@@ -12,11 +12,11 @@
   "card_title": "Miniature et couverture à partir de votre vidéo",
   "card_summary": "Trouvez l'image qui donne envie de cliquer, gardez-la nette et faites-en une couverture YouTube, TikTok ou Reels.",
   "lead": "La meilleure miniature est souvent déjà dans votre vidéo : une vraie émotion, un vrai moment. Tout l'art est de trouver cette image et de la sortir assez nette pour supporter texte, recadrage et compression.",
-  "quick_answer": "Ouvrez votre vidéo dans Video To Photo – Grab Frame, trouvez un moment net et expressif, capturez deux ou trois options et exportez la meilleure en PNG. Ajoutez un gros texte dans n'importe quel éditeur (1280 × 720 pour YouTube, 9:16 pour Shorts, TikTok et Reels) puis importez-la comme miniature ou couverture.",
+  "quick_answer": "Ouvrez votre vidéo dans Grab Frame from Video Clips, trouvez un moment net et expressif, capturez deux ou trois options et exportez la meilleure en PNG. Ajoutez un gros texte dans n'importe quel éditeur (1280 × 720 pour YouTube, 9:16 pour Shorts, TikTok et Reels) puis importez-la comme miniature ou couverture.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo",
+    "alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo",
     "hide_in_article": true
   },
   "intro_html": "<h2>À quoi doit ressembler l'image de la miniature</h2><ul><li><strong>Un visage ou un sujet clair</strong> : proche, net, de préférence face à l'objectif.</li><li><strong>De l'émotion</strong> : surprise, rire ou concentration marchent mieux qu'un visage neutre.</li><li><strong>De la place pour le texte</strong> : une zone calme où caser quelques mots.</li><li><strong>De la netteté</strong> : les miniatures sont petites, le moindre flou se remarque.</li></ul><h2>Tailles des miniatures</h2><table><thead><tr><th>Plateforme</th><th>Format</th><th>Taille</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280 × 720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080 × 1920</td></tr><tr><td>Grille Instagram</td><td>Recadrée en 1:1 / 4:5</td><td>Sujet bien centré</td></tr></tbody></table><p>Une image issue d'une vidéo 1080p ou 4K dépasse déjà ces tailles : l'important est de l'extraire du fichier, pas de faire une capture.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Ouvrez votre vidéo terminée",
-        "text": "Partagez-la depuis Photos vers Video To Photo – Grab Frame, ou choisissez-la dans l'app.",
+        "text": "Partagez-la depuis Photos vers Grab Frame from Video Clips, ou choisissez-la dans l'app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo"
+        "image_alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo"
       },
       {
         "name": "Capturez 3 options",
         "text": "Cherchez des moments forts et capturez-les. Les expressions changent vite : gardez aussi les images voisines.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Bouton de capture d'image et bandeau de quatre images enregistrées"
+        "image_alt": "Sélecteur d'image avec aperçu de la vidéo, pellicule et bouton Grab Frame"
       },
       {
         "name": "Choisissez la plus nette",
         "text": "Zoomez sur les visages dans l'aperçu et supprimez les images floues ou aux yeux fermés.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Écran d'aperçu de l'image avec zoom"
+        "image_alt": "Panneau avec deux images capturées et un bouton Exporter"
       },
       {
         "name": "Export PNG et texte",

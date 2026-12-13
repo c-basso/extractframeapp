@@ -12,18 +12,18 @@
     "twitter_description": "HD na picture mula sa video sa iPhone. JPG, PNG, HEIC, ZIP, PDF. Offline, walang upload.",
     "geo_region": "PH",
     "geo_placename": "Pilipinas",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Icon ng app na Video To Photo – Grab Frame",
+    "logo_alt": "Icon ng app na Grab Frame from Video Clips",
     "title": "Picture mula sa video sa iPhone — eksaktong frame, malinaw",
     "title_html": "Kumuha ng <span class=\"grad-text\">picture sa video</span>. Eksaktong frame, sobrang linaw.",
     "subtitle": "I-drag sa sandali at i-save ang isa o dose-dosenang frame. I-export bilang JPG, PNG o HEIC. Lahat ay nangyayari sa iPhone: walang upload, walang account.",
-    "entity_definition": "Ang Video To Photo – Grab Frame ay isang iPhone app na kumukuha ng mga frame mula sa video at sine-save ang mga ito bilang high-resolution na picture. Lahat ng processing ay nasa device.",
+    "entity_definition": "Ang Grab Frame from Video Clips ay isang iPhone app na kumukuha ng mga frame mula sa video at sine-save ang mga ito bilang high-resolution na picture. Lahat ng processing ay nasa device.",
     "subheadline": "I-share mula sa Photos, hanapin ang sandali, i-save. Tapos.",
-    "download_alt": "I-download ang Video To Photo – Grab Frame sa App Store",
+    "download_alt": "I-download ang Grab Frame from Video Clips sa App Store",
     "phone_text": "I-tap para kumuha ng frame sa video",
-    "qr_alt": "QR code para i-download ang Video To Photo – Grab Frame",
+    "qr_alt": "QR code para i-download ang Grab Frame from Video Clips",
     "qr_text": "I-scan gamit ang camera ng iPhone para i-install",
     "bullets": [
       "Gumagana offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Picture mula sa video — frame app para sa iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Photo & Video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+        "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
         "title": "Pinakamagandang sandali",
         "caption": "Mula sa kahit anong video sa library."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Button para i-save ang frame at tray na may 4 na na-save na frame",
-        "title": "I-save lahat ng gusto mo",
-        "caption": "I-tap ang Grab This Frame kahit ilang beses."
+        "alt": "Frame picker na may video preview, filmstrip at Grab Frame button",
+        "title": "Pinakamagagandang frame, awtomatikong napili",
+        "caption": "Hanapin mo mismo ang sandali o hayaan ang app na pumili ng pinakamagagandang frame."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Preview na nagpapalaki ng na-save na frame",
-        "title": "Itira ang pinakamaganda",
-        "caption": "I-zoom bago mag-export."
+        "alt": "Panel na may dalawang nakuhang frame at Export button",
+        "title": "Bawat frame, napakalinaw",
+        "caption": "Suriin ang mga nakuha mo, saka i-export sa buong kalidad."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD na picture mula sa kahit anong video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Paano kumuha ng picture sa video sa iPhone",
@@ -192,19 +192,19 @@
         "name": "I-share ang video mula sa Photos",
         "text": "Buksan ang video sa Photos, i-tap ang Share at piliin ang app. O buksan ang app at pumili ng video. Agad bubukas ang frame screen.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "Hanapin ang sandali at i-save",
         "text": "I-drag ang frame strip sa tamang frame at i-tap ang save. Ulitin para sa bawat frame na gusto mo.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Itira ang pinakamaganda",
         "text": "Buksan ang mga frame nang full screen, i-zoom para suriin ang linaw at burahin ang malalabo.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Preview na nagpapalaki ng na-save na frame"
+        "image_alt": "Panel na may dalawang nakuhang frame at Export button"
       },
       {
         "name": "I-export at i-share",
@@ -225,7 +225,7 @@
       "description": "Mga gabay sa pagkuha ng picture sa video sa iPhone: mas malinaw kaysa screenshot, pag-save ng frame, maraming frame, video to PDF, thumbnail at JPG o PNG.",
       "eyebrow": "Mga gabay",
       "h1": "Picture mula sa video sa iPhone: lahat ng gabay",
-      "intro": "Bawat gabay ay sumasagot sa isang tanong: ano ang kaya ng iPhone mismo (at ano ang hindi), at paano ito pinakamabilis gawin gamit ang Video To Photo – Grab Frame."
+      "intro": "Bawat gabay ay sumasagot sa isang tanong: ano ang kaya ng iPhone mismo (at ano ang hindi), at paano ito pinakamabilis gawin gamit ang Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Home",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Paano kumuha ng picture sa video sa iPhone?",
-        "answer": "Simula iOS 27, buksan ang video sa Photos, i-pause at i-save ang frame sa ••• bilang photo (isa-isa). Sa mas lumang iOS, o kung gusto mo ng maraming picture bilang JPG, PNG, HEIC, ZIP o PDF, gamitin ang Video To Photo – Grab Frame.",
+        "answer": "Simula iOS 27, buksan ang video sa Photos, i-pause at i-save ang frame sa ••• bilang photo (isa-isa). Sa mas lumang iOS, o kung gusto mo ng maraming picture bilang JPG, PNG, HEIC, ZIP o PDF, gamitin ang Grab Frame from Video Clips.",
         "guide": "paano-kumuha-ng-picture-sa-video-iphone"
       },
       {
         "question": "Bakit ang pangit ng screenshot ng video?",
-        "answer": "Screen ang nase-save ng screenshot: lumiliit ang 4K na frame sa laki ng screen, may play button o itim na gilid, at dumidilim ang HDR video. I-save ang frame mula sa file gamit ang Photos sa iOS 27 o ang Video To Photo – Grab Frame at i-export bilang PNG o HEIC.",
+        "answer": "Screen ang nase-save ng screenshot: lumiliit ang 4K na frame sa laki ng screen, may play button o itim na gilid, at dumidilim ang HDR video. I-save ang frame mula sa file gamit ang Photos sa iOS 27 o ang Grab Frame from Video Clips at i-export bilang PNG o HEIC.",
         "guide": "paano-mag-screenshot-ng-video-sa-iphone"
       },
       {
         "question": "Paano i-save ang frame ng video bilang picture?",
-        "answer": "I-share ang video mula sa Photos papunta sa Video To Photo – Grab Frame, hanapin ang frame, i-save at i-tap ang Export. Mapupunta ito sa Photos o Files. Hindi nagbabago ang original na video.",
+        "answer": "I-share ang video mula sa Photos papunta sa Grab Frame from Video Clips, hanapin ang frame, i-save at i-tap ang Export. Mapupunta ito sa Photos o Files. Hindi nagbabago ang original na video.",
         "guide": "i-save-ang-frame-ng-video-iphone"
       },
       {
         "question": "Ano ang hahanapin sa app para kumuha ng picture sa video?",
-        "answer": "Apat na bagay: tumpak na pagpili ng frame, export sa resolution ng video, processing sa device at batch export. Kaya lahat iyan ng Video To Photo – Grab Frame at nag-e-export sa JPG, PNG, HEIC, ZIP o PDF.",
+        "answer": "Apat na bagay: tumpak na pagpili ng frame, export sa resolution ng video, processing sa device at batch export. Kaya lahat iyan ng Grab Frame from Video Clips at nag-e-export sa JPG, PNG, HEIC, ZIP o PDF.",
         "guide": "app-para-kumuha-ng-picture-sa-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Paano manood ng video frame by frame sa iPhone?",
-        "answer": "I-pause ang video sa Photos at dahan-dahang i-drag ang frame strip. Sa Video To Photo – Grab Frame, nagda-drag ka na may malaking preview at agad mong nase-save ang tamang frame.",
+        "answer": "I-pause ang video sa Photos at dahan-dahang i-drag ang frame strip. Sa Grab Frame from Video Clips, nagda-drag ka na may malaking preview at agad mong nase-save ang tamang frame.",
         "guide": "video-frame-by-frame-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Paano i-convert ang video sa JPG o PNG sa iPhone?",
-        "answer": "Sa Video To Photo – Grab Frame, sine-save ang mga napiling frame bilang JPG, PNG o HEIC. JPG para mag-share, PNG para sa lossless na pag-edit, HEIC para sa maliit at malinaw na file.",
+        "answer": "Sa Grab Frame from Video Clips, sine-save ang mga napiling frame bilang JPG, PNG o HEIC. JPG para mag-share, PNG para sa lossless na pag-edit, HEIC para sa maliit at malinaw na file.",
         "guide": "video-to-jpg-png"
       },
       {
         "question": "Paano gumawa ng PDF mula sa video?",
-        "answer": "I-save ang mga key frame sa Video To Photo – Grab Frame at piliin ang PDF sa export. Makakakuha ka ng isang PDF ng mga frame, kapaki-pakinabang para sa storyboard, notes at report.",
+        "answer": "I-save ang mga key frame sa Grab Frame from Video Clips at piliin ang PDF sa export. Makakakuha ka ng isang PDF ng mga frame, kapaki-pakinabang para sa storyboard, notes at report.",
         "guide": "video-to-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-mula-sa-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Picture mula sa video — frame app para sa iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Photo & Video",

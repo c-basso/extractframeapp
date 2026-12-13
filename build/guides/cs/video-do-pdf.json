@@ -12,11 +12,11 @@
   "card_title": "Snímky z videa v jednom PDF",
   "card_summary": "Důležité okamžiky videa v jednom PDF: storyboard, poznámky, schvalování.",
   "lead": "PDF s klíčovými snímky je nejrychlejší způsob, jak ukázat obsah videa někomu, kdo se na něj dívat nebude. Klientovi, který schvaluje střih, studentovi, který opakuje přednášku, týmu, který schvaluje storyboard.",
-  "quick_answer": "Otevřete video ve Video To Photo – Grab Frame a v každém důležitém okamžiku uložte snímek. Klepněte na Exportovat, zvolte formát obrázku a pak PDF. Dostanete jedno PDF se snímky, připravené k odeslání přes AirDrop, WhatsApp, e-mail nebo Soubory.",
+  "quick_answer": "Otevřete video ve Grab Frame from Video Clips a v každém důležitém okamžiku uložte snímek. Klepněte na Exportovat, zvolte formát obrázku a pak PDF. Dostanete jedno PDF se snímky, připravené k odeslání přes AirDrop, WhatsApp, e-mail nebo Soubory.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Co znamená „video do PDF“?</h2><p>PDF video nepřehraje. Převést video do PDF znamená uložit <strong>statické obrázky</strong> a spojit je do jednoho dokumentu. Klíčové je, <em>které snímky vyberete</em>: PDF s 900 podobnými snímky je k ničemu, PDF s 12 klíčovými je k nezaplacení.</p><h2>Hodí se pro</h2><ul><li><strong>Storyboard nebo seznam záběrů</strong>: jeden snímek na scénu, pro prezentace.</li><li><strong>Poznámky z přednášky</strong>: slidy a tabule z nahrané hodiny.</li><li><strong>Schvalování s klientem</strong>: komentáře v PDF jsou jednodušší než hledání časů.</li><li><strong>Sportovní analýzu</strong>: fáze pohybu po sobě.</li><li><strong>Návody</strong>: záznam obrazovky jako postup krok za krokem.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otevřete video",
-        "text": "Nasdílejte ho z Fotek do Video To Photo – Grab Frame, nebo ho vyberte v aplikaci.",
+        "text": "Nasdílejte ho z Fotek do Grab Frame from Video Clips, nebo ho vyberte v aplikaci.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Uložte klíčové snímky",
         "text": "Projděte video a u každé scény, slidu nebo kroku klepněte na uložení.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Při exportu zvolte PDF",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Můžu převést video do PDF bez nahrání na internet?",
-      "answer": "Ano. Video To Photo – Grab Frame vytvoří PDF na iPhonu z uložených snímků; video zařízení neopustí."
+      "answer": "Ano. Grab Frame from Video Clips vytvoří PDF na iPhonu z uložených snímků; video zařízení neopustí."
     },
     {
       "question": "V jakém pořadí jsou snímky v PDF?",

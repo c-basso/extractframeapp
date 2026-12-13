@@ -12,11 +12,11 @@
   "card_title": "अपने वीडियो से YouTube थंबनेल",
   "card_summary": "थंबनेल के लिए सबसे अच्छा फ्रेम चुनना और एक्सपोर्ट करना।",
   "lead": "थंबनेल तय करता है कि कोई वीडियो पर क्लिक करेगा या नहीं। सबसे अच्छी शुरुआत अक्सर वीडियो में ही होती है: भावपूर्ण चेहरा, क्लाइमैक्स, साफ पल। बस उसे ढूँढकर साफ सेव करना है।",
-  "quick_answer": "Video To Photo – Grab Frame में वीडियो खोलें, साफ और भावपूर्ण फ्रेम ढूँढें और PNG में एक्सपोर्ट करें। टेक्स्ट और क्रॉप (1280×720, 16:9) अपने पसंदीदा एडिटर में जोड़ें, फिर YouTube पर अपलोड करें।",
+  "quick_answer": "Grab Frame from Video Clips में वीडियो खोलें, साफ और भावपूर्ण फ्रेम ढूँढें और PNG में एक्सपोर्ट करें। टेक्स्ट और क्रॉप (1280×720, 16:9) अपने पसंदीदा एडिटर में जोड़ें, फिर YouTube पर अपलोड करें।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल",
+    "alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल",
     "hide_in_article": true
   },
   "intro_html": "<h2>सही साइज़</h2><table><thead><tr><th>प्लेटफॉर्म</th><th>साइज़</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Instagram पोस्ट</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>बिल्ट-इन तरीका (iOS 27)</h2><p>iOS 27 से तस्वीरें ऐप खुद एक फ्रेम सेव कर सकता है: वीडियो खोलें, सही पल पर रोकें, <strong>•••</strong> पर टैप करें और <em>Save Video Frame as Photo</em> चुनें। फोटो HEIF या JPG में, वीडियो की तारीख के साथ सेव होती है। एक बार में एक फ्रेम सेव होता है।</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "वीडियो खोलें",
-        "text": "तस्वीरें ऐप में शेयर करें पर टैप करें और Video To Photo – Grab Frame चुनें।",
+        "text": "तस्वीरें ऐप में शेयर करें पर टैप करें और Grab Frame from Video Clips चुनें।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल"
+        "image_alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल"
       },
       {
         "name": "क्लाइमैक्स ढूँढें",
         "text": "फ्रेम दर फ्रेम चलें और भावपूर्ण चेहरा या दमदार पल ढूँढें, बिना ब्लर के।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "फ्रेम सेव बटन और 4 सेव किए फ्रेम वाली ट्रे"
+        "image_alt": "वीडियो प्रीव्यू, फ़िल्मस्ट्रिप और Grab Frame बटन वाली फ़्रेम चुनने की स्क्रीन"
       },
       {
         "name": "कई विकल्प सेव करें",
@@ -62,7 +62,7 @@
     },
     {
       "question": "क्या वीडियो के फ्रेम से थंबनेल बना सकते हैं?",
-      "answer": "हाँ। Video To Photo – Grab Frame से फ्रेम PNG में सेव करें, फिर एडिटर में टेक्स्ट जोड़ें।"
+      "answer": "हाँ। Grab Frame from Video Clips से फ्रेम PNG में सेव करें, फिर एडिटर में टेक्स्ट जोड़ें।"
     },
     {
       "question": "थंबनेल धुंधला क्यों है?",

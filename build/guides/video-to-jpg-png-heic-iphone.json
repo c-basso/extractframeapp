@@ -11,11 +11,11 @@
   "card_title": "Convert video frames to JPG, PNG or HEIC",
   "card_summary": "Which image format to pick for your video frames — and how to export them on iPhone without an online converter.",
   "lead": "Online \"video to JPG\" converters want you to upload the whole file, wait, and download a pile of images. On iPhone you can do it locally, pick only the frames you want, and choose the right format for the job.",
-  "quick_answer": "Open the video in Video To Photo – Grab Frame, grab the frames you want, tap Export and choose JPEG, PNG or HEIC. Use JPG for sharing, PNG for lossless editing and HEIC for the smallest high-quality files. Everything is converted on your iPhone — no upload.",
+  "quick_answer": "Open the video in Grab Frame from Video Clips, grab the frames you want, tap Export and choose JPEG, PNG or HEIC. Use JPG for sharing, PNG for lossless editing and HEIC for the smallest high-quality files. Everything is converted on your iPhone — no upload.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG vs PNG vs HEIC for video frames</h2><table><thead><tr><th>Format</th><th>Quality</th><th>File size</th><th>Best for</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Very good (lossy)</td><td>Small</td><td>Messages, social media, email, websites — works everywhere</td></tr><tr><td><strong>PNG</strong></td><td>Lossless</td><td>Largest</td><td>Editing, thumbnails with text, collages, anything you'll re-save</td></tr><tr><td><strong>HEIC</strong></td><td>Excellent (efficient)</td><td>Smallest for the quality</td><td>Keeping in your Apple Photos library, iPhone-to-Mac workflows</td></tr></tbody></table><p>Not sure? Pick <strong>JPG</strong> for sharing and <strong>PNG</strong> for anything you'll edit. The trade-offs in depth: <a href=\"/guides/heic-vs-jpg-exporting-frames/\">HEIC vs JPG when exporting frames</a>.</p><h2>Why not an online video-to-JPG converter?</h2><ul><li>You have to upload the full video — slow on mobile data and not great for private clips.</li><li>Many convert at fixed intervals, so you get hundreds of images but maybe not the moment you wanted.</li><li>Free tiers often cap file size or add watermarks.</li></ul>",
@@ -25,17 +25,17 @@
     "items": [
       {
         "name": "Open the video",
-        "text": "Share it from Photos to Video To Photo – Grab Frame, or open the app and pick the clip.",
+        "text": "Share it from Photos to Grab Frame from Video Clips, or open the app and pick the clip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Grab the frames to convert",
-        "text": "Scrub to each moment and tap Grab This Frame. Only the frames you pick get converted.",
+        "text": "Scrub to each moment and tap Grab Frame. Only the frames you pick get converted.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Pick JPEG, PNG or HEIC",
@@ -57,7 +57,7 @@
   "faq": [
     {
       "question": "Can I convert a video to JPG on iPhone for free?",
-      "answer": "Video To Photo – Grab Frame is a free download with optional Pro features via in-app purchase. It converts frames on your iPhone without uploading the video."
+      "answer": "Grab Frame from Video Clips is a free download with optional Pro features via in-app purchase. It converts frames on your iPhone without uploading the video."
     },
     {
       "question": "Can I convert a video to PNG frames?",

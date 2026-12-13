@@ -12,18 +12,18 @@
     "twitter_description": "Foto HD daripada video iPhone anda. JPG, PNG, HEIC, ZIP, PDF. Luar talian, tanpa muat naik.",
     "geo_region": "MY",
     "geo_placename": "Malaysia",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikon apl Video To Photo – Grab Frame",
+    "logo_alt": "Ikon apl Grab Frame from Video Clips",
     "title": "Gambar dari video di iPhone — bingkai tepat, tajam",
     "title_html": "Ambil <span class=\"grad-text\">gambar dari video</span>. Tepat pada bingkai yang anda mahu, tajam.",
     "subtitle": "Seret ke detiknya dan simpan satu atau berpuluh-puluh bingkai. Eksport ke JPG, PNG atau HEIC. Semuanya berlaku di iPhone: tanpa muat naik, tanpa akaun.",
-    "entity_definition": "Video To Photo – Grab Frame ialah apl iPhone yang mengambil bingkai daripada video dan menyimpannya sebagai foto beresolusi tinggi. Semua pemprosesan berlaku pada peranti.",
+    "entity_definition": "Grab Frame from Video Clips ialah apl iPhone yang mengambil bingkai daripada video dan menyimpannya sebagai foto beresolusi tinggi. Semua pemprosesan berlaku pada peranti.",
     "subheadline": "Kongsi dari Foto, cari detiknya, simpan. Siap.",
-    "download_alt": "Muat turun Video To Photo – Grab Frame di App Store",
+    "download_alt": "Muat turun Grab Frame from Video Clips di App Store",
     "phone_text": "Ketik untuk ambil gambar dari video",
-    "qr_alt": "Kod QR untuk memuat turun Video To Photo – Grab Frame",
+    "qr_alt": "Kod QR untuk memuat turun Grab Frame from Video Clips",
     "qr_text": "Imbas dengan kamera iPhone untuk memasang",
     "bullets": [
       "Berfungsi luar talian",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Gambar dari video — apl bingkai untuk iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto & Video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+        "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
         "title": "Detik terbaik",
         "caption": "Daripada mana-mana video dalam pustaka."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan",
-        "title": "Simpan semua yang anda suka",
-        "caption": "Ketik Grab This Frame sekerap yang anda mahu."
+        "alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame",
+        "title": "Bingkai terbaik, dipilih automatik",
+        "caption": "Cari detiknya sendiri atau biarkan aplikasi memilih bingkai terbaik."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Pratonton yang membesarkan bingkai yang disimpan",
-        "title": "Simpan yang terbaik sahaja",
-        "caption": "Zum sebelum eksport."
+        "alt": "Panel dengan dua bingkai yang diambil dan butang Eksport",
+        "title": "Setiap bingkai tajam",
+        "caption": "Semak bingkai yang diambil, kemudian eksport dalam kualiti penuh."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Foto HD daripada mana-mana video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Cara ambil gambar dari video di iPhone",
@@ -192,19 +192,19 @@
         "name": "Kongsi video dari Foto",
         "text": "Buka video dalam apl Foto, ketik Kongsi dan pilih apl ini. Atau buka apl dan pilih video. Paparan bingkai terus dibuka.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Cari detik dan simpan",
         "text": "Seret jalur bingkai ke bingkai yang dikehendaki dan ketik simpan. Ulang untuk setiap bingkai yang anda mahu.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Simpan yang terbaik sahaja",
         "text": "Buka bingkai dalam skrin penuh, zum untuk semak ketajaman dan padam yang kabur.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Pratonton yang membesarkan bingkai yang disimpan"
+        "image_alt": "Panel dengan dua bingkai yang diambil dan butang Eksport"
       },
       {
         "name": "Eksport dan kongsi",
@@ -225,7 +225,7 @@
       "description": "Panduan ambil gambar dari video di iPhone: lebih tajam daripada screenshot, simpan bingkai, video ke gambar, video ke PDF, thumbnail serta JPG atau PNG.",
       "eyebrow": "Panduan",
       "h1": "Gambar dari video di iPhone: semua panduan",
-      "intro": "Setiap panduan menjawab satu soalan: apa yang iPhone boleh buat sendiri (dan apa yang tidak), serta cara terpantas dengan Video To Photo – Grab Frame."
+      "intro": "Setiap panduan menjawab satu soalan: apa yang iPhone boleh buat sendiri (dan apa yang tidak), serta cara terpantas dengan Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Laman utama",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Bagaimana cara ambil gambar dari video di iPhone?",
-        "answer": "Mulai iOS 27, buka video dalam apl Foto, jeda dan simpan bingkai sebagai foto daripada menu ••• (satu demi satu). Di iOS lama, atau untuk banyak gambar dalam JPG, PNG, HEIC, ZIP atau PDF, guna Video To Photo – Grab Frame.",
+        "answer": "Mulai iOS 27, buka video dalam apl Foto, jeda dan simpan bingkai sebagai foto daripada menu ••• (satu demi satu). Di iOS lama, atau untuk banyak gambar dalam JPG, PNG, HEIC, ZIP atau PDF, guna Grab Frame from Video Clips.",
         "guide": "cara-ambil-gambar-dari-video-iphone"
       },
       {
         "question": "Kenapa screenshot video hasilnya teruk?",
-        "answer": "Screenshot merakam skrin: bingkai 4K mengecil ke saiz skrin, kawalan main balik atau jalur hitam turut terakam dan video HDR jadi gelap. Simpan bingkai daripada fail melalui apl Foto di iOS 27 atau Video To Photo – Grab Frame, dan eksport ke PNG atau HEIC.",
+        "answer": "Screenshot merakam skrin: bingkai 4K mengecil ke saiz skrin, kawalan main balik atau jalur hitam turut terakam dan video HDR jadi gelap. Simpan bingkai daripada fail melalui apl Foto di iOS 27 atau Grab Frame from Video Clips, dan eksport ke PNG atau HEIC.",
         "guide": "cara-screenshot-video-iphone"
       },
       {
         "question": "Bagaimana cara simpan gambar dari video?",
-        "answer": "Kongsi video dari apl Foto ke Video To Photo – Grab Frame, cari bingkainya, simpan dan ketik Eksport. Gambar masuk ke Foto atau Fail. Video asal tidak berubah.",
+        "answer": "Kongsi video dari apl Foto ke Grab Frame from Video Clips, cari bingkainya, simpan dan ketik Eksport. Gambar masuk ke Foto atau Fail. Video asal tidak berubah.",
         "guide": "cara-simpan-gambar-dari-video-iphone"
       },
       {
         "question": "Apa yang perlu diperhatikan pada aplikasi ambil gambar dari video?",
-        "answer": "Empat perkara: pemilihan bingkai yang tepat, eksport mengikut resolusi video, pemprosesan pada peranti dan eksport pukal. Video To Photo – Grab Frame memenuhi semuanya dan mengeksport ke JPG, PNG, HEIC, ZIP atau PDF.",
+        "answer": "Empat perkara: pemilihan bingkai yang tepat, eksport mengikut resolusi video, pemprosesan pada peranti dan eksport pukal. Grab Frame from Video Clips memenuhi semuanya dan mengeksport ke JPG, PNG, HEIC, ZIP atau PDF.",
         "guide": "aplikasi-ambil-gambar-dari-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Bagaimana melihat video bingkai demi bingkai di iPhone?",
-        "answer": "Jeda video dalam apl Foto dan seret jalur bingkai perlahan-lahan. Dalam Video To Photo – Grab Frame, anda menyeret dengan pratonton besar dan terus menyimpan bingkai yang tepat.",
+        "answer": "Jeda video dalam apl Foto dan seret jalur bingkai perlahan-lahan. Dalam Grab Frame from Video Clips, anda menyeret dengan pratonton besar dan terus menyimpan bingkai yang tepat.",
         "guide": "video-frame-demi-frame-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Bagaimana menukar video ke JPG atau PNG di iPhone?",
-        "answer": "Dengan Video To Photo – Grab Frame, bingkai pilihan boleh disimpan dalam JPG, PNG atau HEIC. JPG untuk berkongsi, PNG untuk suntingan tanpa kehilangan kualiti, HEIC untuk fail kecil dan tajam.",
+        "answer": "Dengan Grab Frame from Video Clips, bingkai pilihan boleh disimpan dalam JPG, PNG atau HEIC. JPG untuk berkongsi, PNG untuk suntingan tanpa kehilangan kualiti, HEIC untuk fail kecil dan tajam.",
         "guide": "video-ke-jpg-png"
       },
       {
         "question": "Bagaimana membuat PDF daripada video?",
-        "answer": "Simpan bingkai penting dalam Video To Photo – Grab Frame dan pilih PDF semasa eksport. Anda mendapat satu PDF berisi bingkai, sesuai untuk papan cerita, nota dan laporan.",
+        "answer": "Simpan bingkai penting dalam Grab Frame from Video Clips dan pilih PDF semasa eksport. Anda mendapat satu PDF berisi bingkai, sesuai untuk papan cerita, nota dan laporan.",
         "guide": "video-ke-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "thumbnail-youtube-dari-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Gambar dari video — apl bingkai untuk iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto & Video",

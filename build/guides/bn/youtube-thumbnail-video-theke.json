@@ -12,11 +12,11 @@
   "card_title": "নিজের ভিডিও থেকে YouTube থাম্বনেইল",
   "card_summary": "থাম্বনেইলের জন্য সেরা ফ্রেম বাছাই আর এক্সপোর্ট।",
   "lead": "থাম্বনেইলই ঠিক করে কেউ ভিডিওতে ক্লিক করবে কি না। সেরা ভিত্তি প্রায়ই ভিডিওর ভেতরেই থাকে: অভিব্যক্তিপূর্ণ মুখ, ক্লাইম্যাক্স, পরিষ্কার মুহূর্ত। শুধু খুঁজে পরিষ্কারভাবে সেভ করতে হবে।",
-  "quick_answer": "Video To Photo – Grab Frame-এ ভিডিও খুলুন, পরিষ্কার আর অভিব্যক্তিপূর্ণ ফ্রেম খুঁজে PNG-তে এক্সপোর্ট করুন। পছন্দের এডিটরে লেখা আর ক্রপ (1280×720, 16:9) যোগ করে YouTube-এ আপলোড করুন।",
+  "quick_answer": "Grab Frame from Video Clips-এ ভিডিও খুলুন, পরিষ্কার আর অভিব্যক্তিপূর্ণ ফ্রেম খুঁজে PNG-তে এক্সপোর্ট করুন। পছন্দের এডিটরে লেখা আর ক্রপ (1280×720, 16:9) যোগ করে YouTube-এ আপলোড করুন।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
+    "alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
     "hide_in_article": true
   },
   "intro_html": "<h2>প্রস্তাবিত সাইজ</h2><table><thead><tr><th>প্ল্যাটফর্ম</th><th>সাইজ</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Instagram পোস্ট</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>বিল্ট-ইন উপায় (iOS 27)</h2><p>iOS 27 থেকে ফটো অ্যাপ নিজেই একটি ফ্রেম সেভ করতে পারে: ভিডিও খুলুন, ঠিক মুহূর্তে পজ করুন, <strong>•••</strong> ট্যাপ করুন এবং <em>Save Video Frame as Photo</em> বেছে নিন। ছবিটি HEIF বা JPG ফরম্যাটে, ভিডিওর তারিখসহ সেভ হয়। একবারে একটি ফ্রেম।</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "ভিডিও খুলুন",
-        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Video To Photo – Grab Frame বেছে নিন।",
+        "text": "ফটো অ্যাপে শেয়ার ট্যাপ করে Grab Frame from Video Clips বেছে নিন।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
+        "image_alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
       },
       {
         "name": "ক্লাইম্যাক্স খুঁজুন",
         "text": "ফ্রেম বাই ফ্রেম গিয়ে অভিব্যক্তিপূর্ণ মুখ বা জোরালো মুহূর্ত খুঁজুন, ঝাপসা ছাড়া।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ফ্রেম সেভ বাটন আর ৪টি সেভ করা ফ্রেমসহ ট্রে"
+        "image_alt": "ভিডিও প্রিভিউ, ফিল্মস্ট্রিপ ও Grab Frame বোতামসহ ফ্রেম বাছাইয়ের স্ক্রিন"
       },
       {
         "name": "কয়েকটা বিকল্প সেভ করুন",
@@ -62,7 +62,7 @@
     },
     {
       "question": "ভিডিওর ফ্রেম থেকে কি থাম্বনেইল বানানো যায়?",
-      "answer": "হ্যাঁ। Video To Photo – Grab Frame দিয়ে ফ্রেম PNG-তে সেভ করে এডিটরে লেখা যোগ করুন।"
+      "answer": "হ্যাঁ। Grab Frame from Video Clips দিয়ে ফ্রেম PNG-তে সেভ করে এডিটরে লেখা যোগ করুন।"
     },
     {
       "question": "থাম্বনেইল ঝাপসা কেন?",

@@ -12,11 +12,11 @@
   "card_title": "Passar os frames de um vídeo para PDF",
   "card_summary": "Os momentos principais de um vídeo num único PDF: storyboard, aulas e aprovações.",
   "lead": "Um PDF com os frames principais é o jeito mais rápido de mostrar o que acontece num vídeo para quem não vai assistir: um cliente aprovando uma edição, um aluno revisando uma aula, um time aprovando um storyboard.",
-  "quick_answer": "Abra o vídeo no Video To Photo – Grab Frame, capture cada momento principal, toque em Exportar, escolha um formato de imagem e PDF como formato de salvamento. Você recebe um PDF com esses frames, pronto para AirDrop, WhatsApp, e-mail ou Arquivos.",
+  "quick_answer": "Abra o vídeo no Grab Frame from Video Clips, capture cada momento principal, toque em Exportar, escolha um formato de imagem e PDF como formato de salvamento. Você recebe um PDF com esses frames, pronto para AirDrop, WhatsApp, e-mail ou Arquivos.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo",
+    "alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>O que significa «vídeo para PDF»</h2><p>PDF não toca vídeo: passar um vídeo para PDF é salvar <strong>imagens paradas</strong> e juntar num documento. O segredo é escolher <em>quais</em>: um PDF com 900 frames iguais não serve para nada; um com os 12 momentos principais vale ouro.</p><h2>Para que serve</h2><ul><li><strong>Storyboards e decupagem</strong>: um frame por cena para planejar ou apresentar.</li><li><strong>Resumo de aulas</strong>: slides e quadro de uma aula gravada.</li><li><strong>Aprovação com cliente</strong>: comentar um PDF é mais fácil do que caçar no vídeo.</li><li><strong>Análise de esporte</strong>: as fases principais de um movimento em ordem.</li><li><strong>Tutoriais</strong>: uma gravação de tela virando passo a passo.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Abra o vídeo",
-        "text": "Compartilhe pelo Fotos com o Video To Photo – Grab Frame ou escolha no app.",
+        "text": "Compartilhe pelo Fotos com o Grab Frame from Video Clips ou escolha no app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo"
+        "image_alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo"
       },
       {
         "name": "Capture os momentos principais",
         "text": "Percorra o vídeo e toque em capturar em cada cena, slide ou passo que quer no documento.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botão de captura e faixa com quatro frames salvos"
+        "image_alt": "Seletor de frames com prévia do vídeo, tira de frames e botão Grab Frame"
       },
       {
         "name": "Escolha PDF na exportação",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Dá para passar um vídeo para PDF sem subir na internet?",
-      "answer": "Dá. O Video To Photo – Grab Frame cria o PDF no iPhone a partir dos frames capturados; o vídeo não sai do aparelho."
+      "answer": "Dá. O Grab Frame from Video Clips cria o PDF no iPhone a partir dos frames capturados; o vídeo não sai do aparelho."
     },
     {
       "question": "Em que ordem os frames aparecem no PDF?",

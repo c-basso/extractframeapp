@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video",
+    "alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Vì sao ảnh từ video bị mờ</h2><ul><li><strong>Chuyển động.</strong> Mỗi khung hình phơi sáng một phần nhỏ của giây. Chủ thể di chuyển thì bị nhòe.</li><li><strong>Chụp màn hình.</strong> Video bị thu nhỏ về màn hình rồi lưu lại. Xem <a href=\"/vi/guides/chup-man-hinh-video-iphone/\">vì sao chụp màn hình mất chất lượng</a>.</li><li><strong>Nén video.</strong> Video bị nén mạnh; một số khung hình ít chi tiết hơn.</li><li><strong>Thiếu sáng.</strong> Phơi sáng lâu hơn và khử nhiễu mạnh làm mất chi tiết.</li></ul><h2>Làm gì sau khi quay</h2><table><thead><tr><th>Vấn đề</th><th>Cách xử lý</th></tr></thead><tbody><tr><td>Chủ thể bị nhòe</td><td>Lưu vài khung hình liền kề và chọn tấm nét nhất</td></tr><tr><td>Ảnh nhỏ hoặc bị cắt</td><td>Xuất từ tệp, không chụp màn hình</td></tr><tr><td>Vết nén dạng khối</td><td>Xuất PNG hoặc HEIC và không lưu lại nhiều lần</td></tr><tr><td>Nhắm mắt</td><td>Kéo chậm; khung hình đẹp thường chỉ cách 1–2 khung</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Mở video",
-        "text": "Chia sẻ từ Ảnh sang Video To Photo – Grab Frame. Khung hình lấy từ tệp, không phải màn hình.",
+        "text": "Chia sẻ từ Ảnh sang Grab Frame from Video Clips. Khung hình lấy từ tệp, không phải màn hình.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video"
+        "image_alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video"
       },
       {
         "name": "Tìm khoảnh khắc tĩnh",
         "text": "Kéo quanh chuyển động và tìm \"điểm dừng\": đỉnh cú nhảy, ngay trước khi cười.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu"
+        "image_alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame"
       },
       {
         "name": "Lưu một loạt và so sánh",
         "text": "Lưu 3–5 khung hình quanh khoảnh khắc và phóng to mắt, đường viền hoặc chữ. Xóa tấm không nét.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Bản xem trước phóng to khung hình đã lưu"
+        "image_alt": "Bảng có hai khung hình đã lấy và nút Xuất"
       },
       {
         "name": "Xuất không nén thêm",

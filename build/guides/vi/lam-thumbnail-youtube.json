@@ -12,11 +12,11 @@
   "card_title": "Làm thumbnail hoặc ảnh bìa từ video",
   "card_summary": "Tìm khung hình hút click, lưu thật nét và dùng làm ảnh bìa YouTube, TikTok hoặc Reels.",
   "lead": "Thumbnail tốt nhất thường đã có sẵn trong video của bạn: biểu cảm thật, khoảnh khắc thật. Bí quyết là tìm đúng khung hình đó và lấy ra đủ nét để chịu được chữ, cắt cúp và nén.",
-  "quick_answer": "Mở video trong Video To Photo – Grab Frame, lưu 2–3 khoảnh khắc nét và giàu cảm xúc rồi xuất tấm đẹp nhất dạng PNG. Thêm chữ lớn trong ứng dụng chỉnh ảnh bạn thích (YouTube 1280×720, Shorts, TikTok và Reels 9:16) rồi tải lên làm thumbnail hoặc ảnh bìa.",
+  "quick_answer": "Mở video trong Grab Frame from Video Clips, lưu 2–3 khoảnh khắc nét và giàu cảm xúc rồi xuất tấm đẹp nhất dạng PNG. Thêm chữ lớn trong ứng dụng chỉnh ảnh bạn thích (YouTube 1280×720, Shorts, TikTok và Reels 9:16) rồi tải lên làm thumbnail hoặc ảnh bìa.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video",
+    "alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Khung hình nào hợp làm thumbnail?</h2><ul><li><strong>Khuôn mặt hoặc chủ thể rõ ràng</strong>: gần, nét, tốt nhất là nhìn vào máy.</li><li><strong>Cảm xúc</strong>: ngạc nhiên, cười hay tập trung hiệu quả hơn mặt vô cảm.</li><li><strong>Chỗ cho chữ</strong>: một vùng thoáng để đặt vài chữ.</li><li><strong>Độ nét</strong>: thumbnail nhỏ, nhòe một chút cũng thấy.</li></ul><h2>Kích thước thumbnail</h2><table><thead><tr><th>Nền tảng</th><th>Tỉ lệ</th><th>Kích thước</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Lưới Instagram</td><td>cắt về 1:1 / 4:5</td><td>Đặt chủ thể ở giữa</td></tr></tbody></table><p>Khung hình từ video 1080p hoặc 4K đã lớn hơn mức này. Quan trọng là xuất từ tệp, không chụp màn hình.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Mở video đã hoàn thiện",
-        "text": "Chia sẻ từ Ảnh sang Video To Photo – Grab Frame hoặc chọn trong ứng dụng.",
+        "text": "Chia sẻ từ Ảnh sang Grab Frame from Video Clips hoặc chọn trong ứng dụng.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video"
+        "image_alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video"
       },
       {
         "name": "Lưu ba ứng viên",
         "text": "Tìm những khoảnh khắc mạnh nhất và lưu lại. Biểu cảm thay đổi nhanh, nên lưu cả khung hình bên cạnh.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu"
+        "image_alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame"
       },
       {
         "name": "Chọn tấm nét nhất",
         "text": "Phóng to khuôn mặt trong bản xem trước và xóa tấm nhòe hoặc nhắm mắt.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Bản xem trước phóng to khung hình đã lưu"
+        "image_alt": "Bảng có hai khung hình đã lấy và nút Xuất"
       },
       {
         "name": "Xuất PNG và thêm chữ",

@@ -12,11 +12,11 @@
   "card_title": "Maraming frame mula sa isang video",
   "card_summary": "Serye ng frame mula sa iisang video, ine-export bilang image, ZIP o PDF.",
   "lead": "Storyboard, sports sequence, before and after, compilation ng reaksyon: minsan hindi sapat ang isang picture. Ganito kumuha ng kahit ilang frame mula sa video gamit lang ang iPhone.",
-  "quick_answer": "Buksan ang video sa Video To Photo – Grab Frame at i-tap ang save sa bawat sandaling gusto mo. Suriin ang mga frame, burahin ang pangit at i-export lahat nang sabay bilang hiwalay na JPG, PNG o HEIC, bilang ZIP o PDF.",
+  "quick_answer": "Buksan ang video sa Grab Frame from Video Clips at i-tap ang save sa bawat sandaling gusto mo. Suriin ang mga frame, burahin ang pangit at i-export lahat nang sabay bilang hiwalay na JPG, PNG o HEIC, bilang ZIP o PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Lahat ng frame, o yung maganda lang?</h2><p>Ang 30-segundong video sa 30 fps ay may 900 frame. Kung i-e-export mo lahat gaya ng ffmpeg o VLC sa computer, daan-daang halos magkakaparehong file ang makukuha mo. Sa phone, kadalasan mas mabilis <strong>piliin lang ang kailangang frame</strong>.</p><table><thead><tr><th>Layunin</th><th>Paraan</th></tr></thead><tbody><tr><td>Storyboard, step-by-step na gabay</td><td>Isang frame bawat eksena o hakbang</td></tr><tr><td>Sports, pagsusuri ng galaw</td><td>Mga frame sa pantay na pagitan</td></tr><tr><td>Pinakamagandang picture</td><td>Pinakamalinaw sa 3–5 magkakatabing frame</td></tr><tr><td>Lahat ng frame para sa animation o analysis</td><td>Program sa computer (ffmpeg)</td></tr></tbody></table><p>Isang frame bawat beses ang sine-save ng built-in na feature ng iOS 27, kaya hindi ito bagay sa serye.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Buksan ang video",
-        "text": "I-share mula sa Photos papunta sa app, o piliin ito sa Video To Photo – Grab Frame.",
+        "text": "I-share mula sa Photos papunta sa app, o piliin ito sa Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "I-save ang bawat sandali",
         "text": "I-drag ang strip at i-tap ang save sa bawat sandali. Binibilang ng counter para sa iyo.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Suriin ang mga frame",
         "text": "Buksan nang full screen, tingnan ang linaw at burahin ang mga duplicate o malabong frame.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Preview na nagpapalaki ng na-save na frame"
+        "image_alt": "Panel na may dalawang nakuhang frame at Export button"
       },
       {
         "name": "I-export lahat",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Puwede bang awtomatikong i-export lahat ng frame?",
-      "answer": "Ginawa ang Video To Photo – Grab Frame para pumili ng frame. Kung talagang kailangan mo ang bawat frame para sa animation o analysis, mas bagay ang program sa computer gaya ng ffmpeg."
+      "answer": "Ginawa ang Grab Frame from Video Clips para pumili ng frame. Kung talagang kailangan mo ang bawat frame para sa animation o analysis, mas bagay ang program sa computer gaya ng ffmpeg."
     },
     {
       "question": "Paano magpadala ng maraming frame nang sabay?",

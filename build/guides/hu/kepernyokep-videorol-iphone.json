@@ -12,11 +12,11 @@
   "card_title": "Képernyőkép videóról minőségromlás nélkül",
   "card_summary": "Miért homályosak vagy sötétek a videós képernyőképek, és hogyan menthet éles, teljes méretű kockát.",
   "lead": "Megállítás, oldalsó gomb és hangerő fel, vágás… és mégis rosszabb, mint a videó. Nem csak képzeli: a képernyőkép a kijelzőt menti, nem a videót.",
-  "quick_answer": "A képernyőkép nem lehet élesebb a kijelzőnél. iOS 27-en vagy újabbon állítsa meg a videót a Fotókban, és mentse a kockát a ••• menüben. Régebbi iOS-en, vagy több kockához és PNG-hez nyissa meg a videót a Video To Photo – Grab Frame-ben, és exportáljon. Mindkét esetben a valódi kockát kapja, lejátszás gomb és fekete sávok nélkül.",
+  "quick_answer": "A képernyőkép nem lehet élesebb a kijelzőnél. iOS 27-en vagy újabbon állítsa meg a videót a Fotókban, és mentse a kockát a ••• menüben. Régebbi iOS-en, vagy több kockához és PNG-hez nyissa meg a videót a Grab Frame from Video Clips-ben, és exportáljon. Mindkét esetben a valódi kockát kapja, lejátszás gomb és fekete sávok nélkül.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
+    "alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból",
     "hide_in_article": true
   },
   "intro_html": "<h2>Képernyőkép készítése videóról (a szokásos módon)</h2><ol><li>Játssza le a videót a Fotókban, és állítsa meg.</li><li>Koppintson a kijelzőre a vezérlők elrejtéséhez.</li><li>Nyomja meg egyszerre az <strong>oldalsó gombot</strong> és a <strong>hangerő-növelő gombot</strong> (Kezdőlap gombos modelleken: Kezdőlap + oldalsó gomb).</li><li>Nyissa meg a miniatűrt, vágja le a fekete sávokat, és koppintson a Kész gombra.</li></ol><h2>Miért romlik a minőség</h2><ul><li><strong>A kijelző felbontása, nem a videóé.</strong> Egy fekvő 4K-videó (3840×2160) álló kijelzőn keskeny sáv. Vágás után a pixeleknek csak töredéke marad.</li><li><strong>Nehéz eltalálni a kockát.</strong> Az ujjal megállítás gyakran pislogásra vagy bemozdult kockára esik.</li><li><strong>Felesleges elemek és újratömörítés.</strong> Lejátszás gomb, felirat, idősáv és újabb mentés a vágásnál.</li></ul><h3>Miért sötétebb a képernyőkép</h3><p>Az iPhone alapból <strong>HDR</strong> videót rögzít, és a HDR videó a kijelzőn világosabbnak látszik. A képernyőkép normál képként mentődik, ezért sötétebbnek vagy fakóbbnak tűnhet, mint a lejátszott videó. Ha az új videóknál nem szeretné ezt a különbséget, kapcsolja ki a HDR videót a Beállítások → Kamera → Videorögzítés menüben.</p><blockquote><p>A megoldás nem a jobb képernyőkép, hanem a képernyőkép elhagyása.</p></blockquote><h2>1. módszer: Fotók iOS 27-en</h2><p>Megállítás: nyissa meg a videót a Fotókban, állítsa meg a megfelelő pillanatban, koppintson a <strong>•••</strong> gombra, és válassza a képkocka mentését fotóként (<em>Save Video Frame as Photo</em>). HEIF vagy JPG képet kap a videó felbontásában, egyszerre egy kockát, a videó dátumával.</p><h2>2. módszer: app (bármely iOS, sok kocka)</h2><p>iOS 26 vagy régebbi van, vagy sok kockát, PNG-t, ZIP-et vagy PDF-et szeretne? Egy képkocka-app közvetlenül a videófájlból olvassa ki a kockákat, és egyszerre exportálja őket.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Nyissa meg a videót az appban",
-        "text": "A Fotókban koppintson a Megosztásra, és válassza az appot, vagy nyissa meg a Video To Photo – Grab Frame-et, és válassza ki a videót.",
+        "text": "A Fotókban koppintson a Megosztásra, és válassza az appot, vagy nyissa meg a Grab Frame from Video Clips-et, és válassza ki a videót.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+        "image_alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból"
       },
       {
         "name": "Álljon meg a megfelelő kockánál",
         "text": "Húzza lassan a képkockasávot, és álljon meg, amikor a pillanat a nagy előnézetben van. Nincs küzdelem a szünet gombbal.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+        "image_alt": "Képkockaválasztó videóelőnézettel, filmszalaggal és Grab Frame gombbal"
       },
       {
         "name": "Mentse a kockát",
         "text": "Az alsó tálcára kerül. Mentse az előtte és utána lévő kockákat is, és hasonlítsa össze őket.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Előnézet, amely nagyítja a mentett kockát"
+        "image_alt": "Panel két kimentett képkockával és exportálás gombbal"
       },
       {
         "name": "Exportálás PNG-be vagy HEIC-be",
@@ -66,7 +66,7 @@
     },
     {
       "question": "Menthetek képet videóból képernyőkép nélkül?",
-      "answer": "Igen. iOS 27-től a Fotók ••• menüjével. Bármely verzión a Video To Photo – Grab Frame közvetlenül a videófájlból nyeri ki a kockát."
+      "answer": "Igen. iOS 27-től a Fotók ••• menüjével. Bármely verzión a Grab Frame from Video Clips közvetlenül a videófájlból nyeri ki a kockát."
     },
     {
       "question": "Melyik formátum őrzi meg legjobban a minőséget?",

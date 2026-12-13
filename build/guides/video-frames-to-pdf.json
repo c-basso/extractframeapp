@@ -11,11 +11,11 @@
   "card_title": "Turn video frames into a PDF",
   "card_summary": "Pick the key moments of a video and export them as one clean PDF — for storyboards, lessons and reviews.",
   "lead": "A PDF of key frames is the fastest way to share what happens in a video with someone who won't watch it: a client reviewing a cut, a student revising a lesson, a team signing off a storyboard.",
-  "quick_answer": "Open the video in Video To Photo – Grab Frame, tap Grab This Frame at each key moment, then tap Export, pick an image format and choose PDF as the save format. You get one PDF of those frames — ready to AirDrop, email or save to Files.",
+  "quick_answer": "Open the video in Grab Frame from Video Clips, tap Grab Frame at each key moment, then tap Export, pick an image format and choose PDF as the save format. You get one PDF of those frames — ready to AirDrop, email or save to Files.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>What \"video to PDF\" really means</h2><p>A PDF can't play video, so converting \"video to PDF\" means capturing <strong>still frames</strong> and laying them out as pages. The useful part is choosing <em>which</em> frames: a PDF of 900 nearly identical frames is useless; a PDF of the 12 moments that matter is gold.</p><h2>Great uses for a frames-to-PDF export</h2><ul><li><strong>Storyboards and shot lists</strong> — one frame per scene for planning or pitching.</li><li><strong>Lesson and lecture notes</strong> — capture slides or whiteboard moments from a recorded class.</li><li><strong>Client and team reviews</strong> — people can comment on a PDF without scrubbing a video.</li><li><strong>Sports and technique analysis</strong> — key positions of a movement on consecutive pages.</li><li><strong>How-to documentation</strong> — turn a screen recording into step-by-step pages.</li></ul>",
@@ -25,17 +25,17 @@
     "items": [
       {
         "name": "Open the video",
-        "text": "Share it from Photos to Video To Photo – Grab Frame, or open the app and choose the clip.",
+        "text": "Share it from Photos to Grab Frame from Video Clips, or open the app and choose the clip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Grab the key moments",
-        "text": "Scrub through and tap Grab This Frame at every scene, slide or step you want in the document.",
+        "text": "Scrub through and tap Grab Frame at every scene, slide or step you want in the document.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Choose PDF as the save format",
@@ -57,7 +57,7 @@
   "faq": [
     {
       "question": "Can I convert a video to PDF without uploading it?",
-      "answer": "Yes. Video To Photo – Grab Frame builds the PDF on your iPhone from the frames you grab. The video never leaves your device."
+      "answer": "Yes. Grab Frame from Video Clips builds the PDF on your iPhone from the frames you grab. The video never leaves your device."
     },
     {
       "question": "How are frames laid out in the PDF?",

@@ -12,11 +12,11 @@
   "card_title": "Videó JPG-be, PNG-be vagy HEIC-be",
   "card_summary": "Melyik formátum mire jó, és hogyan exportálja a kockákat.",
   "lead": "Egy videót nem lehet egy az egyben JPG-vé alakítani: a kép mindig egy kiválasztott kockából készül. A kérdés az, melyik formátumban mentse: JPG, PNG vagy HEIC. Mindegyiknek megvan a helye.",
-  "quick_answer": "Válassza ki a kockát a Video To Photo – Grab Frame-ben, és exportálja JPG-be (bárhol megnyílik), PNG-be (veszteségmentes, szerkesztéshez) vagy HEIC-be (kis méret, Apple-eszközökre). Több kockát egyszerre is menthet a Fájlokba, ZIP-be vagy PDF-be.",
+  "quick_answer": "Válassza ki a kockát a Grab Frame from Video Clips-ben, és exportálja JPG-be (bárhol megnyílik), PNG-be (veszteségmentes, szerkesztéshez) vagy HEIC-be (kis méret, Apple-eszközökre). Több kockát egyszerre is menthet a Fájlokba, ZIP-be vagy PDF-be.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
+    "alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból",
     "hide_in_article": true
   },
   "intro_html": "<h2>Melyik formátumot válassza?</h2><table><thead><tr><th>Formátum</th><th>Előny</th><th>Mikor</th></tr></thead><tbody><tr><td>JPG</td><td>Mindenhol működik</td><td>Megosztás, e-mail, web</td></tr><tr><td>PNG</td><td>Veszteségmentes</td><td>Szerkesztés, bélyegkép, szöveg a képen</td></tr><tr><td>HEIC</td><td>Kis fájlméret</td><td>Fotók könyvtár, Apple-eszközök</td></tr></tbody></table><h2>A beépített mód (iOS 27)</h2><p>iOS 27-től a Fotók app maga is el tud menteni egy kockát: nyissa meg a videót, állítsa meg a kívánt pillanatnál, koppintson a <strong>•••</strong> gombra, és válassza a <em>Save Video Frame as Photo</em> lehetőséget. A kép HEIF vagy JPG formátumban, a videó dátumával kerül a könyvtárba. Egyszerre egy kockát ment.</p><p>A Fotók nem kínál PNG-t, sem csoportos mentést. Ehhez kell app.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Nyissa meg a videót",
-        "text": "A Fotókban koppintson a Megosztás gombra, és válassza a Video To Photo – Grab Frame-et.",
+        "text": "A Fotókban koppintson a Megosztás gombra, és válassza a Grab Frame from Video Clips-et.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+        "image_alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból"
       },
       {
         "name": "Válassza ki a kockákat",
         "text": "Görgessen a sávon, és mentse a kívánt kockákat. Egy vagy akár több tucat.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+        "image_alt": "Képkockaválasztó videóelőnézettel, filmszalaggal és Grab Frame gombbal"
       },
       {
         "name": "Válassza ki a formátumot",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Hogyan alakítok videót JPG-vé iPhone-on?",
-      "answer": "Válasszon ki egy kockát a Video To Photo – Grab Frame-ben, és exportálja JPG-ként. iOS 27-en a Fotók is ment egy kockát HEIF vagy JPG formátumban."
+      "answer": "Válasszon ki egy kockát a Grab Frame from Video Clips-ben, és exportálja JPG-ként. iOS 27-en a Fotók is ment egy kockát HEIF vagy JPG formátumban."
     },
     {
       "question": "PNG vagy JPG?",

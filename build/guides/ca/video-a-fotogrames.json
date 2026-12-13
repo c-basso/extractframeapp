@@ -12,11 +12,11 @@
   "card_title": "Vídeo a fotogrames: diverses fotos alhora",
   "card_summary": "Molts fotogrames alhora, només els que necessites.",
   "lead": "De vegades una foto no n’hi ha prou: tot el salt, cada pas d’una recepta, totes les escenes d’un storyboard. Convertir tot el vídeo en centenars de fotos només crea desordre. Millor triar només el que necessites.",
-  "quick_answer": "Obre el vídeo a Video To Photo – Grab Frame, desa tants fotogrames com vulguis i exporta’ls junts: com a fitxers, ZIP o PDF. Fotos a iOS 27 només desa un fotograma cada vegada.",
+  "quick_answer": "Obre el vídeo a Grab Frame from Video Clips, desa tants fotogrames com vulguis i exporta’ls junts: com a fitxers, ZIP o PDF. Fotos a iOS 27 només desa un fotograma cada vegada.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Maneres d’obtenir moltes fotos</h2><table><thead><tr><th>Manera</th><th>Avantatge</th><th>Inconvenient</th></tr></thead><tbody><tr><td>Captura rere captura</td><td>Sense app</td><td>Lent, baixa resolució</td></tr><tr><td>Fotos (iOS 27)</td><td>Integrat</td><td>Un fotograma cada vegada</td></tr><tr><td>ffmpeg a l’ordinador</td><td>Tots els fotogrames</td><td>Milers de fotos, cal ordinador</td></tr><tr><td>Grab Frame</td><td>Només els triats, exportació en lot</td><td>Algunes funcions són Pro</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Desa els fotogrames en ordre",
         "text": "Arrossega fins a cada moment i toca desar. Els fotogrames s’acumulen a la safata.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Revisa i neteja",

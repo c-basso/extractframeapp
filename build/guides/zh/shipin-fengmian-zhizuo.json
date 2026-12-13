@@ -12,11 +12,11 @@
   "card_title": "从视频制作封面",
   "card_summary": "找到能带来点击的那一帧，清晰保存，用作 YouTube、抖音或小红书的封面。",
   "lead": "最好的封面通常已经在你的视频里：真实的表情、真实的瞬间。诀窍是找到那一帧，并把它清晰地取出来，经得起加字、裁剪和压缩。",
-  "quick_answer": "用 Video To Photo – Grab Frame 打开视频，保存 2–3 个清晰、有表情的瞬间，把最好的一张导出为 PNG。在你常用的编辑 App 中加上大字（YouTube 为 1280×720，竖屏短视频为 9:16），然后上传为封面。",
+  "quick_answer": "用 Grab Frame from Video Clips 打开视频，保存 2–3 个清晰、有表情的瞬间，把最好的一张导出为 PNG。在你常用的编辑 App 中加上大字（YouTube 为 1280×720，竖屏短视频为 9:16），然后上传为封面。",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间",
+    "alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间",
     "hide_in_article": true
   },
   "intro_html": "<h2>什么样的帧适合做封面？</h2><ul><li><strong>清楚的人脸或主体</strong>：近、清晰，最好看镜头。</li><li><strong>情绪</strong>：惊讶、笑容或专注比面无表情效果好。</li><li><strong>留出文字空间</strong>：有一块干净区域放几个字。</li><li><strong>清晰度</strong>：封面很小，一点模糊都很明显。</li></ul><h2>封面尺寸</h2><table><thead><tr><th>平台</th><th>比例</th><th>尺寸</th></tr></thead><tbody><tr><td>YouTube、B 站横屏</td><td>16:9</td><td>1280×720</td></tr><tr><td>抖音、Shorts、Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>小红书</td><td>常用 3:4</td><td>主体居中</td></tr></tbody></table><p>1080p 或 4K 视频的帧已经比这些尺寸大。关键是从文件导出，而不是截屏。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "打开成片",
-        "text": "从“照片”共享到 Video To Photo – Grab Frame，或在 App 中选择视频。",
+        "text": "从“照片”共享到 Grab Frame from Video Clips，或在 App 中选择视频。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间"
+        "image_alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间"
       },
       {
         "name": "保存 3 张候选",
         "text": "找出最有冲击力的瞬间保存。表情变化快，相邻帧也存下来。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "保存帧按钮和已保存 4 帧的托盘"
+        "image_alt": "选帧界面：视频预览、帧条和 Grab Frame 按钮"
       },
       {
         "name": "选最清晰的",
         "text": "在预览中放大人脸，删掉模糊或闭眼的帧。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "放大查看已保存帧的预览界面"
+        "image_alt": "显示两张已截取帧和导出按钮的面板"
       },
       {
         "name": "导出 PNG 并加字",

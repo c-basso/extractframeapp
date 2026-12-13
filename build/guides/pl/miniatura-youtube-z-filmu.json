@@ -12,11 +12,11 @@
   "card_title": "Miniatura lub okładka z filmu",
   "card_summary": "Znajdź klatkę, która przyciąga kliknięcia, zapisz ją ostro i użyj jako okładki na YouTube, TikToka lub Reels.",
   "lead": "Najlepsza miniatura zwykle już jest w twoim filmie: prawdziwa mina, prawdziwy moment. Sztuka polega na tym, by znaleźć tę klatkę i wyciągnąć ją na tyle ostro, by zniosła tekst, kadrowanie i kompresję.",
-  "quick_answer": "Otwórz film w Video To Photo – Grab Frame, zapisz 2–3 ostre, wyraziste momenty i wyeksportuj najlepszy jako PNG. W ulubionym edytorze dodaj duży tekst (1280×720 na YouTube, 9:16 na Shorts, TikToka i Reels) i wgraj jako miniaturę lub okładkę.",
+  "quick_answer": "Otwórz film w Grab Frame from Video Clips, zapisz 2–3 ostre, wyraziste momenty i wyeksportuj najlepszy jako PNG. W ulubionym edytorze dodaj duży tekst (1280×720 na YouTube, 9:16 na Shorts, TikToka i Reels) i wgraj jako miniaturę lub okładkę.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+    "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
     "hide_in_article": true
   },
   "intro_html": "<h2>Co tworzy dobrą klatkę na miniaturę?</h2><ul><li><strong>Wyraźna twarz lub obiekt</strong>: blisko, ostro, najlepiej patrząc w obiektyw.</li><li><strong>Emocja</strong>: zaskoczenie, uśmiech czy skupienie działają lepiej niż neutralna twarz.</li><li><strong>Miejsce na tekst</strong>: spokojny fragment na kilka słów.</li><li><strong>Ostrość</strong>: miniatury są małe, każde rozmycie rzuca się w oczy.</li></ul><h2>Wymiary miniatur</h2><table><thead><tr><th>Platforma</th><th>Proporcje</th><th>Rozmiar</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Siatka Instagrama</td><td>przycięte do 1:1 / 4:5</td><td>Obiekt na środku</td></tr></tbody></table><p>Klatka z filmu 1080p lub 4K jest już większa. Najważniejsze, by eksportować z pliku, a nie robić zrzutu ekranu.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Otwórz gotowy film",
-        "text": "Udostępnij go ze Zdjęć aplikacji Video To Photo – Grab Frame albo wybierz w aplikacji.",
+        "text": "Udostępnij go ze Zdjęć aplikacji Grab Frame from Video Clips albo wybierz w aplikacji.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Zapisz trzech kandydatów",
         "text": "Znajdź najmocniejsze momenty i zapisz je. Miny zmieniają się szybko, więc zapisz też sąsiednie klatki.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Wybierz najostrzejszą",
         "text": "Powiększ twarz w podglądzie i usuń rozmazane klatki lub zamknięte oczy.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Podgląd powiększający zapisaną klatkę"
+        "image_alt": "Panel z dwiema wybranymi klatkami i przyciskiem eksportu"
       },
       {
         "name": "Eksportuj PNG i dodaj tekst",

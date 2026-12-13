@@ -12,16 +12,16 @@
   "card_title": "Frame ng video bilang picture",
   "card_summary": "I-export ang tamang frame sa Photos o Files nang hindi binabago ang original na video.",
   "lead": "Alam mo na kung aling frame ang gusto mo. Gusto mo lang itong maging ordinaryong picture katabi ng iba. Ganito ito gawin sa iPhone.",
-  "quick_answer": "iOS 27 o mas bago: buksan ang video sa Photos, i-pause at i-save ang frame sa •••. Mas lumang iOS o maraming frame, PNG, ZIP o PDF: i-share ang video sa Video To Photo – Grab Frame, i-save ang mga frame at i-export sa Photos o Files.",
+  "quick_answer": "iOS 27 o mas bago: buksan ang video sa Photos, i-pause at i-save ang frame sa •••. Mas lumang iOS o maraming frame, PNG, ZIP o PDF: i-share ang video sa Grab Frame from Video Clips, i-save ang mga frame at i-export sa Photos o Files.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Paraan 1: built-in na feature ng iOS 27</h2><ol><li>Buksan ang video sa Photos at i-pause sa frame na gusto mo (i-drag ang strip para tumama nang eksakto).</li><li>I-tap ang <strong>•••</strong> sa kanang itaas.</li><li>Piliin ang pag-save ng frame bilang photo (<em>Save Video Frame as Photo</em>).</li></ol><p>Makakakuha ka ng photo sa resolution ng video, bilang HEIF o JPG (depende sa camera settings). Tandaan: <strong>isang frame bawat beses</strong>, at kinukuha ng photo ang <strong>petsa ng video</strong>. Hanapin ito sa tabi ng video, hindi sa itaas ng Recents.</p><h2>Paraan 2: maraming frame o iOS 26 pababa</h2><p>Walang built-in na feature ang mga lumang version, screenshot lang (<a href=\"/fil/guides/paano-mag-screenshot-ng-video-sa-iphone/\">bakit bumababa ang kalidad</a>). Kahit sa iOS 27, mas mabilis ang app kung gusto mo ng sunod-sunod na frame, PNG o ZIP/PDF.</p>",
   "steps": {
-    "heading": "Paano i-save ang frame gamit ang Video To Photo – Grab Frame",
+    "heading": "Paano i-save ang frame gamit ang Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Buksan ang video, i-tap ang Share at piliin ang app. Agad bubukas ang frame screen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "Hanapin ang frame at i-save",
         "text": "I-drag sa sandali at i-tap ang save. Ipinapakita ng counter kung ilang frame na ang meron ka.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Piliin ang format",

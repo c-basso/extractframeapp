@@ -12,11 +12,11 @@
   "card_title": "Kako shraniti sliko iz videa",
   "card_summary": "Ena sličica, polna ločljivost, shranjena v Fotografije ali Datoteke.",
   "lead": "Včasih potrebujete le eno sliko: za profil, voščilnico ali sporočilo. Tako shranite sliko iz videa na iPhonu, točno tja, kjer jo potrebujete.",
-  "quick_answer": "Delite video iz Fotografij v Video To Photo – Grab Frame, poiščite sličico, jo shranite in tapnite Izvozi. Slika gre v Fotografije ali Datoteke. V iOS 27 zmorejo to tudi Fotografije: ustavite video, ••• → shrani sličico kot fotografijo.",
+  "quick_answer": "Delite video iz Fotografij v Grab Frame from Video Clips, poiščite sličico, jo shranite in tapnite Izvozi. Slika gre v Fotografije ali Datoteke. V iOS 27 zmorejo to tudi Fotografije: ustavite video, ••• → shrani sličico kot fotografijo.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><h2>Kam se slika shrani?</h2><table><thead><tr><th>Cilj</th><th>Za kaj</th></tr></thead><tbody><tr><td>Fotografije (Nedavno)</td><td>Deljenje, albumi, iCloud</td></tr><tr><td>Datoteke</td><td>Delo, tisk, računalnik</td></tr><tr><td>Deli</td><td>Neposredno v Viber, WhatsApp, e-pošto</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite video v aplikaciji",
-        "text": "V Fotografijah tapnite Deli → Video To Photo – Grab Frame ali odprite aplikacijo in izberite video.",
+        "text": "V Fotografijah tapnite Deli → Grab Frame from Video Clips ali odprite aplikacijo in izberite video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Poiščite sličico",
         "text": "Vlecite trak sličic, dokler ne pridete do pravega trenutka.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Shranite sličico",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Lahko shranim v PNG?",
-      "answer": "Da, v Video To Photo – Grab Frame. Fotografije v iOS 27 shranjujejo v HEIF ali JPG."
+      "answer": "Da, v Grab Frame from Video Clips. Fotografije v iOS 27 shranjujejo v HEIF ali JPG."
     },
     {
       "question": "Potrebujem internet?",

@@ -11,11 +11,11 @@
   "card_title": "Screenshot a video on iPhone without losing quality",
   "card_summary": "Why video screenshots look soft — and the no-screenshot way to save a sharp, full-size frame.",
   "lead": "Pause, press the side and volume buttons, crop out the controls… and the result still looks worse than the video. That isn't your eyes. A screenshot is a picture of your screen, not of your video.",
-  "quick_answer": "You can't make a screenshot sharper than your screen, so skip it. On iOS 27+, pause the video in Photos, tap ••• and choose Save Video Frame as Photo. On older iOS, or for several frames or PNG output, open the clip in Video To Photo – Grab Frame, tap Grab This Frame and export. Both save the real frame, with no controls or black bars.",
+  "quick_answer": "You can't make a screenshot sharper than your screen, so skip it. On iOS 27+, pause the video in Photos, tap ••• and choose Save Video Frame as Photo. On older iOS, or for several frames or PNG output, open the clip in Grab Frame from Video Clips, tap Grab Frame and export. Both save the real frame, with no controls or black bars.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>How to screenshot a video on iPhone (the usual way)</h2><ol><li>Play the video in Photos and pause at the moment you want.</li><li>Tap the screen until the controls disappear.</li><li>Press the <strong>side button</strong> and <strong>volume up</strong> together (or the Home button and side button on older iPhones).</li><li>Tap the thumbnail, crop out any black bars and tap <strong>Done</strong>.</li></ol><p>It works — but you'll notice three problems.</p><h2>Why video screenshots lose quality</h2><ul><li><strong>Screen resolution, not video resolution.</strong> A landscape 4K video (3840 × 2160) shown on a portrait iPhone screen occupies only a thin band. After cropping, your photo can be well under a third of the width the video really has.</li><li><strong>Hard to hit the exact frame.</strong> Pausing by tap is imprecise, so the blink or the blur you wanted to avoid is often the frame you get.</li><li><strong>Extra compression and clutter.</strong> Controls, captions or the progress bar can sneak in, and cropping adds another save.</li></ul><blockquote><p>The fix is not a better screenshot. It's not taking a screenshot at all.</p></blockquote><h2>No-screenshot method 1: iOS 27 Photos</h2><p>Open the video in Photos, pause on the moment, tap the <strong>•••</strong> button and choose <strong>Save Video Frame as Photo</strong>. The frame is saved at the video's resolution as HEIF or JPG. It saves one frame per tap and files the photo under the video's original date.</p><h2>No-screenshot method 2: a frame grabber (any iOS, many frames)</h2><p>On iOS 26 or earlier, or when you want several frames, PNG, or a ZIP or PDF of stills, a frame grabber reads the images straight out of the video file and lets you export them in one go.</p>",
@@ -25,24 +25,24 @@
     "items": [
       {
         "name": "Open the video in the app",
-        "text": "In Photos, open the clip, tap Share and choose the app — or open Video To Photo – Grab Frame and pick the video.",
+        "text": "In Photos, open the clip, tap Share and choose the app — or open Grab Frame from Video Clips and pick the video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Stop on the exact frame",
         "text": "Drag slowly along the filmstrip until the large preview shows the moment you want. No pausing race against playback.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
-        "name": "Tap Grab This Frame",
+        "name": "Tap Grab Frame",
         "text": "The frame is saved to the tray. Grab a couple of neighbours too and compare them in the preview.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+        "image_alt": "Sheet with two grabbed frames and an Export button"
       },
       {
         "name": "Export as PNG or HEIC",
@@ -61,7 +61,7 @@
     },
     {
       "question": "Can I save a video frame without a screenshot on iPhone?",
-      "answer": "Yes. On iOS 27 and later, use Save Video Frame as Photo in the Photos ••• menu. On any iOS version, Video To Photo – Grab Frame extracts frames straight from the video file, with no player controls or bars."
+      "answer": "Yes. On iOS 27 and later, use Save Video Frame as Photo in the Photos ••• menu. On any iOS version, Grab Frame from Video Clips extracts frames straight from the video file, with no player controls or bars."
     },
     {
       "question": "Which format keeps the most quality?",

@@ -12,18 +12,18 @@
     "twitter_description": "आपके iPhone वीडियो से HD फोटो। JPG, PNG, HEIC, ZIP, PDF। ऑफलाइन, बिना अपलोड।",
     "geo_region": "IN",
     "geo_placename": "भारत",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frame ऐप आइकन",
+    "logo_alt": "Grab Frame from Video Clips ऐप आइकन",
     "title": "iPhone में वीडियो से फोटो — सटीक फ्रेम, साफ",
     "title_html": "<span class=\"grad-text\">वीडियो से फोटो</span> निकालें। ठीक वही फ्रेम, एकदम साफ।",
     "subtitle": "पल तक खींचें और एक या दर्जनों फ्रेम सेव करें। JPG, PNG या HEIC में एक्सपोर्ट करें। सब कुछ iPhone पर होता है: बिना अपलोड, बिना अकाउंट।",
-    "entity_definition": "Video To Photo – Grab Frame एक iPhone ऐप है जो वीडियो से फ्रेम निकालकर उन्हें हाई-रेज़ोल्यूशन फोटो के रूप में सेव करता है। सारी प्रोसेसिंग डिवाइस पर होती है।",
+    "entity_definition": "Grab Frame from Video Clips एक iPhone ऐप है जो वीडियो से फ्रेम निकालकर उन्हें हाई-रेज़ोल्यूशन फोटो के रूप में सेव करता है। सारी प्रोसेसिंग डिवाइस पर होती है।",
     "subheadline": "तस्वीरें ऐप से शेयर करें, पल ढूँढें, सेव करें। हो गया।",
-    "download_alt": "App Store से Video To Photo – Grab Frame डाउनलोड करें",
+    "download_alt": "App Store से Grab Frame from Video Clips डाउनलोड करें",
     "phone_text": "टैप करें और वीडियो से फोटो निकालें",
-    "qr_alt": "Video To Photo – Grab Frame डाउनलोड करने का QR कोड",
+    "qr_alt": "Grab Frame from Video Clips डाउनलोड करने का QR कोड",
     "qr_text": "इंस्टॉल करने के लिए iPhone कैमरे से स्कैन करें",
     "bullets": [
       "ऑफलाइन काम करता है",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "वीडियो से फोटो — iPhone के लिए फ्रेम ऐप",
     "application_category": "PhotoApplication",
     "application_sub_category": "फोटो और वीडियो"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल",
+        "alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल",
         "title": "सबसे अच्छा पल",
         "caption": "लाइब्रेरी के किसी भी वीडियो से।"
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "फ्रेम सेव बटन और 4 सेव किए फ्रेम वाली ट्रे",
-        "title": "जो पसंद आए, सब सेव करें",
-        "caption": "Grab This Frame जितनी बार चाहें टैप करें।"
+        "alt": "वीडियो प्रीव्यू, फ़िल्मस्ट्रिप और Grab Frame बटन वाली फ़्रेम चुनने की स्क्रीन",
+        "title": "सबसे अच्छे फ़्रेम, अपने आप चुने गए",
+        "caption": "पल खुद ढूँढें या ऐप को सबसे अच्छे फ़्रेम चुनने दें।"
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "सेव किए फ्रेम को बड़ा दिखाने वाला प्रीव्यू",
-        "title": "सिर्फ सबसे अच्छे रखें",
-        "caption": "एक्सपोर्ट से पहले ज़ूम करें।"
+        "alt": "दो चुने हुए फ़्रेम और एक्सपोर्ट बटन वाला पैनल",
+        "title": "हर फ़्रेम एकदम साफ़",
+        "caption": "चुने हुए फ़्रेम देखें, फिर पूरी क्वालिटी में एक्सपोर्ट करें।"
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "किसी भी वीडियो से HD फोटो"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "iPhone में वीडियो से फोटो कैसे निकालें",
@@ -192,19 +192,19 @@
         "name": "तस्वीरें ऐप से वीडियो शेयर करें",
         "text": "तस्वीरें ऐप में वीडियो खोलें, शेयर करें पर टैप करें और ऐप चुनें। या ऐप खोलकर वीडियो चुनें। फ्रेम व्यू तुरंत खुलता है।",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल"
+        "image_alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल"
       },
       {
         "name": "पल ढूँढें और सेव करें",
         "text": "फ्रेम स्ट्रिप को मनचाहे फ्रेम तक खींचें और सेव पर टैप करें। हर फ्रेम के लिए दोहराएँ।",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "फ्रेम सेव बटन और 4 सेव किए फ्रेम वाली ट्रे"
+        "image_alt": "वीडियो प्रीव्यू, फ़िल्मस्ट्रिप और Grab Frame बटन वाली फ़्रेम चुनने की स्क्रीन"
       },
       {
         "name": "सिर्फ सबसे अच्छे रखें",
         "text": "फ्रेम फुल स्क्रीन में खोलें, शार्पनेस जाँचने के लिए ज़ूम करें और धुंधले हटा दें।",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "सेव किए फ्रेम को बड़ा दिखाने वाला प्रीव्यू"
+        "image_alt": "दो चुने हुए फ़्रेम और एक्सपोर्ट बटन वाला पैनल"
       },
       {
         "name": "एक्सपोर्ट और शेयर करें",
@@ -225,7 +225,7 @@
       "description": "iPhone में वीडियो से फोटो निकालने की गाइड: स्क्रीनशॉट से ज़्यादा साफ, फ्रेम सेव करना, वीडियो से कई इमेज, PDF, थंबनेल और JPG या PNG।",
       "eyebrow": "गाइड",
       "h1": "iPhone में वीडियो से फोटो: सभी गाइड",
-      "intro": "हर गाइड एक सवाल का जवाब देती है: iPhone खुद क्या कर सकता है (और क्या नहीं), और Video To Photo – Grab Frame से इसे सबसे तेज़ी से कैसे करें।"
+      "intro": "हर गाइड एक सवाल का जवाब देती है: iPhone खुद क्या कर सकता है (और क्या नहीं), और Grab Frame from Video Clips से इसे सबसे तेज़ी से कैसे करें।"
     },
     "labels": {
       "home": "होम",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "iPhone में वीडियो से फोटो कैसे निकालें?",
-        "answer": "iOS 27 से तस्वीरें ऐप में वीडियो खोलें, रोकें और ••• मेनू से फ्रेम को फोटो के रूप में सेव करें (एक बार में एक)। पुराने iOS पर, या JPG, PNG, HEIC, ZIP या PDF में कई फोटो के लिए Video To Photo – Grab Frame इस्तेमाल करें।",
+        "answer": "iOS 27 से तस्वीरें ऐप में वीडियो खोलें, रोकें और ••• मेनू से फ्रेम को फोटो के रूप में सेव करें (एक बार में एक)। पुराने iOS पर, या JPG, PNG, HEIC, ZIP या PDF में कई फोटो के लिए Grab Frame from Video Clips इस्तेमाल करें।",
         "guide": "video-se-photo-kaise-nikale-iphone"
       },
       {
         "question": "वीडियो का स्क्रीनशॉट इतना खराब क्यों आता है?",
-        "answer": "स्क्रीनशॉट स्क्रीन को सेव करता है: 4K फ्रेम स्क्रीन के साइज़ तक छोटा हो जाता है, प्लेबैक कंट्रोल या काली पट्टियाँ रह जाती हैं, और HDR वीडियो डार्क हो जाता है। iOS 27 के तस्वीरें ऐप या Video To Photo – Grab Frame से फ़ाइल से फ्रेम सेव करें और PNG या HEIC में एक्सपोर्ट करें।",
+        "answer": "स्क्रीनशॉट स्क्रीन को सेव करता है: 4K फ्रेम स्क्रीन के साइज़ तक छोटा हो जाता है, प्लेबैक कंट्रोल या काली पट्टियाँ रह जाती हैं, और HDR वीडियो डार्क हो जाता है। iOS 27 के तस्वीरें ऐप या Grab Frame from Video Clips से फ़ाइल से फ्रेम सेव करें और PNG या HEIC में एक्सपोर्ट करें।",
         "guide": "video-ka-screenshot-iphone"
       },
       {
         "question": "वीडियो से फोटो कैसे बनाएं और सेव करें?",
-        "answer": "तस्वीरें ऐप से वीडियो को Video To Photo – Grab Frame में शेयर करें, फ्रेम ढूँढें, सेव करें और एक्सपोर्ट पर टैप करें। फोटो तस्वीरें या फ़ाइल्स में जाती है। ओरिजिनल वीडियो नहीं बदलता।",
+        "answer": "तस्वीरें ऐप से वीडियो को Grab Frame from Video Clips में शेयर करें, फ्रेम ढूँढें, सेव करें और एक्सपोर्ट पर टैप करें। फोटो तस्वीरें या फ़ाइल्स में जाती है। ओरिजिनल वीडियो नहीं बदलता।",
         "guide": "video-se-photo-save-kare"
       },
       {
         "question": "वीडियो से फोटो निकालने वाले ऐप में क्या देखें?",
-        "answer": "चार चीज़ें: सटीक फ्रेम चुनना, वीडियो के रेज़ोल्यूशन में एक्सपोर्ट, डिवाइस पर प्रोसेसिंग और बैच एक्सपोर्ट। Video To Photo – Grab Frame यह सब करता है और JPG, PNG, HEIC, ZIP या PDF में एक्सपोर्ट करता है।",
+        "answer": "चार चीज़ें: सटीक फ्रेम चुनना, वीडियो के रेज़ोल्यूशन में एक्सपोर्ट, डिवाइस पर प्रोसेसिंग और बैच एक्सपोर्ट। Grab Frame from Video Clips यह सब करता है और JPG, PNG, HEIC, ZIP या PDF में एक्सपोर्ट करता है।",
         "guide": "video-se-photo-nikalne-wala-app"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "iPhone में वीडियो फ्रेम दर फ्रेम कैसे देखें?",
-        "answer": "तस्वीरें ऐप में वीडियो रोकें और फ्रेम स्ट्रिप धीरे-धीरे खींचें। Video To Photo – Grab Frame में बड़े प्रीव्यू के साथ खींचते हैं और सही फ्रेम तुरंत सेव करते हैं।",
+        "answer": "तस्वीरें ऐप में वीडियो रोकें और फ्रेम स्ट्रिप धीरे-धीरे खींचें। Grab Frame from Video Clips में बड़े प्रीव्यू के साथ खींचते हैं और सही फ्रेम तुरंत सेव करते हैं।",
         "guide": "frame-by-frame-video-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "iPhone में वीडियो को JPG या PNG में कैसे बदलें?",
-        "answer": "Video To Photo – Grab Frame से चुने हुए फ्रेम JPG, PNG या HEIC में सेव करें। शेयरिंग के लिए JPG, बिना लॉस एडिटिंग के लिए PNG, छोटी और साफ फ़ाइलों के लिए HEIC।",
+        "answer": "Grab Frame from Video Clips से चुने हुए फ्रेम JPG, PNG या HEIC में सेव करें। शेयरिंग के लिए JPG, बिना लॉस एडिटिंग के लिए PNG, छोटी और साफ फ़ाइलों के लिए HEIC।",
         "guide": "video-to-jpg-png"
       },
       {
         "question": "वीडियो से PDF कैसे बनाएं?",
-        "answer": "Video To Photo – Grab Frame में ज़रूरी फ्रेम सेव करें और एक्सपोर्ट में PDF चुनें। फ्रेम का एक PDF मिलता है, जो स्टोरीबोर्ड, नोट्स और रिपोर्ट के लिए बढ़िया है।",
+        "answer": "Grab Frame from Video Clips में ज़रूरी फ्रेम सेव करें और एक्सपोर्ट में PDF चुनें। फ्रेम का एक PDF मिलता है, जो स्टोरीबोर्ड, नोट्स और रिपोर्ट के लिए बढ़िया है।",
         "guide": "video-to-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-video-se"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "वीडियो से फोटो — iPhone के लिए फ्रेम ऐप",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "फोटो और वीडियो",

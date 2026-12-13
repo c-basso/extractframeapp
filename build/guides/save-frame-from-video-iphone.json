@@ -11,11 +11,11 @@
   "card_title": "Save a single frame from a video to Photos",
   "card_summary": "Export one exact frame from a video and put it in your Photos library or Files — without touching the original clip.",
   "lead": "You know exactly which frame you want. You just need it saved as a normal photo next to the rest of your pictures. Here's the cleanest way to export it on iPhone.",
-  "quick_answer": "On iOS 27 and later: open the video in Photos, pause, tap ••• and choose Save Video Frame as Photo. On older iOS, or to save several frames, PNG, a ZIP or a PDF: share the video to Video To Photo – Grab Frame, tap Grab This Frame, then Export and save to Photos or Files.",
+  "quick_answer": "On iOS 27 and later: open the video in Photos, pause, tap ••• and choose Save Video Frame as Photo. On older iOS, or to save several frames, PNG, a ZIP or a PDF: share the video to Grab Frame from Video Clips, tap Grab Frame, then Export and save to Photos or Files.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Option 1: the built-in way on iOS 27</h2><ol><li>Open the video in Photos and pause on the frame (drag the timeline for precision).</li><li>Tap the <strong>•••</strong> button in the top-right corner.</li><li>Choose <strong>Save Video Frame as Photo</strong>.</li></ol><p>The frame is saved at the video's resolution as HEIF or JPG (per your camera format setting). Two things to know: it saves <strong>one frame per tap</strong>, and the new photo keeps the <strong>video's original date</strong>, so you'll find it next to the video rather than at the top of Recents.</p><h2>Option 2: when you need more than one frame, or you're on iOS 26 or earlier</h2><p>Older iOS versions can't export a frame at all — the workaround is a screenshot, which saves your screen rather than the frame (see <a href=\"/guides/screenshot-video-iphone-without-losing-quality/\">why video screenshots lose quality</a>). And even on iOS 27, a frame grabber is faster when you want a set of frames, PNG files, or a ZIP or PDF to send.</p>",
@@ -28,14 +28,14 @@
         "text": "Open the video, tap Share and pick the app in the share sheet. It opens straight into frame-grab mode for that clip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Find the frame and grab it",
-        "text": "Drag along the filmstrip to the exact frame and tap Grab This Frame. The counter shows how many frames you've grabbed.",
+        "text": "Drag along the filmstrip to the exact frame and tap Grab Frame. The counter shows how many frames you've grabbed.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Choose the format",

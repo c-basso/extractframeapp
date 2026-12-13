@@ -12,38 +12,38 @@
   "card_title": "Ako urobiť fotku z videa na iPhone",
   "card_summary": "Tri spôsoby, od najrýchlejšieho po najvyššiu kvalitu, a kedy ktorý použiť.",
   "lead": "Najlepší okamih je často len vo videu: úsmev, skok, sfúknutie sviečok na torte. Na iPhone z neho môžete urobiť fotku tromi spôsobmi. Líšia sa kvalitou, rýchlosťou a tým, koľko fotiek potrebujete.",
-  "quick_answer": "V iOS 27 pozastavte video vo Fotkách, ťuknite na ••• a uložte snímku ako fotku. V staršom iOS alebo pre viac fotiek v JPG, PNG či HEIC otvorte video vo Video To Photo – Grab Frame, nájdite snímku a uložte ju v plnom rozlíšení.",
+  "quick_answer": "V iOS 27 pozastavte video vo Fotkách, ťuknite na ••• a uložte snímku ako fotku. V staršom iOS alebo pre viac fotiek v JPG, PNG či HEIC otvorte video vo Grab Frame from Video Clips, nájdite snímku a uložte ju v plnom rozlíšení.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Porovnanie spôsobov</h2><table><thead><tr><th>Spôsob</th><th>Kvalita</th><th>Viac snímok</th><th>Formáty</th></tr></thead><tbody><tr><td>Snímka obrazovky</td><td>Rozlíšenie displeja</td><td>Nie</td><td>PNG</td></tr><tr><td>Fotky (iOS 27)</td><td>Plná</td><td>Po jednej</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Plná</td><td>Áno, naraz</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
+  "intro_html": "<h2>Porovnanie spôsobov</h2><table><thead><tr><th>Spôsob</th><th>Kvalita</th><th>Viac snímok</th><th>Formáty</th></tr></thead><tbody><tr><td>Snímka obrazovky</td><td>Rozlíšenie displeja</td><td>Nie</td><td>PNG</td></tr><tr><td>Fotky (iOS 27)</td><td>Plná</td><td>Po jednej</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Plná</td><td>Áno, naraz</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
   "steps": {
     "heading": "Fotka z videa pomocou Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Otvorte video",
-        "text": "Vo Fotkách otvorte video, ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame. Zobrazenie snímok sa otvorí hneď.",
+        "text": "Vo Fotkách otvorte video, ťuknite na Zdieľať a vyberte Grab Frame from Video Clips. Zobrazenie snímok sa otvorí hneď.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Nájdite okamih",
         "text": "Potiahnite pás snímok na správny okamih a ťuknite na tlačidlo uloženia.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Skontrolujte ostrosť",
         "text": "Otvorte snímku na celú obrazovku a priblížte ju. Rozmazané snímky vymažte.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Náhľad, ktorý zväčší uloženú snímku"
+        "image_alt": "Panel s dvoma vybranými snímkami a tlačidlom exportu"
       },
       {
         "name": "Exportujte",

@@ -12,11 +12,11 @@
   "card_title": "Video Bild für Bild auf dem iPhone",
   "card_summary": "Finde den exakten Moment in einem Video – und speichere ihn als Foto.",
   "lead": "Einen Schwung, einen Zieleinlauf, einen Trick oder ein Blinzeln prüfst du nicht mit Play und Pause. Du musst fast Bild für Bild durchs Video. So geht das auf dem iPhone – und so behältst du das gefundene Bild.",
-  "quick_answer": "Pausiere das Video in Fotos und wische langsam über den Bildstreifen; ab iOS 27 speicherst du das Bild dann über „•••“. Um mehrere Momente in einem Durchgang zu sammeln, öffne das Video in Video To Photo – Grab Frame, wische über den Streifen, beobachte die große Vorschau und nimm jeden Moment auf.",
+  "quick_answer": "Pausiere das Video in Fotos und wische langsam über den Bildstreifen; ab iOS 27 speicherst du das Bild dann über „•••“. Um mehrere Momente in einem Durchgang zu sammeln, öffne das Video in Grab Frame from Video Clips, wische über den Streifen, beobachte die große Vorschau und nimm jeden Moment auf.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video",
+    "alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Bild für Bild in Fotos</h2><ol><li>Öffne das Video und pausiere.</li><li>Berühre den Bildstreifen unten und wische langsam nach links oder rechts.</li><li>Halte den Finger kurz auf dem Streifen, damit er sich für mehr Präzision vergrößert.</li></ol><p>Hast du den Moment unter iOS 27 oder neuer gefunden, tippe auf <strong>„•••“</strong> und sichere das Bild als Foto. Auf älterem iOS bleibt nur der <a href=\"/de/guides/screenshot-video-iphone-ohne-qualitaetsverlust/\">Screenshot, der Qualität verliert</a> – mit einer App sicherst du in jeder Version mehrere Momente.</p><h2>Warum langsam wichtig ist</h2><p>Bei 30 fps dauert jedes Bild 33 ms, bei 60 fps 17 ms. Ein Blinzeln, der Ballkontakt oder ein Gesichtsausdruck ändern sich innerhalb von zwei Bildern – zwischen Top-Foto und Fehlgriff liegt oft nur eines.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Video in der App öffnen",
-        "text": "Teile es aus Fotos mit Video To Photo – Grab Frame. Du siehst eine große Vorschau und den Bildstreifen.",
+        "text": "Teile es aus Fotos mit Grab Frame from Video Clips. Du siehst eine große Vorschau und den Bildstreifen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video"
+        "image_alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video"
       },
       {
         "name": "Langsam über den Streifen wischen",
         "text": "Bewege den Finger in kleinen Schritten und beobachte die Vorschau. Geh rund um die Aktion vor und zurück.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Aufnahme-Button und Leiste mit vier gespeicherten Einzelbildern"
+        "image_alt": "Bildauswahl mit Videovorschau, Filmstreifen und Grab-Frame-Button"
       },
       {
         "name": "Bild und Nachbarn aufnehmen",
         "text": "Tippe auf Aufnehmen, rücke ein Stück weiter und nimm erneut auf. Vergleiche in der Vorschau und behalte das beste.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Vorschau eines Einzelbilds mit Zoom"
+        "image_alt": "Übersicht mit zwei gespeicherten Einzelbildern und Export-Button"
       },
       {
         "name": "Das beste exportieren",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Wie speichere ich das gefundene Bild?",
-      "answer": "Unter iOS 27 über „•••“ in Fotos. In jeder Version: Video in Video To Photo – Grab Frame öffnen, denselben Moment finden, aufnehmen und als JPG, PNG oder HEIC exportieren."
+      "answer": "Unter iOS 27 über „•••“ in Fotos. In jeder Version: Video in Grab Frame from Video Clips öffnen, denselben Moment finden, aufnehmen und als JPG, PNG oder HEIC exportieren."
     },
     {
       "question": "Ist 60 fps besser?",

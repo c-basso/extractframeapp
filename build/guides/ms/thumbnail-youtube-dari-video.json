@@ -12,11 +12,11 @@
   "card_title": "Thumbnail YouTube daripada video sendiri",
   "card_summary": "Memilih dan mengeksport bingkai terbaik untuk thumbnail.",
   "lead": "Thumbnail menentukan sama ada orang klik video anda. Bahan terbaiknya selalu ada dalam video itu sendiri: wajah ekspresif, klimaks, detik yang jelas. Hanya perlu dicari dan disimpan dengan tajam.",
-  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, cari bingkai yang tajam dan ekspresif, dan eksport ke PNG. Tambah teks dan potong (1280×720, 16:9) dalam penyunting kegemaran anda, kemudian muat naik ke YouTube.",
+  "quick_answer": "Buka video dalam Grab Frame from Video Clips, cari bingkai yang tajam dan ekspresif, dan eksport ke PNG. Tambah teks dan potong (1280×720, 16:9) dalam penyunting kegemaran anda, kemudian muat naik ke YouTube.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Saiz yang disyorkan</h2><table><thead><tr><th>Platform</th><th>Saiz</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Hantaran Instagram</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Cari klimaksnya",
         "text": "Gerak bingkai demi bingkai dan cari wajah ekspresif atau detik yang kuat, tanpa kabur.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Simpan beberapa calon",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Bolehkah buat thumbnail daripada bingkai video?",
-      "answer": "Boleh. Simpan bingkai dengan Video To Photo – Grab Frame dalam PNG, kemudian tambah teks dalam penyunting."
+      "answer": "Boleh. Simpan bingkai dengan Grab Frame from Video Clips dalam PNG, kemudian tambah teks dalam penyunting."
     },
     {
       "question": "Kenapa thumbnail kabur?",

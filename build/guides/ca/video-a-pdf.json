@@ -12,11 +12,11 @@
   "card_title": "Fotogrames d’un vídeo en un PDF",
   "card_summary": "Storyboard, guia o apunts en un PDF, directament del vídeo.",
   "lead": "De vegades no necessites una foto, sinó un document: els passos d’una recepta, unes instruccions de muntatge, les diapositives d’una classe o un storyboard. Llavors el més pràctic és que els fotogrames vagin a un sol PDF, en ordre.",
-  "quick_answer": "Obre el vídeo a Video To Photo – Grab Frame, desa els fotogrames importants i exporta en PDF. Els fotogrames queden en ordre cronològic en un sol fitxer que pots enviar o imprimir.",
+  "quick_answer": "Obre el vídeo a Grab Frame from Video Clips, desa els fotogrames importants i exporta en PDF. Els fotogrames queden en ordre cronològic en un sol fitxer que pots enviar o imprimir.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Per a què serveix un PDF d’un vídeo?</h2><table><thead><tr><th>Ús</th><th>Exemple</th></tr></thead><tbody><tr><td>Guia</td><td>Recepta, muntatge de mobles, tutorial d’una app</td></tr><tr><td>Storyboard</td><td>Pel·lícula, anunci, vídeo per a xarxes</td></tr><tr><td>Apunts</td><td>Diapositives d’una classe o un webinar</td></tr><tr><td>Informe</td><td>Documentar danys, errors o feina feta</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p><p>Fotos desa d’un en un i no fa PDF.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Desa els fotogrames importants",
         "text": "Recorre el vídeo i desa els passos o les escenes. Com a projecte, el pots continuar després.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Revisa l’ordre",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Puc convertir un vídeo a PDF?",
-      "answer": "El vídeo en si, no; els seus fotogrames, sí. Video To Photo – Grab Frame crea un PDF amb els fotogrames triats."
+      "answer": "El vídeo en si, no; els seus fotogrames, sí. Grab Frame from Video Clips crea un PDF amb els fotogrames triats."
     },
     {
       "question": "Cal ordinador?",

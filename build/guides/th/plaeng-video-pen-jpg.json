@@ -12,11 +12,11 @@
   "card_title": "แปลงเฟรมวิดีโอเป็น JPG, PNG, HEIC",
   "card_summary": "ฟอร์แมตที่เหมาะกับเฟรม และวิธีส่งออกโดยไม่ต้องใช้เว็บแปลงไฟล์",
   "lead": "เว็บ \"แปลงวิดีโอเป็นรูปภาพออนไลน์\" ให้อัปโหลดทั้งไฟล์ รอ แล้วดาวน์โหลดรูปกองโต บน iPhone ทำได้บนเครื่อง เฉพาะเฟรมที่ต้องการ ในฟอร์แมตที่เหมาะกับงาน",
-  "quick_answer": "เปิดวิดีโอใน Video To Photo – Grab Frame บันทึกเฟรมที่ต้องการ แตะส่งออก แล้วเลือก JPEG, PNG หรือ HEIC JPG สำหรับส่ง, PNG สำหรับแต่งแบบไม่เสียคุณภาพ, HEIC ไฟล์เล็กและคม การแปลงทำบน iPhone ไม่ต้องอัปโหลด",
+  "quick_answer": "เปิดวิดีโอใน Grab Frame from Video Clips บันทึกเฟรมที่ต้องการ แตะส่งออก แล้วเลือก JPEG, PNG หรือ HEIC JPG สำหรับส่ง, PNG สำหรับแต่งแบบไม่เสียคุณภาพ, HEIC ไฟล์เล็กและคม การแปลงทำบน iPhone ไม่ต้องอัปโหลด",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ",
+    "alt": "Grab Frame from Video Clips: จังหวะที่ดีที่สุดจากทุกวิดีโอ",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG และ HEIC ต่างกันยังไง</h2><table><thead><tr><th>ฟอร์แมต</th><th>คุณภาพ</th><th>ขนาด</th><th>เหมาะกับ</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>ดีมาก (สูญเสียเล็กน้อย)</td><td>เล็ก</td><td>LINE, โซเชียล, อีเมล, เว็บ เปิดได้ทุกที่</td></tr><tr><td><strong>PNG</strong></td><td>ไม่สูญเสีย</td><td>ใหญ่ที่สุด</td><td>แต่งภาพ ปกที่มีตัวหนังสือ คอลลาจ</td></tr><tr><td><strong>HEIC</strong></td><td>ยอดเยี่ยม</td><td>เล็กที่สุดที่คุณภาพเท่ากัน</td><td>คลังรูปของ Apple, iPhone และ Mac</td></tr></tbody></table><p>ไม่แน่ใจ? ส่งใช้ <strong>JPG</strong> แต่งใช้ <strong>PNG</strong></p><h2>ทำไมไม่ใช้เว็บแปลงไฟล์</h2><ul><li>ต้องอัปโหลดวิดีโอทั้งไฟล์ ช้าบนเน็ตมือถือ และไม่เหมาะกับวิดีโอส่วนตัว</li><li>หลายเว็บตัดตามช่วงเวลาคงที่ ได้รูปเป็นร้อยแต่อาจไม่มีจังหวะที่ต้องการ</li><li>เวอร์ชันฟรีมักจำกัดขนาดหรือมีลายน้ำ</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "เปิดวิดีโอ",
-        "text": "แชร์จากรูปภาพไปที่ Video To Photo – Grab Frame หรือเลือกในแอป",
+        "text": "แชร์จากรูปภาพไปที่ Grab Frame from Video Clips หรือเลือกในแอป",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ"
+        "image_alt": "Grab Frame from Video Clips: จังหวะที่ดีที่สุดจากทุกวิดีโอ"
       },
       {
         "name": "บันทึกเฟรม",
         "text": "แตะบันทึกทุกจังหวะ จะแปลงเฉพาะเฟรมที่เลือกเท่านั้น",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ปุ่มบันทึกเฟรมและถาดที่มี 4 เฟรมที่บันทึกแล้ว"
+        "image_alt": "หน้าจอเลือกเฟรม มีตัวอย่างวิดีโอ แถบเฟรม และปุ่ม Grab Frame"
       },
       {
         "name": "เลือก JPEG, PNG หรือ HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "แปลงวิดีโอเป็น JPG บน iPhone ฟรีได้ไหม?",
-      "answer": "Video To Photo – Grab Frame ดาวน์โหลดฟรี ฟีเจอร์ Pro เป็นการซื้อในแอป เฟรมถูกแปลงบน iPhone และวิดีโอไม่ถูกอัปโหลด"
+      "answer": "Grab Frame from Video Clips ดาวน์โหลดฟรี ฟีเจอร์ Pro เป็นการซื้อในแอป เฟรมถูกแปลงบน iPhone และวิดีโอไม่ถูกอัปโหลด"
     },
     {
       "question": "บันทึกเฟรมจากวิดีโอเป็น PNG ได้ไหม?",

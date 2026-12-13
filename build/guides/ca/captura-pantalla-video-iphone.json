@@ -12,11 +12,11 @@
   "card_title": "Captura d’un vídeo sense perdre qualitat",
   "card_summary": "Per què la captura és pitjor que un fotograma real i com evitar-ho.",
   "lead": "La manera més ràpida de guardar un moment d’un vídeo és una captura de pantalla: botó lateral i apujar volum alhora. Però el resultat sovint decep. Aquí tens el perquè i què fer-hi.",
-  "quick_answer": "La captura desa la pantalla, no el vídeo: baixa la resolució, hi queden els controls i el vídeo HDR s’enfosqueix. Per a qualitat completa, desa el fotograma des del fitxer: a iOS 27 a Fotos (••• → desa el fotograma) o a Video To Photo – Grab Frame en PNG o HEIC.",
+  "quick_answer": "La captura desa la pantalla, no el vídeo: baixa la resolució, hi queden els controls i el vídeo HDR s’enfosqueix. Per a qualitat completa, desa el fotograma des del fitxer: a iOS 27 a Fotos (••• → desa el fotograma) o a Grab Frame from Video Clips en PNG o HEIC.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Captura o fotograma real?</h2><table><thead><tr><th></th><th>Captura</th><th>Fotograma del fitxer</th></tr></thead><tbody><tr><td>Resolució</td><td>Pantalla</td><td>Vídeo (fins a 4K)</td></tr><tr><td>Controls, franges</td><td>Sovint</td><td>Mai</td></tr><tr><td>Moment exacte</td><td>Difícil</td><td>Fotograma a fotograma</td></tr><tr><td>Vídeo HDR</td><td>Fosc o esvaït</td><td>Conversió correcta</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Comparteix el vídeo",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Atura’t al fotograma",
         "text": "Arrossega la tira. La vista prèvia gran mostra exactament el que es desarà.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Desa",

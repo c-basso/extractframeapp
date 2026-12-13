@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间",
+    "alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间",
     "hide_in_article": true
   },
   "intro_html": "<h2>视频截出的图为什么模糊</h2><ul><li><strong>运动模糊。</strong>每一帧的曝光只有几十分之一秒，主体在动就会糊。</li><li><strong>截屏。</strong>视频被缩小到屏幕尺寸再保存一次。见<a href=\"/zh/guides/iphone-shipin-jietu/\">为什么截屏会损失画质</a>。</li><li><strong>视频压缩。</strong>视频压缩率很高，有些帧细节较少。</li><li><strong>光线不足。</strong>曝光时间更长、降噪更强，细节会丢失。</li></ul><h2>拍完之后能做什么</h2><table><thead><tr><th>问题</th><th>解决办法</th></tr></thead><tbody><tr><td>主体运动模糊</td><td>保存相邻多帧，选最清晰的</td></tr><tr><td>图片太小或被裁切</td><td>从文件导出，不要截屏</td></tr><tr><td>压缩色块</td><td>导出 PNG 或 HEIC，不要反复保存</td></tr><tr><td>闭眼</td><td>慢慢拖动，好的那一帧往往就在 1–2 帧之外</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "打开视频",
-        "text": "从“照片”共享到 Video To Photo – Grab Frame。帧来自文件，而不是屏幕。",
+        "text": "从“照片”共享到 Grab Frame from Video Clips。帧来自文件，而不是屏幕。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间"
+        "image_alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间"
       },
       {
         "name": "找到静止的瞬间",
         "text": "在动作前后拖动，寻找“停顿”：跳跃的最高点、笑之前的一刻。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "保存帧按钮和已保存 4 帧的托盘"
+        "image_alt": "选帧界面：视频预览、帧条和 Grab Frame 按钮"
       },
       {
         "name": "连续保存并比较",
         "text": "在该瞬间附近保存 3–5 帧，放大眼睛、边缘或文字，删掉发虚的。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "放大查看已保存帧的预览界面"
+        "image_alt": "显示两张已截取帧和导出按钮的面板"
       },
       {
         "name": "不额外压缩地导出",

@@ -12,11 +12,11 @@
   "card_title": "Screenshot van video zonder kwaliteitsverlies",
   "card_summary": "Waarom videoscreenshots wazig of donker zijn en hoe je een scherp frame op ware grootte bewaart.",
   "lead": "Pauzeren, zijknop en volume omhoog, bijsnijden… en toch ziet het er slechter uit dan de video. Dat verbeeld je je niet: een screenshot legt het scherm vast, niet de video.",
-  "quick_answer": "Een screenshot kan nooit scherper zijn dan je scherm. Op iOS 27 of later pauzeer je in Foto's en bewaar je het frame via •••. Op oudere iOS, of voor meerdere frames en PNG, open je de video in Video To Photo – Grab Frame en exporteer je. In beide gevallen krijg je het echte frame, zonder afspeelknop of zwarte balken.",
+  "quick_answer": "Een screenshot kan nooit scherper zijn dan je scherm. Op iOS 27 of later pauzeer je in Foto's en bewaar je het frame via •••. Op oudere iOS, of voor meerdere frames en PNG, open je de video in Grab Frame from Video Clips en exporteer je. In beide gevallen krijg je het echte frame, zonder afspeelknop of zwarte balken.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Zo maak je een screenshot van een video (de gewone manier)</h2><ol><li>Speel de video af in Foto's en pauzeer.</li><li>Tik op het scherm om de bediening te verbergen.</li><li>Druk tegelijk op de <strong>zijknop</strong> en <strong>volume omhoog</strong> (met thuisknop: thuisknop + zijknop).</li><li>Open de miniatuur, snijd de zwarte balken weg en tik op Gereed.</li></ol><h2>Waarom de kwaliteit achteruitgaat</h2><ul><li><strong>Schermresolutie, niet videoresolutie.</strong> Een liggende 4K-video (3840×2160) is op een staand scherm een smalle strook. Na het bijsnijden blijft maar een fractie van de pixels over.</li><li><strong>Moeilijk om op het juiste frame te stoppen.</strong> Pauzeren met je vinger landt vaak op een knipper- of bewegingsframe.</li><li><strong>Overbodige elementen en extra compressie.</strong> Afspeelknop, ondertitels, tijdbalk, plus opnieuw opslaan bij het bijsnijden.</li></ul><h3>Waarom het screenshot donkerder is</h3><p>De iPhone filmt standaard in <strong>HDR</strong>, en HDR-video wordt op het scherm feller weergegeven. Een screenshot wordt als gewone afbeelding bewaard en kan daardoor donkerder of fletser lijken dan de afgespeelde video. Wil je dat verschil bij nieuwe video's niet, zet dan HDR-video uit via Instellingen → Camera → Video-opname.</p><blockquote><p>De oplossing is niet een beter screenshot, maar helemaal geen screenshot.</p></blockquote><h2>Methode 1: Foto's in iOS 27</h2><p>Pauzeer: open de video in Foto's, pauzeer op het juiste moment, tik op <strong>•••</strong> en kies de optie om het frame als foto te bewaren (<em>Save Video Frame as Photo</em>). Je krijgt een HEIF of JPG in de resolutie van de video, één per keer, met de datum van de video.</p><h2>Methode 2: een app (elke iOS, meerdere frames)</h2><p>Heb je iOS 26 of ouder, of wil je meerdere frames, PNG, ZIP of PDF? Een frame-app leest de frames direct uit het videobestand en exporteert ze in één keer.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Open de video in de app",
-        "text": "Tik in Foto's op Deel en kies de app, of open Video To Photo – Grab Frame en kies de video.",
+        "text": "Tik in Foto's op Deel en kies de app, of open Grab Frame from Video Clips en kies de video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Stop op het juiste frame",
         "text": "Schuif langzaam over de framestrook en stop zodra het moment in de grote voorbeeldweergave staat. Geen gedoe met de pauzeknop.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Bewaar het frame",
         "text": "Het komt in het bakje onderaan. Bewaar ook de frames ervoor en erna en vergelijk ze.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer als PNG of HEIC",
@@ -66,7 +66,7 @@
     },
     {
       "question": "Kan ik een foto uit een video bewaren zonder screenshot?",
-      "answer": "Ja. Vanaf iOS 27 via het •••-menu in Foto's. Op elke versie haal je met Video To Photo – Grab Frame het frame direct uit het videobestand."
+      "answer": "Ja. Vanaf iOS 27 via het •••-menu in Foto's. Op elke versie haal je met Grab Frame from Video Clips het frame direct uit het videobestand."
     },
     {
       "question": "Welk formaat behoudt de meeste kwaliteit?",

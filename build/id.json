@@ -12,18 +12,18 @@
     "twitter_description": "Foto HD dari video iPhone Anda. JPG, PNG, HEIC, ZIP, PDF. Offline, tanpa unggah.",
     "geo_region": "ID",
     "geo_placename": "Indonesia",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikon aplikasi Video To Photo – Grab Frame",
+    "logo_alt": "Ikon aplikasi Grab Frame from Video Clips",
     "title": "Foto dari video di iPhone — frame tepat, tajam",
     "title_html": "Ambil <span class=\"grad-text\">foto dari video</span>. Tepat di frame yang Anda mau, tajam.",
     "subtitle": "Geser ke momennya dan simpan satu atau puluhan frame. Ekspor ke JPG, PNG, atau HEIC. Semuanya terjadi di iPhone: tanpa unggah, tanpa akun.",
-    "entity_definition": "Video To Photo – Grab Frame adalah aplikasi iPhone yang mengambil frame dari video dan menyimpannya sebagai foto beresolusi tinggi. Semua pemrosesan terjadi di perangkat.",
+    "entity_definition": "Grab Frame from Video Clips adalah aplikasi iPhone yang mengambil frame dari video dan menyimpannya sebagai foto beresolusi tinggi. Semua pemrosesan terjadi di perangkat.",
     "subheadline": "Bagikan dari Foto, cari momennya, simpan. Selesai.",
-    "download_alt": "Unduh Video To Photo – Grab Frame di App Store",
+    "download_alt": "Unduh Grab Frame from Video Clips di App Store",
     "phone_text": "Ketuk untuk mengambil foto dari video",
-    "qr_alt": "Kode QR untuk mengunduh Video To Photo – Grab Frame",
+    "qr_alt": "Kode QR untuk mengunduh Grab Frame from Video Clips",
     "qr_text": "Pindai dengan kamera iPhone untuk memasang",
     "bullets": [
       "Bisa offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Foto dari video — aplikasi frame untuk iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto & Video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+        "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
         "title": "Momen terbaik",
         "caption": "Dari video apa pun di galeri."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan",
-        "title": "Simpan semua yang Anda suka",
-        "caption": "Ketuk Grab This Frame sesering yang Anda mau."
+        "alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame",
+        "title": "Frame terbaik, dipilih otomatis",
+        "caption": "Cari momennya sendiri atau biarkan aplikasi memilih frame terbaik."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Pratinjau yang memperbesar frame tersimpan",
-        "title": "Simpan yang terbaik saja",
-        "caption": "Perbesar sebelum ekspor."
+        "alt": "Panel dengan dua frame yang diambil dan tombol Ekspor",
+        "title": "Setiap frame tajam",
+        "caption": "Periksa frame yang diambil, lalu ekspor dengan kualitas penuh."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Foto HD dari video apa pun"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Cara mengambil foto dari video di iPhone",
@@ -192,19 +192,19 @@
         "name": "Bagikan video dari Foto",
         "text": "Buka video di app Foto, ketuk Bagikan, lalu pilih aplikasinya. Atau buka aplikasi dan pilih video. Tampilan frame langsung terbuka.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Cari momen dan simpan",
         "text": "Geser strip frame ke frame yang diinginkan dan ketuk simpan. Ulangi untuk setiap frame yang Anda mau.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Simpan yang terbaik saja",
         "text": "Buka frame dalam layar penuh, perbesar untuk cek ketajaman, dan hapus yang buram.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Pratinjau yang memperbesar frame tersimpan"
+        "image_alt": "Panel dengan dua frame yang diambil dan tombol Ekspor"
       },
       {
         "name": "Ekspor dan bagikan",
@@ -225,7 +225,7 @@
       "description": "Panduan mengambil foto dari video di iPhone: lebih tajam dari screenshot, simpan frame, video jadi foto, video ke PDF, thumbnail, serta JPG atau PNG.",
       "eyebrow": "Panduan",
       "h1": "Foto dari video di iPhone: semua panduan",
-      "intro": "Setiap panduan menjawab satu pertanyaan: apa yang bisa dilakukan iPhone sendiri (dan apa yang tidak), serta cara tercepat dengan Video To Photo – Grab Frame."
+      "intro": "Setiap panduan menjawab satu pertanyaan: apa yang bisa dilakukan iPhone sendiri (dan apa yang tidak), serta cara tercepat dengan Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Beranda",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Bagaimana cara mengambil foto dari video di iPhone?",
-        "answer": "Mulai iOS 27, buka video di app Foto, jeda, lalu simpan frame sebagai foto dari menu ••• (satu per satu). Di iOS lama, atau untuk banyak foto dalam JPG, PNG, HEIC, ZIP, atau PDF, gunakan Video To Photo – Grab Frame.",
+        "answer": "Mulai iOS 27, buka video di app Foto, jeda, lalu simpan frame sebagai foto dari menu ••• (satu per satu). Di iOS lama, atau untuk banyak foto dalam JPG, PNG, HEIC, ZIP, atau PDF, gunakan Grab Frame from Video Clips.",
         "guide": "cara-mengambil-foto-dari-video-iphone"
       },
       {
         "question": "Kenapa screenshot video hasilnya jelek?",
-        "answer": "Screenshot merekam layar: frame 4K mengecil ke ukuran layar, kontrol pemutar atau bingkai hitam ikut terekam, dan video HDR jadi gelap. Simpan frame dari file lewat app Foto di iOS 27 atau Video To Photo – Grab Frame, lalu ekspor ke PNG atau HEIC.",
+        "answer": "Screenshot merekam layar: frame 4K mengecil ke ukuran layar, kontrol pemutar atau bingkai hitam ikut terekam, dan video HDR jadi gelap. Simpan frame dari file lewat app Foto di iOS 27 atau Grab Frame from Video Clips, lalu ekspor ke PNG atau HEIC.",
         "guide": "cara-screenshot-video-iphone"
       },
       {
         "question": "Bagaimana cara menyimpan foto dari video?",
-        "answer": "Bagikan video dari app Foto ke Video To Photo – Grab Frame, cari frame-nya, simpan, lalu ketuk Ekspor. Foto masuk ke Foto atau File. Video asli tidak berubah.",
+        "answer": "Bagikan video dari app Foto ke Grab Frame from Video Clips, cari frame-nya, simpan, lalu ketuk Ekspor. Foto masuk ke Foto atau File. Video asli tidak berubah.",
         "guide": "cara-menyimpan-foto-dari-video-iphone"
       },
       {
         "question": "Apa yang perlu diperhatikan pada aplikasi pengambil foto dari video?",
-        "answer": "Empat hal: pemilihan frame yang tepat, ekspor sesuai resolusi video, proses di perangkat, dan ekspor massal. Video To Photo – Grab Frame memenuhi semuanya dan mengekspor ke JPG, PNG, HEIC, ZIP, atau PDF.",
+        "answer": "Empat hal: pemilihan frame yang tepat, ekspor sesuai resolusi video, proses di perangkat, dan ekspor massal. Grab Frame from Video Clips memenuhi semuanya dan mengekspor ke JPG, PNG, HEIC, ZIP, atau PDF.",
         "guide": "aplikasi-mengambil-foto-dari-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Bagaimana melihat video frame demi frame di iPhone?",
-        "answer": "Jeda video di app Foto dan geser strip frame perlahan. Di Video To Photo – Grab Frame, Anda menggeser dengan pratinjau besar dan langsung menyimpan frame yang tepat.",
+        "answer": "Jeda video di app Foto dan geser strip frame perlahan. Di Grab Frame from Video Clips, Anda menggeser dengan pratinjau besar dan langsung menyimpan frame yang tepat.",
         "guide": "video-frame-by-frame-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Bagaimana mengubah video ke JPG atau PNG di iPhone?",
-        "answer": "Dengan Video To Photo – Grab Frame, frame pilihan bisa disimpan dalam JPG, PNG, atau HEIC. JPG untuk berbagi, PNG untuk edit tanpa kehilangan kualitas, HEIC untuk file kecil dan tajam.",
+        "answer": "Dengan Grab Frame from Video Clips, frame pilihan bisa disimpan dalam JPG, PNG, atau HEIC. JPG untuk berbagi, PNG untuk edit tanpa kehilangan kualitas, HEIC untuk file kecil dan tajam.",
         "guide": "video-ke-jpg-png"
       },
       {
         "question": "Bagaimana membuat PDF dari video?",
-        "answer": "Simpan frame penting di Video To Photo – Grab Frame dan pilih PDF saat ekspor. Anda mendapat satu PDF berisi frame, cocok untuk storyboard, catatan, dan laporan.",
+        "answer": "Simpan frame penting di Grab Frame from Video Clips dan pilih PDF saat ekspor. Anda mendapat satu PDF berisi frame, cocok untuk storyboard, catatan, dan laporan.",
         "guide": "video-ke-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "thumbnail-youtube-dari-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Foto dari video — aplikasi frame untuk iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto & Video",

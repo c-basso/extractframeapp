@@ -12,11 +12,11 @@
   "card_title": "Kako izbrati aplikacijo za slike iz videa",
   "card_summary": "Šest znakov dobre aplikacije in 2-minutni kontrolni seznam.",
   "lead": "V App Store poiščite »slika iz videa« in dobili boste dolg seznam podobnih aplikacij. Osnova je enaka, razlika je v podrobnostih: kako natančno izberete sličico, kako velika je slika in ali se video nalaga na splet.",
-  "quick_answer": "Dobra aplikacija omogoča natančen izbor sličice, shranjuje iz datoteke videa (ne z zaslona), deluje v napravi, shrani več sličic naenkrat in izvaža v več formatov. Video To Photo – Grab Frame zmore vse to, poleg tega izvoz v ZIP in PDF ter projekte, h katerim se lahko vrnete.",
+  "quick_answer": "Dobra aplikacija omogoča natančen izbor sličice, shranjuje iz datoteke videa (ne z zaslona), deluje v napravi, shrani več sličic naenkrat in izvaža v več formatov. Grab Frame from Video Clips zmore vse to, poleg tega izvoz v ZIP in PDF ter projekte, h katerim se lahko vrnete.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ali potrebujete aplikacijo z iOS 27?</h2><p>Od iOS 27 lahko Fotografije shranijo ustavljeno sličico. V starejšem iOS ter za veliko sličic, PNG in ZIP/PDF je aplikacija priročnejša.</p><h2>Šest znakov dobre aplikacije</h2><ol><li><strong>Natančen izbor sličice.</strong> Trak sličic ali drsnik, ki se ustavi točno na trenutku.</li><li><strong>Pravi izvoz.</strong> Iz datoteke, ne z zaslona. Preizkusite z ležečim 4K-videom in preverite dimenzije.</li><li><strong>Obdelava v napravi.</strong> Družinski videi ne sodijo na strežnik. Preverite oznako zasebnosti v App Store in preizkusite v načinu za letalo.</li><li><strong>Skupinski način.</strong> Snemalna knjiga, šport in navodila potrebujejo veliko sličic.</li><li><strong>Formati in izvoz.</strong> JPG, PNG in HEIC zadoščajo. ZIP in PDF sta redka, a zelo uporabna.</li><li><strong>Jasna cena.</strong> Kaj je brezplačno, ali je naročnina, ali je mogoč enkratni nakup.</li></ol>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Odprite pravi video",
-        "text": "Izberite ležeč video z gibanjem in ga delite iz Fotografij v Video To Photo – Grab Frame.",
+        "text": "Izberite ležeč video z gibanjem in ga delite iz Fotografij v Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Ciljajte eno sličico",
         "text": "Poiščite mežik ali žogo v zraku. Trak in velik predogled to olajšata. Tapnite shrani.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Shranite nekaj in primerjajte",
         "text": "Shranite štiri do pet sličic in jih povečajte. Slabe morate pred izvozom lahko izbrisati.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Predogled, ki poveča shranjeno sličico"
+        "image_alt": "Plošča z dvema shranjenima sličicama in gumbom za izvoz"
       },
       {
         "name": "Izvozite in preverite datoteko",
@@ -54,15 +54,15 @@
       }
     ]
   },
-  "body_html": "<h2>Kaj ponuja Video To Photo – Grab Frame</h2><table><thead><tr><th>Funkcija</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Zagon iz menija Deli</td><td>Da, naravnost v pogled sličic</td></tr><tr><td>Vir</td><td>Datoteka videa</td></tr><tr><td>Skupinski način</td><td>Veliko sličic v eni seji</td></tr><tr><td>Formati</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Izvoz</td><td>Datoteke, ZIP, PDF</td></tr><tr><td>Projekti</td><td>Shrani in nadaljuj pozneje</td></tr><tr><td>Zasebnost</td><td>100 % v napravi, brez računa</td></tr><tr><td>Cena</td><td>Brezplačen prenos. Pro z nakupom v aplikaciji (brezplačen preizkus, letno, enkratno)</td></tr></tbody></table><h2>Kdaj aplikacije ne potrebujete</h2><p>Ena slika v iOS 27? Zadoščajo Fotografije. Hiter zapis v starejšem iOS? Zadošča posnetek zaslona.</p>",
+  "body_html": "<h2>Kaj ponuja Grab Frame from Video Clips</h2><table><thead><tr><th>Funkcija</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Zagon iz menija Deli</td><td>Da, naravnost v pogled sličic</td></tr><tr><td>Vir</td><td>Datoteka videa</td></tr><tr><td>Skupinski način</td><td>Veliko sličic v eni seji</td></tr><tr><td>Formati</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Izvoz</td><td>Datoteke, ZIP, PDF</td></tr><tr><td>Projekti</td><td>Shrani in nadaljuj pozneje</td></tr><tr><td>Zasebnost</td><td>100 % v napravi, brez računa</td></tr><tr><td>Cena</td><td>Brezplačen prenos. Pro z nakupom v aplikaciji (brezplačen preizkus, letno, enkratno)</td></tr></tbody></table><h2>Kdaj aplikacije ne potrebujete</h2><p>Ena slika v iOS 27? Zadoščajo Fotografije. Hiter zapis v starejšem iOS? Zadošča posnetek zaslona.</p>",
   "faq": [
     {
       "question": "Ali obstaja brezplačna aplikacija za slike iz videa?",
-      "answer": "Video To Photo – Grab Frame je brezplačna za prenos. Nekatere funkcije so Pro, z nakupom v aplikaciji (brezplačen preizkus, letni paket ali enkratni nakup). Trenutne cene so v App Store."
+      "answer": "Grab Frame from Video Clips je brezplačna za prenos. Nekatere funkcije so Pro, z nakupom v aplikaciji (brezplačen preizkus, letni paket ali enkratni nakup). Trenutne cene so v App Store."
     },
     {
       "question": "Ali te aplikacije naložijo moj video?",
-      "answer": "Spletna orodja da. Video To Photo – Grab Frame vse obdela na iPhonu in deluje brez interneta."
+      "answer": "Spletna orodja da. Grab Frame from Video Clips vse obdela na iPhonu in deluje brez interneta."
     },
     {
       "question": "Deluje s 4K in počasnimi posnetki?",

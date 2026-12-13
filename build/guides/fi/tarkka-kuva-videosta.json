@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+    "alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta",
     "hide_in_article": true
   },
   "intro_html": "<h2>Miksi kuva videosta on epätarkka</h2><ul><li><strong>Liike.</strong> Jokainen ruutu valottuu sekunnin murto-osan. Jos kohde liikkuu, se sumenee.</li><li><strong>Näyttökuva.</strong> Video pienennetään näytön kokoon ja tallennetaan uudelleen. Katso <a href=\"/fi/guides/nayttokuva-videosta-iphone/\">miksi näyttökuva heikentää laatua</a>.</li><li><strong>Videon pakkaus.</strong> Video on voimakkaasti pakattu; joissakin ruuduissa on vähemmän yksityiskohtia.</li><li><strong>Heikko valo.</strong> Pidempi valotus ja voimakas kohinanpoisto hävittävät yksityiskohdat.</li></ul><h2>Mitä voit tehdä kuvauksen jälkeen</h2><table><thead><tr><th>Ongelma</th><th>Ratkaisu</th></tr></thead><tbody><tr><td>Kohde on liikkunut</td><td>Tallenna useita vierekkäisiä ruutuja ja valitse tarkin</td></tr><tr><td>Kuva on pieni tai rajattu</td><td>Vie tiedostosta, ei näyttökuvana</td></tr><tr><td>Pakkauksen kuutiot</td><td>Vie PNG tai HEIC äläkä tallenna uudelleen</td></tr><tr><td>Silmät kiinni</td><td>Vedä hitaasti; hyvä ruutu on usein 1–2 ruudun päässä</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Avaa video",
-        "text": "Jaa se Kuvista Video To Photo – Grab Frameen. Ruudut tulevat tiedostosta, eivät näytöltä.",
+        "text": "Jaa se Kuvista Grab Frame from Video Clipsen. Ruudut tulevat tiedostosta, eivät näytöltä.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+        "image_alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta"
       },
       {
         "name": "Etsi rauhallinen hetki",
         "text": "Vedä liikkeen ympärillä ja etsi ”tauko”: hypyn lakipiste, hetki ennen hymyä.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+        "image_alt": "Kuvanvalitsin, jossa videon esikatselu, filminauha ja Grab Frame -painike"
       },
       {
         "name": "Tallenna sarja ja vertaa",
         "text": "Tallenna 3–5 ruutua hetken ympäriltä ja zoomaa silmiin, reunoihin tai tekstiin. Poista pehmeät ruudut.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Esikatselu, joka suurentaa tallennetun ruudun"
+        "image_alt": "Paneeli, jossa kaksi poimittua kuvaa ja vientipainike"
       },
       {
         "name": "Vie ilman lisäpakkausta",

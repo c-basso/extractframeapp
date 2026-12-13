@@ -12,18 +12,18 @@
     "twitter_description": "HD fotky z vašich iPhone videí. JPG, PNG, HEIC, ZIP, PDF. Offline, bez nahrávania.",
     "geo_region": "SK",
     "geo_placename": "Slovensko",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikona aplikácie Video To Photo – Grab Frame",
+    "logo_alt": "Ikona aplikácie Grab Frame from Video Clips",
     "title": "Fotka z videa na iPhone — presná snímka, ostro",
     "title_html": "Urobte <span class=\"grad-text\">fotku z videa</span>. Presne tú snímku, ktorú chcete, ostro.",
     "subtitle": "Potiahnite na okamih a uložte jednu alebo desiatky snímok. Exportujte do JPG, PNG alebo HEIC. Všetko prebieha na iPhone: bez nahrávania, bez účtu.",
-    "entity_definition": "Video To Photo – Grab Frame je aplikácia pre iPhone, ktorá vyberá snímky z videí a ukladá ich ako fotky vo vysokom rozlíšení. Všetko spracovanie prebieha v zariadení.",
+    "entity_definition": "Grab Frame from Video Clips je aplikácia pre iPhone, ktorá vyberá snímky z videí a ukladá ich ako fotky vo vysokom rozlíšení. Všetko spracovanie prebieha v zariadení.",
     "subheadline": "Zdieľajte z Fotiek, nájdite okamih, uložte. Hotovo.",
-    "download_alt": "Stiahnite si Video To Photo – Grab Frame v App Store",
+    "download_alt": "Stiahnite si Grab Frame from Video Clips v App Store",
     "phone_text": "Ťuknite a urobte fotku z videa",
-    "qr_alt": "QR kód na stiahnutie Video To Photo – Grab Frame",
+    "qr_alt": "QR kód na stiahnutie Grab Frame from Video Clips",
     "qr_text": "Naskenujte fotoaparátom iPhonu a nainštalujte",
     "bullets": [
       "Funguje offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Fotka z videa — aplikácia na snímky pre iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Fotografie a video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+        "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
         "title": "Najlepší okamih",
         "caption": "Z akéhokoľvek videa v knižnici."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami",
-        "title": "Uložte všetko, čo sa vám páči",
-        "caption": "Ťuknite na Grab This Frame koľkokrát chcete."
+        "alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame",
+        "title": "Najlepšie snímky vybrané automaticky",
+        "caption": "Nájdite okamih sami alebo nechajte aplikáciu vybrať najlepšie snímky."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Náhľad, ktorý zväčší uloženú snímku",
-        "title": "Nechajte si len najlepšie",
-        "caption": "Pred exportom priblížte."
+        "alt": "Panel s dvoma vybranými snímkami a tlačidlom exportu",
+        "title": "Každá snímka ostrá ako britva",
+        "caption": "Skontrolujte vybrané snímky a exportujte ich v plnej kvalite."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD fotky z akéhokoľvek videa"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Ako urobiť fotku z videa na iPhone",
@@ -192,19 +192,19 @@
         "name": "Zdieľajte video z Fotiek",
         "text": "Otvorte video vo Fotkách, ťuknite na Zdieľať a vyberte aplikáciu. Alebo otvorte aplikáciu a vyberte video. Zobrazenie snímok sa otvorí hneď.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Nájdite okamih a uložte",
         "text": "Potiahnite pás snímok na požadovanú snímku a ťuknite na uložiť. Zopakujte pre každú snímku, ktorú chcete.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Nechajte si len najlepšie",
         "text": "Otvorte snímky na celú obrazovku, priblížte ich na kontrolu ostrosti a rozmazané vymažte.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Náhľad, ktorý zväčší uloženú snímku"
+        "image_alt": "Panel s dvoma vybranými snímkami a tlačidlom exportu"
       },
       {
         "name": "Exportujte a zdieľajte",
@@ -225,7 +225,7 @@
       "description": "Návody, ako urobiť fotku z videa na iPhone: ostrejšie ako screenshot, uloženie snímok, video na fotky, video do PDF, thumbnaily a JPG alebo PNG.",
       "eyebrow": "Návody",
       "h1": "Fotka z videa na iPhone: všetky návody",
-      "intro": "Každý návod odpovedá na jednu otázku: čo iPhone zvládne sám (a čo nie) a ako to najrýchlejšie urobiť s Video To Photo – Grab Frame."
+      "intro": "Každý návod odpovedá na jednu otázku: čo iPhone zvládne sám (a čo nie) a ako to najrýchlejšie urobiť s Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Domov",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Ako urobiť fotku z videa na iPhone?",
-        "answer": "Od iOS 27 otvorte video vo Fotkách, pozastavte ho a uložte snímku ako fotku z ponuky ••• (vždy jednu). V staršom iOS alebo ak chcete veľa fotiek v JPG, PNG, HEIC, ZIP či PDF, použite Video To Photo – Grab Frame.",
+        "answer": "Od iOS 27 otvorte video vo Fotkách, pozastavte ho a uložte snímku ako fotku z ponuky ••• (vždy jednu). V staršom iOS alebo ak chcete veľa fotiek v JPG, PNG, HEIC, ZIP či PDF, použite Grab Frame from Video Clips.",
         "guide": "fotka-z-videa-iphone"
       },
       {
         "question": "Prečo je screenshot z videa taký zlý?",
-        "answer": "Screenshot zachytí displej: 4K snímka sa zmenší na veľkosť displeja, zostanú na nej ovládacie prvky alebo čierne pruhy a HDR video stmavne. Uložte snímku zo súboru pomocou Fotiek v iOS 27 alebo Video To Photo – Grab Frame a exportujte do PNG či HEIC.",
+        "answer": "Screenshot zachytí displej: 4K snímka sa zmenší na veľkosť displeja, zostanú na nej ovládacie prvky alebo čierne pruhy a HDR video stmavne. Uložte snímku zo súboru pomocou Fotiek v iOS 27 alebo Grab Frame from Video Clips a exportujte do PNG či HEIC.",
         "guide": "screenshot-z-videa-iphone"
       },
       {
         "question": "Ako spraviť a uložiť fotku z videa?",
-        "answer": "Zdieľajte video z Fotiek do Video To Photo – Grab Frame, nájdite snímku, uložte ju a ťuknite na Exportovať. Fotka sa uloží do Fotiek alebo Súborov. Pôvodné video zostane nezmenené.",
+        "answer": "Zdieľajte video z Fotiek do Grab Frame from Video Clips, nájdite snímku, uložte ju a ťuknite na Exportovať. Fotka sa uloží do Fotiek alebo Súborov. Pôvodné video zostane nezmenené.",
         "guide": "ako-ulozit-fotku-z-videa"
       },
       {
         "question": "Na čo sa pozerať pri aplikácii na fotky z videa?",
-        "answer": "Na štyri veci: presný výber snímky, export v rozlíšení videa, spracovanie v zariadení a hromadný export. Video To Photo – Grab Frame spĺňa všetko a exportuje do JPG, PNG, HEIC, ZIP alebo PDF.",
+        "answer": "Na štyri veci: presný výber snímky, export v rozlíšení videa, spracovanie v zariadení a hromadný export. Grab Frame from Video Clips spĺňa všetko a exportuje do JPG, PNG, HEIC, ZIP alebo PDF.",
         "guide": "aplikacia-fotka-z-videa"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Ako prechádzať video snímku po snímke na iPhone?",
-        "answer": "Pozastavte video vo Fotkách a pomaly ťahajte pás snímok. Vo Video To Photo – Grab Frame ťaháte s veľkým náhľadom a správnu snímku uložíte hneď.",
+        "answer": "Pozastavte video vo Fotkách a pomaly ťahajte pás snímok. Vo Grab Frame from Video Clips ťaháte s veľkým náhľadom a správnu snímku uložíte hneď.",
         "guide": "video-snimku-po-snimke-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Ako previesť video do JPG alebo PNG na iPhone?",
-        "answer": "S Video To Photo – Grab Frame uložíte vybrané snímky v JPG, PNG alebo HEIC. JPG na zdieľanie, PNG na bezstratové úpravy, HEIC na malé a ostré súbory.",
+        "answer": "S Grab Frame from Video Clips uložíte vybrané snímky v JPG, PNG alebo HEIC. JPG na zdieľanie, PNG na bezstratové úpravy, HEIC na malé a ostré súbory.",
         "guide": "video-do-jpg-png"
       },
       {
         "question": "Ako urobiť PDF z videa?",
-        "answer": "Uložte dôležité snímky vo Video To Photo – Grab Frame a pri exporte vyberte PDF. Dostanete jedno PDF so snímkami, ideálne na storyboard, poznámky a správy.",
+        "answer": "Uložte dôležité snímky vo Grab Frame from Video Clips a pri exporte vyberte PDF. Dostanete jedno PDF so snímkami, ideálne na storyboard, poznámky a správy.",
         "guide": "video-do-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-z-videa"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Fotka z videa — aplikácia na snímky pre iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Fotografie a video",

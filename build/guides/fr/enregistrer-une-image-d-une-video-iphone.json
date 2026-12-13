@@ -12,16 +12,16 @@
   "card_title": "Enregistrer un arrêt sur image comme photo",
   "card_summary": "Exportez une image précise dans Photos ou Fichiers sans toucher à la vidéo d'origine.",
   "lead": "Vous savez exactement quelle image vous voulez. Il reste à l'enregistrer comme une photo normale, à côté des autres. Voici comment faire sur iPhone.",
-  "quick_answer": "Sous iOS 27 ou plus récent : ouvrez la vidéo dans Photos, mettez en pause, touchez « ••• » et enregistrez l'image comme photo. Sur un iOS plus ancien, ou pour plusieurs images, du PNG, un ZIP ou un PDF : partagez la vidéo vers Video To Photo – Grab Frame, capturez l'image, touchez Exporter et enregistrez dans Photos ou Fichiers.",
+  "quick_answer": "Sous iOS 27 ou plus récent : ouvrez la vidéo dans Photos, mettez en pause, touchez « ••• » et enregistrez l'image comme photo. Sur un iOS plus ancien, ou pour plusieurs images, du PNG, un ZIP ou un PDF : partagez la vidéo vers Grab Frame from Video Clips, capturez l'image, touchez Exporter et enregistrez dans Photos ou Fichiers.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo",
+    "alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Option 1 : la méthode intégrée d'iOS 27</h2><ol><li>Ouvrez la vidéo dans Photos et mettez en pause sur l'image (faites glisser la barre pour plus de précision).</li><li>Touchez <strong>« ••• »</strong> en haut à droite.</li><li>Choisissez d'enregistrer l'image comme photo (<em>Save Video Frame as Photo</em>).</li></ol><p>L'image est enregistrée à la résolution de la vidéo en HEIF ou JPG (selon le format de l'appareil photo). À savoir : <strong>une image à la fois</strong>, et la photo reprend la <strong>date de la vidéo</strong> — cherchez-la à côté de la vidéo, pas en haut des Récents.</p><h2>Option 2 : plusieurs images, ou iOS 26 et avant</h2><p>Sur les versions plus anciennes, impossible d'exporter une image nativement : il reste la capture d'écran, qui enregistre l'écran et non l'image (voir <a href=\"/fr/guides/capture-ecran-video-iphone-sans-perte/\">pourquoi la capture perd en qualité</a>). Et même sous iOS 27, une app est plus rapide pour une série, du PNG, un ZIP ou un PDF.</p>",
   "steps": {
-    "heading": "Enregistrer une image de vidéo avec Video To Photo – Grab Frame",
+    "heading": "Enregistrer une image de vidéo avec Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Ouvrez la vidéo, touchez Partager et choisissez l'app. Elle s'ouvre directement en mode capture.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo"
+        "image_alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo"
       },
       {
         "name": "Trouvez l'image et capturez-la",
         "text": "Faites glisser la bande jusqu'au moment exact et touchez le bouton de capture. Le compteur indique combien d'images vous avez.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Bouton de capture d'image et bandeau de quatre images enregistrées"
+        "image_alt": "Sélecteur d'image avec aperçu de la vidéo, pellicule et bouton Grab Frame"
       },
       {
         "name": "Choisissez le format",

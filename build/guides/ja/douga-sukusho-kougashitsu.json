@@ -12,11 +12,11 @@
   "card_title": "動画のスクショ画質が落ちる理由と対策",
   "card_summary": "動画のスクショがぼやける理由と、スクショ以外でシャープな原寸のコマを保存する方法。",
   "lead": "一時停止して、サイドボタンと音量アップ、トリミング……それでも動画よりきれいに見えない。気のせいではありません。スクショは画面を撮るもので、動画そのものではないからです。",
-  "quick_answer": "スクショは画面より高画質にはなりません。iOS 27以降なら「写真」で一時停止し、「•••」からフレームを写真として保存。古いiOSや複数枚・PNGが必要ならVideo To Photo – Grab Frameで動画を開いて書き出します。どちらも再生ボタンや黒帯のない本物のコマです。",
+  "quick_answer": "スクショは画面より高画質にはなりません。iOS 27以降なら「写真」で一時停止し、「•••」からフレームを写真として保存。古いiOSや複数枚・PNGが必要ならGrab Frame from Video Clipsで動画を開いて書き出します。どちらも再生ボタンや黒帯のない本物のコマです。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>iPhoneで動画をスクショする方法（いつものやり方）</h2><ol><li>「写真」で動画を再生して一時停止。</li><li>画面をタップして再生ボタンなどを隠す。</li><li><strong>サイドボタン</strong>と<strong>音量アップ</strong>を同時に押す（ホームボタン付きの機種はホーム＋サイド）。</li><li>サムネイルを開いて黒帯をトリミングし、「完了」。</li></ol><h2>スクショの画質が落ちる理由</h2><ul><li><strong>動画ではなく画面の解像度。</strong>横向き4K動画（3840×2160）を縦画面で見ると細い帯にしかならず、トリミング後は本来の解像度のごく一部しか残りません。</li><li><strong>狙ったコマで止めにくい。</strong>指での一時停止は不正確で、まばたきやブレのコマになりがちです。</li><li><strong>余計なものと再圧縮。</strong>再生ボタン、字幕、シークバー、さらにトリミング時の再保存。</li></ul><blockquote><p>解決策は「うまいスクショ」ではなく、「スクショをしない」ことです。</p></blockquote><h2>方法1：iOS 27の「写真」</h2><p>「写真」で動画を開いて狙ったところで一時停止し、<strong>「•••」</strong>をタップしてフレームを写真として保存（<em>Save Video Frame as Photo</em>）を選びます。動画と同じ解像度のHEIFかJPGで、1枚ずつ、元動画の日付で保存されます。</p><h2>方法2：アプリを使う（どのiOSでも、複数枚OK）</h2><p>iOS 26以前、または複数枚・PNG・ZIP・PDFが欲しいときは、フレーム切り出しアプリが動画ファイルから直接コマを読み取り、まとめて書き出します。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "アプリで動画を開く",
-        "text": "「写真」の共有ボタンからアプリを選ぶか、Video To Photo – Grab Frameを開いて動画を選択します。",
+        "text": "「写真」の共有ボタンからアプリを選ぶか、Grab Frame from Video Clipsを開いて動画を選択します。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "狙ったコマで止める",
         "text": "フレームの帯をゆっくりなぞり、大きなプレビューに瞬間が出たら止めます。一時停止と格闘する必要はありません。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "コマを保存",
         "text": "トレイに追加されます。前後のコマも保存してプレビューで見比べましょう。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "PNGかHEICで書き出す",
@@ -62,7 +62,7 @@
     },
     {
       "question": "スクショ以外でiPhoneの動画から写真を保存できる？",
-      "answer": "できます。iOS 27以降は「写真」の「•••」メニューから。どのバージョンでも、Video To Photo – Grab Frameなら動画ファイルから直接コマを切り出せます。"
+      "answer": "できます。iOS 27以降は「写真」の「•••」メニューから。どのバージョンでも、Grab Frame from Video Clipsなら動画ファイルから直接コマを切り出せます。"
     },
     {
       "question": "画質をいちばん保てる形式は？",

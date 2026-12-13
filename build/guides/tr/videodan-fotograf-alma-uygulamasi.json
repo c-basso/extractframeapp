@@ -12,11 +12,11 @@
   "card_title": "Videodan fotoğraf alma uygulaması seçimi",
   "card_summary": "İyi bir kare uygulamasının altı ölçütü ve 2 dakikalık kontrol listesi.",
   "lead": "App Store'da \"videodan fotoğraf\" diye ara, birbirine benzeyen uzun bir liste çıkar. Temel aynı; fark ayrıntılarda. Kareyi ne kadar hassas seçtiğin, görüntünün ne kadar büyük olduğu ve videonun internete gidip gitmediği.",
-  "quick_answer": "İyi bir uygulama tam kareyi seçmeni sağlar, ekrandan değil video dosyasından kaydeder, cihazda çalışır, birden fazla kareyi aynı anda kaydeder ve birkaç formatta dışa aktarır. Video To Photo – Grab Frame bunların hepsini yapar; ayrıca ZIP ve PDF dışa aktarma ve sonra dönebileceğin projeler sunar.",
+  "quick_answer": "İyi bir uygulama tam kareyi seçmeni sağlar, ekrandan değil video dosyasından kaydeder, cihazda çalışır, birden fazla kareyi aynı anda kaydeder ve birkaç formatta dışa aktarır. Grab Frame from Video Clips bunların hepsini yapar; ayrıca ZIP ve PDF dışa aktarma ve sonra dönebileceğin projeler sunar.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>iOS 27 varken uygulamaya gerek var mı?</h2><p>iOS 27'den itibaren Fotoğraflar duraklatılmış tek bir kareyi kaydediyor. Eski iOS'ta ya da çok sayıda kare, PNG ve ZIP/PDF için uygulama daha pratik.</p><h2>İyi bir uygulamanın altı ölçütü</h2><ol><li><strong>Hassas kare seçimi.</strong> Tam ana denk gelen bir kare şeridi veya kaydırıcı.</li><li><strong>Gerçek dışa aktarma.</strong> Ekrandan değil dosyadan. Yatay 4K bir videoyla dene ve boyutlara bak.</li><li><strong>Cihazda işleme.</strong> Aile videolarının sunucuda işi yok. App Store'daki gizlilik etiketine bak ve uçak modunda dene.</li><li><strong>Toplu mod.</strong> Storyboard, spor ve eğitim videoları çok kare ister.</li><li><strong>Formatlar ve dışa aktarma.</strong> JPG, PNG ve HEIC yeterli. ZIP ve PDF nadir ama çok kullanışlı.</li><li><strong>Net fiyat.</strong> Ne ücretsiz, abonelik var mı, tek seferlik satın alınabiliyor mu.</li></ol>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Gerçek bir video aç",
-        "text": "Hareketli yatay bir video seç ve Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş. Kare ekranı açılır.",
+        "text": "Hareketli yatay bir video seç ve Fotoğraflar'dan Grab Frame from Video Clips ile paylaş. Kare ekranı açılır.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Tek bir kareyi hedefle",
         "text": "Bir göz kırpma veya havadaki bir top bul. Şerit ve büyük önizleme işi kolaylaştırır. Kaydet'e dokun.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "Birkaç kare kaydet ve karşılaştır",
         "text": "Dört beş kare kaydet ve yakınlaştır. Dışa aktarmadan önce kötü kareleri silebilmelisin.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "Dışa aktar ve dosyayı kontrol et",
@@ -54,15 +54,15 @@
       }
     ]
   },
-  "body_html": "<h2>Video To Photo – Grab Frame neler sunar</h2><table><thead><tr><th>Özellik</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Fotoğraflar'da Paylaş'tan başlatma</td><td>Evet, doğrudan kare ekranına</td></tr><tr><td>Kaynak</td><td>Video dosyası</td></tr><tr><td>Toplu mod</td><td>Tek oturumda çok kare</td></tr><tr><td>Formatlar</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Dışa aktarma</td><td>Dosyalar, ZIP, PDF</td></tr><tr><td>Projeler</td><td>Kaydet ve sonra devam et</td></tr><tr><td>Gizlilik</td><td>%100 cihazda, hesap yok</td></tr><tr><td>Fiyat</td><td>Ücretsiz indirme. Pro uygulama içi satın almayla (ücretsiz deneme, yıllık, tek seferlik)</td></tr></tbody></table><h2>Uygulamaya ne zaman gerek yok</h2><p>iOS 27'de tek bir fotoğraf mı? Fotoğraflar yeter (duraklat → ••• → kareyi fotoğraf olarak kaydet). Eski iOS'ta hızlı bir not mu? Ekran görüntüsü yeter.</p>",
+  "body_html": "<h2>Grab Frame from Video Clips neler sunar</h2><table><thead><tr><th>Özellik</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Fotoğraflar'da Paylaş'tan başlatma</td><td>Evet, doğrudan kare ekranına</td></tr><tr><td>Kaynak</td><td>Video dosyası</td></tr><tr><td>Toplu mod</td><td>Tek oturumda çok kare</td></tr><tr><td>Formatlar</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Dışa aktarma</td><td>Dosyalar, ZIP, PDF</td></tr><tr><td>Projeler</td><td>Kaydet ve sonra devam et</td></tr><tr><td>Gizlilik</td><td>%100 cihazda, hesap yok</td></tr><tr><td>Fiyat</td><td>Ücretsiz indirme. Pro uygulama içi satın almayla (ücretsiz deneme, yıllık, tek seferlik)</td></tr></tbody></table><h2>Uygulamaya ne zaman gerek yok</h2><p>iOS 27'de tek bir fotoğraf mı? Fotoğraflar yeter (duraklat → ••• → kareyi fotoğraf olarak kaydet). Eski iOS'ta hızlı bir not mu? Ekran görüntüsü yeter.</p>",
   "faq": [
     {
       "question": "Ücretsiz bir videodan fotoğraf alma uygulaması var mı?",
-      "answer": "Video To Photo – Grab Frame ücretsiz indirilir. Bazı özellikler Pro'dur ve uygulama içi satın almayla gelir (ücretsiz deneme, yıllık plan veya tek seferlik satın alma). Güncel fiyatlar App Store'da."
+      "answer": "Grab Frame from Video Clips ücretsiz indirilir. Bazı özellikler Pro'dur ve uygulama içi satın almayla gelir (ücretsiz deneme, yıllık plan veya tek seferlik satın alma). Güncel fiyatlar App Store'da."
     },
     {
       "question": "Bu uygulamalar videomu yükler mi?",
-      "answer": "Çevrimiçi araçlar yükler. Video To Photo – Grab Frame her şeyi iPhone'da işler ve çevrimdışı çalışır."
+      "answer": "Çevrimiçi araçlar yükler. Grab Frame from Video Clips her şeyi iPhone'da işler ve çevrimdışı çalışır."
     },
     {
       "question": "4K ve ağır çekim videolarla çalışır mı?",

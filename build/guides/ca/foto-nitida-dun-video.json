@@ -12,11 +12,11 @@
   "card_title": "Foto nítida d’un vídeo: per què surt borrosa",
   "card_summary": "Causes i solucions de les fotos borroses, fosques i de baixa resolució.",
   "lead": "Una foto treta d’un vídeo sovint és més suau que una foto normal. Té una raó: el vídeo està pensat per al moviment continu, no per a fotogrames sols. Amb uns quants ajustos i el fotograma bo, el resultat pot ser molt més nítid.",
-  "quick_answer": "Tria el fotograma amb menys moviment, desa’l des del fitxer del vídeo (no amb una captura) i grava en 4K a 60 fps amb bona llum. Si la foto surt fosca o esvaïda, la causa és el vídeo HDR. Video To Photo – Grab Frame desa el fotograma des del fitxer a resolució completa.",
+  "quick_answer": "Tria el fotograma amb menys moviment, desa’l des del fitxer del vídeo (no amb una captura) i grava en 4K a 60 fps amb bona llum. Si la foto surt fosca o esvaïda, la causa és el vídeo HDR. Grab Frame from Video Clips desa el fotograma des del fitxer a resolució completa.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Per què la foto surt borrosa?</h2><table><thead><tr><th>Causa</th><th>Símptoma</th><th>Solució</th></tr></thead><tbody><tr><td>Moviment</td><td>Mà o pilota borrosa</td><td>Fotograma veí, més llum, 60 fps</td></tr><tr><td>Captura</td><td>Resolució de pantalla, controls</td><td>Desar des del fitxer</td></tr><tr><td>Compressió</td><td>Zones quadriculades</td><td>Vídeo original, no el de WhatsApp o Telegram</td></tr><tr><td>Vídeo HDR</td><td>Foto fosca o esvaïda</td><td>Mira més avall</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo original",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame. Fes servir el fitxer original.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips. Fes servir el fitxer original.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Troba el fotograma més nítid",
         "text": "Avança fotograma a fotograma al voltant del moment. L’anterior o el següent sovint és molt més nítid.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Compara ampliant",

@@ -12,16 +12,16 @@
   "card_title": "Lưu khung hình video thành ảnh",
   "card_summary": "Xuất đúng khung hình vào Ảnh hoặc Tệp mà không sửa video gốc.",
   "lead": "Bạn biết chính xác mình muốn khung hình nào. Bạn chỉ muốn có nó như một bức ảnh bình thường, cạnh những ảnh khác. Đây là cách làm trên iPhone.",
-  "quick_answer": "iOS 27 trở lên: mở video trong Ảnh, tạm dừng rồi lưu khung hình qua •••. iOS cũ hơn hoặc cần nhiều khung hình, PNG, ZIP hay PDF: chia sẻ video sang Video To Photo – Grab Frame, lưu khung hình rồi xuất vào Ảnh hoặc Tệp.",
+  "quick_answer": "iOS 27 trở lên: mở video trong Ảnh, tạm dừng rồi lưu khung hình qua •••. iOS cũ hơn hoặc cần nhiều khung hình, PNG, ZIP hay PDF: chia sẻ video sang Grab Frame from Video Clips, lưu khung hình rồi xuất vào Ảnh hoặc Tệp.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video",
+    "alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cách 1: tính năng có sẵn của iOS 27</h2><ol><li>Mở video trong Ảnh và tạm dừng ở khung hình bạn muốn (kéo dải khung hình để chọn thật chính xác).</li><li>Chạm <strong>•••</strong> ở góc trên bên phải.</li><li>Chọn lưu khung hình thành ảnh (<em>Save Video Frame as Photo</em>).</li></ol><p>Bạn nhận một ảnh với độ phân giải video, dạng HEIF hoặc JPG (tùy cài đặt camera). Lưu ý: <strong>mỗi lần một khung hình</strong>, và ảnh mang <strong>ngày của video</strong>. Hãy tìm cạnh video, không phải ở đầu mục Gần đây.</p><h2>Cách 2: nhiều khung hình hoặc iOS 26 trở xuống</h2><p>Phiên bản cũ không có tính năng có sẵn, chỉ có chụp màn hình (<a href=\"/vi/guides/chup-man-hinh-video-iphone/\">vì sao bị mất chất lượng</a>). Ngay cả trên iOS 27, ứng dụng vẫn nhanh hơn khi bạn cần một loạt khung hình, PNG hoặc ZIP/PDF.</p>",
   "steps": {
-    "heading": "Cách lưu khung hình bằng Video To Photo – Grab Frame",
+    "heading": "Cách lưu khung hình bằng Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Mở video, chạm Chia sẻ rồi chọn ứng dụng. Màn hình khung hình mở ngay.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video"
+        "image_alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video"
       },
       {
         "name": "Tìm khung hình và lưu",
         "text": "Kéo đến khoảnh khắc rồi chạm lưu. Bộ đếm cho biết bạn có bao nhiêu khung hình.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu"
+        "image_alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame"
       },
       {
         "name": "Chọn định dạng",

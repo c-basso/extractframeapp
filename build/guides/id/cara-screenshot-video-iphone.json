@@ -12,11 +12,11 @@
   "card_title": "Screenshot video tanpa turun kualitas",
   "card_summary": "Kenapa screenshot lebih buruk dari frame asli dan cara menghindarinya.",
   "lead": "Cara tercepat menyimpan momen dari video adalah screenshot: tombol samping dan volume naik bersamaan. Tapi hasilnya sering mengecewakan. Ini alasannya, dan apa yang sebaiknya dilakukan.",
-  "quick_answer": "Screenshot menyimpan layar, bukan video: resolusi turun, kontrol ikut terekam, dan video HDR jadi gelap. Untuk kualitas penuh, simpan frame dari file: di iOS 27 lewat app Foto (••• → simpan frame), atau di Video To Photo – Grab Frame dalam PNG atau HEIC.",
+  "quick_answer": "Screenshot menyimpan layar, bukan video: resolusi turun, kontrol ikut terekam, dan video HDR jadi gelap. Untuk kualitas penuh, simpan frame dari file: di iOS 27 lewat app Foto (••• → simpan frame), atau di Grab Frame from Video Clips dalam PNG atau HEIC.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Screenshot atau frame asli?</h2><table><thead><tr><th></th><th>Screenshot</th><th>Frame dari file</th></tr></thead><tbody><tr><td>Resolusi</td><td>Layar</td><td>Video (hingga 4K)</td></tr><tr><td>Kontrol, bingkai</td><td>Sering</td><td>Tidak pernah</td></tr><tr><td>Momen tepat</td><td>Sulit</td><td>Frame demi frame</td></tr><tr><td>Video HDR</td><td>Gelap atau pudar</td><td>Konversi benar</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Bagikan video",
-        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Berhenti di frame",
         "text": "Geser strip frame. Pratinjau besar menampilkan persis apa yang akan disimpan.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Simpan",

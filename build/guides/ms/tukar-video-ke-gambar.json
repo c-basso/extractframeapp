@@ -12,11 +12,11 @@
   "card_title": "Cara tukar video ke gambar",
   "card_summary": "Banyak bingkai serentak, hanya yang anda perlukan.",
   "lead": "Kadangkala satu gambar tidak cukup: seluruh lompatan, setiap langkah resipi, semua babak untuk papan cerita. Menukar seluruh video kepada ratusan gambar hanya menyusahkan. Lebih baik pilih yang anda perlukan sahaja.",
-  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, simpan seberapa banyak bingkai yang anda mahu dan eksport serentak: sebagai fail, ZIP atau PDF. Apl Foto di iOS 27 hanya menyimpan satu bingkai pada satu masa.",
+  "quick_answer": "Buka video dalam Grab Frame from Video Clips, simpan seberapa banyak bingkai yang anda mahu dan eksport serentak: sebagai fail, ZIP atau PDF. Apl Foto di iOS 27 hanya menyimpan satu bingkai pada satu masa.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cara mendapatkan banyak gambar</h2><table><thead><tr><th>Cara</th><th>Kelebihan</th><th>Kekurangan</th></tr></thead><tbody><tr><td>Screenshot berulang</td><td>Tanpa apl</td><td>Lambat, resolusi rendah</td></tr><tr><td>Foto (iOS 27)</td><td>Terbina dalam</td><td>Satu bingkai pada satu masa</td></tr><tr><td>ffmpeg di komputer</td><td>Semua bingkai</td><td>Ribuan gambar, perlu komputer</td></tr><tr><td>Grab Frame</td><td>Hanya yang dipilih, eksport pukal</td><td>Sesetengah ciri Pro</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Simpan bingkai mengikut urutan",
         "text": "Seret ke setiap detik dan ketik simpan. Bingkai terkumpul dalam dulang.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Semak dan kemaskan",

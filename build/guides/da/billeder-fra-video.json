@@ -12,11 +12,11 @@
   "card_title": "Flere billeder fra en video",
   "card_summary": "En serie billeder fra én video, eksporteret som billeder, ZIP eller PDF.",
   "lead": "Storyboard, sportsserie, før og efter, reaktionssamling: nogle gange er ét billede ikke nok. Sådan får du så mange billeder ud af en video, som du vil, kun med din iPhone.",
-  "quick_answer": "Åbn videoen i Video To Photo – Grab Frame, og tryk på gem ved hvert øjeblik, du vil have. Tjek billederne, slet de dårlige, og eksportér det hele på én gang som separate JPG-, PNG- eller HEIC-filer, som ZIP eller som PDF.",
+  "quick_answer": "Åbn videoen i Grab Frame from Video Clips, og tryk på gem ved hvert øjeblik, du vil have. Tjek billederne, slet de dårlige, og eksportér det hele på én gang som separate JPG-, PNG- eller HEIC-filer, som ZIP eller som PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Alle billeder, eller kun de gode?</h2><p>En video på 30 sekunder i 30 fps har 900 billeder. Eksporterer du dem alle, som med ffmpeg eller VLC på computeren, får du hundredvis af næsten ens filer. På telefonen er det som regel hurtigere <strong>kun at vælge de billeder, du skal bruge</strong>.</p><table><thead><tr><th>Formål</th><th>Fremgangsmåde</th></tr></thead><tbody><tr><td>Storyboard, trin-for-trin-vejledning</td><td>Ét billede pr. scene eller trin</td></tr><tr><td>Sport, bevægelsesanalyse</td><td>Billeder med jævne mellemrum</td></tr><tr><td>Find det bedste foto</td><td>Det skarpeste af 3–5 nabobilleder</td></tr><tr><td>Alle billeder til animation eller analyse</td><td>Program på computeren (ffmpeg)</td></tr></tbody></table><p>Den indbyggede funktion i iOS 27 gemmer ét billede ad gangen og passer derfor ikke til serier.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Åbn videoen",
-        "text": "Del den fra Fotos til appen, eller vælg den i Video To Photo – Grab Frame.",
+        "text": "Del den fra Fotos til appen, eller vælg den i Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Gem hvert øjeblik",
         "text": "Træk i båndet, og tryk på gem ved hvert øjeblik. Tælleren holder styr på antallet.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Tjek billederne",
         "text": "Åbn dem i fuld skærm, tjek skarpheden, og slet dubletter eller slørede billeder.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Forhåndsvisning, der forstørrer et gemt billede"
+        "image_alt": "Panel med to gemte billeder og en eksportknap"
       },
       {
         "name": "Eksportér det hele",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Kan jeg eksportere alle billeder automatisk?",
-      "answer": "Video To Photo – Grab Frame er lavet til at vælge billeder. Har du virkelig brug for hvert billede til animation eller analyse, er et computerprogram som ffmpeg bedre."
+      "answer": "Grab Frame from Video Clips er lavet til at vælge billeder. Har du virkelig brug for hvert billede til animation eller analyse, er et computerprogram som ffmpeg bedre."
     },
     {
       "question": "Hvordan sender jeg mange billeder på én gang?",

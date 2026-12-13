@@ -12,11 +12,11 @@
   "card_title": "Convertir los fotogramas de un video a PDF",
   "card_summary": "Los momentos clave de un video en un solo PDF limpio: storyboards, clases y revisiones.",
   "lead": "Un PDF con los fotogramas clave es la forma más rápida de enseñar lo que pasa en un video a alguien que no lo va a ver: un cliente que revisa un montaje, un alumno que repasa una clase o un equipo que aprueba un storyboard.",
-  "quick_answer": "Abre el video en Video To Photo – Grab Frame, captura cada momento clave, toca Exportar, elige un formato de imagen y PDF como formato de guardado. Obtienes un PDF con esos fotogramas, listo para AirDrop, WhatsApp, correo o Archivos.",
+  "quick_answer": "Abre el video en Grab Frame from Video Clips, captura cada momento clave, toca Exportar, elige un formato de imagen y PDF como formato de guardado. Obtienes un PDF con esos fotogramas, listo para AirDrop, WhatsApp, correo o Archivos.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+    "alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Qué significa «video a PDF»</h2><p>Un PDF no reproduce video, así que convertir un video a PDF significa guardar <strong>fotogramas</strong> y reunirlos en un documento. Lo importante es elegir <em>cuáles</em>: un PDF de 900 fotogramas iguales no sirve; uno con los 12 momentos clave vale oro.</p><h2>Para qué sirve</h2><ul><li><strong>Storyboards y listas de planos</strong>: un fotograma por escena para planificar o presentar.</li><li><strong>Apuntes de clases</strong>: diapositivas y pizarra de una clase grabada.</li><li><strong>Revisiones con clientes</strong>: comentar un PDF es más fácil que buscar en un video.</li><li><strong>Análisis deportivo</strong>: fases clave de un movimiento en orden.</li><li><strong>Manuales</strong>: una grabación de pantalla convertida en pasos.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Abre el video",
-        "text": "Compártelo desde Fotos con Video To Photo – Grab Frame o elígelo dentro de la app.",
+        "text": "Compártelo desde Fotos con Grab Frame from Video Clips o elígelo dentro de la app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+        "image_alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video"
       },
       {
         "name": "Captura los momentos clave",
         "text": "Recorre el video y pulsa capturar en cada escena, diapositiva o paso que quieras en el documento.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+        "image_alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame"
       },
       {
         "name": "Elige PDF al exportar",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "¿Puedo convertir un video a PDF sin subirlo a internet?",
-      "answer": "Sí. Video To Photo – Grab Frame crea el PDF en el iPhone a partir de los fotogramas capturados; el video no sale del dispositivo."
+      "answer": "Sí. Grab Frame from Video Clips crea el PDF en el iPhone a partir de los fotogramas capturados; el video no sale del dispositivo."
     },
     {
       "question": "¿En qué orden aparecen los fotogramas en el PDF?",

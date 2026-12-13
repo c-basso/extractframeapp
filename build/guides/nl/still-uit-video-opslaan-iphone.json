@@ -12,16 +12,16 @@
   "card_title": "Een still uit een video opslaan",
   "card_summary": "Het juiste frame naar Foto's of Bestanden exporteren, zonder de originele video aan te passen.",
   "lead": "Je weet precies welk frame je wilt. Nu wil je het gewoon als foto bewaren, tussen je andere foto's. Zo doe je dat op iPhone.",
-  "quick_answer": "iOS 27 of later: open de video in Foto's, pauzeer en bewaar het frame via •••. Oudere iOS, of meerdere frames, PNG, ZIP of PDF: deel de video met Video To Photo – Grab Frame, bewaar de frames en exporteer naar Foto's of Bestanden.",
+  "quick_answer": "iOS 27 of later: open de video in Foto's, pauzeer en bewaar het frame via •••. Oudere iOS, of meerdere frames, PNG, ZIP of PDF: deel de video met Grab Frame from Video Clips, bewaar de frames en exporteer naar Foto's of Bestanden.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Methode 1: de ingebouwde functie van iOS 27</h2><ol><li>Open de video in Foto's en pauzeer op het frame dat je wilt (schuif over de strook voor precisie).</li><li>Tik rechtsboven op <strong>•••</strong>.</li><li>Kies de optie om het frame als foto te bewaren (<em>Save Video Frame as Photo</em>).</li></ol><p>Je krijgt een foto in de resolutie van de video, als HEIF of JPG (afhankelijk van je camera-instellingen). Let op: het is <strong>één frame per keer</strong> en de foto krijgt de <strong>datum van de video</strong>. Zoek hem dus naast de video, niet bovenaan Recent.</p><h2>Methode 2: meerdere frames, of iOS 26 en ouder</h2><p>Oudere versies hebben geen ingebouwde functie, alleen een screenshot van het scherm (<a href=\"/nl/guides/screenshot-video-iphone-zonder-kwaliteitsverlies/\">waarom die kwaliteit verliest</a>). Ook op iOS 27 is een app sneller als je een reeks frames, PNG of ZIP/PDF wilt.</p>",
   "steps": {
-    "heading": "Een still opslaan met Video To Photo – Grab Frame",
+    "heading": "Een still opslaan met Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Open de video, tik op Deel en kies de app. Het frame-scherm opent direct.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Zoek het frame en bewaar",
         "text": "Schuif naar het moment en tik op bewaren. De teller laat zien hoeveel frames je hebt.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Kies het formaat",

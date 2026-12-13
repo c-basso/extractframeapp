@@ -12,11 +12,11 @@
   "card_title": "Billeder fra video til JPG, PNG eller HEIC",
   "card_summary": "Det rigtige format til dine billeder, og eksport uden online-konverter.",
   "lead": "Online-konvertere til „video til JPG“ vil have dig til at uploade hele filen, vente og downloade en bunke billeder. På iPhone klarer du det på enheden, kun med de billeder, du vil have, og i det format, der passer.",
-  "quick_answer": "Åbn videoen i Video To Photo – Grab Frame, gem de ønskede billeder, tryk på Eksportér, og vælg JPEG, PNG eller HEIC. JPG til deling, PNG til tabsfri redigering, HEIC til små og skarpe filer. Konverteringen sker på din iPhone, uden upload.",
+  "quick_answer": "Åbn videoen i Grab Frame from Video Clips, gem de ønskede billeder, tryk på Eksportér, og vælg JPEG, PNG eller HEIC. JPG til deling, PNG til tabsfri redigering, HEIC til små og skarpe filer. Konverteringen sker på din iPhone, uden upload.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG og HEIC: forskellen</h2><table><thead><tr><th>Format</th><th>Kvalitet</th><th>Størrelse</th><th>Bedst til</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Meget god (med tab)</td><td>Lille</td><td>Messenger, sociale medier, mail, web. Åbner overalt</td></tr><tr><td><strong>PNG</strong></td><td>Tabsfri</td><td>Størst</td><td>Redigering, thumbnails med tekst, collager</td></tr><tr><td><strong>HEIC</strong></td><td>Fremragende</td><td>Mindst ved samme kvalitet</td><td>Apples fotobibliotek, iPhone og Mac</td></tr></tbody></table><p>I tvivl? <strong>JPG</strong> til deling, <strong>PNG</strong> til redigering.</p><h2>Hvorfor ikke en online-konverter?</h2><ul><li>Du skal uploade hele videoen: langsomt på mobildata og ikke godt for private videoer.</li><li>Mange sider klipper med faste intervaller: hundredvis af billeder, men måske ikke dit øjeblik.</li><li>Gratis versioner har ofte en grænse eller et vandmærke.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åbn videoen",
-        "text": "Del den fra Fotos til Video To Photo – Grab Frame, eller vælg den i appen.",
+        "text": "Del den fra Fotos til Grab Frame from Video Clips, eller vælg den i appen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Gem billederne",
         "text": "Tryk på gem ved hvert øjeblik. Kun de valgte billeder konverteres.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Vælg JPEG, PNG eller HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kan jeg lave en video om til JPG gratis på iPhone?",
-      "answer": "Video To Photo – Grab Frame er gratis at hente; Pro-funktioner er køb i appen. Billederne konverteres på din iPhone, og videoen uploades ikke."
+      "answer": "Grab Frame from Video Clips er gratis at hente; Pro-funktioner er køb i appen. Billederne konverteres på din iPhone, og videoen uploades ikke."
     },
     {
       "question": "Kan jeg gemme et billede fra en video som PNG?",

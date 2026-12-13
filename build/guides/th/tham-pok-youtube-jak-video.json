@@ -12,11 +12,11 @@
   "card_title": "ทำปกหรือ thumbnail จากวิดีโอ",
   "card_summary": "หาเฟรมที่เรียกคลิก บันทึกให้คม แล้วใช้เป็นปก YouTube, TikTok หรือ Reels",
   "lead": "ปกที่ดีที่สุดมักอยู่ในวิดีโอของคุณแล้ว สีหน้าจริง จังหวะจริง เคล็ดลับคือหาเฟรมนั้นแล้วดึงออกมาให้คมพอจะใส่ตัวหนังสือ ครอป และผ่านการบีบอัดได้",
-  "quick_answer": "เปิดวิดีโอใน Video To Photo – Grab Frame บันทึก 2–3 จังหวะที่คมและมีอารมณ์ แล้วส่งออกอันที่ดีที่สุดเป็น PNG ใส่ตัวหนังสือตัวใหญ่ในแอปแต่งรูปที่ชอบ (YouTube 1280×720, Shorts, TikTok และ Reels 9:16) แล้วอัปโหลดเป็นปก",
+  "quick_answer": "เปิดวิดีโอใน Grab Frame from Video Clips บันทึก 2–3 จังหวะที่คมและมีอารมณ์ แล้วส่งออกอันที่ดีที่สุดเป็น PNG ใส่ตัวหนังสือตัวใหญ่ในแอปแต่งรูปที่ชอบ (YouTube 1280×720, Shorts, TikTok และ Reels 9:16) แล้วอัปโหลดเป็นปก",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ",
+    "alt": "Grab Frame from Video Clips: จังหวะที่ดีที่สุดจากทุกวิดีโอ",
     "hide_in_article": true
   },
   "intro_html": "<h2>เฟรมแบบไหนเหมาะทำปก</h2><ul><li><strong>ใบหน้าหรือวัตถุชัดเจน</strong>: ใกล้ คม และถ้าได้ให้มองกล้อง</li><li><strong>อารมณ์</strong>: ตกใจ ยิ้ม หรือจดจ่อ ได้ผลกว่าหน้านิ่ง</li><li><strong>พื้นที่ใส่ตัวหนังสือ</strong>: ส่วนที่โล่งพอใส่ไม่กี่คำ</li><li><strong>ความคม</strong>: ปกมีขนาดเล็ก เบลอนิดเดียวก็เห็น</li></ul><h2>ขนาดปก</h2><table><thead><tr><th>แพลตฟอร์ม</th><th>สัดส่วน</th><th>ขนาด</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>กริด Instagram</td><td>ครอปเป็น 1:1 / 4:5</td><td>วางวัตถุไว้ตรงกลาง</td></tr></tbody></table><p>เฟรมจากวิดีโอ 1080p หรือ 4K ใหญ่กว่านี้อยู่แล้ว สิ่งสำคัญคือดึงจากไฟล์ ไม่ใช่แคปหน้าจอ</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "เปิดวิดีโอที่ตัดเสร็จแล้ว",
-        "text": "แชร์จากรูปภาพไปที่ Video To Photo – Grab Frame หรือเลือกในแอป",
+        "text": "แชร์จากรูปภาพไปที่ Grab Frame from Video Clips หรือเลือกในแอป",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: จังหวะที่ดีที่สุดจากทุกวิดีโอ"
+        "image_alt": "Grab Frame from Video Clips: จังหวะที่ดีที่สุดจากทุกวิดีโอ"
       },
       {
         "name": "บันทึกตัวเลือก 3 เฟรม",
         "text": "หาจังหวะที่เด่นที่สุดแล้วบันทึก สีหน้าเปลี่ยนเร็ว บันทึกเฟรมข้าง ๆ ไว้ด้วย",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ปุ่มบันทึกเฟรมและถาดที่มี 4 เฟรมที่บันทึกแล้ว"
+        "image_alt": "หน้าจอเลือกเฟรม มีตัวอย่างวิดีโอ แถบเฟรม และปุ่ม Grab Frame"
       },
       {
         "name": "เลือกอันที่คมที่สุด",
         "text": "ซูมดูใบหน้าในหน้าตัวอย่าง แล้วลบเฟรมที่เบลอหรือหลับตา",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "หน้าตัวอย่างที่ขยายเฟรมที่บันทึกไว้"
+        "image_alt": "แผงแสดงเฟรมที่เลือกไว้สองภาพและปุ่มส่งออก"
       },
       {
         "name": "ส่งออก PNG แล้วใส่ตัวหนังสือ",

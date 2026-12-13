@@ -12,11 +12,11 @@
   "card_title": "Ver un video fotograma a fotograma en iPhone",
   "card_summary": "Encuentra el momento exacto en un video y guárdalo como foto.",
   "lead": "Revisar un swing, una llegada, un truco o un parpadeo no se consigue con pausa y play. Hay que recorrer el video casi fotograma a fotograma. Así se hace en iPhone, y así guardas el fotograma que encuentres.",
-  "quick_answer": "En Fotos, pausa el video y desliza despacio por la tira de fotogramas; en iOS 27+ puedes guardar el fotograma con «•••». Para reunir varios momentos en una pasada, abre el video en Video To Photo – Grab Frame, desliza por la tira mirando la vista previa grande y captura cada momento.",
+  "quick_answer": "En Fotos, pausa el video y desliza despacio por la tira de fotogramas; en iOS 27+ puedes guardar el fotograma con «•••». Para reunir varios momentos en una pasada, abre el video en Grab Frame from Video Clips, desliza por la tira mirando la vista previa grande y captura cada momento.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+    "alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Fotograma a fotograma en Fotos</h2><ol><li>Abre el video y páusalo.</li><li>Toca la tira de fotogramas de abajo y desliza despacio a izquierda o derecha.</li><li>Mantén el dedo sobre la tira un momento para ampliarla y tener más precisión.</li></ol><p>Cuando encuentres el momento en iOS 27 o posterior, toca <strong>«•••»</strong> y guarda el fotograma como foto. En iOS antiguos solo queda la <a href=\"/es/guides/captura-de-video-iphone-sin-perder-calidad/\">captura, que pierde calidad</a>, y con una app puedes guardar varios momentos en cualquier versión.</p><h2>Por qué importa ir despacio</h2><p>A 30 fps cada fotograma dura 33 ms; a 60 fps, 17 ms. Un parpadeo, el golpe al balón o un gesto cambian en un par de fotogramas: la diferencia entre una gran foto y un fallo suele ser uno.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abre el video en la app",
-        "text": "Compártelo desde Fotos con Video To Photo – Grab Frame. Verás una vista previa grande y la tira de fotogramas.",
+        "text": "Compártelo desde Fotos con Grab Frame from Video Clips. Verás una vista previa grande y la tira de fotogramas.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+        "image_alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video"
       },
       {
         "name": "Desliza despacio por la tira",
         "text": "Mueve el dedo en pasos pequeños y mira la vista previa. Ve adelante y atrás alrededor de la acción.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+        "image_alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame"
       },
       {
         "name": "Captura el fotograma y sus vecinos",
         "text": "Pulsa capturar, muévete un poco y captura otra vez. Compara en la vista previa y quédate con el mejor.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Pantalla de vista previa del fotograma con zoom"
+        "image_alt": "Panel con dos fotogramas capturados y botón de exportar"
       },
       {
         "name": "Exporta el mejor",
@@ -62,7 +62,7 @@
     },
     {
       "question": "¿Cómo guardo el fotograma que encontré?",
-      "answer": "En iOS 27, desde «•••» en Fotos. En cualquier versión, abre el video en Video To Photo – Grab Frame, busca el mismo momento, captúralo y expórtalo en JPG, PNG o HEIC."
+      "answer": "En iOS 27, desde «•••» en Fotos. En cualquier versión, abre el video en Grab Frame from Video Clips, busca el mismo momento, captúralo y expórtalo en JPG, PNG o HEIC."
     },
     {
       "question": "¿Es mejor grabar a 60 fps?",

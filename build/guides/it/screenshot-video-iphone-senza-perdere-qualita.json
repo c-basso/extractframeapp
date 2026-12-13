@@ -12,11 +12,11 @@
   "card_title": "Screenshot di un video senza perdere qualità",
   "card_summary": "Perché gli screenshot dei video sono sfocati e come salvare un fotogramma nitido e a grandezza piena senza screenshot.",
   "lead": "Pausa, tasto laterale e volume su, ritaglio… e il risultato è comunque peggio del video. Non è un'impressione: uno screenshot fotografa lo schermo, non il video.",
-  "quick_answer": "Uno screenshot non può essere più nitido del tuo schermo: meglio evitarlo. Da iOS 27 metti in pausa il video in Foto, tocca «•••» e salva il fotogramma come foto. Con iOS precedenti, per più fotogrammi o per il PNG, apri il video in Video To Photo – Grab Frame ed esporta il fotogramma. In entrambi i casi è il fotogramma vero, senza comandi né bande nere.",
+  "quick_answer": "Uno screenshot non può essere più nitido del tuo schermo: meglio evitarlo. Da iOS 27 metti in pausa il video in Foto, tocca «•••» e salva il fotogramma come foto. Con iOS precedenti, per più fotogrammi o per il PNG, apri il video in Grab Frame from Video Clips ed esporta il fotogramma. In entrambi i casi è il fotogramma vero, senza comandi né bande nere.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Come fare uno screenshot di un video su iPhone (il metodo classico)</h2><ol><li>Riproduci il video in Foto e metti in pausa.</li><li>Tocca lo schermo per nascondere i comandi.</li><li>Premi insieme il <strong>tasto laterale</strong> e <strong>volume su</strong> (su iPhone con tasto Home: Home + laterale).</li><li>Apri la miniatura, ritaglia le bande nere e tocca Fine.</li></ol><h2>Perché lo screenshot perde qualità</h2><ul><li><strong>Risoluzione dello schermo, non del video.</strong> Un video 4K orizzontale (3840 × 2160) su uno schermo verticale occupa una striscia; dopo il ritaglio resta una piccola parte della risoluzione reale.</li><li><strong>Difficile centrare il fotogramma.</strong> La pausa col dito è imprecisa: spesso capita il battito di ciglia o il mosso.</li><li><strong>Elementi in più e ricompressione.</strong> Comandi, sottotitoli, barra di avanzamento e un altro salvataggio al ritaglio.</li></ul><blockquote><p>La soluzione non è uno screenshot migliore, ma non fare lo screenshot.</p></blockquote><h2>Metodo 1: Foto su iOS 27</h2><p>Apri il video in Foto, metti in pausa sul momento giusto, tocca <strong>«•••»</strong> e scegli di salvare il fotogramma come foto (<em>Save Video Frame as Photo</em>). Il fotogramma viene salvato alla risoluzione del video in HEIF o JPG, uno alla volta, con la data del video originale.</p><h2>Metodo 2: un'app (qualsiasi iOS, tanti fotogrammi)</h2><p>Su iOS 26 o precedenti, o se ti servono più fotogrammi, PNG, ZIP o PDF, un'app di cattura fotogrammi legge le immagini direttamente dal file video e le esporta in un colpo solo.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Apri il video nell'app",
-        "text": "In Foto tocca Condividi e scegli l'app, oppure apri Video To Photo – Grab Frame e seleziona il video.",
+        "text": "In Foto tocca Condividi e scegli l'app, oppure apri Grab Frame from Video Clips e seleziona il video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+        "image_alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video"
       },
       {
         "name": "Fermati sul fotogramma esatto",
         "text": "Scorri lentamente la striscia dei fotogrammi finché l'anteprima grande mostra il momento. Niente corsa contro la pausa.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+        "image_alt": "Selettore di fotogrammi con anteprima del video, striscia e pulsante Grab Frame"
       },
       {
         "name": "Cattura il fotogramma",
         "text": "Finisce nella barra. Cattura anche un paio di vicini e confrontali nell'anteprima.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Anteprima del fotogramma con zoom"
+        "image_alt": "Pannello con due fotogrammi catturati e pulsante Esporta"
       },
       {
         "name": "Esporta in PNG o HEIC",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Si può salvare un fotogramma senza screenshot su iPhone?",
-      "answer": "Sì. Da iOS 27 dal menu «•••» di Foto. Su qualsiasi versione con Video To Photo – Grab Frame, che estrae i fotogrammi direttamente dal file video."
+      "answer": "Sì. Da iOS 27 dal menu «•••» di Foto. Su qualsiasi versione con Grab Frame from Video Clips, che estrae i fotogrammi direttamente dal file video."
     },
     {
       "question": "Quale formato conserva più qualità?",

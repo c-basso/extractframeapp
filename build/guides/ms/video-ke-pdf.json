@@ -12,11 +12,11 @@
   "card_title": "Bingkai video ke dalam satu PDF",
   "card_summary": "Papan cerita, panduan atau nota dalam satu PDF, terus daripada video.",
   "lead": "Kadangkala yang diperlukan bukan gambar, tetapi dokumen: langkah resipi, panduan pemasangan, slaid kuliah atau papan cerita. Paling praktikal jika bingkai dimasukkan ke dalam satu PDF mengikut urutan.",
-  "quick_answer": "Buka video dalam Video To Photo – Grab Frame, simpan bingkai penting dan eksport ke PDF. Bingkai tersusun mengikut masa dalam satu fail yang boleh dihantar atau dicetak.",
+  "quick_answer": "Buka video dalam Grab Frame from Video Clips, simpan bingkai penting dan eksport ke PDF. Bingkai tersusun mengikut masa dalam satu fail yang boleh dihantar atau dicetak.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Untuk apa PDF daripada video?</h2><table><thead><tr><th>Kegunaan</th><th>Contoh</th></tr></thead><tbody><tr><td>Panduan</td><td>Resipi, pemasangan perabot, tutorial perisian</td></tr><tr><td>Papan cerita</td><td>Filem, iklan, video media sosial</td></tr><tr><td>Nota</td><td>Slaid kuliah atau webinar</td></tr><tr><td>Laporan</td><td>Dokumentasi kerosakan, pepijat atau kerja</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p><p>Apl Foto menyimpan satu demi satu dan tidak membuat PDF.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Simpan bingkai penting",
         "text": "Lalui video dan simpan langkah atau babaknya. Sebagai projek, boleh disambung kemudian.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Semak urutan",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Bolehkah video ditukar ke PDF?",
-      "answer": "Videonya tidak, tetapi bingkainya boleh. Video To Photo – Grab Frame membuat satu PDF daripada bingkai yang dipilih."
+      "answer": "Videonya tidak, tetapi bingkainya boleh. Grab Frame from Video Clips membuat satu PDF daripada bingkai yang dipilih."
     },
     {
       "question": "Perlukan komputer?",

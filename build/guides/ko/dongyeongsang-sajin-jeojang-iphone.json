@@ -12,16 +12,16 @@
   "card_title": "동영상 한 장면을 사진으로 저장",
   "card_summary": "원하는 프레임을 사진 앱이나 파일 앱으로 내보내기. 원본 동영상은 그대로 둡니다.",
   "lead": "원하는 장면은 분명합니다. 이제 그 장면을 다른 사진들과 나란히 평범한 사진으로 저장하고 싶을 뿐이죠. 아이폰에서 하는 방법입니다.",
-  "quick_answer": "iOS 27 이상: 사진 앱에서 동영상을 열어 일시 정지하고 •••에서 프레임을 사진으로 저장. 이전 iOS이거나 여러 장·PNG·ZIP·PDF가 필요하면: 동영상을 Video To Photo – Grab Frame으로 공유해 프레임을 저장하고, 내보내기에서 사진 앱이나 파일 앱에 저장합니다.",
+  "quick_answer": "iOS 27 이상: 사진 앱에서 동영상을 열어 일시 정지하고 •••에서 프레임을 사진으로 저장. 이전 iOS이거나 여러 장·PNG·ZIP·PDF가 필요하면: 동영상을 Grab Frame from Video Clips으로 공유해 프레임을 저장하고, 내보내기에서 사진 앱이나 파일 앱에 저장합니다.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을",
+    "alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을",
     "hide_in_article": true
   },
   "intro_html": "<h2>방법 1: iOS 27 기본 기능</h2><ol><li>사진 앱에서 동영상을 열고 원하는 프레임에서 일시 정지합니다(프레임 막대를 밀면 세밀하게 맞출 수 있습니다).</li><li>오른쪽 위 <strong>•••</strong>를 탭합니다.</li><li>프레임을 사진으로 저장(<em>Save Video Frame as Photo</em>)을 선택합니다.</li></ol><p>동영상과 같은 해상도로, 카메라 설정에 따라 HEIF 또는 JPG로 저장됩니다. 주의할 점은 <strong>한 번에 한 장</strong>이라는 것과, 사진에 <strong>원본 동영상의 날짜</strong>가 붙는다는 것입니다. 최근 항목 맨 위가 아니라 동영상 근처에서 찾으세요.</p><h2>방법 2: 여러 장, 또는 iOS 26 이하</h2><p>이전 버전에는 기본 저장 기능이 없어 화면을 찍는 캡쳐밖에 없습니다(<a href=\"/ko/guides/dongyeongsang-kaepcheo-hwajil/\">캡쳐 화질이 떨어지는 이유</a>). iOS 27에서도 연속된 프레임, PNG, ZIP·PDF가 필요하다면 앱이 더 빠릅니다.</p>",
   "steps": {
-    "heading": "Video To Photo – Grab Frame으로 동영상 장면을 사진으로 저장하기",
+    "heading": "Grab Frame from Video Clips으로 동영상 장면을 사진으로 저장하기",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "동영상을 열고 공유 버튼에서 앱을 선택하면 바로 추출 화면이 열립니다.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: 어떤 동영상에서든 베스트 순간을"
+        "image_alt": "Grab Frame from Video Clips: 어떤 동영상에서든 베스트 순간을"
       },
       {
         "name": "프레임을 찾아 저장",
         "text": "막대를 밀어 원하는 순간에 맞추고 저장 버튼을 탭합니다. 카운터에 저장한 장수가 표시됩니다.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "프레임 저장 버튼과 저장된 4개 프레임 트레이"
+        "image_alt": "동영상 미리보기, 필름 스트립, Grab Frame 버튼이 있는 프레임 선택 화면"
       },
       {
         "name": "형식 선택",

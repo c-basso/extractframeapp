@@ -12,11 +12,11 @@
   "card_title": "動画から複数のフレームを抽出",
   "card_summary": "1本の動画から連続したコマをまとめて抽出し、画像・ZIP・PDFで書き出す。",
   "lead": "絵コンテ、スポーツの連続写真、ビフォーアフター、リアクション集……1枚では足りないこともあります。iPhoneだけで必要な数のコマを抽出する方法です。",
-  "quick_answer": "Video To Photo – Grab Frameで動画を開き、欲しい瞬間ごとに保存ボタンをタップ。並んだコマを確認して不要なものを消し、JPG・PNG・HEICの個別ファイル、ZIP、PDFのいずれかでまとめて書き出します。",
+  "quick_answer": "Grab Frame from Video Clipsで動画を開き、欲しい瞬間ごとに保存ボタンをタップ。並んだコマを確認して不要なものを消し、JPG・PNG・HEICの個別ファイル、ZIP、PDFのいずれかでまとめて書き出します。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>全フレームが必要？ それとも必要なコマだけ？</h2><p>30秒・30fpsの動画には900コマあります。パソコンのffmpegやVLCのように全部書き出すと、ほぼ同じファイルが何百枚もできます。スマホなら<strong>必要なコマだけを選んで</strong>書き出すほうが、ほとんどの場合早く済みます。</p><table><thead><tr><th>目的</th><th>おすすめのやり方</th></tr></thead><tbody><tr><td>絵コンテ、手順の解説</td><td>シーンや手順ごとに1コマ</td></tr><tr><td>スポーツ、動きの分析</td><td>一定間隔でコマを取る</td></tr><tr><td>ベストな1枚を探す</td><td>前後3〜5コマから一番シャープなもの</td></tr><tr><td>アニメーションや解析で全コマ</td><td>パソコンのソフト（ffmpeg）が向いている</td></tr></tbody></table><p>iOS 27の標準機能は1枚ずつの保存なので、連続したコマには不向きです。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "動画を開く",
-        "text": "「写真」からアプリに共有するか、Video To Photo – Grab Frameで動画を選びます。",
+        "text": "「写真」からアプリに共有するか、Grab Frame from Video Clipsで動画を選びます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "瞬間ごとに保存",
         "text": "帯をなぞり、欲しい瞬間ごとに保存ボタンをタップ。カウンターで枚数を確認できます。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "コマを確認",
         "text": "全画面で開いてピントを確認し、重複やブレたコマを削除します。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "まとめて書き出す",
@@ -62,7 +62,7 @@
     },
     {
       "question": "全フレームを自動で抽出できる？",
-      "answer": "Video To Photo – Grab Frameはコマを選んで保存するためのアプリです。アニメーションや解析で本当に全コマが必要なら、ffmpegなどパソコンのソフトが向いています。"
+      "answer": "Grab Frame from Video Clipsはコマを選んで保存するためのアプリです。アニメーションや解析で本当に全コマが必要なら、ffmpegなどパソコンのソフトが向いています。"
     },
     {
       "question": "たくさんのコマを一度に送るには？",

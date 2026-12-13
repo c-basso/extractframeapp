@@ -12,11 +12,11 @@
   "card_title": "Видео в JPG, PNG или HEIC",
   "card_summary": "За какво е всеки формат и как да експортирате кадрите.",
   "lead": "Видеото не може просто да се превърне в един JPG: снимката винаги идва от избран кадър. Въпросът е в какъв формат да я запазите: JPG, PNG или HEIC. Всеки има своето място.",
-  "quick_answer": "Изберете кадъра във Video To Photo – Grab Frame и експортирайте в JPG (отваря се навсякъде), PNG (без загуби, за обработка) или HEIC (малки файлове, за устройства на Apple). Много кадри наведнъж можете да запазите във Файлове, ZIP или PDF.",
+  "quick_answer": "Изберете кадъра във Grab Frame from Video Clips и експортирайте в JPG (отваря се навсякъде), PNG (без загуби, за обработка) или HEIC (малки файлове, за устройства на Apple). Много кадри наведнъж можете да запазите във Файлове, ZIP или PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: най-добрият момент от всяко видео",
+    "alt": "Grab Frame from Video Clips: най-добрият момент от всяко видео",
     "hide_in_article": true
   },
   "intro_html": "<h2>Кой формат да изберете?</h2><table><thead><tr><th>Формат</th><th>Предимство</th><th>Кога</th></tr></thead><tbody><tr><td>JPG</td><td>Работи навсякъде</td><td>Споделяне, имейл, уеб</td></tr><tr><td>PNG</td><td>Без загуби</td><td>Обработка, thumbnail, текст върху снимката</td></tr><tr><td>HEIC</td><td>Малък файл</td><td>Библиотеката Снимки, устройства на Apple</td></tr></tbody></table><h2>Вграденият начин (iOS 27)</h2><p>От iOS 27 приложението Снимки може само да запази кадър: отворете видеото, поставете го на пауза в точния момент, докоснете <strong>•••</strong> и изберете <em>Save Video Frame as Photo</em>. Снимката се запазва във формат HEIF или JPG с датата на видеото. По един кадър наведнъж.</p><p>Снимки не предлага нито PNG, нито групово запазване. За това трябва приложение.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Отворете видеото",
-        "text": "В Снимки докоснете Сподели и изберете Video To Photo – Grab Frame.",
+        "text": "В Снимки докоснете Сподели и изберете Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: най-добрият момент от всяко видео"
+        "image_alt": "Grab Frame from Video Clips: най-добрият момент от всяко видео"
       },
       {
         "name": "Изберете кадрите",
         "text": "Плъзнете лентата и запазете нужните кадри. Един или десетки.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Бутон за запазване на кадър и тава с 4 запазени кадъра"
+        "image_alt": "Избор на кадър с преглед на видеото, лента с кадри и бутон Grab Frame"
       },
       {
         "name": "Изберете формат",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Как да превърна видео в JPG на iPhone?",
-      "answer": "Изберете кадър във Video To Photo – Grab Frame и го експортирайте като JPG. На iOS 27 и Снимки запазва кадър в HEIF или JPG."
+      "answer": "Изберете кадър във Grab Frame from Video Clips и го експортирайте като JPG. На iOS 27 и Снимки запазва кадър в HEIF или JPG."
     },
     {
       "question": "PNG или JPG?",

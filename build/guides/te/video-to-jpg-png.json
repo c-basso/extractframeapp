@@ -12,11 +12,11 @@
   "card_title": "Video to JPG, PNG లేదా HEIC",
   "card_summary": "ప్రతి ఫార్మాట్ దేనికి, ఫ్రేమ్‌లను ఎలా ఎక్స్‌పోర్ట్ చేయాలి.",
   "lead": "వీడియోను నేరుగా ఒక JPG గా మార్చలేం: ఫోటో ఎప్పుడూ ఎంచుకున్న ఒక ఫ్రేమ్ నుండే వస్తుంది. ప్రశ్న ఏ ఫార్మాట్‌లో సేవ్ చేయాలి అనేది: JPG, PNG లేదా HEIC. ప్రతిదానికీ దాని స్థానం ఉంది.",
-  "quick_answer": "Video To Photo – Grab Frame లో ఫ్రేమ్ ఎంచుకుని JPG (ఎక్కడైనా తెరుచుకుంటుంది), PNG (నష్టం లేనిది, ఎడిటింగ్‌కు) లేదా HEIC (చిన్న ఫైల్, Apple పరికరాలకు) గా ఎక్స్‌పోర్ట్ చేయండి. అనేక ఫ్రేమ్‌లను ఒకేసారి ఫైల్స్, ZIP, PDF లో సేవ్ చేయవచ్చు.",
+  "quick_answer": "Grab Frame from Video Clips లో ఫ్రేమ్ ఎంచుకుని JPG (ఎక్కడైనా తెరుచుకుంటుంది), PNG (నష్టం లేనిది, ఎడిటింగ్‌కు) లేదా HEIC (చిన్న ఫైల్, Apple పరికరాలకు) గా ఎక్స్‌పోర్ట్ చేయండి. అనేక ఫ్రేమ్‌లను ఒకేసారి ఫైల్స్, ZIP, PDF లో సేవ్ చేయవచ్చు.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం",
+    "alt": "Grab Frame from Video Clips: ఏ వీడియో నుండైనా ఉత్తమ క్షణం",
     "hide_in_article": true
   },
   "intro_html": "<h2>ఏ ఫార్మాట్ ఎంచుకోవాలి?</h2><table><thead><tr><th>ఫార్మాట్</th><th>లాభం</th><th>ఎప్పుడు</th></tr></thead><tbody><tr><td>JPG</td><td>ఎక్కడైనా పనిచేస్తుంది</td><td>షేరింగ్, ఇమెయిల్, వెబ్</td></tr><tr><td>PNG</td><td>నష్టం లేనిది</td><td>ఎడిటింగ్, థంబ్‌నెయిల్, ఫోటోపై టెక్స్ట్</td></tr><tr><td>HEIC</td><td>చిన్న ఫైల్</td><td>ఫోటో లైబ్రరీ, Apple పరికరాలు</td></tr></tbody></table><h2>అంతర్నిర్మిత పద్ధతి (iOS 27)</h2><p>iOS 27 నుండి ఫోటోలు యాప్ స్వయంగా ఒక ఫ్రేమ్‌ను సేవ్ చేయగలదు: వీడియోను తెరిచి, సరైన క్షణంలో పాజ్ చేసి, <strong>•••</strong> ట్యాప్ చేసి, <em>Save Video Frame as Photo</em> ఎంచుకోండి. ఫోటో HEIF లేదా JPG గా, వీడియో తేదీతో సేవ్ అవుతుంది. ఒకసారికి ఒక ఫ్రేమ్ మాత్రమే.</p><p>ఫోటోలు యాప్‌లో PNG గానీ బ్యాచ్ సేవ్ గానీ లేవు. దానికి యాప్ కావాలి.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "వీడియో తెరవండి",
-        "text": "ఫోటోలు యాప్‌లో షేర్ ట్యాప్ చేసి Video To Photo – Grab Frame ఎంచుకోండి.",
+        "text": "ఫోటోలు యాప్‌లో షేర్ ట్యాప్ చేసి Grab Frame from Video Clips ఎంచుకోండి.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ఏ వీడియో నుండైనా ఉత్తమ క్షణం"
+        "image_alt": "Grab Frame from Video Clips: ఏ వీడియో నుండైనా ఉత్తమ క్షణం"
       },
       {
         "name": "ఫ్రేమ్‌లు ఎంచుకోండి",
         "text": "స్ట్రిప్ లాగి కావలసిన ఫ్రేమ్‌లు సేవ్ చేయండి. ఒకటి లేదా డజన్ల కొద్దీ.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ఫ్రేమ్ సేవ్ బటన్, 4 సేవ్ చేసిన ఫ్రేమ్‌లతో ట్రే"
+        "image_alt": "వీడియో ప్రివ్యూ, ఫిల్మ్‌స్ట్రిప్, Grab Frame బటన్ ఉన్న ఫ్రేమ్ ఎంపిక స్క్రీన్"
       },
       {
         "name": "ఫార్మాట్ ఎంచుకోండి",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "iPhone లో వీడియోను JPG గా ఎలా మార్చాలి?",
-      "answer": "Video To Photo – Grab Frame లో ఫ్రేమ్ ఎంచుకుని JPG గా ఎక్స్‌పోర్ట్ చేయండి. iOS 27 లో ఫోటోలు యాప్ కూడా HEIF లేదా JPG గా ఫ్రేమ్ సేవ్ చేస్తుంది."
+      "answer": "Grab Frame from Video Clips లో ఫ్రేమ్ ఎంచుకుని JPG గా ఎక్స్‌పోర్ట్ చేయండి. iOS 27 లో ఫోటోలు యాప్ కూడా HEIF లేదా JPG గా ఫ్రేమ్ సేవ్ చేస్తుంది."
     },
     {
       "question": "PNG నా JPG నా?",

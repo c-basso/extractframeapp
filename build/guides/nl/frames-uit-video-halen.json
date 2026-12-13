@@ -12,11 +12,11 @@
   "card_title": "Meerdere frames uit een video halen",
   "card_summary": "Een reeks frames uit één video halen en exporteren als afbeeldingen, ZIP of PDF.",
   "lead": "Storyboard, sportreeks, voor-en-na, reactie-compilatie: soms is één foto niet genoeg. Zo haal je zoveel frames als je wilt uit een video, alleen met je iPhone.",
-  "quick_answer": "Open de video in Video To Photo – Grab Frame en tik op bewaren bij elk moment dat je wilt. Controleer de frames, verwijder wat niet goed is en exporteer alles in één keer als losse JPG-, PNG- of HEIC-bestanden, als ZIP of als PDF.",
+  "quick_answer": "Open de video in Grab Frame from Video Clips en tik op bewaren bij elk moment dat je wilt. Controleer de frames, verwijder wat niet goed is en exporteer alles in één keer als losse JPG-, PNG- of HEIC-bestanden, als ZIP of als PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Alle frames, of alleen de goede?</h2><p>Een video van 30 seconden op 30 fps heeft 900 frames. Exporteer je ze allemaal zoals ffmpeg of VLC op een computer, dan krijg je honderden bijna identieke bestanden. Op een telefoon is het meestal sneller om <strong>alleen de frames te kiezen die je nodig hebt</strong>.</p><table><thead><tr><th>Doel</th><th>Aanpak</th></tr></thead><tbody><tr><td>Storyboard, stap-voor-stapuitleg</td><td>Eén frame per scène of stap</td></tr><tr><td>Sport, bewegingsanalyse</td><td>Frames op regelmatige afstand</td></tr><tr><td>De beste foto vinden</td><td>De scherpste van 3–5 naburige frames</td></tr><tr><td>Alle frames voor animatie of analyse</td><td>Computersoftware (ffmpeg)</td></tr></tbody></table><p>De ingebouwde iOS 27-functie bewaart één frame per keer en is dus niet geschikt voor reeksen.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Open de video",
-        "text": "Deel hem vanuit Foto's met de app, of kies de video in Video To Photo – Grab Frame.",
+        "text": "Deel hem vanuit Foto's met de app, of kies de video in Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Bewaar elk moment",
         "text": "Schuif over de strook en tik op bewaren bij elk moment. De teller houdt het aantal bij.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Controleer de frames",
         "text": "Open ze schermvullend, controleer de scherpte en verwijder dubbele of wazige frames.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer alles",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Kan ik automatisch alle frames exporteren?",
-      "answer": "Video To Photo – Grab Frame is gemaakt om frames te kiezen. Heb je echt elk frame nodig voor animatie of analyse, dan is computersoftware zoals ffmpeg geschikter."
+      "answer": "Grab Frame from Video Clips is gemaakt om frames te kiezen. Heb je echt elk frame nodig voor animatie of analyse, dan is computersoftware zoals ffmpeg geschikter."
     },
     {
       "question": "Hoe verstuur ik veel frames tegelijk?",

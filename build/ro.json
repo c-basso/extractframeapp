@@ -12,18 +12,18 @@
     "twitter_description": "Poze HD din clipurile de pe iPhone. JPG, PNG, HEIC, ZIP, PDF. Offline, fără încărcare.",
     "geo_region": "RO",
     "geo_placename": "România",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Pictograma aplicației Video To Photo – Grab Frame",
+    "logo_alt": "Pictograma aplicației Grab Frame from Video Clips",
     "title": "Poză din video pe iPhone — cadrul exact, clar",
     "title_html": "Scoate <span class=\"grad-text\">poza din video</span>. Cadrul exact, perfect clar.",
     "subtitle": "Glisează la moment și salvează unul sau zeci de cadre. Exportă ca JPG, PNG sau HEIC. Totul se întâmplă pe iPhone: fără încărcare, fără cont.",
-    "entity_definition": "Video To Photo – Grab Frame este o aplicație pentru iPhone care extrage cadre din clipuri și le salvează ca poze la rezoluție mare. Toată procesarea are loc pe dispozitiv.",
+    "entity_definition": "Grab Frame from Video Clips este o aplicație pentru iPhone care extrage cadre din clipuri și le salvează ca poze la rezoluție mare. Toată procesarea are loc pe dispozitiv.",
     "subheadline": "Partajezi din Poze, găsești momentul, salvezi. Gata.",
-    "download_alt": "Descarcă Video To Photo – Grab Frame din App Store",
+    "download_alt": "Descarcă Grab Frame from Video Clips din App Store",
     "phone_text": "Atinge ca să scoți un cadru din video",
-    "qr_alt": "Cod QR pentru descărcarea Video To Photo – Grab Frame",
+    "qr_alt": "Cod QR pentru descărcarea Grab Frame from Video Clips",
     "qr_text": "Scanează cu camera iPhone-ului ca să instalezi",
     "bullets": [
       "Funcționează offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Poză din video — aplicație de cadre pentru iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto și video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+        "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
         "title": "Cel mai bun moment",
         "caption": "Din orice clip din bibliotecă."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate",
-        "title": "Salvează tot ce-ți place",
-        "caption": "Atinge Grab This Frame de câte ori vrei."
+        "alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame",
+        "title": "Cele mai bune cadre, alese automat",
+        "caption": "Găsește singur momentul sau lasă aplicația să aleagă cele mai bune cadre."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Previzualizare care mărește un cadru salvat",
-        "title": "Păstrează doar ce e mai bun",
-        "caption": "Mărește înainte de export."
+        "alt": "Panou cu două cadre salvate și buton de export",
+        "title": "Fiecare cadru perfect clar",
+        "caption": "Verifică ce ai salvat, apoi exportă la calitate maximă."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Poze HD din orice video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Cum faci o poză dintr-un video pe iPhone",
@@ -192,19 +192,19 @@
         "name": "Partajează clipul din Poze",
         "text": "Deschide clipul în Poze, atinge Partajează și alege aplicația. Sau deschide aplicația și alege un clip. Ecranul de cadre se deschide imediat.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Găsește momentul și salvează",
         "text": "Glisează pe banda de cadre până la cadrul potrivit și atinge salvarea. Repetă pentru fiecare cadru dorit.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Păstrează doar ce e mai bun",
         "text": "Deschide cadrele pe tot ecranul, mărește ca să verifici claritatea și șterge-le pe cele neclare.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Previzualizare care mărește un cadru salvat"
+        "image_alt": "Panou cu două cadre salvate și buton de export"
       },
       {
         "name": "Exportă și partajează",
@@ -225,7 +225,7 @@
       "description": "Ghiduri pentru poze din video pe iPhone: mai clar decât o captură de ecran, salvarea cadrului, extragerea cadrelor, video în PDF, thumbnail-uri și JPG sau PNG.",
       "eyebrow": "Ghiduri",
       "h1": "Poză din video pe iPhone: toate ghidurile",
-      "intro": "Fiecare ghid răspunde la o întrebare: ce poate face iPhone-ul singur (și ce nu) și cum faci cel mai repede cu Video To Photo – Grab Frame."
+      "intro": "Fiecare ghid răspunde la o întrebare: ce poate face iPhone-ul singur (și ce nu) și cum faci cel mai repede cu Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Acasă",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Cum fac o poză dintr-un video pe iPhone?",
-        "answer": "Din iOS 27 deschide clipul în Poze, pune pauză și salvează cadrul prin ••• ca poză (câte una). Pe iOS mai vechi sau când vrei mai multe poze ca JPG, PNG, HEIC, ZIP ori PDF, folosește Video To Photo – Grab Frame.",
+        "answer": "Din iOS 27 deschide clipul în Poze, pune pauză și salvează cadrul prin ••• ca poză (câte una). Pe iOS mai vechi sau când vrei mai multe poze ca JPG, PNG, HEIC, ZIP ori PDF, folosește Grab Frame from Video Clips.",
         "guide": "poza-din-video-iphone"
       },
       {
         "question": "De ce captura de ecran dintr-un video iese atât de prost?",
-        "answer": "Captura salvează ecranul: un cadru 4K e micșorat la dimensiunea ecranului, cu buton de redare sau benzi negre. Salvează cadrul din fișierul video în Poze pe iOS 27 sau în Video To Photo – Grab Frame și exportă ca PNG sau HEIC.",
+        "answer": "Captura salvează ecranul: un cadru 4K e micșorat la dimensiunea ecranului, cu buton de redare sau benzi negre. Salvează cadrul din fișierul video în Poze pe iOS 27 sau în Grab Frame from Video Clips și exportă ca PNG sau HEIC.",
         "guide": "screenshot-video-iphone-fara-pierderea-calitatii"
       },
       {
         "question": "Cum salvez un cadru dintr-un video ca poză?",
-        "answer": "Partajează clipul din Poze cu Video To Photo – Grab Frame, găsește cadrul, salvează-l și atinge Exportă. Ajunge în Poze sau Fișiere. Clipul original rămâne neschimbat.",
+        "answer": "Partajează clipul din Poze cu Grab Frame from Video Clips, găsește cadrul, salvează-l și atinge Exportă. Ajunge în Poze sau Fișiere. Clipul original rămâne neschimbat.",
         "guide": "salvare-cadru-din-video-iphone"
       },
       {
         "question": "La ce să fiu atent la o aplicație pentru poze din video?",
-        "answer": "La patru lucruri: alegere precisă a cadrului, export la rezoluția video-ului, procesare pe dispozitiv și export în serie. Video To Photo – Grab Frame le bifează pe toate și exportă în JPG, PNG, HEIC, ZIP sau PDF.",
+        "answer": "La patru lucruri: alegere precisă a cadrului, export la rezoluția video-ului, procesare pe dispozitiv și export în serie. Grab Frame from Video Clips le bifează pe toate și exportă în JPG, PNG, HEIC, ZIP sau PDF.",
         "guide": "aplicatie-poza-din-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Cum văd un video cadru cu cadru pe iPhone?",
-        "answer": "Pune pauză în Poze și glisează încet pe banda de cadre. În Video To Photo – Grab Frame glisezi cu previzualizare mare și salvezi imediat cadrul potrivit.",
+        "answer": "Pune pauză în Poze și glisează încet pe banda de cadre. În Grab Frame from Video Clips glisezi cu previzualizare mare și salvezi imediat cadrul potrivit.",
         "guide": "video-cadru-cu-cadru-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Cum transform un video în JPG sau PNG pe iPhone?",
-        "answer": "Cu Video To Photo – Grab Frame salvezi cadrele alese ca JPG, PNG sau HEIC. JPG pentru trimis, PNG pentru editare fără pierderi, HEIC pentru fișiere mici și clare.",
+        "answer": "Cu Grab Frame from Video Clips salvezi cadrele alese ca JPG, PNG sau HEIC. JPG pentru trimis, PNG pentru editare fără pierderi, HEIC pentru fișiere mici și clare.",
         "guide": "video-in-jpg-png"
       },
       {
         "question": "Cum fac un PDF dintr-un video?",
-        "answer": "Salvează cadrele-cheie în Video To Photo – Grab Frame și alege PDF la export. Primești un singur PDF cu cadrele, util pentru storyboard-uri, notițe și rapoarte.",
+        "answer": "Salvează cadrele-cheie în Grab Frame from Video Clips și alege PDF la export. Primești un singur PDF cu cadrele, util pentru storyboard-uri, notițe și rapoarte.",
         "guide": "video-in-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "thumbnail-youtube-din-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Poză din video — aplicație de cadre pentru iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto și video",

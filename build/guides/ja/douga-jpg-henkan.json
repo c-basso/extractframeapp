@@ -12,11 +12,11 @@
   "card_title": "動画のコマをJPG・PNG・HEICに変換",
   "card_summary": "切り出したコマに合う形式と、オンライン変換サイトを使わずにiPhoneで書き出す方法。",
   "lead": "「動画 JPG 変換」のオンラインサイトは、ファイル全体をアップロードして待ち、大量の画像をダウンロードさせます。iPhoneなら端末内で、欲しいコマだけを、目的に合った形式で保存できます。",
-  "quick_answer": "Video To Photo – Grab Frameで動画を開き、欲しいコマを保存して「書き出し」をタップし、JPEG・PNG・HEICを選びます。共有ならJPG、劣化なしで編集するならPNG、軽くて高画質ならHEIC。変換はすべてiPhone内で行われ、アップロードは不要です。",
+  "quick_answer": "Grab Frame from Video Clipsで動画を開き、欲しいコマを保存して「書き出し」をタップし、JPEG・PNG・HEICを選びます。共有ならJPG、劣化なしで編集するならPNG、軽くて高画質ならHEIC。変換はすべてiPhone内で行われ、アップロードは不要です。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG・PNG・HEICの違い</h2><table><thead><tr><th>形式</th><th>画質</th><th>サイズ</th><th>向いている用途</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>とても良い（非可逆）</td><td>小さい</td><td>LINE、SNS、メール、Web。どこでも開ける</td></tr><tr><td><strong>PNG</strong></td><td>劣化なし</td><td>最大</td><td>編集、文字入りサムネイル、コラージュ</td></tr><tr><td><strong>HEIC</strong></td><td>非常に良い</td><td>同画質なら最小</td><td>Appleの写真ライブラリ、iPhoneとMac間</td></tr></tbody></table><p>迷ったら、送るなら<strong>JPG</strong>、編集するなら<strong>PNG</strong>。</p><h2>オンライン変換サイトを使わない理由</h2><ul><li>動画全体のアップロードが必要。モバイル回線では遅く、プライベートな動画には不向きです。</li><li>一定間隔で切り出すサイトが多く、何百枚もできても欲しい瞬間がないことも。</li><li>無料版はサイズ制限や透かしがあることが多いです。</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "動画を開く",
-        "text": "「写真」からVideo To Photo – Grab Frameに共有するか、アプリで動画を選びます。",
+        "text": "「写真」からGrab Frame from Video Clipsに共有するか、アプリで動画を選びます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "コマを保存",
         "text": "瞬間ごとに保存ボタンをタップ。変換されるのは選んだコマだけです。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "JPEG・PNG・HEICを選ぶ",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "iPhoneで動画を無料でJPGに変換できる？",
-      "answer": "Video To Photo – Grab Frameは無料でダウンロードでき、Pro機能はApp内課金です。コマの変換はiPhone内で行われ、動画はアップロードされません。"
+      "answer": "Grab Frame from Video Clipsは無料でダウンロードでき、Pro機能はApp内課金です。コマの変換はiPhone内で行われ、動画はアップロードされません。"
     },
     {
       "question": "動画のコマをPNGで保存できる？",

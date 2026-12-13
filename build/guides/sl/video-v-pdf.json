@@ -12,11 +12,11 @@
   "card_title": "Sličice iz videa v en PDF",
   "card_summary": "Snemalna knjiga, navodila ali zapiski v enem PDF, neposredno iz videa.",
   "lead": "Včasih ne potrebujete slike, temveč dokument: korake recepta, navodila za sestavljanje, prosojnice s predavanja ali snemalno knjigo. Takrat je najbolj priročno, da sličice po vrsti pridejo v en PDF.",
-  "quick_answer": "Odprite video v Video To Photo – Grab Frame, shranite pomembne sličice in izvozite v PDF. Sličice bodo v časovnem zaporedju v eni datoteki, ki jo lahko pošljete ali natisnete.",
+  "quick_answer": "Odprite video v Grab Frame from Video Clips, shranite pomembne sličice in izvozite v PDF. Sličice bodo v časovnem zaporedju v eni datoteki, ki jo lahko pošljete ali natisnete.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Za kaj je PDF iz videa?</h2><table><thead><tr><th>Uporaba</th><th>Primer</th></tr></thead><tbody><tr><td>Navodila</td><td>Recept, sestavljanje pohištva, programska vadnica</td></tr><tr><td>Snemalna knjiga</td><td>Film, oglas, video za družbena omrežja</td></tr><tr><td>Zapiski</td><td>Prosojnice s predavanja ali spletnega seminarja</td></tr><tr><td>Poročilo</td><td>Dokumentiranje škode, napake ali dela</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><p>Fotografije shranjujejo po eno in ne naredijo PDF.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite video",
-        "text": "V Fotografijah tapnite Deli in izberite Video To Photo – Grab Frame.",
+        "text": "V Fotografijah tapnite Deli in izberite Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Shranite pomembne sličice",
         "text": "Preglejte video in shranite korake ali prizore. Kot projekt lahko nadaljujete pozneje.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Preverite vrstni red",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Ali lahko video pretvorim v PDF?",
-      "answer": "Videa samega ne, njegove sličice pa. Video To Photo – Grab Frame iz izbranih sličic naredi en PDF."
+      "answer": "Videa samega ne, njegove sličice pa. Grab Frame from Video Clips iz izbranih sličic naredi en PDF."
     },
     {
       "question": "Potrebujem računalnik?",

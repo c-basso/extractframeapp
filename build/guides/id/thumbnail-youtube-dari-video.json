@@ -12,11 +12,11 @@
   "card_title": "Thumbnail YouTube dari video sendiri",
   "card_summary": "Memilih dan mengekspor frame terbaik untuk thumbnail.",
   "lead": "Thumbnail menentukan apakah orang mengklik video Anda. Bahan terbaiknya sering ada di video itu sendiri: wajah ekspresif, klimaks, momen yang jelas. Tinggal ditemukan dan disimpan dengan tajam.",
-  "quick_answer": "Buka video di Video To Photo – Grab Frame, cari frame yang tajam dan ekspresif, lalu ekspor ke PNG. Tambahkan teks dan potong (1280×720, 16:9) di editor favorit Anda, lalu unggah ke YouTube.",
+  "quick_answer": "Buka video di Grab Frame from Video Clips, cari frame yang tajam dan ekspresif, lalu ekspor ke PNG. Tambahkan teks dan potong (1280×720, 16:9) di editor favorit Anda, lalu unggah ke YouTube.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ukuran yang disarankan</h2><table><thead><tr><th>Platform</th><th>Ukuran</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Postingan Instagram</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Cari klimaksnya",
         "text": "Geser frame demi frame dan cari wajah ekspresif atau momen kuat, tanpa blur.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Simpan beberapa kandidat",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Bisakah membuat thumbnail dari frame video?",
-      "answer": "Bisa. Simpan frame dengan Video To Photo – Grab Frame dalam PNG, lalu tambahkan teks di editor."
+      "answer": "Bisa. Simpan frame dengan Grab Frame from Video Clips dalam PNG, lalu tambahkan teks di editor."
     },
     {
       "question": "Kenapa thumbnail buram?",

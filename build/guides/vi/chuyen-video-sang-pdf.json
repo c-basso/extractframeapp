@@ -12,11 +12,11 @@
   "card_title": "Gộp khung hình video thành PDF",
   "card_summary": "Khoảnh khắc quan trọng của video trong một PDF: storyboard, ghi chú, duyệt nội dung.",
   "lead": "PDF gồm các khung hình chính là cách nhanh nhất để cho người không xem video biết trong đó có gì. Khách hàng duyệt bản dựng, sinh viên ôn bài giảng, nhóm duyệt storyboard.",
-  "quick_answer": "Mở video trong Video To Photo – Grab Frame và lưu một khung hình ở mỗi khoảnh khắc quan trọng. Chạm Xuất, chọn định dạng ảnh rồi chọn PDF. Bạn nhận một PDF gồm các khung hình, sẵn sàng gửi qua AirDrop, Zalo, email hoặc Tệp.",
+  "quick_answer": "Mở video trong Grab Frame from Video Clips và lưu một khung hình ở mỗi khoảnh khắc quan trọng. Chạm Xuất, chọn định dạng ảnh rồi chọn PDF. Bạn nhận một PDF gồm các khung hình, sẵn sàng gửi qua AirDrop, Zalo, email hoặc Tệp.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video",
+    "alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>\"Video có chuyển sang PDF được không?\"</h2><p>PDF không phát được video. Chuyển video sang PDF nghĩa là lưu các <strong>ảnh tĩnh</strong> rồi gộp vào một tài liệu. Mấu chốt là <em>chọn khung hình nào</em>: PDF 900 khung hình giống nhau thì vô dụng, PDF 12 khung hình chính thì rất giá trị.</p><h2>Hữu ích cho</h2><ul><li><strong>Storyboard hoặc danh sách cảnh quay</strong>: mỗi cảnh một khung hình, cho pitch và thuyết trình.</li><li><strong>Ghi chú bài giảng</strong>: slide và bảng từ buổi học đã quay.</li><li><strong>Khách hàng duyệt</strong>: ghi chú trên PDF dễ hơn tìm mốc thời gian.</li><li><strong>Phân tích thể thao</strong>: các giai đoạn của động tác theo thứ tự.</li><li><strong>Hướng dẫn sử dụng</strong>: biến video quay màn hình thành các bước.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Mở video",
-        "text": "Chia sẻ từ Ảnh sang Video To Photo – Grab Frame hoặc chọn trong ứng dụng.",
+        "text": "Chia sẻ từ Ảnh sang Grab Frame from Video Clips hoặc chọn trong ứng dụng.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video"
+        "image_alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video"
       },
       {
         "name": "Lưu khung hình chính",
         "text": "Xem qua video và chạm lưu ở mỗi cảnh, slide hoặc bước.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu"
+        "image_alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame"
       },
       {
         "name": "Chọn PDF khi xuất",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Có chuyển video sang PDF mà không tải lên mạng được không?",
-      "answer": "Được. Video To Photo – Grab Frame tạo PDF trên iPhone từ các khung hình bạn lưu; video không rời khỏi máy."
+      "answer": "Được. Grab Frame from Video Clips tạo PDF trên iPhone từ các khung hình bạn lưu; video không rời khỏi máy."
     },
     {
       "question": "Khung hình trong PDF theo thứ tự nào?",

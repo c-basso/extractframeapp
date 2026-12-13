@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>Videodan alınan fotoğraf neden bulanık</h2><ul><li><strong>Hareket.</strong> Her kare saniyenin bir kesri kadar pozlanır. Özne hareket ederse bulanıklaşır.</li><li><strong>Ekran görüntüsü.</strong> Video ekran boyutuna küçülür ve yeniden kaydedilir. Bkz. <a href=\"/tr/guides/videodan-ekran-goruntusu-alma-iphone/\">ekran görüntüsü neden kalite kaybeder</a>.</li><li><strong>Video sıkıştırma.</strong> Video yoğun sıkıştırılır; bazı karelerde daha az ayrıntı vardır.</li><li><strong>Az ışık.</strong> Uzun pozlama ve güçlü gürültü azaltma ayrıntıyı siler.</li></ul><h2>Çekimden sonra yapılabilecekler</h2><table><thead><tr><th>Sorun</th><th>Çözüm</th></tr></thead><tbody><tr><td>Özne hareketli</td><td>Birkaç komşu kare kaydet ve en netini seç</td></tr><tr><td>Fotoğraf küçük veya kesik</td><td>Ekran görüntüsü değil, dosyadan aktar</td></tr><tr><td>Sıkıştırma blokları</td><td>PNG veya HEIC aktar, yeniden kaydetme</td></tr><tr><td>Gözler kapalı</td><td>Yavaş kaydır; doğru kare genelde 1–2 kare ötededir</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Videoyu aç",
-        "text": "Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş. Kareler ekrandan değil dosyadan gelir.",
+        "text": "Fotoğraflar'dan Grab Frame from Video Clips ile paylaş. Kareler ekrandan değil dosyadan gelir.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Durgun anı bul",
         "text": "Hareketin etrafında kaydır ve \"duraksamayı\" ara: zıplamanın tepesi, gülümsemeden hemen önce.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "Seri kaydet ve karşılaştır",
         "text": "Anın etrafında 3–5 kare kaydet ve gözlere, kenarlara veya yazılara yakınlaştır. Yumuşak kareleri sil.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "Ek sıkıştırma olmadan aktar",

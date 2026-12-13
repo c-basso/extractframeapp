@@ -12,16 +12,16 @@
   "card_title": "Gem et billede fra en video som foto",
   "card_summary": "Eksportér det rigtige billede til Fotos eller Arkiver uden at ændre den oprindelige video.",
   "lead": "Du ved præcis, hvilket billede du vil have. Du vil bare have det som et almindeligt foto ved siden af de andre. Sådan gør du på iPhone.",
-  "quick_answer": "iOS 27 og nyere: åbn videoen i Fotos, sæt den på pause, og gem billedet via •••. Ældre iOS eller flere billeder, PNG, ZIP eller PDF: del videoen med Video To Photo – Grab Frame, gem billederne, og eksportér dem til Fotos eller Arkiver.",
+  "quick_answer": "iOS 27 og nyere: åbn videoen i Fotos, sæt den på pause, og gem billedet via •••. Ældre iOS eller flere billeder, PNG, ZIP eller PDF: del videoen med Grab Frame from Video Clips, gem billederne, og eksportér dem til Fotos eller Arkiver.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Metode 1: den indbyggede funktion i iOS 27</h2><ol><li>Åbn videoen i Fotos, og sæt den på pause på det ønskede billede (træk i båndet for at ramme præcist).</li><li>Tryk på <strong>•••</strong> øverst til højre.</li><li>Vælg at gemme billedet som foto (<em>Save Video Frame as Photo</em>).</li></ol><p>Du får et foto i videoens opløsning som HEIF eller JPG (afhængigt af kameraindstillingerne). Husk: det er <strong>ét billede ad gangen</strong>, og fotoet får <strong>videoens dato</strong>. Led efter det ved siden af videoen, ikke øverst i Seneste.</p><h2>Metode 2: flere billeder eller iOS 26 og ældre</h2><p>Ældre versioner har ingen indbygget funktion, kun skærmbillede (<a href=\"/da/guides/skaermbillede-af-video-iphone/\">hvorfor det mister kvalitet</a>). Også på iOS 27 er en app hurtigere, når du vil have en serie billeder, PNG eller ZIP/PDF.</p>",
   "steps": {
-    "heading": "Sådan gemmer du et billede med Video To Photo – Grab Frame",
+    "heading": "Sådan gemmer du et billede med Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Åbn videoen, tryk på Del, og vælg appen. Billedskærmen åbner med det samme.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Find billedet, og gem",
         "text": "Træk til øjeblikket, og tryk på gem. Tælleren viser, hvor mange billeder du har.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Vælg format",

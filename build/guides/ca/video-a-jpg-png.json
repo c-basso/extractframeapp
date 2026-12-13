@@ -12,11 +12,11 @@
   "card_title": "Vídeo a JPG, PNG o HEIC",
   "card_summary": "Per a què serveix cada format i com exportar els fotogrames.",
   "lead": "Un vídeo no es pot convertir directament en un sol JPG: la foto sempre surt d’un fotograma triat. La pregunta és en quin format desar-lo: JPG, PNG o HEIC. Cadascun té el seu lloc.",
-  "quick_answer": "Tria el fotograma a Video To Photo – Grab Frame i exporta’l en JPG (s’obre a tot arreu), PNG (sense pèrdua, per editar) o HEIC (fitxers petits, per a dispositius Apple). Pots desar diversos fotogrames alhora a Fitxers, ZIP o PDF.",
+  "quick_answer": "Tria el fotograma a Grab Frame from Video Clips i exporta’l en JPG (s’obre a tot arreu), PNG (sense pèrdua, per editar) o HEIC (fitxers petits, per a dispositius Apple). Pots desar diversos fotogrames alhora a Fitxers, ZIP o PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Quin format triar?</h2><table><thead><tr><th>Format</th><th>Avantatge</th><th>Quan</th></tr></thead><tbody><tr><td>JPG</td><td>Funciona a tot arreu</td><td>Compartir, correu, web</td></tr><tr><td>PNG</td><td>Sense pèrdua</td><td>Edició, miniatura, text sobre la imatge</td></tr><tr><td>HEIC</td><td>Fitxer petit</td><td>Fototeca, dispositius Apple</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p><p>Fotos no ofereix ni PNG ni desar en lot. Per a això cal una app.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Tria els fotogrames",
         "text": "Arrossega la tira i desa els fotogrames que vulguis. Un o desenes.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Tria el format",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Com converteixo un vídeo a JPG a l’iPhone?",
-      "answer": "Tria un fotograma a Video To Photo – Grab Frame i exporta’l com a JPG. A iOS 27, Fotos també desa un fotograma en HEIF o JPG."
+      "answer": "Tria un fotograma a Grab Frame from Video Clips i exporta’l com a JPG. A iOS 27, Fotos també desa un fotograma en HEIF o JPG."
     },
     {
       "question": "PNG o JPG?",

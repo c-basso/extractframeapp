@@ -14,14 +14,14 @@
     "geo_placename": "España"
   },
   "hero": {
-    "logo_alt": "Icono de la app Video To Photo – Grab Frame",
+    "logo_alt": "Icono de la app Grab Frame from Video Clips",
     "title": "Fotos de un video en iPhone — el fotograma exacto en HD",
     "subtitle": "Busca el momento perfecto, guarda un fotograma o decenas y expórtalos en JPG, PNG o HEIC, directamente en tu iPhone. Sin subir nada y sin cuenta.",
-    "entity_definition": "Video To Photo – Grab Frame es una app para iPhone que extrae fotogramas de tus videos y los guarda como fotos en alta resolución. Todo se procesa en el dispositivo.",
+    "entity_definition": "Grab Frame from Video Clips es una app para iPhone que extrae fotogramas de tus videos y los guarda como fotos en alta resolución. Todo se procesa en el dispositivo.",
     "subheadline": "Comparte el video desde Fotos, busca el momento y guarda el fotograma. Listo.",
-    "download_alt": "Descargar Video To Photo – Grab Frame en el App Store",
+    "download_alt": "Descargar Grab Frame from Video Clips en el App Store",
     "phone_text": "Toca para capturar un fotograma del vídeo",
-    "qr_alt": "Código QR para descargar Video To Photo – Grab Frame",
+    "qr_alt": "Código QR para descargar Grab Frame from Video Clips",
     "qr_text": "Escanéalo con la cámara del iPhone para instalar",
     "title_html": "<span class=\"grad-text\">Fotos de un video</span> en iPhone. El fotograma exacto en&nbsp;HD.",
     "bullets": [
@@ -32,7 +32,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Fotos de un video: captura de fotogramas para iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Fotos y vídeo"
@@ -122,7 +122,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+        "alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video",
         "title": "Los mejores momentos",
         "caption": "De cualquier video de tu fototeca."
       },
@@ -130,17 +130,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados",
-        "title": "Guarda cada fotograma que te guste",
-        "caption": "Pulsa «Grab This Frame» las veces que quieras."
+        "alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame",
+        "title": "Los mejores fotogramas, elegidos solos",
+        "caption": "Busca el momento tú mismo o deja que la app elija los mejores fotogramas."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Pantalla de vista previa del fotograma con zoom",
-        "title": "Quédate solo con los mejores",
-        "caption": "Revisa y amplía antes de exportar."
+        "alt": "Panel con dos fotogramas capturados y botón de exportar",
+        "title": "Cada fotograma, nítido",
+        "caption": "Revisa lo que has capturado y expórtalo a máxima calidad."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -180,7 +180,7 @@
     "text": "Fotos en HD de cualquier video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Cómo sacar una foto de un video en iPhone",
@@ -191,19 +191,19 @@
         "name": "Comparte el video desde Fotos",
         "text": "Abre el video en Fotos, toca Compartir y elige la app, o abre la app y selecciona el video. Se abre directamente en modo captura de fotogramas.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+        "image_alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video"
       },
       {
         "name": "Busca el momento y captúralo",
         "text": "Desliza por la tira de fotogramas hasta el momento exacto y pulsa el botón de captura. Repite con cada momento.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+        "image_alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame"
       },
       {
         "name": "Quédate con los mejores",
         "text": "Abre los fotogramas a pantalla completa, amplía para comprobar la nitidez y borra los que no sirvan.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Pantalla de vista previa del fotograma con zoom"
+        "image_alt": "Panel con dos fotogramas capturados y botón de exportar"
       },
       {
         "name": "Exporta y comparte",
@@ -224,7 +224,7 @@
       "description": "Guías paso a paso para iPhone: sacar fotos de un video sin perder calidad, guardar fotogramas, pasar un video a PDF, hacer miniaturas y convertir a JPG o PNG.",
       "eyebrow": "Guías",
       "h1": "Fotos de un video en iPhone: todas las guías",
-      "intro": "Cada guía responde a una pregunta concreta: qué puede hacer el propio iPhone (y qué no) y cómo hacerlo más rápido con Video To Photo – Grab Frame."
+      "intro": "Cada guía responde a una pregunta concreta: qué puede hacer el propio iPhone (y qué no) y cómo hacerlo más rápido con Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Inicio",
@@ -264,22 +264,22 @@
     "faq": [
       {
         "question": "¿Cómo saco una foto de un video en iPhone?",
-        "answer": "En iOS 27 o posterior, abre el video en Fotos, páusalo, toca «•••» y elige guardar el fotograma como foto: se guarda un fotograma. En versiones anteriores de iOS, o para guardar muchos a la vez en JPG, PNG, HEIC, ZIP o PDF, usa Video To Photo – Grab Frame.",
+        "answer": "En iOS 27 o posterior, abre el video en Fotos, páusalo, toca «•••» y elige guardar el fotograma como foto: se guarda un fotograma. En versiones anteriores de iOS, o para guardar muchos a la vez en JPG, PNG, HEIC, ZIP o PDF, usa Grab Frame from Video Clips.",
         "guide": "como-sacar-una-foto-de-un-video-en-iphone"
       },
       {
         "question": "¿Cómo hago una captura de un video en iPhone sin perder calidad?",
-        "answer": "Una captura de pantalla guarda la pantalla: un fotograma 4K se reduce al tamaño de la pantalla y salen controles y bandas. Mejor guarda el fotograma del propio archivo, en Fotos con iOS 27 o en Video To Photo – Grab Frame, y expórtalo en PNG o HEIC.",
+        "answer": "Una captura de pantalla guarda la pantalla: un fotograma 4K se reduce al tamaño de la pantalla y salen controles y bandas. Mejor guarda el fotograma del propio archivo, en Fotos con iOS 27 o en Grab Frame from Video Clips, y expórtalo en PNG o HEIC.",
         "guide": "captura-de-video-iphone-sin-perder-calidad"
       },
       {
         "question": "¿Cómo guardo un fotograma de un video como foto?",
-        "answer": "Comparte el video desde Fotos a Video To Photo – Grab Frame, busca el fotograma, captúralo y toca Exportar. Guárdalo en Fotos o en Archivos. El video original no cambia.",
+        "answer": "Comparte el video desde Fotos a Grab Frame from Video Clips, busca el fotograma, captúralo y toca Exportar. Guárdalo en Fotos o en Archivos. El video original no cambia.",
         "guide": "guardar-fotograma-de-un-video-iphone"
       },
       {
         "question": "¿Cuál es la mejor app para sacar fotos de videos?",
-        "answer": "Fíjate en cuatro cosas: selección precisa del fotograma, exportación a la resolución del video, procesamiento en el dispositivo y exportación por lotes. Video To Photo – Grab Frame cumple las cuatro y añade JPG, PNG, HEIC, ZIP y PDF.",
+        "answer": "Fíjate en cuatro cosas: selección precisa del fotograma, exportación a la resolución del video, procesamiento en el dispositivo y exportación por lotes. Grab Frame from Video Clips cumple las cuatro y añade JPG, PNG, HEIC, ZIP y PDF.",
         "guide": "app-para-sacar-fotos-de-videos"
       },
       {
@@ -289,7 +289,7 @@
       },
       {
         "question": "¿Cómo veo un video fotograma a fotograma en iPhone?",
-        "answer": "En Fotos, pausa el video y desliza despacio por la tira de fotogramas. En Video To Photo – Grab Frame, desliza por la tira mirando la vista previa grande y guarda el momento exacto.",
+        "answer": "En Fotos, pausa el video y desliza despacio por la tira de fotogramas. En Grab Frame from Video Clips, desliza por la tira mirando la vista previa grande y guarda el momento exacto.",
         "guide": "video-fotograma-a-fotograma-iphone"
       },
       {
@@ -299,12 +299,12 @@
       },
       {
         "question": "¿Cómo convierto un video a JPG o PNG en iPhone?",
-        "answer": "Video To Photo – Grab Frame guarda cualquier fotograma en JPG, PNG o HEIC. JPG para compartir, PNG para editar sin pérdidas y HEIC para archivos pequeños de alta calidad.",
+        "answer": "Grab Frame from Video Clips guarda cualquier fotograma en JPG, PNG o HEIC. JPG para compartir, PNG para editar sin pérdidas y HEIC para archivos pequeños de alta calidad.",
         "guide": "convertir-video-a-jpg-png"
       },
       {
         "question": "¿Cómo convierto un video a PDF?",
-        "answer": "Captura los fotogramas clave en Video To Photo – Grab Frame, elige PDF como formato de guardado y exporta. Obtienes un solo PDF con tus fotogramas, ideal para storyboards, apuntes o informes.",
+        "answer": "Captura los fotogramas clave en Grab Frame from Video Clips, elige PDF como formato de guardado y exporta. Obtienes un solo PDF con tus fotogramas, ideal para storyboards, apuntes o informes.",
         "guide": "video-a-pdf"
       },
       {
@@ -313,10 +313,10 @@
         "guide": "portada-miniatura-de-un-video-iphone"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Fotos de un video: captura de fotogramas para iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Fotos y vídeo",

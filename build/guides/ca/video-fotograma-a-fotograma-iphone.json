@@ -12,11 +12,11 @@
   "card_title": "Vídeo fotograma a fotograma a l’iPhone",
   "card_summary": "Com arribar just al fotograma bo i desar-lo.",
   "lead": "A 30 fps cada segon té 30 fotogrames; a 60 fps, 60. El moment bo només és en un. Per això cal veure el vídeo fotograma a fotograma.",
-  "quick_answer": "A Fotos, posa el vídeo en pausa i arrossega la tira de fotogrames a poc a poc. És més precís a Video To Photo – Grab Frame: vista prèvia gran, tira exacta i el fotograma es desa a l’instant.",
+  "quick_answer": "A Fotos, posa el vídeo en pausa i arrossega la tira de fotogrames a poc a poc. És més precís a Grab Frame from Video Clips: vista prèvia gran, tira exacta i el fotograma es desa a l’instant.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p><h2>Fotos o Grab Frame?</h2><table><thead><tr><th></th><th>Fotos</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Fotograma a fotograma</td><td>Arrossegar la tira</td><td>Tira precisa, vista prèvia gran</td></tr><tr><td>Desar</td><td>iOS 27, un fotograma</td><td>Al moment, molts fotogrames</td></tr><tr><td>Formats</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "Comparteix-lo des de Fotos amb Video To Photo – Grab Frame.",
+        "text": "Comparteix-lo des de Fotos amb Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Acosta’t al moment",
         "text": "Arrossega ràpid la tira fins al lloc aproximat.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "A poc a poc, fotograma a fotograma",

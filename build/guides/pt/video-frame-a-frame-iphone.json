@@ -12,11 +12,11 @@
   "card_title": "Vídeo frame a frame no iPhone",
   "card_summary": "Ache o momento exato num vídeo e salve como foto.",
   "lead": "Conferir uma tacada, uma chegada, uma manobra ou uma piscada não dá com play e pausa. É preciso passar o vídeo quase frame a frame. Veja como fazer no iPhone e como guardar o frame que você achar.",
-  "quick_answer": "No Fotos, pause e deslize devagar pela faixa de frames; no iOS 27+ você pode salvar o frame pelo «•••». Para juntar vários momentos numa passada, abra o vídeo no Video To Photo – Grab Frame, deslize pela faixa olhando a pré-visualização grande e capture cada momento.",
+  "quick_answer": "No Fotos, pause e deslize devagar pela faixa de frames; no iOS 27+ você pode salvar o frame pelo «•••». Para juntar vários momentos numa passada, abra o vídeo no Grab Frame from Video Clips, deslize pela faixa olhando a pré-visualização grande e capture cada momento.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo",
+    "alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Frame a frame no Fotos</h2><ol><li>Abra o vídeo e pause.</li><li>Toque na faixa de frames embaixo e deslize devagar para a esquerda ou a direita.</li><li>Segure o dedo na faixa um instante para ela ampliar e dar mais precisão.</li></ol><p>Achou o momento no iOS 27 ou mais recente? Toque em <strong>«•••»</strong> e salve o frame como foto. Em iOS antigos só sobra o <a href=\"/pt/guides/print-de-video-iphone-sem-perder-qualidade/\">print, que perde qualidade</a> — e com um app você salva vários momentos em qualquer versão.</p><h2>Por que ir devagar</h2><p>A 30 fps cada frame dura 33 ms; a 60 fps, 17 ms. Uma piscada, o toque na bola ou uma expressão mudam em dois frames: entre uma foto incrível e uma perdida, muitas vezes há só um.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abra o vídeo no app",
-        "text": "Compartilhe pelo Fotos com o Video To Photo – Grab Frame. Aparecem a pré-visualização grande e a faixa de frames.",
+        "text": "Compartilhe pelo Fotos com o Grab Frame from Video Clips. Aparecem a pré-visualização grande e a faixa de frames.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo"
+        "image_alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo"
       },
       {
         "name": "Deslize devagar pela faixa",
         "text": "Mova o dedo em passos pequenos olhando a pré-visualização. Vá e volte em torno da ação.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botão de captura e faixa com quatro frames salvos"
+        "image_alt": "Seletor de frames com prévia do vídeo, tira de frames e botão Grab Frame"
       },
       {
         "name": "Capture o frame e os vizinhos",
         "text": "Toque em capturar, ande um pouco e capture de novo. Compare na pré-visualização e fique com o melhor.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Tela de pré-visualização do frame com zoom"
+        "image_alt": "Painel com dois frames capturados e botão Exportar"
       },
       {
         "name": "Exporte o melhor",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Como salvo o frame que achei?",
-      "answer": "No iOS 27, pelo «•••» no Fotos. Em qualquer versão, abra o vídeo no Video To Photo – Grab Frame, ache o mesmo momento, capture e exporte em JPG, PNG ou HEIC."
+      "answer": "No iOS 27, pelo «•••» no Fotos. Em qualquer versão, abra o vídeo no Grab Frame from Video Clips, ache o mesmo momento, capture e exporte em JPG, PNG ou HEIC."
     },
     {
       "question": "Vale a pena gravar a 60 fps?",

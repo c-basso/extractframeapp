@@ -12,11 +12,11 @@
   "card_title": "Frame ng video to JPG, PNG o HEIC",
   "card_summary": "Ang tamang format para sa mga frame at pag-export nang walang online converter.",
   "lead": "Pinapa-upload ka ng mga online na \"video to JPG converter\" ng buong file, pinaghihintay, at pinapa-download ng tambak na image. Sa iPhone, magagawa mo ito sa device, gamit lang ang mga frame na gusto mo, sa format na bagay sa layunin mo.",
-  "quick_answer": "Buksan ang video sa Video To Photo – Grab Frame, i-save ang mga frame na gusto mo, i-tap ang Export at piliin ang JPEG, PNG o HEIC. JPG para sa pag-share, PNG para sa lossless na pag-edit, HEIC para sa maliit at malinaw na file. Nangyayari ang conversion sa iPhone, walang upload.",
+  "quick_answer": "Buksan ang video sa Grab Frame from Video Clips, i-save ang mga frame na gusto mo, i-tap ang Export at piliin ang JPEG, PNG o HEIC. JPG para sa pag-share, PNG para sa lossless na pag-edit, HEIC para sa maliit at malinaw na file. Nangyayari ang conversion sa iPhone, walang upload.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG at HEIC: ang pagkakaiba</h2><table><thead><tr><th>Format</th><th>Kalidad</th><th>Laki</th><th>Pinakamainam para sa</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Napakaganda (lossy)</td><td>Maliit</td><td>Messenger, social media, email, web. Bumubukas kahit saan</td></tr><tr><td><strong>PNG</strong></td><td>Lossless</td><td>Pinakamalaki</td><td>Pag-edit, thumbnail na may text, collage</td></tr><tr><td><strong>HEIC</strong></td><td>Napakahusay</td><td>Pinakamaliit sa parehong kalidad</td><td>Apple photo library, iPhone at Mac</td></tr></tbody></table><p>Hindi sigurado? <strong>JPG</strong> para mag-share, <strong>PNG</strong> para mag-edit.</p><h2>Bakit hindi online converter?</h2><ul><li>Kailangan mong i-upload ang buong video: mabagal sa mobile data at hindi bagay sa pribadong video.</li><li>Maraming site ang naghahati sa nakapirming pagitan: daan-daang image, pero baka wala ang sandali mo.</li><li>Madalas may limit o watermark ang libreng bersyon.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buksan ang video",
-        "text": "I-share mula sa Photos papunta sa Video To Photo – Grab Frame, o piliin ito sa app.",
+        "text": "I-share mula sa Photos papunta sa Grab Frame from Video Clips, o piliin ito sa app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "I-save ang mga frame",
         "text": "I-tap ang save sa bawat sandali. Ang mga napiling frame lang ang iko-convert.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "Piliin ang JPEG, PNG o HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Puwede bang i-convert nang libre ang video sa JPG sa iPhone?",
-      "answer": "Libreng i-download ang Video To Photo – Grab Frame; in-app purchase ang mga Pro feature. Kino-convert ang mga frame sa iPhone at hindi ina-upload ang video."
+      "answer": "Libreng i-download ang Grab Frame from Video Clips; in-app purchase ang mga Pro feature. Kino-convert ang mga frame sa iPhone at hindi ina-upload ang video."
     },
     {
       "question": "Puwede ko bang i-save ang frame ng video bilang PNG?",

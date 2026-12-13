@@ -8,7 +8,7 @@ const site = require('./build/constants');
 module.exports = {
     build: {
         site,
-        siteName: 'Video To Photo – Grab Frame',
+        siteName: 'Grab Frame from Video Clips',
         ogLogo: site.APP_ICON_URL,
         // Every locale JSON is complete: a missing key means "not on this page", not "use English".
         localeFallback: false,

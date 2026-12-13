@@ -12,11 +12,11 @@
   "card_title": "Screenshot videa bez ztráty kvality",
   "card_summary": "Proč jsou screenshoty z videa rozmazané nebo tmavé a jak uložit ostrý snímek v plné velikosti.",
   "lead": "Pauza, boční tlačítko a hlasitost nahoru, oříznutí… a stejně to vypadá hůř než video. Nezdá se vám to: snímek obrazovky ukládá displej, ne video.",
-  "quick_answer": "Snímek obrazovky nemůže být ostřejší než displej. Na iOS 27 a novějším pozastavte video ve Fotkách a uložte snímek přes •••. Na starším iOS nebo pro více snímků a PNG otevřete video ve Video To Photo – Grab Frame a vyexportujte. V obou případech dostanete skutečný snímek bez tlačítka přehrávání a černých pruhů.",
+  "quick_answer": "Snímek obrazovky nemůže být ostřejší než displej. Na iOS 27 a novějším pozastavte video ve Fotkách a uložte snímek přes •••. Na starším iOS nebo pro více snímků a PNG otevřete video ve Grab Frame from Video Clips a vyexportujte. V obou případech dostanete skutečný snímek bez tlačítka přehrávání a černých pruhů.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Jak udělat screenshot videa (běžný způsob)</h2><ol><li>Přehrajte video ve Fotkách a pozastavte ho.</li><li>Klepnutím na displej skryjte ovládání.</li><li>Stiskněte současně <strong>boční tlačítko</strong> a <strong>tlačítko zvýšení hlasitosti</strong> (u modelů s tlačítkem plochy: plocha + boční).</li><li>Otevřete miniaturu, ořízněte černé pruhy a klepněte na Hotovo.</li></ol><h2>Proč kvalita klesá</h2><ul><li><strong>Rozlišení displeje, ne videa.</strong> Vodorovné 4K video (3840×2160) je na svislém displeji úzký pruh. Po oříznutí zbude zlomek pixelů.</li><li><strong>Těžko se trefit do snímku.</strong> Pauza prstem často padne na mrknutí nebo rozmazaný snímek.</li><li><strong>Něco navíc a nová komprese.</strong> Tlačítko přehrávání, titulky, časová osa a další uložení při ořezu.</li></ul><h3>Proč je screenshot tmavší</h3><p>iPhone standardně natáčí v <strong>HDR</strong> a HDR video se na displeji zobrazuje jasněji. Snímek obrazovky se uloží jako běžný obrázek, a proto může působit tmavěji nebo mdleji než přehrávané video. Pokud rozdíl u nových videí nechcete, vypněte HDR video v Nastavení → Fotoaparát → Záznam videa.</p><blockquote><p>Řešením není lepší screenshot, ale žádný screenshot.</p></blockquote><h2>Způsob 1: Fotky v iOS 27</h2><p>Pauza: otevřete video ve Fotkách, pozastavte ho ve správnou chvíli, klepněte na <strong>•••</strong> a zvolte uložení snímku jako fotky (<em>Save Video Frame as Photo</em>). Dostanete HEIF nebo JPG v rozlišení videa, po jednom snímku, s datem videa.</p><h2>Způsob 2: aplikace (jakýkoli iOS, více snímků)</h2><p>Máte iOS 26 nebo starší, nebo chcete více snímků, PNG, ZIP či PDF? Aplikace na snímky je čte přímo ze souboru videa a exportuje najednou.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Otevřete video v aplikaci",
-        "text": "Ve Fotkách klepněte na Sdílet a vyberte aplikaci, nebo otevřete Video To Photo – Grab Frame a vyberte video.",
+        "text": "Ve Fotkách klepněte na Sdílet a vyberte aplikaci, nebo otevřete Grab Frame from Video Clips a vyberte video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Zastavte na správném snímku",
         "text": "Pomalu posouvejte pás snímků a zastavte, když je okamžik ve velkém náhledu. Žádný boj s pauzou.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Uložte snímek",
         "text": "Přidá se do zásobníku dole. Uložte i snímky před a po a porovnejte je.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Náhled zvětšující uložený snímek"
+        "image_alt": "Panel se dvěma vybranými snímky a tlačítkem exportu"
       },
       {
         "name": "Exportujte jako PNG nebo HEIC",
@@ -66,7 +66,7 @@
     },
     {
       "question": "Dá se uložit fotka z videa bez screenshotu?",
-      "answer": "Ano. Od iOS 27 přes nabídku ••• ve Fotkách. Na jakékoli verzi vytáhne Video To Photo – Grab Frame snímek přímo ze souboru videa."
+      "answer": "Ano. Od iOS 27 přes nabídku ••• ve Fotkách. Na jakékoli verzi vytáhne Grab Frame from Video Clips snímek přímo ze souboru videa."
     },
     {
       "question": "Který formát nejlépe zachová kvalitu?",

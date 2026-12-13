@@ -12,11 +12,11 @@
   "card_title": "iPhone में फ्रेम बाय फ्रेम वीडियो",
   "card_summary": "सही फ्रेम तक सटीकता से पहुँचें और उसे सेव करें।",
   "lead": "30 fps पर हर सेकंड में 30 फ्रेम होते हैं, 60 fps पर 60। सही पल इनमें से सिर्फ एक में होता है। इसके लिए फ्रेम दर फ्रेम देखना ज़रूरी है।",
-  "quick_answer": "तस्वीरें ऐप में वीडियो रोकें और फ्रेम स्ट्रिप धीरे-धीरे खींचें। Video To Photo – Grab Frame में यह ज़्यादा सटीक है: बड़ा प्रीव्यू, सटीक स्ट्रिप और फ्रेम तुरंत सेव।",
+  "quick_answer": "तस्वीरें ऐप में वीडियो रोकें और फ्रेम स्ट्रिप धीरे-धीरे खींचें। Grab Frame from Video Clips में यह ज़्यादा सटीक है: बड़ा प्रीव्यू, सटीक स्ट्रिप और फ्रेम तुरंत सेव।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल",
+    "alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल",
     "hide_in_article": true
   },
   "intro_html": "<h2>बिल्ट-इन तरीका (iOS 27)</h2><p>iOS 27 से तस्वीरें ऐप खुद एक फ्रेम सेव कर सकता है: वीडियो खोलें, सही पल पर रोकें, <strong>•••</strong> पर टैप करें और <em>Save Video Frame as Photo</em> चुनें। फोटो HEIF या JPG में, वीडियो की तारीख के साथ सेव होती है। एक बार में एक फ्रेम सेव होता है।</p><h2>तस्वीरें ऐप या Grab Frame?</h2><table><thead><tr><th></th><th>तस्वीरें</th><th>Grab Frame</th></tr></thead><tbody><tr><td>फ्रेम दर फ्रेम</td><td>स्ट्रिप खींचना</td><td>सटीक स्ट्रिप, बड़ा प्रीव्यू</td></tr><tr><td>सेव करना</td><td>iOS 27, एक फ्रेम</td><td>तुरंत, कई फ्रेम</td></tr><tr><td>फॉर्मेट</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "वीडियो खोलें",
-        "text": "तस्वीरें ऐप से Video To Photo – Grab Frame में शेयर करें।",
+        "text": "तस्वीरें ऐप से Grab Frame from Video Clips में शेयर करें।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल"
+        "image_alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल"
       },
       {
         "name": "पल के करीब पहुँचें",
         "text": "स्ट्रिप को तेज़ी से लगभग सही जगह तक खींचें।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "फ्रेम सेव बटन और 4 सेव किए फ्रेम वाली ट्रे"
+        "image_alt": "वीडियो प्रीव्यू, फ़िल्मस्ट्रिप और Grab Frame बटन वाली फ़्रेम चुनने की स्क्रीन"
       },
       {
         "name": "धीरे-धीरे, फ्रेम दर फ्रेम",

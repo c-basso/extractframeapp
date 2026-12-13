@@ -12,11 +12,11 @@
   "card_title": "Bildrutor från video i en PDF",
   "card_summary": "Storyboard, guide eller anteckningar i en PDF, direkt från videon.",
   "lead": "Ibland behöver du inte en bild utan ett dokument: stegen i ett recept, en monteringsanvisning, bilderna från en föreläsning eller ett storyboard. Då är det smidigast att bildrutorna hamnar i en PDF, i ordning.",
-  "quick_answer": "Öppna videon i Video To Photo – Grab Frame, spara de viktiga bildrutorna och exportera som PDF. Bildrutorna ligger i tidsordning i en fil som du kan skicka eller skriva ut.",
+  "quick_answer": "Öppna videon i Grab Frame from Video Clips, spara de viktiga bildrutorna och exportera som PDF. Bildrutorna ligger i tidsordning i en fil som du kan skicka eller skriva ut.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst",
+    "alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst",
     "hide_in_article": true
   },
   "intro_html": "<h2>Vad används en PDF från video till?</h2><table><thead><tr><th>Användning</th><th>Exempel</th></tr></thead><tbody><tr><td>Guide</td><td>Recept, möbelmontering, programvaruguide</td></tr><tr><td>Storyboard</td><td>Film, reklam, video för sociala medier</td></tr><tr><td>Anteckningar</td><td>Bilder från föreläsning eller webbinarium</td></tr><tr><td>Rapport</td><td>Dokumentation av skada, fel eller arbete</td></tr></tbody></table><h2>Det inbyggda sättet (iOS 27)</h2><p>Från iOS 27 kan appen Bilder själv spara en bildruta: öppna videon, pausa vid rätt ögonblick, tryck på <strong>•••</strong> och välj <em>Save Video Frame as Photo</em>. Bilden sparas som HEIF eller JPG, med videons datum. En bildruta i taget.</p><p>Bilder sparar en i taget och skapar ingen PDF.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Öppna videon",
-        "text": "Tryck på Dela i Bilder och välj Video To Photo – Grab Frame.",
+        "text": "Tryck på Dela i Bilder och välj Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst"
+        "image_alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst"
       },
       {
         "name": "Spara de viktiga bildrutorna",
         "text": "Gå igenom videon och spara stegen eller scenerna. Som projekt kan du fortsätta senare.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp för att spara bildruta och fack med 4 sparade bildrutor"
+        "image_alt": "Bildväljare med videoförhandsvisning, filmremsa och knappen Grab Frame"
       },
       {
         "name": "Kontrollera ordningen",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kan jag göra om en video till PDF?",
-      "answer": "Inte själva videon, men bildrutorna från den. Video To Photo – Grab Frame skapar en PDF av de valda bildrutorna."
+      "answer": "Inte själva videon, men bildrutorna från den. Grab Frame from Video Clips skapar en PDF av de valda bildrutorna."
     },
     {
       "question": "Behöver jag en dator?",

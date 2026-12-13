@@ -12,11 +12,11 @@
   "card_title": "Skarpt bilde fra video: hvorfor uskarpt",
   "card_summary": "Årsaker til uskarphet, mørke bilder og lav oppløsning, og løsningene.",
   "lead": "Et bilde hentet fra video er ofte mykere enn et vanlig foto. Det er en grunn til det: video lages for kontinuerlig bevegelse, ikke enkeltbilder. Med noen innstillinger og riktig bilde kan du få et mye skarpere resultat.",
-  "quick_answer": "Velg bildet med minst bevegelse, lagre det fra videofilen (ikke som skjermbilde) og film i 4K med 60 fps i godt lys. Hvis bildet blir mørkt eller blekt, er HDR-video årsaken. Video To Photo – Grab Frame lagrer bildet fra filen i full oppløsning.",
+  "quick_answer": "Velg bildet med minst bevegelse, lagre det fra videofilen (ikke som skjermbilde) og film i 4K med 60 fps i godt lys. Hvis bildet blir mørkt eller blekt, er HDR-video årsaken. Grab Frame from Video Clips lagrer bildet fra filen i full oppløsning.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Hvorfor er bildet uskarpt?</h2><table><thead><tr><th>Årsak</th><th>Tegn</th><th>Løsning</th></tr></thead><tbody><tr><td>Bevegelsesuskarphet</td><td>Utflytende hånd, ball</td><td>Nabobildet, mer lys, 60 fps</td></tr><tr><td>Skjermbilde</td><td>Skjermoppløsning, kontroller</td><td>Lagre fra filen</td></tr><tr><td>Komprimering</td><td>Firkantete felter</td><td>Originalvideoen, ikke fra Messenger eller Snapchat</td></tr><tr><td>HDR-video</td><td>Mørkt eller blekt bilde</td><td>Se nedenfor</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åpne originalvideoen",
-        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame. Bruk originalfilen.",
+        "text": "Trykk på Del i Bilder og velg Grab Frame from Video Clips. Bruk originalfilen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Finn det skarpeste bildet",
         "text": "Gå bilde for bilde rundt øyeblikket. Bildet før eller etter er ofte mye skarpere.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Sammenlign med zoom",

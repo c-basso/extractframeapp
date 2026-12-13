@@ -12,11 +12,11 @@
   "card_title": "Klatki z filmu w jednym PDF",
   "card_summary": "Najważniejsze momenty filmu w jednym PDF: storyboard, notatki, recenzja.",
   "lead": "PDF z kluczowymi klatkami to najszybszy sposób, by pokazać zawartość filmu komuś, kto go nie obejrzy. Klientowi akceptującemu montaż, studentowi powtarzającemu wykład, zespołowi zatwierdzającemu storyboard.",
-  "quick_answer": "Otwórz film w Video To Photo – Grab Frame i zapisz klatkę przy każdym ważnym momencie. Stuknij Eksportuj, wybierz format obrazu, a potem PDF. Dostajesz jeden PDF z klatkami, gotowy do wysłania przez AirDrop, WhatsApp, e-mail lub Pliki.",
+  "quick_answer": "Otwórz film w Grab Frame from Video Clips i zapisz klatkę przy każdym ważnym momencie. Stuknij Eksportuj, wybierz format obrazu, a potem PDF. Dostajesz jeden PDF z klatkami, gotowy do wysłania przez AirDrop, WhatsApp, e-mail lub Pliki.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+    "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
     "hide_in_article": true
   },
   "intro_html": "<h2>Co oznacza „film do PDF”?</h2><p>PDF nie odtworzy filmu. Zamiana filmu na PDF to zapisanie <strong>nieruchomych obrazów</strong> i połączenie ich w jeden dokument. Kluczowe jest <em>to, które klatki wybierzesz</em>: PDF z 900 podobnymi klatkami jest bezużyteczny, PDF z 12 kluczowymi to skarb.</p><h2>Przydaje się do</h2><ul><li><strong>Storyboardu lub listy ujęć</strong>: jedna klatka na scenę, do pitchu i prezentacji.</li><li><strong>Notatek z wykładu</strong>: slajdy i tablica z nagranych zajęć.</li><li><strong>Recenzji klienta</strong>: komentarze w PDF są łatwiejsze niż szukanie kodów czasowych.</li><li><strong>Analizy sportowej</strong>: fazy ruchu po kolei.</li><li><strong>Instrukcji</strong>: nagranie ekranu jako instrukcja krok po kroku.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otwórz film",
-        "text": "Udostępnij go ze Zdjęć aplikacji Video To Photo – Grab Frame albo wybierz w aplikacji.",
+        "text": "Udostępnij go ze Zdjęć aplikacji Grab Frame from Video Clips albo wybierz w aplikacji.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Zapisz kluczowe klatki",
         "text": "Przejdź przez film i stuknij zapis przy każdej scenie, slajdzie lub kroku.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Wybierz PDF przy eksporcie",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Czy mogę zamienić film na PDF bez wysyłania go do internetu?",
-      "answer": "Tak. Video To Photo – Grab Frame tworzy PDF na iPhonie z zapisanych klatek; film nie opuszcza urządzenia."
+      "answer": "Tak. Grab Frame from Video Clips tworzy PDF na iPhonie z zapisanych klatek; film nie opuszcza urządzenia."
     },
     {
       "question": "W jakiej kolejności są klatki w PDF?",

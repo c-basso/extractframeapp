@@ -12,16 +12,16 @@
   "card_title": "Salvare un fermo immagine come foto",
   "card_summary": "Esporta un fotogramma preciso in Foto o File senza toccare il video originale.",
   "lead": "Sai esattamente quale fotogramma vuoi. Resta da salvarlo come una normale foto accanto alle altre. Ecco come si fa su iPhone.",
-  "quick_answer": "Da iOS 27: apri il video in Foto, metti in pausa, tocca «•••» e salva il fotogramma come foto. Con iOS precedenti, o per più fotogrammi, PNG, ZIP o PDF: condividi il video con Video To Photo – Grab Frame, cattura il fotogramma, tocca Esporta e salva in Foto o File.",
+  "quick_answer": "Da iOS 27: apri il video in Foto, metti in pausa, tocca «•••» e salva il fotogramma come foto. Con iOS precedenti, o per più fotogrammi, PNG, ZIP o PDF: condividi il video con Grab Frame from Video Clips, cattura il fotogramma, tocca Esporta e salva in Foto o File.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Opzione 1: integrata in iOS 27</h2><ol><li>Apri il video in Foto e metti in pausa sul fotogramma (scorri la barra per più precisione).</li><li>Tocca <strong>«•••»</strong> in alto a destra.</li><li>Scegli di salvare il fotogramma come foto (<em>Save Video Frame as Photo</em>).</li></ol><p>Viene salvato alla risoluzione del video in HEIF o JPG (in base al formato della fotocamera). Da sapere: <strong>un fotogramma alla volta</strong>, e la foto prende la <strong>data del video originale</strong>, quindi la trovi accanto al video e non in cima ai Recenti.</p><h2>Opzione 2: più fotogrammi, o iOS 26 e precedenti</h2><p>Nelle versioni più vecchie non si può esportare un fotogramma in modo nativo: resta lo screenshot, che salva lo schermo e non il fotogramma (vedi <a href=\"/it/guides/screenshot-video-iphone-senza-perdere-qualita/\">perché lo screenshot perde qualità</a>). E anche su iOS 27 un'app è più veloce per una serie, PNG, ZIP o PDF.</p>",
   "steps": {
-    "heading": "Come salvare un fotogramma con Video To Photo – Grab Frame",
+    "heading": "Come salvare un fotogramma con Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Apri il video, tocca Condividi e scegli l'app. Si apre direttamente in modalità cattura.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+        "image_alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video"
       },
       {
         "name": "Trova il fotogramma e catturalo",
         "text": "Scorri la striscia fino al momento esatto e tocca il pulsante di cattura. Il contatore mostra quanti ne hai.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+        "image_alt": "Selettore di fotogrammi con anteprima del video, striscia e pulsante Grab Frame"
       },
       {
         "name": "Scegli il formato",

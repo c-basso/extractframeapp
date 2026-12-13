@@ -12,11 +12,11 @@
   "card_title": "Gambar HD dari video: kenapa kabur",
   "card_summary": "Punca dan penyelesaian gambar kabur, gelap dan beresolusi rendah.",
   "lead": "Gambar yang diambil daripada video selalunya kurang tajam berbanding foto biasa. Ada sebabnya: video dibuat untuk pergerakan berterusan, bukan untuk bingkai tunggal. Dengan beberapa tetapan dan bingkai yang tepat, hasilnya boleh jauh lebih tajam.",
-  "quick_answer": "Pilih bingkai dengan pergerakan paling sedikit, simpan daripada fail video (bukan screenshot) dan rakam dalam 4K 60 fps dengan cahaya mencukupi. Jika gambar gelap atau pudar, puncanya video HDR. Video To Photo – Grab Frame menyimpan bingkai daripada fail dalam resolusi penuh.",
+  "quick_answer": "Pilih bingkai dengan pergerakan paling sedikit, simpan daripada fail video (bukan screenshot) dan rakam dalam 4K 60 fps dengan cahaya mencukupi. Jika gambar gelap atau pudar, puncanya video HDR. Grab Frame from Video Clips menyimpan bingkai daripada fail dalam resolusi penuh.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Kenapa gambar kabur?</h2><table><thead><tr><th>Punca</th><th>Gejala</th><th>Penyelesaian</th></tr></thead><tbody><tr><td>Kabur gerakan</td><td>Tangan, bola kelihatan kabur</td><td>Bingkai sebelah, lebih cahaya, 60 fps</td></tr><tr><td>Screenshot</td><td>Resolusi skrin, kawalan</td><td>Simpan daripada fail</td></tr><tr><td>Pemampatan</td><td>Kawasan berpetak</td><td>Video asal, bukan dari WhatsApp</td></tr><tr><td>Video HDR</td><td>Gambar gelap atau pudar</td><td>Lihat di bawah</td></tr></tbody></table><h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video asal",
-        "text": "Dalam apl Foto, ketik Kongsi dan pilih Video To Photo – Grab Frame. Guna fail asal.",
+        "text": "Dalam apl Foto, ketik Kongsi dan pilih Grab Frame from Video Clips. Guna fail asal.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Cari bingkai paling tajam",
         "text": "Gerak bingkai demi bingkai di sekitar detiknya. Bingkai sebelum atau selepasnya selalunya jauh lebih tajam.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Bandingkan dengan zum",

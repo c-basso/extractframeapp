@@ -11,11 +11,11 @@
   "card_title": "Make a thumbnail from your video on iPhone",
   "card_summary": "Find the frame that earns the click, export it sharp, and turn it into a YouTube, TikTok or Reels cover.",
   "lead": "The best thumbnail is usually already in your video — a real expression, a real moment. The trick is finding that frame and getting it out sharp enough to survive text, cropping and compression.",
-  "quick_answer": "Open your video in Video To Photo – Grab Frame, scrub to a sharp, expressive moment, grab two or three options and export the best as PNG. Add big text in any editor (1280 × 720 for YouTube, 9:16 for TikTok and Reels), then upload it as your custom thumbnail or cover.",
+  "quick_answer": "Open your video in Grab Frame from Video Clips, scrub to a sharp, expressive moment, grab two or three options and export the best as PNG. Add big text in any editor (1280 × 720 for YouTube, 9:16 for TikTok and Reels), then upload it as your custom thumbnail or cover.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>What makes a thumbnail frame work</h2><ul><li><strong>A clear face or subject</strong> — close, sharp and facing the camera.</li><li><strong>Emotion</strong> — surprise, laughter or concentration beats a neutral look.</li><li><strong>Space for text</strong> — a less busy side of the frame where a few words fit.</li><li><strong>Sharpness</strong> — thumbnails are tiny; any blur makes them look amateur.</li></ul><h2>Thumbnail sizes to aim for</h2><table><thead><tr><th>Platform</th><th>Shape</th><th>Size</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280 × 720</td></tr><tr><td>YouTube Shorts, TikTok, Instagram Reels</td><td>9:16 cover</td><td>1080 × 1920</td></tr><tr><td>Instagram grid preview</td><td>Crops to 1:1 / 4:5</td><td>Keep the subject centred</td></tr></tbody></table><p>A frame from a 1080p or 4K video already exceeds these sizes, so extract the frame from the file rather than taking a screenshot to keep it crisp.</p>",
@@ -25,24 +25,24 @@
     "items": [
       {
         "name": "Open your finished video",
-        "text": "Share it from Photos to Video To Photo – Grab Frame, or open the app and pick the clip.",
+        "text": "Share it from Photos to Grab Frame from Video Clips, or open the app and pick the clip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Grab 3 thumbnail candidates",
-        "text": "Scrub to strong moments and tap Grab This Frame on each. Expressions change fast, so grab neighbouring frames too.",
+        "text": "Scrub to strong moments and tap Grab Frame on each. Expressions change fast, so grab neighbouring frames too.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Pick the sharpest",
         "text": "Zoom into faces in the preview. Delete anything with motion blur or closed eyes.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+        "image_alt": "Sheet with two grabbed frames and an Export button"
       },
       {
         "name": "Export as PNG and add text",

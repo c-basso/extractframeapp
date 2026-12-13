@@ -12,11 +12,11 @@
   "card_title": "Video v slike: več sličic naenkrat",
   "card_summary": "Veliko sličic naenkrat, le tiste, ki jih potrebujete.",
   "lead": "Včasih ena slika ni dovolj: cel skok, vsak korak recepta, vsi prizori za snemalno knjigo. Pretvorba celotnega videa v stotine slik naredi le zmešnjavo. Bolje je izbrati, kar potrebujete.",
-  "quick_answer": "Odprite video v Video To Photo – Grab Frame, shranite toliko sličic, kolikor želite, in jih izvozite skupaj: kot datoteke, ZIP ali PDF. Fotografije v iOS 27 shranijo le eno sličico naenkrat.",
+  "quick_answer": "Odprite video v Grab Frame from Video Clips, shranite toliko sličic, kolikor želite, in jih izvozite skupaj: kot datoteke, ZIP ali PDF. Fotografije v iOS 27 shranijo le eno sličico naenkrat.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Načini za več slik</h2><table><thead><tr><th>Način</th><th>Prednost</th><th>Slabost</th></tr></thead><tbody><tr><td>Posnetek zaslona za posnetkom</td><td>Brez aplikacije</td><td>Počasno, nizka ločljivost</td></tr><tr><td>Fotografije (iOS 27)</td><td>Vgrajeno</td><td>Ena sličica naenkrat</td></tr><tr><td>ffmpeg na računalniku</td><td>Vse sličice</td><td>Tisoče slik, potreben računalnik</td></tr><tr><td>Grab Frame</td><td>Le izbrane, skupinski izvoz</td><td>Nekatere funkcije so Pro</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite video",
-        "text": "V Fotografijah tapnite Deli in izberite Video To Photo – Grab Frame.",
+        "text": "V Fotografijah tapnite Deli in izberite Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Shranjujte sličice po vrsti",
         "text": "Povlecite do vsakega trenutka in tapnite shrani. Sličice se zbirajo v pladnju.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Preglejte in počistite",

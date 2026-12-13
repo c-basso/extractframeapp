@@ -12,11 +12,11 @@
   "card_title": "Video do JPG, PNG alebo HEIC",
   "card_summary": "Na čo je ktorý formát a ako exportovať snímky.",
   "lead": "Video sa nedá jednoducho previesť na jeden JPG: fotka vždy vzniká z vybranej snímky. Otázkou je, v akom formáte ju uložiť: JPG, PNG alebo HEIC. Každý má svoje miesto.",
-  "quick_answer": "Vyberte snímku vo Video To Photo – Grab Frame a exportujte do JPG (otvorí sa všade), PNG (bezstratový, na úpravy) alebo HEIC (malé súbory, pre zariadenia Apple). Viac snímok naraz uložíte do Súborov, ZIP alebo PDF.",
+  "quick_answer": "Vyberte snímku vo Grab Frame from Video Clips a exportujte do JPG (otvorí sa všade), PNG (bezstratový, na úpravy) alebo HEIC (malé súbory, pre zariadenia Apple). Viac snímok naraz uložíte do Súborov, ZIP alebo PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ktorý formát zvoliť?</h2><table><thead><tr><th>Formát</th><th>Výhoda</th><th>Kedy</th></tr></thead><tbody><tr><td>JPG</td><td>Funguje všade</td><td>Zdieľanie, e-mail, web</td></tr><tr><td>PNG</td><td>Bezstratový</td><td>Úpravy, thumbnail, text na obrázku</td></tr><tr><td>HEIC</td><td>Malý súbor</td><td>Knižnica Fotky, zariadenia Apple</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p><p>Fotky neponúkajú PNG ani hromadné ukladanie. Na to potrebujete aplikáciu.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorte video",
-        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Vyberte snímky",
         "text": "Ťahajte pás a uložte požadované snímky. Jednu alebo desiatky.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Zvoľte formát",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Ako previesť video do JPG na iPhone?",
-      "answer": "Vyberte snímku vo Video To Photo – Grab Frame a exportujte ju ako JPG. V iOS 27 ukladajú snímku do HEIF alebo JPG aj Fotky."
+      "answer": "Vyberte snímku vo Grab Frame from Video Clips a exportujte ju ako JPG. V iOS 27 ukladajú snímku do HEIF alebo JPG aj Fotky."
     },
     {
       "question": "PNG alebo JPG?",

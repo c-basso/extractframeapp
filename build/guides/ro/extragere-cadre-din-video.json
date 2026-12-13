@@ -12,11 +12,11 @@
   "card_title": "Cum extragi mai multe cadre din video",
   "card_summary": "O serie de cadre dintr-un singur clip, exportate ca imagini, ZIP sau PDF.",
   "lead": "Storyboard, secvență sportivă, înainte și după, compilație de reacții: uneori o poză nu e de ajuns. Iată cum scoți din clip câte cadre vrei, doar cu iPhone-ul.",
-  "quick_answer": "Deschide clipul în Video To Photo – Grab Frame și atinge salvarea la fiecare moment de care ai nevoie. Verifică cadrele, șterge-le pe cele ratate și exportă totul deodată ca fișiere JPG, PNG sau HEIC separate, ca ZIP sau ca PDF.",
+  "quick_answer": "Deschide clipul în Grab Frame from Video Clips și atinge salvarea la fiecare moment de care ai nevoie. Verifică cadrele, șterge-le pe cele ratate și exportă totul deodată ca fișiere JPG, PNG sau HEIC separate, ca ZIP sau ca PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+    "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
     "hide_in_article": true
   },
   "intro_html": "<h2>Toate cadrele sau doar cele bune?</h2><p>Un clip de 30 de secunde la 30 fps are 900 de cadre. Exportul tuturor, ca în ffmpeg sau VLC pe calculator, dă sute de fișiere aproape identice. Pe telefon e de obicei mai rapid să <strong>alegi doar cadrele necesare</strong>.</p><table><thead><tr><th>Scop</th><th>Abordare</th></tr></thead><tbody><tr><td>Storyboard, instrucțiuni pas cu pas</td><td>Un cadru pe scenă sau pas</td></tr><tr><td>Sport, analiza mișcării</td><td>Cadre la intervale regulate</td></tr><tr><td>Cea mai bună poză</td><td>Cel mai clar din 3–5 cadre vecine</td></tr><tr><td>Toate cadrele pentru animație sau analiză</td><td>Program pe calculator (ffmpeg)</td></tr></tbody></table><p>Funcția integrată din iOS 27 salvează un cadru o dată, deci nu e potrivită pentru serii.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Deschide clipul",
-        "text": "Partajează-l din Poze cu aplicația sau alege-l în Video To Photo – Grab Frame.",
+        "text": "Partajează-l din Poze cu aplicația sau alege-l în Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Salvează fiecare moment",
         "text": "Glisează pe bandă și atinge salvarea la fiecare moment. Contorul ține socoteala.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Verifică cadrele",
         "text": "Deschide-le pe tot ecranul, verifică claritatea și șterge dublurile sau cadrele neclare.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Previzualizare care mărește un cadru salvat"
+        "image_alt": "Panou cu două cadre salvate și buton de export"
       },
       {
         "name": "Exportă totul",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Pot exporta automat toate cadrele?",
-      "answer": "Video To Photo – Grab Frame e făcută pentru a alege cadre. Dacă ai nevoie chiar de fiecare cadru pentru animație sau analiză, un program pe calculator precum ffmpeg e mai potrivit."
+      "answer": "Grab Frame from Video Clips e făcută pentru a alege cadre. Dacă ai nevoie chiar de fiecare cadru pentru animație sau analiză, un program pe calculator precum ffmpeg e mai potrivit."
     },
     {
       "question": "Cum trimit multe cadre deodată?",

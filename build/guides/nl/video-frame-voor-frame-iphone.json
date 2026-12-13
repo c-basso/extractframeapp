@@ -12,11 +12,11 @@
   "card_title": "Video frame voor frame op iPhone",
   "card_summary": "Het exacte moment in een video vinden en als foto bewaren.",
   "lead": "Een swing, een doelpunt, een trick, een knipoog. Met afspelen en pauzeren zie je het niet; je moet vrijwel frame voor frame door de video. Zo doe je dat op iPhone, en zo bewaar je het frame.",
-  "quick_answer": "Pauzeer in Foto's en schuif langzaam over de framestrook. Op iOS 27 bewaar je het frame daarna via •••. Wil je meerdere momenten verzamelen, schuif dan in Video To Photo – Grab Frame met een grote voorbeeldweergave en bewaar elk moment.",
+  "quick_answer": "Pauzeer in Foto's en schuif langzaam over de framestrook. Op iOS 27 bewaar je het frame daarna via •••. Wil je meerdere momenten verzamelen, schuif dan in Grab Frame from Video Clips met een grote voorbeeldweergave en bewaar elk moment.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Frame voor frame in de Foto's-app</h2><ol><li>Open de video en pauzeer.</li><li>Raak de framestrook onderaan aan en schuif langzaam naar links of rechts.</li><li>Houd de strook even vast om in te zoomen en nauwkeuriger te schuiven.</li></ol><p>Op iOS 27 of later tik je op <strong>•••</strong> om het gevonden frame als foto te bewaren. Op oudere iOS heb je alleen <a href=\"/nl/guides/screenshot-video-iphone-zonder-kwaliteitsverlies/\">een screenshot met kwaliteitsverlies</a>; met een app bewaar je op elke versie meerdere momenten.</p><h2>Waarom langzaam schuiven?</h2><p>Bij 30 fps duurt een frame 33 milliseconden, bij 60 fps 17. Een knipoog, het moment dat de bal geraakt wordt of een gezichtsuitdrukking verandert binnen twee frames. Het verschil tussen de beste foto en een mislukte is vaak één frame.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Open de video in de app",
-        "text": "Deel hem vanuit Foto's met Video To Photo – Grab Frame. Je ziet een grote voorbeeldweergave en de framestrook.",
+        "text": "Deel hem vanuit Foto's met Grab Frame from Video Clips. Je ziet een grote voorbeeldweergave en de framestrook.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Schuif langzaam",
         "text": "Beweeg je vinger in kleine stapjes en kijk naar de voorbeeldweergave. Ga heen en weer rond de beweging.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Bewaar ook de buren",
         "text": "Tik op bewaren, schuif een beetje en bewaar opnieuw. Vergelijk ze en houd de beste.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer de beste",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Hoe bewaar ik het frame dat ik gevonden heb?",
-      "answer": "Op iOS 27 via ••• in Foto's. Op elke versie zoek je hetzelfde moment in Video To Photo – Grab Frame, bewaar je het en exporteer je als JPG, PNG of HEIC."
+      "answer": "Op iOS 27 via ••• in Foto's. Op elke versie zoek je hetzelfde moment in Grab Frame from Video Clips, bewaar je het en exporteer je als JPG, PNG of HEIC."
     },
     {
       "question": "Moet ik op 60 fps filmen?",

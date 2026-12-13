@@ -12,11 +12,11 @@
   "card_title": "Frames uit video naar JPG, PNG of HEIC",
   "card_summary": "Het juiste formaat voor je frames en hoe je exporteert zonder online converter.",
   "lead": "Online 'video naar JPG'-converters laten je het hele bestand uploaden, wachten en een stapel afbeeldingen downloaden. Op iPhone doe je het op je toestel, met alleen de frames die je wilt, in het formaat dat bij je doel past.",
-  "quick_answer": "Open de video in Video To Photo – Grab Frame, bewaar de frames die je wilt, tik op Exporteer en kies JPEG, PNG of HEIC. JPG om te delen, PNG om verliesvrij te bewerken, HEIC voor klein en scherp. De omzetting gebeurt op je iPhone, zonder upload.",
+  "quick_answer": "Open de video in Grab Frame from Video Clips, bewaar de frames die je wilt, tik op Exporteer en kies JPEG, PNG of HEIC. JPG om te delen, PNG om verliesvrij te bewerken, HEIC voor klein en scherp. De omzetting gebeurt op je iPhone, zonder upload.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG en HEIC: het verschil</h2><table><thead><tr><th>Formaat</th><th>Kwaliteit</th><th>Grootte</th><th>Ideaal voor</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Heel goed (lossy)</td><td>Klein</td><td>WhatsApp, social media, mail, web. Opent overal</td></tr><tr><td><strong>PNG</strong></td><td>Verliesvrij</td><td>Grootst</td><td>Bewerken, thumbnails met tekst, collages</td></tr><tr><td><strong>HEIC</strong></td><td>Uitstekend</td><td>Kleinst bij gelijke kwaliteit</td><td>Apple-fotobibliotheek, iPhone en Mac</td></tr></tbody></table><p>Twijfel je? <strong>JPG</strong> om te versturen, <strong>PNG</strong> om te bewerken.</p><h2>Waarom geen online converter?</h2><ul><li>Je moet de hele video uploaden: traag op mobiel en niet ideaal voor privévideo's.</li><li>Veel sites knippen op vaste intervallen: honderden beelden, maar misschien niet jouw moment.</li><li>Gratis versies hebben vaak een limiet of watermerk.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Open de video",
-        "text": "Deel hem vanuit Foto's met Video To Photo – Grab Frame of kies hem in de app.",
+        "text": "Deel hem vanuit Foto's met Grab Frame from Video Clips of kies hem in de app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Bewaar de frames",
         "text": "Tik bij elk moment op bewaren. Alleen de gekozen frames worden omgezet.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Kies JPEG, PNG of HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kan ik op iPhone gratis een video naar JPG omzetten?",
-      "answer": "Video To Photo – Grab Frame is gratis te downloaden; Pro-functies zijn een in-app aankoop. De frames worden op je iPhone omgezet en de video wordt niet geüpload."
+      "answer": "Grab Frame from Video Clips is gratis te downloaden; Pro-functies zijn een in-app aankoop. De frames worden op je iPhone omgezet en de video wordt niet geüpload."
     },
     {
       "question": "Kan ik een frame uit een video als PNG bewaren?",

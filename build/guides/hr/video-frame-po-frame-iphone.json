@@ -12,11 +12,11 @@
   "card_title": "Video frame po frame na iPhoneu",
   "card_summary": "Kako precizno doći do pravog kadra i spremiti ga.",
   "lead": "Pri 30 fps svaka sekunda ima 30 kadrova, pri 60 fps njih 60. Pravi trenutak traje samo jedan od njih. Za to vam treba pregled kadar po kadar.",
-  "quick_answer": "U aplikaciji Foto zaustavite video i polako povucite traku kadrova. Preciznije je u aplikaciji Video To Photo – Grab Frame: velik pregled, precizna traka i trenutačno spremanje kadra.",
+  "quick_answer": "U aplikaciji Foto zaustavite video i polako povucite traku kadrova. Preciznije je u aplikaciji Grab Frame from Video Clips: velik pregled, precizna traka i trenutačno spremanje kadra.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa",
+    "alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Ugrađeni način (iOS 27)</h2><p>Od iOS-a 27 aplikacija Foto može sama spremiti kadar: otvorite video, zaustavite ga na željenom trenutku, dodirnite <strong>•••</strong> i odaberite <em>Save Video Frame as Photo</em>. Slika se sprema u formatu HEIF ili JPG, s datumom videa. Sprema se jedan kadar odjednom.</p><h2>Foto ili aplikacija?</h2><table><thead><tr><th></th><th>Foto</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Pregled kadar po kadar</td><td>Povlačenje trake</td><td>Precizna traka, velik pregled</td></tr><tr><td>Spremanje</td><td>iOS 27, jedan kadar</td><td>Odmah, više kadrova</td></tr><tr><td>Formati</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorite video",
-        "text": "Podijelite ga iz aplikacije Foto s aplikacijom Video To Photo – Grab Frame.",
+        "text": "Podijelite ga iz aplikacije Foto s aplikacijom Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa"
+        "image_alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa"
       },
       {
         "name": "Približite se trenutku",
         "text": "Brzo povucite traku do otprilike pravog mjesta.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za spremanje kadra i traka s 4 spremljena kadra"
+        "image_alt": "Birač kadrova s pregledom videa, filmskom trakom i gumbom Grab Frame"
       },
       {
         "name": "Polako, kadar po kadar",

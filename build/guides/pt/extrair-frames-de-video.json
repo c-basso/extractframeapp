@@ -12,11 +12,11 @@
   "card_title": "Extrair vários frames de um vídeo",
   "card_summary": "Uma sequência inteira de frames de um vídeo, exportada junta: imagens, ZIP ou PDF.",
   "lead": "Storyboards, lances de esporte, antes e depois, reações… às vezes um frame só não basta. Veja como tirar quantos precisar, direto no iPhone.",
-  "quick_answer": "Abra o vídeo no Video To Photo – Grab Frame e toque em capturar em cada momento que quiser. Revise a sequência, apague o que sobrar e exporte tudo de uma vez: JPG, PNG ou HEIC separados, um ZIP ou um PDF.",
+  "quick_answer": "Abra o vídeo no Grab Frame from Video Clips e toque em capturar em cada momento que quiser. Revise a sequência, apague o que sobrar e exporte tudo de uma vez: JPG, PNG ou HEIC separados, um ZIP ou um PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo",
+    "alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Todos os frames ou os certos?</h2><p>Um vídeo de 30 segundos a 30 fps tem 900 frames. Exportar todos (como fazem ffmpeg ou VLC no computador) gera centenas de arquivos quase iguais. No celular, quase sempre é mais rápido <strong>escolher os que importam</strong> e exportar só esses.</p><table><thead><tr><th>Objetivo</th><th>Melhor jeito</th></tr></thead><tbody><tr><td>Storyboard ou passos de tutorial</td><td>Um frame por cena ou passo</td></tr><tr><td>Esporte, movimento</td><td>Frames em intervalos regulares</td></tr><tr><td>Achar a foto perfeita</td><td>3 a 5 frames vizinhos, ficar com o mais nítido</td></tr><tr><td>Cada frame para animação ou análise</td><td>Melhor um programa no computador (ffmpeg)</td></tr></tbody></table><p>A função nativa do iOS 27 salva um frame por vez — pouco prática para sequências.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abra o vídeo",
-        "text": "Compartilhe pelo Fotos com o app ou escolha dentro do Video To Photo – Grab Frame.",
+        "text": "Compartilhe pelo Fotos com o app ou escolha dentro do Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo"
+        "image_alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo"
       },
       {
         "name": "Capture cada momento",
         "text": "Deslize pela faixa e toque em capturar em cada momento. O contador mostra o tamanho da sequência.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botão de captura e faixa com quatro frames salvos"
+        "image_alt": "Seletor de frames com prévia do vídeo, tira de frames e botão Grab Frame"
       },
       {
         "name": "Revise a sequência",
         "text": "Abra os frames em tela cheia, confira a nitidez e apague repetidos ou tremidos.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Tela de pré-visualização do frame com zoom"
+        "image_alt": "Painel com dois frames capturados e botão Exportar"
       },
       {
         "name": "Exporte tudo junto",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Dá para extrair todos os frames automaticamente?",
-      "answer": "O Video To Photo – Grab Frame foi feito para escolher frames. Se você realmente precisa de cada frame para animação ou análise, um programa no computador como o ffmpeg é mais indicado."
+      "answer": "O Grab Frame from Video Clips foi feito para escolher frames. Se você realmente precisa de cada frame para animação ou análise, um programa no computador como o ffmpeg é mais indicado."
     },
     {
       "question": "Como mando muitos frames de uma vez?",

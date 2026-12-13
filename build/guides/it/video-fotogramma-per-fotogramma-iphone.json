@@ -12,11 +12,11 @@
   "card_title": "Video fotogramma per fotogramma su iPhone",
   "card_summary": "Trova il momento esatto in un video e salvalo come foto.",
   "lead": "Controllare uno swing, un arrivo, un trick o un battito di ciglia non si fa con play e pausa. Bisogna scorrere il video quasi fotogramma per fotogramma. Ecco come su iPhone, e come salvare il fotogramma trovato.",
-  "quick_answer": "In Foto metti in pausa e scorri lentamente la striscia dei fotogrammi; da iOS 27 puoi poi salvare il fotogramma con «•••». Per raccogliere più momenti in un passaggio, apri il video in Video To Photo – Grab Frame, scorri la striscia guardando l'anteprima grande e cattura ogni momento.",
+  "quick_answer": "In Foto metti in pausa e scorri lentamente la striscia dei fotogrammi; da iOS 27 puoi poi salvare il fotogramma con «•••». Per raccogliere più momenti in un passaggio, apri il video in Grab Frame from Video Clips, scorri la striscia guardando l'anteprima grande e cattura ogni momento.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Fotogramma per fotogramma in Foto</h2><ol><li>Apri il video e metti in pausa.</li><li>Tocca la striscia dei fotogrammi in basso e scorri lentamente a sinistra o a destra.</li><li>Tieni il dito sulla striscia un momento per ingrandirla e avere più precisione.</li></ol><p>Trovato il momento su iOS 27 o successivi, tocca <strong>«•••»</strong> e salva il fotogramma come foto. Su iOS più vecchi resta solo lo <a href=\"/it/guides/screenshot-video-iphone-senza-perdere-qualita/\">screenshot, che perde qualità</a>, mentre con un'app puoi salvare più momenti su qualsiasi versione.</p><h2>Perché andare piano</h2><p>A 30 fps ogni fotogramma dura 33 ms; a 60 fps, 17 ms. Un battito di ciglia, il contatto con la palla o un'espressione cambiano in un paio di fotogrammi: tra una foto splendida e una sbagliata spesso c'è un solo fotogramma.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Apri il video nell'app",
-        "text": "Condividilo da Foto con Video To Photo – Grab Frame. Vedrai un'anteprima grande e la striscia dei fotogrammi.",
+        "text": "Condividilo da Foto con Grab Frame from Video Clips. Vedrai un'anteprima grande e la striscia dei fotogrammi.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+        "image_alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video"
       },
       {
         "name": "Scorri lentamente la striscia",
         "text": "Muovi il dito a piccoli passi guardando l'anteprima. Vai avanti e indietro intorno all'azione.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+        "image_alt": "Selettore di fotogrammi con anteprima del video, striscia e pulsante Grab Frame"
       },
       {
         "name": "Cattura il fotogramma e i vicini",
         "text": "Tocca cattura, spostati un poco e cattura ancora. Confronta nell'anteprima e tieni il migliore.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Anteprima del fotogramma con zoom"
+        "image_alt": "Pannello con due fotogrammi catturati e pulsante Esporta"
       },
       {
         "name": "Esporta il migliore",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Come salvo il fotogramma trovato?",
-      "answer": "Su iOS 27 con «•••» in Foto. Su qualsiasi versione apri il video in Video To Photo – Grab Frame, ritrova il momento, catturalo ed esportalo in JPG, PNG o HEIC."
+      "answer": "Su iOS 27 con «•••» in Foto. Su qualsiasi versione apri il video in Grab Frame from Video Clips, ritrova il momento, catturalo ed esportalo in JPG, PNG o HEIC."
     },
     {
       "question": "Conviene registrare a 60 fps?",

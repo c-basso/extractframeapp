@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון",
+    "alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון",
     "hide_in_article": true
   },
   "intro_html": "<h2>למה תמונה מסרטון מטושטשת</h2><ul><li><strong>תנועה.</strong> כל פריים נחשף לחלק משנייה. אם הנושא זז, הוא מיטשטש.</li><li><strong>צילום מסך.</strong> הסרטון מוקטן למסך ונשמר שוב. ראו <a href=\"/he/guides/tzilum-masach-mesirton-iphone/\">למה צילום מסך מאבד איכות</a>.</li><li><strong>דחיסת וידאו.</strong> הווידאו דחוס מאוד; בחלק מהפריימים יש פחות פרטים.</li><li><strong>תאורה חלשה.</strong> חשיפה ארוכה והפחתת רעש חזקה מוחקות פרטים.</li></ul><h2>מה אפשר לעשות אחרי הצילום</h2><table><thead><tr><th>בעיה</th><th>פתרון</th></tr></thead><tbody><tr><td>הנושא זז</td><td>שמרו כמה פריימים סמוכים ובחרו את החד ביותר</td></tr><tr><td>תמונה קטנה או חתוכה</td><td>ייצוא מהקובץ, לא צילום מסך</td></tr><tr><td>ריבועי דחיסה</td><td>ייצוא כ-PNG או HEIC בלי שמירה חוזרת</td></tr><tr><td>עיניים עצומות</td><td>גררו לאט; הפריים הטוב נמצא לעיתים קרובות 1–2 פריימים משם</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "פתחו את הסרטון",
-        "text": "שתפו אותו מ'תמונות' ל-Video To Photo – Grab Frame. הפריימים מגיעים מהקובץ, לא מהמסך.",
+        "text": "שתפו אותו מ'תמונות' ל-Grab Frame from Video Clips. הפריימים מגיעים מהקובץ, לא מהמסך.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון"
+        "image_alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון"
       },
       {
         "name": "מצאו את הרגע השקט",
         "text": "גררו סביב התנועה וחפשו את ה'עצירה': שיא הקפיצה, רגע לפני החיוך.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "כפתור שמירת פריים ומגש עם 4 פריימים שמורים"
+        "image_alt": "בורר פריימים עם תצוגה מקדימה של הסרטון, רצועת פריימים וכפתור Grab Frame"
       },
       {
         "name": "שמרו סדרה והשוו",
         "text": "שמרו 3–5 פריימים סביב הרגע והגדילו עיניים, קצוות או טקסט. מחקו את הרכים.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "תצוגה מקדימה שמגדילה פריים שמור"
+        "image_alt": "חלונית עם שני פריימים שנשמרו וכפתור ייצוא"
       },
       {
         "name": "ייצאו בלי דחיסה נוספת",

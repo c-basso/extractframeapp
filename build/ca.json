@@ -12,18 +12,18 @@
     "twitter_description": "Fotos HD dels teus vídeos d’iPhone. JPG, PNG, HEIC, ZIP, PDF. Sense connexió, sense pujar res.",
     "geo_region": "ES-CT",
     "geo_placename": "Catalunya",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Icona de Video To Photo – Grab Frame",
+    "logo_alt": "Icona de Grab Frame from Video Clips",
     "title": "Foto d’un vídeo a l’iPhone — el fotograma exacte, nítid",
     "title_html": "Treu una <span class=\"grad-text\">foto d’un vídeo</span>. Just el fotograma que vols, ben nítid.",
     "subtitle": "Arrossega fins al moment i desa un o desenes de fotogrames. Exporta en JPG, PNG o HEIC. Tot passa a l’iPhone: sense pujar res, sense compte.",
-    "entity_definition": "Video To Photo – Grab Frame és una app per a iPhone que extreu fotogrames de vídeos i els desa com a fotos d’alta resolució. Tot el processament es fa al dispositiu.",
+    "entity_definition": "Grab Frame from Video Clips és una app per a iPhone que extreu fotogrames de vídeos i els desa com a fotos d’alta resolució. Tot el processament es fa al dispositiu.",
     "subheadline": "Comparteix des de Fotos, troba el moment, desa. Fet.",
-    "download_alt": "Descarrega Video To Photo – Grab Frame a l’App Store",
+    "download_alt": "Descarrega Grab Frame from Video Clips a l’App Store",
     "phone_text": "Toca per treure una foto del vídeo",
-    "qr_alt": "Codi QR per descarregar Video To Photo – Grab Frame",
+    "qr_alt": "Codi QR per descarregar Grab Frame from Video Clips",
     "qr_text": "Escaneja’l amb la càmera de l’iPhone per instal·lar-la",
     "bullets": [
       "Funciona sense connexió",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Foto d’un vídeo — app de fotogrames per a iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto i vídeo"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+        "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
         "title": "El millor moment",
         "caption": "De qualsevol vídeo de la fototeca."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats",
-        "title": "Desa tot el que t’agradi",
-        "caption": "Toca Grab This Frame tantes vegades com vulguis."
+        "alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame",
+        "title": "Els millors fotogrames, triats automàticament",
+        "caption": "Busca tu mateix el moment o deixa que l'app triï els millors fotogrames."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Vista prèvia que amplia un fotograma desat",
-        "title": "Queda’t només els millors",
-        "caption": "Amplia abans d’exportar."
+        "alt": "Panell amb dos fotogrames capturats i botó d'exportar",
+        "title": "Cada fotograma ben nítid",
+        "caption": "Revisa el que has capturat i exporta-ho a màxima qualitat."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Fotos HD de qualsevol vídeo"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Com treure una foto d’un vídeo a l’iPhone",
@@ -192,19 +192,19 @@
         "name": "Comparteix el vídeo des de Fotos",
         "text": "Obre el vídeo a Fotos, toca Comparteix i tria l’app. O obre l’app i tria el vídeo. La vista de fotogrames s’obre de seguida.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Troba el moment i desa",
         "text": "Arrossega la tira fins al fotograma que vols i toca desar. Repeteix-ho per a cada fotograma.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Queda’t només els millors",
         "text": "Obre els fotogrames a pantalla completa, amplia’ls per comprovar la nitidesa i elimina els borrosos.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Vista prèvia que amplia un fotograma desat"
+        "image_alt": "Panell amb dos fotogrames capturats i botó d'exportar"
       },
       {
         "name": "Exporta i comparteix",
@@ -225,7 +225,7 @@
       "description": "Guies per treure fotos d’un vídeo a l’iPhone: més nítid que una captura, desar fotogrames, vídeo a fotogrames, vídeo a PDF, miniatures i JPG o PNG.",
       "eyebrow": "Guies",
       "h1": "Foto d’un vídeo a l’iPhone: totes les guies",
-      "intro": "Cada guia respon una pregunta: què pot fer l’iPhone sol (i què no) i com fer-ho més ràpid amb Video To Photo – Grab Frame."
+      "intro": "Cada guia respon una pregunta: què pot fer l’iPhone sol (i què no) i com fer-ho més ràpid amb Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Inici",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Com es treu una foto d’un vídeo a l’iPhone?",
-        "answer": "Des d’iOS 27, obre el vídeo a Fotos, posa’l en pausa i desa el fotograma com a foto des del menú ••• (d’un en un). En un iOS més antic, o si vols moltes fotos en JPG, PNG, HEIC, ZIP o PDF, fes servir Video To Photo – Grab Frame.",
+        "answer": "Des d’iOS 27, obre el vídeo a Fotos, posa’l en pausa i desa el fotograma com a foto des del menú ••• (d’un en un). En un iOS més antic, o si vols moltes fotos en JPG, PNG, HEIC, ZIP o PDF, fes servir Grab Frame from Video Clips.",
         "guide": "treure-foto-dun-video-iphone"
       },
       {
         "question": "Per què la captura de pantalla d’un vídeo surt tan malament?",
-        "answer": "La captura agafa la pantalla: el fotograma 4K s’encongeix a la mida de la pantalla, hi queden els controls o franges negres i el vídeo HDR s’enfosqueix. Desa el fotograma des del fitxer amb Fotos a iOS 27 o amb Video To Photo – Grab Frame, i exporta en PNG o HEIC.",
+        "answer": "La captura agafa la pantalla: el fotograma 4K s’encongeix a la mida de la pantalla, hi queden els controls o franges negres i el vídeo HDR s’enfosqueix. Desa el fotograma des del fitxer amb Fotos a iOS 27 o amb Grab Frame from Video Clips, i exporta en PNG o HEIC.",
         "guide": "captura-pantalla-video-iphone"
       },
       {
         "question": "Com deso una foto d’un vídeo?",
-        "answer": "Comparteix el vídeo des de Fotos amb Video To Photo – Grab Frame, troba el fotograma, desa’l i toca Exporta. Va a Fotos o Fitxers. El vídeo original no canvia.",
+        "answer": "Comparteix el vídeo des de Fotos amb Grab Frame from Video Clips, troba el fotograma, desa’l i toca Exporta. Va a Fotos o Fitxers. El vídeo original no canvia.",
         "guide": "desar-foto-dun-video"
       },
       {
         "question": "Què he de mirar en una app per treure fotos d’un vídeo?",
-        "answer": "Quatre coses: selecció precisa del fotograma, exportació a la resolució del vídeo, processament al dispositiu i exportació en lot. Video To Photo – Grab Frame ho compleix tot i exporta en JPG, PNG, HEIC, ZIP o PDF.",
+        "answer": "Quatre coses: selecció precisa del fotograma, exportació a la resolució del vídeo, processament al dispositiu i exportació en lot. Grab Frame from Video Clips ho compleix tot i exporta en JPG, PNG, HEIC, ZIP o PDF.",
         "guide": "app-foto-dun-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Com veig un vídeo fotograma a fotograma a l’iPhone?",
-        "answer": "Posa el vídeo en pausa a Fotos i arrossega la tira de fotogrames a poc a poc. A Video To Photo – Grab Frame arrossegues amb una vista prèvia gran i desas el fotograma bo a l’instant.",
+        "answer": "Posa el vídeo en pausa a Fotos i arrossega la tira de fotogrames a poc a poc. A Grab Frame from Video Clips arrossegues amb una vista prèvia gran i desas el fotograma bo a l’instant.",
         "guide": "video-fotograma-a-fotograma-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Com converteixo un vídeo a JPG o PNG a l’iPhone?",
-        "answer": "Amb Video To Photo – Grab Frame desas els fotogrames triats en JPG, PNG o HEIC. JPG per compartir, PNG per editar sense pèrdua, HEIC per a fitxers petits i nítids.",
+        "answer": "Amb Grab Frame from Video Clips desas els fotogrames triats en JPG, PNG o HEIC. JPG per compartir, PNG per editar sense pèrdua, HEIC per a fitxers petits i nítids.",
         "guide": "video-a-jpg-png"
       },
       {
         "question": "Com faig un PDF d’un vídeo?",
-        "answer": "Desa els fotogrames importants a Video To Photo – Grab Frame i tria PDF en exportar. Tindràs un sol PDF amb els fotogrames, ideal per a storyboards, apunts i informes.",
+        "answer": "Desa els fotogrames importants a Grab Frame from Video Clips i tria PDF en exportar. Tindràs un sol PDF amb els fotogrames, ideal per a storyboards, apunts i informes.",
         "guide": "video-a-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "miniatura-youtube-dun-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Foto d’un vídeo — app de fotogrames per a iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto i vídeo",

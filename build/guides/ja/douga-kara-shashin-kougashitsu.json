@@ -16,7 +16,7 @@
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>動画から切り出した写真がぼやける原因</h2><ul><li><strong>被写体ブレ。</strong>1コマは数十分の1秒の露出。被写体が動けばブレます。</li><li><strong>スクショ。</strong>動画が画面サイズに縮小され、再保存されます。<a href=\"/ja/guides/douga-sukusho-kougashitsu/\">スクショの画質が落ちる理由</a>も参照。</li><li><strong>動画の圧縮。</strong>動画は強く圧縮されていて、ディテールの少ないコマもあります。</li><li><strong>暗さ。</strong>暗所では露出が長く、ノイズ処理も強くなり、細部が失われます。</li></ul><h2>撮影後にできること</h2><table><thead><tr><th>問題</th><th>対策</th></tr></thead><tbody><tr><td>被写体がブレている</td><td>前後のコマを複数保存してシャープなものを選ぶ</td></tr><tr><td>写真が小さい・切れている</td><td>スクショではなくファイルから切り出す</td></tr><tr><td>圧縮のブロックノイズ</td><td>PNGかHEICで書き出し、保存し直さない</td></tr><tr><td>目をつぶっている</td><td>ゆっくり送る。1〜2コマ隣に正解があることが多い</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "動画を開く",
-        "text": "「写真」からVideo To Photo – Grab Frameに共有。画面ではなくファイルからコマを取り出せます。",
+        "text": "「写真」からGrab Frame from Video Clipsに共有。画面ではなくファイルからコマを取り出せます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "動きが止まる瞬間を探す",
         "text": "動きの前後をなぞって、ジャンプの頂点や笑う直前の「間」を探します。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "連続で保存して比べる",
         "text": "前後3〜5コマを保存し、プレビューで目元や輪郭、文字を拡大。甘いコマは削除します。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "圧縮を増やさず書き出す",

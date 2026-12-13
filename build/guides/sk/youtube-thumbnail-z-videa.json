@@ -12,11 +12,11 @@
   "card_title": "YouTube thumbnail z vlastného videa",
   "card_summary": "Výber a export najlepšej snímky na thumbnail.",
   "lead": "Thumbnail rozhoduje o tom, či niekto klikne na video. Najlepší základ je často priamo vo videu: výrazná tvár, vrchol, jasný okamih. Stačí ho nájsť a ostro uložiť.",
-  "quick_answer": "Otvorte video vo Video To Photo – Grab Frame, nájdite ostrú a výraznú snímku a exportujte ju do PNG. Text a orezanie (1280×720, 16:9) pridajte v obľúbenom editore a potom nahrajte na YouTube.",
+  "quick_answer": "Otvorte video vo Grab Frame from Video Clips, nájdite ostrú a výraznú snímku a exportujte ju do PNG. Text a orezanie (1280×720, 16:9) pridajte v obľúbenom editore a potom nahrajte na YouTube.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Odporúčané rozmery</h2><table><thead><tr><th>Platforma</th><th>Rozmer</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Príspevok na Instagrame</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorte video",
-        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Nájdite vrchol",
         "text": "Prechádzajte snímku po snímke a hľadajte výraznú tvár alebo silný okamih bez rozmazania.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Uložte viac kandidátov",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Dá sa thumbnail urobiť zo snímky videa?",
-      "answer": "Áno. Uložte snímku pomocou Video To Photo – Grab Frame do PNG a potom pridajte text v editore."
+      "answer": "Áno. Uložte snímku pomocou Grab Frame from Video Clips do PNG a potom pridajte text v editore."
     },
     {
       "question": "Prečo je thumbnail rozmazaný?",

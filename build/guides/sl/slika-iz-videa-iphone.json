@@ -12,38 +12,38 @@
   "card_title": "Kako narediti sliko iz videa na iPhonu",
   "card_summary": "Trije načini, od najhitrejšega do najboljše kakovosti, in kdaj izbrati katerega.",
   "lead": "Najlepši trenutek je pogosto le v videu: nasmeh, skok, upihovanje svečk. Na iPhonu ga lahko spremenite v sliko na tri načine. Razlikujejo se po kakovosti, hitrosti in številu slik, ki jih potrebujete.",
-  "quick_answer": "V iOS 27 ustavite video v Fotografijah, tapnite ••• in shranite sličico kot fotografijo. V starejšem iOS ali za več slik v JPG, PNG ali HEIC odprite video v Video To Photo – Grab Frame, poiščite sličico in jo shranite v polni ločljivosti.",
+  "quick_answer": "V iOS 27 ustavite video v Fotografijah, tapnite ••• in shranite sličico kot fotografijo. V starejšem iOS ali za več slik v JPG, PNG ali HEIC odprite video v Grab Frame from Video Clips, poiščite sličico in jo shranite v polni ločljivosti.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Primerjava načinov</h2><table><thead><tr><th>Način</th><th>Kakovost</th><th>Več sličic</th><th>Formati</th></tr></thead><tbody><tr><td>Posnetek zaslona</td><td>Ločljivost zaslona</td><td>Ne</td><td>PNG</td></tr><tr><td>Fotografije (iOS 27)</td><td>Polna</td><td>Ena za drugo</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Polna</td><td>Da, naenkrat</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
+  "intro_html": "<h2>Primerjava načinov</h2><table><thead><tr><th>Način</th><th>Kakovost</th><th>Več sličic</th><th>Formati</th></tr></thead><tbody><tr><td>Posnetek zaslona</td><td>Ločljivost zaslona</td><td>Ne</td><td>PNG</td></tr><tr><td>Fotografije (iOS 27)</td><td>Polna</td><td>Ena za drugo</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Polna</td><td>Da, naenkrat</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p>",
   "steps": {
     "heading": "Slika iz videa z Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Odprite video",
-        "text": "V Fotografijah odprite video, tapnite Deli in izberite Video To Photo – Grab Frame. Pogled sličic se odpre takoj.",
+        "text": "V Fotografijah odprite video, tapnite Deli in izberite Grab Frame from Video Clips. Pogled sličic se odpre takoj.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Poiščite trenutek",
         "text": "Povlecite trak sličic na pravi trenutek in tapnite gumb za shranjevanje.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Preverite ostrino",
         "text": "Odprite sličico čez cel zaslon in jo povečajte. Zamegljene izbrišite.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Predogled, ki poveča shranjeno sličico"
+        "image_alt": "Plošča z dvema shranjenima sličicama in gumbom za izvoz"
       },
       {
         "name": "Izvozite",

@@ -12,11 +12,11 @@
   "card_title": "Videon ruudut JPG-, PNG- tai HEIC-kuviksi",
   "card_summary": "Oikea muoto ruuduille ja vienti ilman verkkomuunninta.",
   "lead": "Verkon ”video jpg converter” -palvelut pyytävät lataamaan koko tiedoston, odottamaan ja lataamaan kasan kuvia. iPhonella teet sen laitteella, vain haluamillasi ruuduilla ja tarkoitukseen sopivassa muodossa.",
-  "quick_answer": "Avaa video Video To Photo – Grab Framessa, tallenna haluamasi ruudut, napauta Vie ja valitse JPEG, PNG tai HEIC. JPG jakamiseen, PNG häviöttömään muokkaukseen, HEIC pieniin ja tarkkoihin tiedostoihin. Muunnos tapahtuu iPhonella ilman latausta.",
+  "quick_answer": "Avaa video Grab Frame from Video Clipsssa, tallenna haluamasi ruudut, napauta Vie ja valitse JPEG, PNG tai HEIC. JPG jakamiseen, PNG häviöttömään muokkaukseen, HEIC pieniin ja tarkkoihin tiedostoihin. Muunnos tapahtuu iPhonella ilman latausta.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+    "alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG ja HEIC: erot</h2><table><thead><tr><th>Muoto</th><th>Laatu</th><th>Koko</th><th>Paras</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Erittäin hyvä (häviöllinen)</td><td>Pieni</td><td>WhatsApp, some, sähköposti, verkko. Aukeaa kaikkialla</td></tr><tr><td><strong>PNG</strong></td><td>Häviötön</td><td>Suurin</td><td>Muokkaus, tekstilliset pikkukuvat, kollaasit</td></tr><tr><td><strong>HEIC</strong></td><td>Erinomainen</td><td>Pienin samalla laadulla</td><td>Applen kuvakirjasto, iPhone ja Mac</td></tr></tbody></table><p>Epävarma? <strong>JPG</strong> jakamiseen, <strong>PNG</strong> muokkaukseen.</p><h2>Miksi ei verkkomuunninta?</h2><ul><li>Koko video pitää ladata: hidasta mobiilidatalla eikä sovi yksityisiin videoihin.</li><li>Moni sivusto leikkaa kiintein välein: satoja kuvia, mutta ehkä ei sinun hetkeäsi.</li><li>Ilmaisversioissa on usein raja tai vesileima.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Avaa video",
-        "text": "Jaa se Kuvista Video To Photo – Grab Frameen tai valitse se sovelluksessa.",
+        "text": "Jaa se Kuvista Grab Frame from Video Clipsen tai valitse se sovelluksessa.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+        "image_alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta"
       },
       {
         "name": "Tallenna ruudut",
         "text": "Napauta tallenna jokaisen hetken kohdalla. Vain valitut ruudut muunnetaan.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+        "image_alt": "Kuvanvalitsin, jossa videon esikatselu, filminauha ja Grab Frame -painike"
       },
       {
         "name": "Valitse JPEG, PNG tai HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Voinko muuntaa videon JPG:ksi ilmaiseksi iPhonella?",
-      "answer": "Video To Photo – Grab Frame on ilmainen ladata; Pro-toiminnot ovat sovelluksen sisäisiä ostoja. Ruudut muunnetaan iPhonella, eikä videota ladata minnekään."
+      "answer": "Grab Frame from Video Clips on ilmainen ladata; Pro-toiminnot ovat sovelluksen sisäisiä ostoja. Ruudut muunnetaan iPhonella, eikä videota ladata minnekään."
     },
     {
       "question": "Voinko tallentaa videon ruudun PNG:nä?",

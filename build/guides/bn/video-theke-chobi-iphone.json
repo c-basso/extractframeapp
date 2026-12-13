@@ -12,38 +12,38 @@
   "card_title": "iPhone-এ ভিডিও থেকে ছবি বের করার উপায়",
   "card_summary": "তিনটি উপায়, সবচেয়ে দ্রুত থেকে সেরা কোয়ালিটি পর্যন্ত, আর কখন কোনটা বেছে নেবেন।",
   "lead": "সবচেয়ে সুন্দর মুহূর্তটা অনেক সময় শুধু ভিডিওতেই থাকে: একটা হাসি, একটা লাফ, কেকের মোমবাতি নেভানো। iPhone-এ এটাকে তিনভাবে ছবি বানাতে পারেন। পার্থক্য কোয়ালিটি, গতি আর কতগুলো ছবি লাগবে তাতে।",
-  "quick_answer": "iOS 27-এ ফটো অ্যাপে ভিডিও পজ করুন, ••• ট্যাপ করুন এবং ফ্রেমটি ছবি হিসেবে সেভ করুন। পুরনো iOS-এ, বা JPG, PNG বা HEIC-এ অনেক ছবির জন্য, Video To Photo – Grab Frame-এ ভিডিও খুলুন, ফ্রেম খুঁজে ফুল রেজোলিউশনে সেভ করুন।",
+  "quick_answer": "iOS 27-এ ফটো অ্যাপে ভিডিও পজ করুন, ••• ট্যাপ করুন এবং ফ্রেমটি ছবি হিসেবে সেভ করুন। পুরনো iOS-এ, বা JPG, PNG বা HEIC-এ অনেক ছবির জন্য, Grab Frame from Video Clips-এ ভিডিও খুলুন, ফ্রেম খুঁজে ফুল রেজোলিউশনে সেভ করুন।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
+    "alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত",
     "hide_in_article": true
   },
-  "intro_html": "<h2>উপায়গুলোর তুলনা</h2><table><thead><tr><th>উপায়</th><th>কোয়ালিটি</th><th>অনেক ফ্রেম</th><th>ফরম্যাট</th></tr></thead><tbody><tr><td>স্ক্রিনশট</td><td>স্ক্রিন রেজোলিউশন</td><td>না</td><td>PNG</td></tr><tr><td>ফটো (iOS 27)</td><td>পুরো</td><td>একটা একটা করে</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>পুরো</td><td>হ্যাঁ, একসাথে</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>বিল্ট-ইন উপায় (iOS 27)</h2><p>iOS 27 থেকে ফটো অ্যাপ নিজেই একটি ফ্রেম সেভ করতে পারে: ভিডিও খুলুন, ঠিক মুহূর্তে পজ করুন, <strong>•••</strong> ট্যাপ করুন এবং <em>Save Video Frame as Photo</em> বেছে নিন। ছবিটি HEIF বা JPG ফরম্যাটে, ভিডিওর তারিখসহ সেভ হয়। একবারে একটি ফ্রেম।</p>",
+  "intro_html": "<h2>উপায়গুলোর তুলনা</h2><table><thead><tr><th>উপায়</th><th>কোয়ালিটি</th><th>অনেক ফ্রেম</th><th>ফরম্যাট</th></tr></thead><tbody><tr><td>স্ক্রিনশট</td><td>স্ক্রিন রেজোলিউশন</td><td>না</td><td>PNG</td></tr><tr><td>ফটো (iOS 27)</td><td>পুরো</td><td>একটা একটা করে</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>পুরো</td><td>হ্যাঁ, একসাথে</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>বিল্ট-ইন উপায় (iOS 27)</h2><p>iOS 27 থেকে ফটো অ্যাপ নিজেই একটি ফ্রেম সেভ করতে পারে: ভিডিও খুলুন, ঠিক মুহূর্তে পজ করুন, <strong>•••</strong> ট্যাপ করুন এবং <em>Save Video Frame as Photo</em> বেছে নিন। ছবিটি HEIF বা JPG ফরম্যাটে, ভিডিওর তারিখসহ সেভ হয়। একবারে একটি ফ্রেম।</p>",
   "steps": {
     "heading": "Grab Frame দিয়ে ভিডিও থেকে ছবি",
     "total_time": "PT1M",
     "items": [
       {
         "name": "ভিডিও খুলুন",
-        "text": "ফটো অ্যাপে ভিডিও খুলুন, শেয়ার ট্যাপ করুন এবং Video To Photo – Grab Frame বেছে নিন। ফ্রেম ভিউ সঙ্গে সঙ্গে খুলে যায়।",
+        "text": "ফটো অ্যাপে ভিডিও খুলুন, শেয়ার ট্যাপ করুন এবং Grab Frame from Video Clips বেছে নিন। ফ্রেম ভিউ সঙ্গে সঙ্গে খুলে যায়।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
+        "image_alt": "Grab Frame from Video Clips: যেকোনো ভিডিও থেকে সেরা মুহূর্ত"
       },
       {
         "name": "মুহূর্তটা খুঁজুন",
         "text": "ফ্রেম স্ট্রিপ টেনে ঠিক মুহূর্তে নিয়ে যান এবং সেভ বাটনে ট্যাপ করুন।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "ফ্রেম সেভ বাটন আর ৪টি সেভ করা ফ্রেমসহ ট্রে"
+        "image_alt": "ভিডিও প্রিভিউ, ফিল্মস্ট্রিপ ও Grab Frame বোতামসহ ফ্রেম বাছাইয়ের স্ক্রিন"
       },
       {
         "name": "শার্পনেস দেখুন",
         "text": "ফ্রেমটি ফুল স্ক্রিনে খুলে জুম করুন। ঝাপসা ফ্রেম মুছে দিন।",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "সেভ করা ফ্রেম বড় করে দেখানো প্রিভিউ"
+        "image_alt": "নেওয়া দুটি ফ্রেম ও এক্সপোর্ট বোতামসহ প্যানেল"
       },
       {
         "name": "এক্সপোর্ট করুন",

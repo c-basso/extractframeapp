@@ -12,11 +12,11 @@
   "card_title": "Miniatura de YouTube del teu vídeo",
   "card_summary": "Tria i exporta el millor fotograma per a la miniatura.",
   "lead": "La miniatura decideix si algú fa clic al vídeo. La millor base sovint és al mateix vídeo: una cara expressiva, el punt àlgid, un moment clar. Només l’has de trobar i desar-la nítida.",
-  "quick_answer": "Obre el vídeo a Video To Photo – Grab Frame, troba un fotograma nítid i expressiu i exporta’l en PNG. Afegeix-hi text i retalla’l (1280×720, 16:9) al teu editor preferit, i puja’l a YouTube.",
+  "quick_answer": "Obre el vídeo a Grab Frame from Video Clips, troba un fotograma nítid i expressiu i exporta’l en PNG. Afegeix-hi text i retalla’l (1280×720, 16:9) al teu editor preferit, i puja’l a YouTube.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo",
+    "alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Mides recomanades</h2><table><thead><tr><th>Plataforma</th><th>Mida</th></tr></thead><tbody><tr><td>YouTube</td><td>1280×720 (16:9)</td></tr><tr><td>YouTube Shorts / TikTok / Reels</td><td>1080×1920 (9:16)</td></tr><tr><td>Publicació d’Instagram</td><td>1080×1350 (4:5)</td></tr></tbody></table><h2>La manera integrada (iOS 27)</h2><p>Des d’iOS 27, l’app Fotos pot desar un fotograma ella mateixa: obre el vídeo, posa’l en pausa al moment exacte, toca <strong>•••</strong> i tria <em>Save Video Frame as Photo</em>. La foto es desa en HEIF o JPG, amb la data del vídeo. Un fotograma cada vegada.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Obre el vídeo",
-        "text": "A Fotos, toca Comparteix i tria Video To Photo – Grab Frame.",
+        "text": "A Fotos, toca Comparteix i tria Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: el millor moment de qualsevol vídeo"
+        "image_alt": "Grab Frame from Video Clips: el millor moment de qualsevol vídeo"
       },
       {
         "name": "Troba el punt àlgid",
         "text": "Avança fotograma a fotograma i busca una cara expressiva o un moment potent, sense moviment borrós.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botó per desar el fotograma i safata amb 4 fotogrames desats"
+        "image_alt": "Selector de fotogrames amb previsualització del vídeo, tira de fotogrames i botó Grab Frame"
       },
       {
         "name": "Desa’n diversos candidats",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Puc fer la miniatura amb un fotograma del vídeo?",
-      "answer": "Sí. Desa el fotograma amb Video To Photo – Grab Frame en PNG i afegeix-hi text en un editor."
+      "answer": "Sí. Desa el fotograma amb Grab Frame from Video Clips en PNG i afegeix-hi text en un editor."
     },
     {
       "question": "Per què la miniatura surt borrosa?",

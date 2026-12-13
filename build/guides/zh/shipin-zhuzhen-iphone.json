@@ -12,11 +12,11 @@
   "card_title": "iPhone 视频逐帧查看",
   "card_summary": "在视频中找到准确的瞬间，并保存为照片。",
   "lead": "挥杆、进球、招式、眨眼——只靠播放和暂停看不清，必须几乎一帧一帧地看。下面介绍在 iPhone 上怎么做，以及如何保存那一帧。",
-  "quick_answer": "在“照片”中暂停视频，慢慢拖动帧条。iOS 27 上接着通过 ••• 保存帧。想收集多个瞬间，就在 Video To Photo – Grab Frame 里用大预览拖动，并逐个保存。",
+  "quick_answer": "在“照片”中暂停视频，慢慢拖动帧条。iOS 27 上接着通过 ••• 保存帧。想收集多个瞬间，就在 Grab Frame from Video Clips 里用大预览拖动，并逐个保存。",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间",
+    "alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间",
     "hide_in_article": true
   },
   "intro_html": "<h2>在“照片”中逐帧查看</h2><ol><li>打开视频并暂停。</li><li>按住下方帧条，慢慢左右拖动。</li><li>在帧条上停留片刻，它会放大，拖动更精确。</li></ol><p>iOS 27 及以上，轻点 <strong>•••</strong> 即可把找到的帧存为照片。旧版 iOS 只有<a href=\"/zh/guides/iphone-shipin-jietu/\">会损失画质的截屏</a>；用 App 则在任何版本都能保存多个瞬间。</p><h2>为什么要慢慢拖？</h2><p>30 fps 时一帧只有 33 毫秒，60 fps 时只有 17 毫秒。眨眼、击球、表情往往两帧之内就变了。最好的照片和失败的照片常常只差一帧。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "在 App 中打开视频",
-        "text": "从“照片”共享到 Video To Photo – Grab Frame，会看到大预览和帧条。",
+        "text": "从“照片”共享到 Grab Frame from Video Clips，会看到大预览和帧条。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间"
+        "image_alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间"
       },
       {
         "name": "慢慢拖动",
         "text": "小幅移动手指，盯着预览，在动作前后来回拖动。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "保存帧按钮和已保存 4 帧的托盘"
+        "image_alt": "选帧界面：视频预览、帧条和 Grab Frame 按钮"
       },
       {
         "name": "相邻帧也保存",
         "text": "轻点保存，稍微拖一点再保存，比较后留下最好的。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "放大查看已保存帧的预览界面"
+        "image_alt": "显示两张已截取帧和导出按钮的面板"
       },
       {
         "name": "导出最好的一张",
@@ -62,7 +62,7 @@
     },
     {
       "question": "找到的帧怎么保存？",
-      "answer": "iOS 27 上通过“照片”中的 •••。任何版本都可以在 Video To Photo – Grab Frame 中找到同一瞬间保存，并导出为 JPG、PNG 或 HEIC。"
+      "answer": "iOS 27 上通过“照片”中的 •••。任何版本都可以在 Grab Frame from Video Clips 中找到同一瞬间保存，并导出为 JPG、PNG 或 HEIC。"
     },
     {
       "question": "要用 60 fps 拍吗？",

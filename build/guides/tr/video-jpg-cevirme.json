@@ -12,11 +12,11 @@
   "card_title": "Video karelerini JPG, PNG veya HEIC'e çevirme",
   "card_summary": "Kareler için doğru format ve çevrimiçi dönüştürücü olmadan dışa aktarma.",
   "lead": "Çevrimiçi \"video JPG dönüştürücüler\" tüm dosyayı yüklemeni, beklemeni ve bir yığın görüntü indirmeni ister. iPhone'da bunu cihazda, sadece istediğin karelerle ve amaca uygun formatta yaparsın.",
-  "quick_answer": "Videoyu Video To Photo – Grab Frame'de aç, istediğin kareleri kaydet, Dışa Aktar'a dokun ve JPEG, PNG veya HEIC seç. Göndermek için JPG, kayıpsız düzenleme için PNG, küçük ve net dosyalar için HEIC. Dönüştürme iPhone'da olur, yükleme gerekmez.",
+  "quick_answer": "Videoyu Grab Frame from Video Clips'de aç, istediğin kareleri kaydet, Dışa Aktar'a dokun ve JPEG, PNG veya HEIC seç. Göndermek için JPG, kayıpsız düzenleme için PNG, küçük ve net dosyalar için HEIC. Dönüştürme iPhone'da olur, yükleme gerekmez.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG ve HEIC farkı</h2><table><thead><tr><th>Format</th><th>Kalite</th><th>Boyut</th><th>En uygun</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Çok iyi (kayıplı)</td><td>Küçük</td><td>WhatsApp, sosyal medya, e-posta, web. Her yerde açılır</td></tr><tr><td><strong>PNG</strong></td><td>Kayıpsız</td><td>En büyük</td><td>Düzenleme, yazılı kapaklar, kolajlar</td></tr><tr><td><strong>HEIC</strong></td><td>Mükemmel</td><td>Aynı kalitede en küçük</td><td>Apple arşivi, iPhone ve Mac</td></tr></tbody></table><p>Emin değil misin? Göndermek için <strong>JPG</strong>, düzenlemek için <strong>PNG</strong>.</p><h2>Neden çevrimiçi dönüştürücü değil?</h2><ul><li>Tüm videoyu yüklemen gerekir: mobil veride yavaş ve özel videolar için uygun değil.</li><li>Birçok site sabit aralıklarla keser: yüzlerce görüntü, ama belki senin anın yok.</li><li>Ücretsiz sürümlerde çoğu zaman sınır veya filigran olur.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Videoyu aç",
-        "text": "Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş veya uygulamada seç.",
+        "text": "Fotoğraflar'dan Grab Frame from Video Clips ile paylaş veya uygulamada seç.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Kareleri kaydet",
         "text": "Her anda kaydet'e dokun. Sadece seçilen kareler dönüştürülür.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "JPEG, PNG veya HEIC seç",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "iPhone'da videoyu ücretsiz JPG'ye çevirebilir miyim?",
-      "answer": "Video To Photo – Grab Frame ücretsiz indirilir; Pro özellikler uygulama içi satın almadır. Kareler iPhone'da dönüştürülür ve video yüklenmez."
+      "answer": "Grab Frame from Video Clips ücretsiz indirilir; Pro özellikler uygulama içi satın almadır. Kareler iPhone'da dönüştürülür ve video yüklenmez."
     },
     {
       "question": "Videodan bir kareyi PNG olarak kaydedebilir miyim?",

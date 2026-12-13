@@ -12,11 +12,11 @@
   "card_title": "Convertir les images d'une vidéo en JPG, PNG ou HEIC",
   "card_summary": "Quel format choisir pour vos images de vidéo, et comment les exporter sur iPhone sans convertisseur en ligne.",
   "lead": "Les convertisseurs « vidéo en JPG » en ligne demandent d'envoyer tout le fichier, d'attendre, puis de télécharger une montagne d'images. Sur iPhone, tout se fait en local : vous choisissez seulement les images voulues et le bon format.",
-  "quick_answer": "Ouvrez la vidéo dans Video To Photo – Grab Frame, capturez les images voulues, touchez Exporter et choisissez JPEG, PNG ou HEIC. JPG pour partager, PNG pour retoucher sans perte, HEIC pour des fichiers légers de haute qualité. Tout est converti sur l'iPhone, sans envoi.",
+  "quick_answer": "Ouvrez la vidéo dans Grab Frame from Video Clips, capturez les images voulues, touchez Exporter et choisissez JPEG, PNG ou HEIC. JPG pour partager, PNG pour retoucher sans perte, HEIC pour des fichiers légers de haute qualité. Tout est converti sur l'iPhone, sans envoi.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo",
+    "alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG, PNG ou HEIC pour vos images</h2><table><thead><tr><th>Format</th><th>Qualité</th><th>Taille</th><th>Idéal pour</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>Très bonne (avec perte)</td><td>Petite</td><td>Messageries, réseaux, e-mail, web : s'ouvre partout</td></tr><tr><td><strong>PNG</strong></td><td>Sans perte</td><td>La plus grande</td><td>Retouche, miniatures avec texte, collages</td></tr><tr><td><strong>HEIC</strong></td><td>Excellente</td><td>La plus petite à qualité égale</td><td>Photothèque Apple, iPhone ↔ Mac</td></tr></tbody></table><p>Un doute ? <strong>JPG</strong> pour envoyer, <strong>PNG</strong> pour retoucher.</p><h2>Pourquoi pas un convertisseur en ligne ?</h2><ul><li>Il faut envoyer toute la vidéo : lent en 4G et peu souhaitable pour des vidéos privées.</li><li>Beaucoup découpent à intervalles fixes : des centaines d'images, mais peut-être pas le bon moment.</li><li>Les versions gratuites limitent souvent la taille ou ajoutent un filigrane.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Ouvrez la vidéo",
-        "text": "Partagez-la depuis Photos vers Video To Photo – Grab Frame, ou choisissez-la dans l'app.",
+        "text": "Partagez-la depuis Photos vers Grab Frame from Video Clips, ou choisissez-la dans l'app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo"
+        "image_alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo"
       },
       {
         "name": "Capturez les images",
         "text": "Allez à chaque moment et touchez capturer. Seules les images choisies sont converties.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Bouton de capture d'image et bandeau de quatre images enregistrées"
+        "image_alt": "Sélecteur d'image avec aperçu de la vidéo, pellicule et bouton Grab Frame"
       },
       {
         "name": "Choisissez JPEG, PNG ou HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Peut-on convertir une vidéo en JPG gratuitement sur iPhone ?",
-      "answer": "Video To Photo – Grab Frame se télécharge gratuitement, avec des fonctions Pro optionnelles en achat intégré. Les images sont converties sur l'iPhone sans envoyer la vidéo."
+      "answer": "Grab Frame from Video Clips se télécharge gratuitement, avec des fonctions Pro optionnelles en achat intégré. Les images sont converties sur l'iPhone sans envoyer la vidéo."
     },
     {
       "question": "Peut-on extraire les images d'une vidéo en PNG ?",

@@ -12,11 +12,11 @@
   "card_title": "Extraire plusieurs images d'une vidéo",
   "card_summary": "Toute une série d'images d'une même vidéo, exportées ensemble : photos, ZIP ou PDF.",
   "lead": "Storyboards, séquences sportives, avant/après, réactions… parfois une seule image ne suffit pas. Voici comment en extraire autant que nécessaire, directement sur l'iPhone.",
-  "quick_answer": "Ouvrez la vidéo dans Video To Photo – Grab Frame et touchez capturer à chaque moment voulu. Vérifiez la série, supprimez le superflu et exportez tout d'un coup : JPG, PNG ou HEIC séparés, une archive ZIP ou un PDF.",
+  "quick_answer": "Ouvrez la vidéo dans Grab Frame from Video Clips et touchez capturer à chaque moment voulu. Vérifiez la série, supprimez le superflu et exportez tout d'un coup : JPG, PNG ou HEIC séparés, une archive ZIP ou un PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo",
+    "alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Toutes les images, ou les bonnes ?</h2><p>Une vidéo de 30 secondes à 30 i/s, ce sont 900 images. Tout exporter (comme le font ffmpeg ou VLC sur ordinateur) donne des centaines de fichiers presque identiques. Sur téléphone, il est presque toujours plus rapide de <strong>choisir les images utiles</strong> et de n'exporter qu'elles.</p><table><thead><tr><th>Objectif</th><th>Meilleure approche</th></tr></thead><tbody><tr><td>Storyboard ou étapes d'un tuto</td><td>Une image par scène ou étape</td></tr><tr><td>Sport, mouvement</td><td>Des images à intervalles réguliers</td></tr><tr><td>Trouver la photo parfaite</td><td>3 à 5 images voisines, garder la plus nette</td></tr><tr><td>Chaque image pour animation ou analyse</td><td>Plutôt un logiciel sur ordinateur (ffmpeg)</td></tr></tbody></table><p>La fonction intégrée d'iOS 27 enregistre une image à la fois : peu pratique pour une série.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Ouvrez la vidéo",
-        "text": "Partagez-la depuis Photos vers l'app, ou choisissez-la dans Video To Photo – Grab Frame.",
+        "text": "Partagez-la depuis Photos vers l'app, ou choisissez-la dans Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo"
+        "image_alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo"
       },
       {
         "name": "Capturez chaque moment",
         "text": "Faites glisser la bande et touchez capturer à chaque moment. Le compteur indique la taille de la série.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Bouton de capture d'image et bandeau de quatre images enregistrées"
+        "image_alt": "Sélecteur d'image avec aperçu de la vidéo, pellicule et bouton Grab Frame"
       },
       {
         "name": "Vérifiez la série",
         "text": "Affichez les images en plein écran, vérifiez la netteté et supprimez doublons et images floues.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Écran d'aperçu de l'image avec zoom"
+        "image_alt": "Panneau avec deux images capturées et un bouton Exporter"
       },
       {
         "name": "Exportez-les ensemble",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Peut-on extraire automatiquement toutes les images ?",
-      "answer": "Video To Photo – Grab Frame est conçue pour choisir les images. S'il vous faut vraiment chaque image pour une animation ou une analyse, un logiciel sur ordinateur comme ffmpeg est plus adapté."
+      "answer": "Grab Frame from Video Clips est conçue pour choisir les images. S'il vous faut vraiment chaque image pour une animation ou une analyse, un logiciel sur ordinateur comme ffmpeg est plus adapté."
     },
     {
       "question": "Comment envoyer beaucoup d'images d'un coup ?",

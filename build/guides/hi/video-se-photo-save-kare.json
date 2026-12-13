@@ -12,11 +12,11 @@
   "card_title": "वीडियो से फोटो कैसे बनाएं",
   "card_summary": "एक फ्रेम, पूरा रेज़ोल्यूशन, तस्वीरें या फ़ाइल्स में सेव।",
   "lead": "कभी-कभी सिर्फ एक फोटो चाहिए: प्रोफ़ाइल, बधाई कार्ड या मैसेज के लिए। iPhone में वीडियो से फोटो बनाने और उसे ठीक वहीं सेव करने का तरीका यहाँ है।",
-  "quick_answer": "तस्वीरें ऐप से वीडियो को Video To Photo – Grab Frame में शेयर करें, फ्रेम ढूँढें, सेव करें और एक्सपोर्ट पर टैप करें। फोटो तस्वीरें या फ़ाइल्स में सेव होती है। iOS 27 पर तस्वीरें ऐप भी यह कर सकता है: वीडियो रोकें, ••• → फ्रेम को फोटो के रूप में सेव करें।",
+  "quick_answer": "तस्वीरें ऐप से वीडियो को Grab Frame from Video Clips में शेयर करें, फ्रेम ढूँढें, सेव करें और एक्सपोर्ट पर टैप करें। फोटो तस्वीरें या फ़ाइल्स में सेव होती है। iOS 27 पर तस्वीरें ऐप भी यह कर सकता है: वीडियो रोकें, ••• → फ्रेम को फोटो के रूप में सेव करें।",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल",
+    "alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल",
     "hide_in_article": true
   },
   "intro_html": "<h2>बिल्ट-इन तरीका (iOS 27)</h2><p>iOS 27 से तस्वीरें ऐप खुद एक फ्रेम सेव कर सकता है: वीडियो खोलें, सही पल पर रोकें, <strong>•••</strong> पर टैप करें और <em>Save Video Frame as Photo</em> चुनें। फोटो HEIF या JPG में, वीडियो की तारीख के साथ सेव होती है। एक बार में एक फ्रेम सेव होता है।</p><h2>फोटो कहाँ सेव होती है?</h2><table><thead><tr><th>जगह</th><th>किसके लिए</th></tr></thead><tbody><tr><td>तस्वीरें (हाल ही में)</td><td>शेयर करना, एल्बम, iCloud</td></tr><tr><td>फ़ाइल्स</td><td>काम, प्रिंट, कंप्यूटर</td></tr><tr><td>शेयर करें</td><td>सीधे WhatsApp, Instagram, ईमेल</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "ऐप में वीडियो खोलें",
-        "text": "तस्वीरें ऐप में शेयर करें → Video To Photo – Grab Frame पर टैप करें, या ऐप खोलकर वीडियो चुनें।",
+        "text": "तस्वीरें ऐप में शेयर करें → Grab Frame from Video Clips पर टैप करें, या ऐप खोलकर वीडियो चुनें।",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: किसी भी वीडियो से सबसे अच्छा पल"
+        "image_alt": "Grab Frame from Video Clips: किसी भी वीडियो से सबसे अच्छा पल"
       },
       {
         "name": "फ्रेम ढूँढें",
         "text": "फ्रेम स्ट्रिप को सही पल तक खींचें।",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "फ्रेम सेव बटन और 4 सेव किए फ्रेम वाली ट्रे"
+        "image_alt": "वीडियो प्रीव्यू, फ़िल्मस्ट्रिप और Grab Frame बटन वाली फ़्रेम चुनने की स्क्रीन"
       },
       {
         "name": "फ्रेम सेव करें",
@@ -62,7 +62,7 @@
     },
     {
       "question": "क्या मैं PNG में सेव कर सकता हूँ?",
-      "answer": "हाँ, Video To Photo – Grab Frame में। iOS 27 का तस्वीरें ऐप HEIF या JPG में सेव करता है।"
+      "answer": "हाँ, Grab Frame from Video Clips में। iOS 27 का तस्वीरें ऐप HEIF या JPG में सेव करता है।"
     },
     {
       "question": "क्या इंटरनेट चाहिए?",

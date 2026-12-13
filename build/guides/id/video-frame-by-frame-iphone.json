@@ -12,11 +12,11 @@
   "card_title": "Video frame by frame di iPhone",
   "card_summary": "Cara mencapai frame yang tepat dan menyimpannya.",
   "lead": "Pada 30 fps, setiap detik berisi 30 frame; pada 60 fps, 60 frame. Momen yang tepat hanya ada di salah satunya. Untuk itu Anda perlu melihat frame demi frame.",
-  "quick_answer": "Di app Foto, jeda video dan geser strip frame perlahan. Lebih presisi di Video To Photo – Grab Frame: pratinjau besar, strip yang akurat, dan frame langsung tersimpan.",
+  "quick_answer": "Di app Foto, jeda video dan geser strip frame perlahan. Lebih presisi di Grab Frame from Video Clips: pratinjau besar, strip yang akurat, dan frame langsung tersimpan.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p><h2>App Foto atau Grab Frame?</h2><table><thead><tr><th></th><th>Foto</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Frame demi frame</td><td>Geser strip</td><td>Strip akurat, pratinjau besar</td></tr><tr><td>Menyimpan</td><td>iOS 27, satu frame</td><td>Langsung, banyak frame</td></tr><tr><td>Format</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Bagikan dari app Foto ke Video To Photo – Grab Frame.",
+        "text": "Bagikan dari app Foto ke Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Dekati momennya",
         "text": "Geser strip dengan cepat ke kira-kira tempat yang tepat.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Pelan, frame demi frame",

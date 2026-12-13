@@ -11,11 +11,11 @@
   "card_title": "Extract multiple frames from one video",
   "card_summary": "Grab a whole sequence of stills from one clip and export them together — as images, a ZIP archive or a PDF.",
   "lead": "Storyboards, sports sequences, before-and-after shots, reaction sets — sometimes one frame isn't enough. Here's how to pull out as many frames as you need in one go, right on your iPhone.",
-  "quick_answer": "Open the video in Video To Photo – Grab Frame and tap Grab This Frame at every moment you want. Review the set, delete the misses, then export them all at once as separate JPG, PNG or HEIC images, a single ZIP archive, or a single PDF.",
+  "quick_answer": "Open the video in Grab Frame from Video Clips and tap Grab Frame at every moment you want. Review the set, delete the misses, then export them all at once as separate JPG, PNG or HEIC images, a single ZIP archive, or a single PDF.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Do you need <em>all</em> frames, or the right ones?</h2><p>A 30-second clip at 30 fps is 900 frames. Exporting every single one (the desktop approach with tools like ffmpeg or VLC) leaves you with hundreds of near-identical files to sort through. On a phone, it's almost always faster to <strong>pick the frames that matter</strong> and export just those.</p><table><thead><tr><th>Goal</th><th>Best approach</th></tr></thead><tbody><tr><td>Storyboard or lesson steps</td><td>Grab one frame per scene or step</td></tr><tr><td>Sports / motion sequence</td><td>Grab frames at even gaps through the movement</td></tr><tr><td>Find the perfect shot</td><td>Grab 3–5 neighbouring frames, keep the sharpest</td></tr><tr><td>Every frame for animation or analysis</td><td>Desktop tools (ffmpeg) are better suited</td></tr></tbody></table>",
@@ -25,24 +25,24 @@
     "items": [
       {
         "name": "Open the clip",
-        "text": "Share the video from Photos to the app, or open Video To Photo – Grab Frame and pick it.",
+        "text": "Share the video from Photos to the app, or open Grab Frame from Video Clips and pick it.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Grab every moment you need",
-        "text": "Scrub along the filmstrip and tap Grab This Frame at each moment. The tray fills up and the counter shows how many frames you have.",
+        "text": "Scrub along the filmstrip and tap Grab Frame at each moment. The tray fills up and the counter shows how many frames you have.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Review the set",
         "text": "Preview frames full screen, zoom to check focus, and remove duplicates or blurry ones.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+        "image_alt": "Sheet with two grabbed frames and an Export button"
       },
       {
         "name": "Export them together",
@@ -57,11 +57,11 @@
   "faq": [
     {
       "question": "How many frames can I grab from one video?",
-      "answer": "Grab as many moments as you need — tap Grab This Frame for each one — then export the whole set together. Larger sets simply take a little longer to export."
+      "answer": "Grab as many moments as you need — tap Grab Frame for each one — then export the whole set together. Larger sets simply take a little longer to export."
     },
     {
       "question": "Can I extract every single frame automatically?",
-      "answer": "Video To Photo – Grab Frame is designed for choosing frames. If you truly need every frame for animation or analysis, a desktop tool such as ffmpeg is the better fit."
+      "answer": "Grab Frame from Video Clips is designed for choosing frames. If you truly need every frame for animation or analysis, a desktop tool such as ffmpeg is the better fit."
     },
     {
       "question": "How do I send lots of frames at once?",

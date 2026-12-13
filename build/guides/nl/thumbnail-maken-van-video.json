@@ -12,11 +12,11 @@
   "card_title": "Thumbnail of cover maken van een video",
   "card_summary": "Het frame vinden dat klikken oplevert, het scherp bewaren en gebruiken als cover voor YouTube, TikTok of Reels.",
   "lead": "De beste thumbnail zit meestal al in je video: een echte uitdrukking, een echt moment. De kunst is dat frame te vinden en het scherp genoeg eruit te halen voor tekst, bijsnijden en compressie.",
-  "quick_answer": "Open de video in Video To Photo – Grab Frame, bewaar 2–3 scherpe, expressieve momenten en exporteer de beste als PNG. Voeg in je favoriete editor grote tekst toe (1280×720 voor YouTube, 9:16 voor Shorts, TikTok en Reels) en upload als thumbnail of cover.",
+  "quick_answer": "Open de video in Grab Frame from Video Clips, bewaar 2–3 scherpe, expressieve momenten en exporteer de beste als PNG. Voeg in je favoriete editor grote tekst toe (1280×720 voor YouTube, 9:16 voor Shorts, TikTok en Reels) en upload als thumbnail of cover.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Wat maakt een goed thumbnail-frame?</h2><ul><li><strong>Een duidelijk gezicht of onderwerp</strong>: dichtbij, scherp, liefst in de camera kijkend.</li><li><strong>Emotie</strong>: verbazing, een lach of concentratie werkt beter dan een neutraal gezicht.</li><li><strong>Ruimte voor tekst</strong>: een rustig deel voor een paar woorden.</li><li><strong>Scherpte</strong>: thumbnails zijn klein, elke onscherpte valt op.</li></ul><h2>Thumbnail-formaten</h2><table><thead><tr><th>Platform</th><th>Verhouding</th><th>Formaat</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagram-raster</td><td>bijgesneden tot 1:1 / 4:5</td><td>Onderwerp in het midden</td></tr></tbody></table><p>Een frame uit een 1080p- of 4K-video is al groter dan dat. Het belangrijkste is dat je uit het bestand exporteert, geen screenshot maakt.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Open de afgewerkte video",
-        "text": "Deel hem vanuit Foto's met Video To Photo – Grab Frame of kies hem in de app.",
+        "text": "Deel hem vanuit Foto's met Grab Frame from Video Clips of kies hem in de app.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Bewaar drie kandidaten",
         "text": "Zoek de sterkste momenten en bewaar ze. Uitdrukkingen veranderen snel, dus bewaar ook de buren.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Kies de scherpste",
         "text": "Zoom in de voorbeeldweergave in op het gezicht en verwijder wazige frames of dichte ogen.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer als PNG en voeg tekst toe",

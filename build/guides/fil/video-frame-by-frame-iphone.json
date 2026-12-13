@@ -12,11 +12,11 @@
   "card_title": "Video frame by frame sa iPhone",
   "card_summary": "Hanapin ang eksaktong sandali sa video at i-save bilang picture.",
   "lead": "Isang swing, isang goal, isang trick, isang kurap. Hindi mo makikita gamit lang ang play at pause; kailangan mong dumaan sa video halos frame by frame. Ganito ito gawin sa iPhone at paano i-save ang frame.",
-  "quick_answer": "I-pause ang video sa Photos at dahan-dahang i-drag ang frame strip. Sa iOS 27, i-save pagkatapos ang frame sa •••. Kung gusto mong mag-ipon ng maraming sandali, mag-drag sa Video To Photo – Grab Frame na may malaking preview at i-save ang bawat sandali.",
+  "quick_answer": "I-pause ang video sa Photos at dahan-dahang i-drag ang frame strip. Sa iOS 27, i-save pagkatapos ang frame sa •••. Kung gusto mong mag-ipon ng maraming sandali, mag-drag sa Grab Frame from Video Clips na may malaking preview at i-save ang bawat sandali.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video",
+    "alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Frame by frame sa Photos app</h2><ol><li>Buksan ang video at i-pause.</li><li>Hawakan ang frame strip sa ibaba at dahan-dahang i-drag pakaliwa o pakanan.</li><li>Pindutin nang matagal ang strip saglit para lumaki ito at mas tumpak ang pag-drag.</li></ol><p>Sa iOS 27 o mas bago, i-tap ang <strong>•••</strong> para i-save ang nahanap na frame bilang photo. Sa lumang iOS, may <a href=\"/fil/guides/paano-mag-screenshot-ng-video-sa-iphone/\">screenshot na bumababa ang kalidad</a> lang; kayang mag-save ng app ng maraming sandali sa kahit anong version.</p><h2>Bakit dahan-dahan?</h2><p>Sa 30 fps, 33 millisecond ang isang frame; sa 60 fps, 17. Nagbabago ang kurap, tama ng bola o ekspresyon sa loob ng dalawang frame. Kadalasan, isang frame lang ang pagitan ng pinakamagandang picture at ng palpak.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Buksan ang video sa app",
-        "text": "I-share mula sa Photos papunta sa Video To Photo – Grab Frame. Makikita mo ang malaking preview at frame strip.",
+        "text": "I-share mula sa Photos papunta sa Grab Frame from Video Clips. Makikita mo ang malaking preview at frame strip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: ang pinakamagandang sandali mula sa kahit anong video"
+        "image_alt": "Grab Frame from Video Clips: ang pinakamagandang sandali mula sa kahit anong video"
       },
       {
         "name": "Mag-drag nang dahan-dahan",
         "text": "Igalaw ang daliri nang paunti-unti at bantayan ang preview. Pabalik-balik sa paligid ng galaw.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Button para i-save ang frame at tray na may 4 na na-save na frame"
+        "image_alt": "Frame picker na may video preview, filmstrip at Grab Frame button"
       },
       {
         "name": "I-save din ang katabi",
         "text": "I-tap ang save, i-drag nang kaunti at i-save ulit. Ikumpara at itira ang pinakamaganda.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Preview na nagpapalaki ng na-save na frame"
+        "image_alt": "Panel na may dalawang nakuhang frame at Export button"
       },
       {
         "name": "I-export ang pinakamaganda",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Paano i-save ang frame na nahanap ko?",
-      "answer": "Sa iOS 27, gamit ang ••• sa Photos. Sa kahit anong version, hanapin ang parehong sandali sa Video To Photo – Grab Frame, i-save at i-export bilang JPG, PNG o HEIC."
+      "answer": "Sa iOS 27, gamit ang ••• sa Photos. Sa kahit anong version, hanapin ang parehong sandali sa Grab Frame from Video Clips, i-save at i-export bilang JPG, PNG o HEIC."
     },
     {
       "question": "Dapat ba akong mag-record sa 60 fps?",

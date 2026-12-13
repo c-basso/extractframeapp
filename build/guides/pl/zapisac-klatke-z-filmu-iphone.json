@@ -12,16 +12,16 @@
   "card_title": "Klatka z filmu jako zdjęcie",
   "card_summary": "Wyeksportuj właściwą klatkę do Zdjęć lub Plików, bez zmieniania oryginalnego filmu.",
   "lead": "Wiesz dokładnie, której klatki potrzebujesz. Chcesz ją po prostu mieć jako zwykłe zdjęcie, obok innych. Oto jak zrobić to na iPhonie.",
-  "quick_answer": "iOS 27 lub nowszy: otwórz film w Zdjęciach, zatrzymaj i zapisz klatkę przez •••. Starszy iOS albo wiele klatek, PNG, ZIP lub PDF: udostępnij film aplikacji Video To Photo – Grab Frame, zapisz klatki i wyeksportuj je do Zdjęć lub Plików.",
+  "quick_answer": "iOS 27 lub nowszy: otwórz film w Zdjęciach, zatrzymaj i zapisz klatkę przez •••. Starszy iOS albo wiele klatek, PNG, ZIP lub PDF: udostępnij film aplikacji Grab Frame from Video Clips, zapisz klatki i wyeksportuj je do Zdjęć lub Plików.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu",
+    "alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu",
     "hide_in_article": true
   },
   "intro_html": "<h2>Sposób 1: wbudowana funkcja iOS 27</h2><ol><li>Otwórz film w Zdjęciach i zatrzymaj na klatce, którą chcesz (przesuwaj pasek, by trafić dokładnie).</li><li>Stuknij <strong>•••</strong> w prawym górnym rogu.</li><li>Wybierz opcję zapisania klatki jako zdjęcia (<em>Save Video Frame as Photo</em>).</li></ol><p>Dostajesz zdjęcie w rozdzielczości filmu, jako HEIF lub JPG (zależnie od ustawień aparatu). Pamiętaj: to <strong>jedna klatka naraz</strong>, a zdjęcie dostaje <strong>datę filmu</strong>. Szukaj go obok filmu, a nie na górze Ostatnich.</p><h2>Sposób 2: wiele klatek lub iOS 26 i starszy</h2><p>Starsze wersje nie mają wbudowanej funkcji, tylko zrzut ekranu (<a href=\"/pl/guides/zrzut-ekranu-z-filmu-iphone-bez-utraty-jakosci/\">dlaczego traci jakość</a>). Również na iOS 27 aplikacja jest szybsza, gdy chcesz serii klatek, PNG albo ZIP/PDF.</p>",
   "steps": {
-    "heading": "Jak zapisać klatkę w Video To Photo – Grab Frame",
+    "heading": "Jak zapisać klatkę w Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Otwórz film, stuknij Udostępnij i wybierz aplikację. Ekran klatek otwiera się od razu.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepszy moment z każdego filmu"
+        "image_alt": "Grab Frame from Video Clips: najlepszy moment z każdego filmu"
       },
       {
         "name": "Znajdź klatkę i zapisz",
         "text": "Przesuń do momentu i stuknij zapis. Licznik pokazuje, ile klatek masz.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Przycisk zapisu klatki i tacka z 4 zapisanymi klatkami"
+        "image_alt": "Wybór klatki: podgląd filmu, taśma klatek i przycisk Grab Frame"
       },
       {
         "name": "Wybierz format",

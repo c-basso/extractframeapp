@@ -12,11 +12,11 @@
   "card_title": "Több képkocka egy videóból",
   "card_summary": "Kockasorozat egy videóból, képként, ZIP-ben vagy PDF-ben exportálva.",
   "lead": "Storyboard, sportsorozat, előtte-utána, reakcióválogatás: néha egy kép kevés. Így szedhet ki egy videóból annyi kockát, amennyit akar, csak iPhone-nal.",
-  "quick_answer": "Nyissa meg a videót a Video To Photo – Grab Frame-ben, és minden kívánt pillanatnál koppintson a mentésre. Ellenőrizze a kockákat, törölje a rosszakat, és exportáljon mindent egyszerre külön JPG-, PNG- vagy HEIC-fájlokként, ZIP-ben vagy PDF-ben.",
+  "quick_answer": "Nyissa meg a videót a Grab Frame from Video Clips-ben, és minden kívánt pillanatnál koppintson a mentésre. Ellenőrizze a kockákat, törölje a rosszakat, és exportáljon mindent egyszerre külön JPG-, PNG- vagy HEIC-fájlokként, ZIP-ben vagy PDF-ben.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból",
+    "alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból",
     "hide_in_article": true
   },
   "intro_html": "<h2>Minden kocka vagy csak a jók?</h2><p>Egy 30 másodperces, 30 fps-es videó 900 kockából áll. Ha mindet exportálja, mint ffmpeggel vagy VLC-vel a számítógépen, több száz szinte azonos fájlt kap. Telefonon általában gyorsabb <strong>csak a szükséges kockákat kiválasztani</strong>.</p><table><thead><tr><th>Cél</th><th>Módszer</th></tr></thead><tbody><tr><td>Storyboard, lépésenkénti útmutató</td><td>Jelenetenként vagy lépésenként egy kocka</td></tr><tr><td>Sport, mozgáselemzés</td><td>Kockák egyenletes időközönként</td></tr><tr><td>A legjobb fotó</td><td>A legélesebb 3–5 szomszédos kockából</td></tr><tr><td>Minden kocka animációhoz vagy elemzéshez</td><td>Számítógépes program (ffmpeg)</td></tr></tbody></table><p>Az iOS 27 beépített funkciója egyszerre egy kockát ment, ezért sorozatokhoz nem alkalmas.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Nyissa meg a videót",
-        "text": "Ossza meg a Fotókból az appal, vagy válassza ki a Video To Photo – Grab Frame-ben.",
+        "text": "Ossza meg a Fotókból az appal, vagy válassza ki a Grab Frame from Video Clips-ben.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: a legjobb pillanat bármelyik videóból"
+        "image_alt": "Grab Frame from Video Clips: a legjobb pillanat bármelyik videóból"
       },
       {
         "name": "Mentse az összes pillanatot",
         "text": "Húzza a sávot, és minden pillanatnál koppintson a mentésre. A számláló számol.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kockamentés gomb és tálca 4 mentett kockával"
+        "image_alt": "Képkockaválasztó videóelőnézettel, filmszalaggal és Grab Frame gombbal"
       },
       {
         "name": "Ellenőrizze a kockákat",
         "text": "Nyissa meg teljes képernyőn, ellenőrizze az élességet, és törölje az ismétlődő vagy homályos kockákat.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Előnézet, amely nagyítja a mentett kockát"
+        "image_alt": "Panel két kimentett képkockával és exportálás gombbal"
       },
       {
         "name": "Exportáljon mindent",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Exportálhatom automatikusan az összes kockát?",
-      "answer": "A Video To Photo – Grab Frame kockák kiválasztására készült. Ha tényleg minden kocka kell animációhoz vagy elemzéshez, egy számítógépes program, például az ffmpeg alkalmasabb."
+      "answer": "A Grab Frame from Video Clips kockák kiválasztására készült. Ha tényleg minden kocka kell animációhoz vagy elemzéshez, egy számítógépes program, például az ffmpeg alkalmasabb."
     },
     {
       "question": "Hogyan küldhetek el sok kockát egyszerre?",

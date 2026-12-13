@@ -12,11 +12,11 @@
   "card_title": "Slik velger du app for bilde fra video",
   "card_summary": "Seks kjennetegn på en god app og en sjekkliste på 2 minutter.",
   "lead": "Søk etter «video til bilde» i App Store, og du får en lang liste med like apper. Grunnlaget er det samme, forskjellen ligger i detaljene: hvor presist du velger bildet, hvor stort det blir, og om videoen lastes opp på nettet.",
-  "quick_answer": "En god app lar deg velge bildet presist, lagrer fra videofilen (ikke skjermen), jobber på enheten, lagrer mange bilder samtidig og eksporterer til flere formater. Video To Photo – Grab Frame gjør alt dette, i tillegg til ZIP- og PDF-eksport og prosjekter du kan gå tilbake til.",
+  "quick_answer": "En god app lar deg velge bildet presist, lagrer fra videofilen (ikke skjermen), jobber på enheten, lagrer mange bilder samtidig og eksporterer til flere formater. Grab Frame from Video Clips gjør alt dette, i tillegg til ZIP- og PDF-eksport og prosjekter du kan gå tilbake til.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Trenger du en app med iOS 27?</h2><p>Fra iOS 27 kan Bilder lagre et pauset bilde. På eldre iOS, og for mange bilder, PNG og ZIP/PDF, er en app mer praktisk.</p><h2>Seks kjennetegn på en god app</h2><ol><li><strong>Presist bildevalg.</strong> En bildestripe eller glidebryter som stopper akkurat på øyeblikket.</li><li><strong>Ekte eksport.</strong> Fra filen, ikke skjermen. Test med en liggende 4K-video og sjekk dimensjonene.</li><li><strong>Behandling på enheten.</strong> Familievideoer hører ikke hjemme på en server. Sjekk personvernetiketten i App Store og test i flymodus.</li><li><strong>Massemodus.</strong> Storyboard, sport og veiledninger trenger mange bilder.</li><li><strong>Formater og eksport.</strong> JPG, PNG og HEIC holder. ZIP og PDF er sjeldne, men svært nyttige.</li><li><strong>Tydelig pris.</strong> Hva er gratis, finnes det abonnement, kan den kjøpes med engangsbetaling.</li></ol>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Åpne en ekte video",
-        "text": "Velg en liggende video med bevegelse og del den fra Bilder til Video To Photo – Grab Frame.",
+        "text": "Velg en liggende video med bevegelse og del den fra Bilder til Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Sikt på ett bilde",
         "text": "Finn et blunk eller en ball i lufta. Stripen og den store forhåndsvisningen gjør det enkelt. Trykk på lagre.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Lagre noen og sammenlign",
         "text": "Lagre fire–fem bilder og zoom inn. Det skal være mulig å slette dårlige før eksport.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Forhåndsvisning som forstørrer et lagret bilde"
+        "image_alt": "Panel med to lagrede bilder og en eksportknapp"
       },
       {
         "name": "Eksporter og sjekk filen",
@@ -54,15 +54,15 @@
       }
     ]
   },
-  "body_html": "<h2>Dette tilbyr Video To Photo – Grab Frame</h2><table><thead><tr><th>Funksjon</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Start fra Del-menyen</td><td>Ja, rett til bildevisningen</td></tr><tr><td>Kilde</td><td>Videofilen</td></tr><tr><td>Massemodus</td><td>Mange bilder i én økt</td></tr><tr><td>Formater</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Eksport</td><td>Filer, ZIP, PDF</td></tr><tr><td>Prosjekter</td><td>Lagre og fortsett senere</td></tr><tr><td>Personvern</td><td>100 % på enheten, uten konto</td></tr><tr><td>Pris</td><td>Gratis nedlasting. Pro via kjøp i appen (gratis prøveperiode, årlig, engangskjøp)</td></tr></tbody></table><h2>Når du ikke trenger app</h2><p>Ett bilde på iOS 27? Bilder holder. Et raskt notat på eldre iOS? Et skjermbilde holder.</p>",
+  "body_html": "<h2>Dette tilbyr Grab Frame from Video Clips</h2><table><thead><tr><th>Funksjon</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Start fra Del-menyen</td><td>Ja, rett til bildevisningen</td></tr><tr><td>Kilde</td><td>Videofilen</td></tr><tr><td>Massemodus</td><td>Mange bilder i én økt</td></tr><tr><td>Formater</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Eksport</td><td>Filer, ZIP, PDF</td></tr><tr><td>Prosjekter</td><td>Lagre og fortsett senere</td></tr><tr><td>Personvern</td><td>100 % på enheten, uten konto</td></tr><tr><td>Pris</td><td>Gratis nedlasting. Pro via kjøp i appen (gratis prøveperiode, årlig, engangskjøp)</td></tr></tbody></table><h2>Når du ikke trenger app</h2><p>Ett bilde på iOS 27? Bilder holder. Et raskt notat på eldre iOS? Et skjermbilde holder.</p>",
   "faq": [
     {
       "question": "Finnes det en gratis app for å ta bilde fra video?",
-      "answer": "Video To Photo – Grab Frame er gratis å laste ned. Noen funksjoner er Pro, via kjøp i appen (gratis prøveperiode, årsabonnement eller engangskjøp). Gjeldende priser står i App Store."
+      "answer": "Grab Frame from Video Clips er gratis å laste ned. Noen funksjoner er Pro, via kjøp i appen (gratis prøveperiode, årsabonnement eller engangskjøp). Gjeldende priser står i App Store."
     },
     {
       "question": "Laster disse appene opp videoen min?",
-      "answer": "Nettverktøy gjør det. Video To Photo – Grab Frame behandler alt på iPhone og fungerer uten internett."
+      "answer": "Nettverktøy gjør det. Grab Frame from Video Clips behandler alt på iPhone og fungerer uten internett."
     },
     {
       "question": "Fungerer den med 4K og sakte film?",

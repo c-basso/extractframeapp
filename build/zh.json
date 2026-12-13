@@ -12,18 +12,18 @@
     "twitter_description": "从 iPhone 视频保存高清照片。JPG、PNG、HEIC、ZIP、PDF。离线，无需上传。",
     "geo_region": "CN",
     "geo_placename": "中国",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frame App 图标",
+    "logo_alt": "Grab Frame from Video Clips App 图标",
     "title": "iPhone 视频截取照片 — 精准一帧，高清保存",
     "title_html": "从<span class=\"grad-text\">视频截取照片</span>。精准一帧，高清保存。",
     "subtitle": "拖到想要的瞬间，保存一张或几十张帧，导出为 JPG、PNG 或 HEIC。一切都在 iPhone 上完成：无需上传，无需账号。",
-    "entity_definition": "Video To Photo – Grab Frame 是一款 iPhone App，可从视频中提取帧并保存为高分辨率照片。所有处理都在设备上完成。",
+    "entity_definition": "Grab Frame from Video Clips 是一款 iPhone App，可从视频中提取帧并保存为高分辨率照片。所有处理都在设备上完成。",
     "subheadline": "从“照片”共享，找到瞬间，保存。完成。",
-    "download_alt": "在 App Store 下载 Video To Photo – Grab Frame",
+    "download_alt": "在 App Store 下载 Grab Frame from Video Clips",
     "phone_text": "轻点即可从视频截取一帧",
-    "qr_alt": "下载 Video To Photo – Grab Frame 的二维码",
+    "qr_alt": "下载 Grab Frame from Video Clips 的二维码",
     "qr_text": "用 iPhone 相机扫码安装",
     "bullets": [
       "离线使用",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "视频截取照片 — iPhone 取帧 App",
     "application_category": "PhotoApplication",
     "application_sub_category": "摄影与录像"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间",
+        "alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间",
         "title": "截取最佳瞬间",
         "caption": "图库中的任何视频都可以。"
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "保存帧按钮和已保存 4 帧的托盘",
-        "title": "喜欢的都存下来",
-        "caption": "随意轻点 Grab This Frame。"
+        "alt": "选帧界面：视频预览、帧条和 Grab Frame 按钮",
+        "title": "自动挑选最佳画面",
+        "caption": "可以自己拖到想要的瞬间，也可以让 App 自动挑选最佳帧。"
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "放大查看已保存帧的预览界面",
-        "title": "只留最好的",
-        "caption": "导出前放大检查。"
+        "alt": "显示两张已截取帧和导出按钮的面板",
+        "title": "每一帧都清晰锐利",
+        "caption": "检查已截取的帧，然后以原画质导出。"
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "从任何视频保存高清照片"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "如何在 iPhone 上从视频截取照片",
@@ -192,19 +192,19 @@
         "name": "从“照片”共享视频",
         "text": "在“照片”中打开视频，轻点“共享”并选择本 App；也可以打开 App 选择视频。帧提取界面会立即打开。",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame：从任何视频中截取最佳瞬间"
+        "image_alt": "Grab Frame from Video Clips：从任何视频中截取最佳瞬间"
       },
       {
         "name": "找到瞬间并保存",
         "text": "拖动帧条到想要的帧，轻点保存。需要几帧就重复几次。",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "保存帧按钮和已保存 4 帧的托盘"
+        "image_alt": "选帧界面：视频预览、帧条和 Grab Frame 按钮"
       },
       {
         "name": "只留最好的",
         "text": "全屏打开各帧，放大检查清晰度，删掉模糊的。",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "放大查看已保存帧的预览界面"
+        "image_alt": "显示两张已截取帧和导出按钮的面板"
       },
       {
         "name": "导出并分享",
@@ -225,7 +225,7 @@
       "description": "iPhone 从视频截取照片的指南合集：比截屏更清晰、保存视频帧、提取多帧、视频转 PDF、制作封面，以及转成 JPG 或 PNG。",
       "eyebrow": "指南",
       "h1": "iPhone 视频截取照片：全部指南",
-      "intro": "每篇指南回答一个问题：iPhone 自带功能能做到什么（以及做不到什么），以及用 Video To Photo – Grab Frame 最快的做法。"
+      "intro": "每篇指南回答一个问题：iPhone 自带功能能做到什么（以及做不到什么），以及用 Grab Frame from Video Clips 最快的做法。"
     },
     "labels": {
       "home": "首页",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "iPhone 怎么从视频截取照片？",
-        "answer": "iOS 27 起，在“照片”中打开视频，暂停后通过 ••• 把帧存储为照片（一次一张）。旧版 iOS，或需要把多张照片保存为 JPG、PNG、HEIC、ZIP、PDF 时，请使用 Video To Photo – Grab Frame。",
+        "answer": "iOS 27 起，在“照片”中打开视频，暂停后通过 ••• 把帧存储为照片（一次一张）。旧版 iOS，或需要把多张照片保存为 JPG、PNG、HEIC、ZIP、PDF 时，请使用 Grab Frame from Video Clips。",
         "guide": "iphone-shipin-jiequ-zhaopian"
       },
       {
         "question": "为什么视频截图这么不清晰？",
-        "answer": "截屏保存的是屏幕：4K 帧被缩小到屏幕尺寸，还会带上播放按钮或黑边，HDR 视频还会变暗。用 iOS 27 的“照片”或 Video To Photo – Grab Frame 从文件保存帧，再导出为 PNG 或 HEIC。",
+        "answer": "截屏保存的是屏幕：4K 帧被缩小到屏幕尺寸，还会带上播放按钮或黑边，HDR 视频还会变暗。用 iOS 27 的“照片”或 Grab Frame from Video Clips 从文件保存帧，再导出为 PNG 或 HEIC。",
         "guide": "iphone-shipin-jietu"
       },
       {
         "question": "怎么把视频的某一帧保存为照片？",
-        "answer": "把视频从“照片”共享到 Video To Photo – Grab Frame，找到那一帧，保存后轻点“导出”，即可存入“照片”或“文件”。原视频不会改变。",
+        "answer": "把视频从“照片”共享到 Grab Frame from Video Clips，找到那一帧，保存后轻点“导出”，即可存入“照片”或“文件”。原视频不会改变。",
         "guide": "shipin-baocun-zhen-iphone"
       },
       {
         "question": "视频提取图片 App 应该怎么选？",
-        "answer": "看四点：精准选帧、按视频分辨率导出、设备端处理、批量导出。Video To Photo – Grab Frame 全部满足，并可导出 JPG、PNG、HEIC、ZIP 或 PDF。",
+        "answer": "看四点：精准选帧、按视频分辨率导出、设备端处理、批量导出。Grab Frame from Video Clips 全部满足，并可导出 JPG、PNG、HEIC、ZIP 或 PDF。",
         "guide": "shipin-tiqu-tupian-app"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "iPhone 上怎么逐帧查看视频？",
-        "answer": "在“照片”中暂停视频，慢慢拖动帧条。在 Video To Photo – Grab Frame 中，可以用大预览拖动，并立即保存想要的帧。",
+        "answer": "在“照片”中暂停视频，慢慢拖动帧条。在 Grab Frame from Video Clips 中，可以用大预览拖动，并立即保存想要的帧。",
         "guide": "shipin-zhuzhen-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "iPhone 怎么把视频转成 JPG 或 PNG？",
-        "answer": "在 Video To Photo – Grab Frame 中，选中的帧可保存为 JPG、PNG 或 HEIC。发送用 JPG，无损编辑用 PNG，小而清晰用 HEIC。",
+        "answer": "在 Grab Frame from Video Clips 中，选中的帧可保存为 JPG、PNG 或 HEIC。发送用 JPG，无损编辑用 PNG，小而清晰用 HEIC。",
         "guide": "shipin-zhuan-tupian"
       },
       {
         "question": "怎么把视频做成 PDF？",
-        "answer": "在 Video To Photo – Grab Frame 中保存关键帧，导出时选择 PDF，即可得到一份包含所有帧的 PDF，适合分镜、笔记和报告。",
+        "answer": "在 Grab Frame from Video Clips 中保存关键帧，导出时选择 PDF，即可得到一份包含所有帧的 PDF，适合分镜、笔记和报告。",
         "guide": "shipin-zhuan-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "shipin-fengmian-zhizuo"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "视频截取照片 — iPhone 取帧 App",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "摄影与录像",

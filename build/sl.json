@@ -12,18 +12,18 @@
     "twitter_description": "HD-fotografije iz vaših videov na iPhonu. JPG, PNG, HEIC, ZIP, PDF. Brez povezave, brez nalaganja.",
     "geo_region": "SI",
     "geo_placename": "Slovenija",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikona aplikacije Video To Photo – Grab Frame",
+    "logo_alt": "Ikona aplikacije Grab Frame from Video Clips",
     "title": "Slika iz videa na iPhonu — točna sličica, ostro",
     "title_html": "Naredite <span class=\"grad-text\">sliko iz videa</span>. Točno tisto sličico, ki jo želite, ostro.",
     "subtitle": "Povlecite do trenutka in shranite eno ali desetine sličic. Izvozite v JPG, PNG ali HEIC. Vse poteka na iPhonu: brez nalaganja, brez računa.",
-    "entity_definition": "Video To Photo – Grab Frame je aplikacija za iPhone, ki iz videov zajame sličice in jih shrani kot fotografije visoke ločljivosti. Vsa obdelava poteka v napravi.",
+    "entity_definition": "Grab Frame from Video Clips je aplikacija za iPhone, ki iz videov zajame sličice in jih shrani kot fotografije visoke ločljivosti. Vsa obdelava poteka v napravi.",
     "subheadline": "Delite iz Fotografij, poiščite trenutek, shranite. Končano.",
-    "download_alt": "Prenesite Video To Photo – Grab Frame iz App Store",
+    "download_alt": "Prenesite Grab Frame from Video Clips iz App Store",
     "phone_text": "Tapnite in naredite sliko iz videa",
-    "qr_alt": "Koda QR za prenos Video To Photo – Grab Frame",
+    "qr_alt": "Koda QR za prenos Grab Frame from Video Clips",
     "qr_text": "Skenirajte s kamero iPhona za namestitev",
     "bullets": [
       "Deluje brez povezave",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Slika iz videa — aplikacija za sličice za iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto in video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+        "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
         "title": "Najboljši trenutek",
         "caption": "Iz katerega koli videa v knjižnici."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami",
-        "title": "Shranite vse, kar vam je všeč",
-        "caption": "Tapnite Grab This Frame, kolikokrat želite."
+        "alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame",
+        "title": "Najboljše sličice, izbrane samodejno",
+        "caption": "Trenutek poiščite sami ali pa naj aplikacija izbere najboljše sličice."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Predogled, ki poveča shranjeno sličico",
-        "title": "Obdržite le najboljše",
-        "caption": "Povečajte pred izvozom."
+        "alt": "Plošča z dvema shranjenima sličicama in gumbom za izvoz",
+        "title": "Vsaka sličica kristalno ostra",
+        "caption": "Preverite shranjene sličice in jih izvozite v polni kakovosti."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD-fotografije iz katerega koli videa"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Kako narediti sliko iz videa na iPhonu",
@@ -192,19 +192,19 @@
         "name": "Delite video iz Fotografij",
         "text": "Odprite video v Fotografijah, tapnite Deli in izberite aplikacijo. Ali odprite aplikacijo in izberite video. Pogled sličic se odpre takoj.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Poiščite trenutek in shranite",
         "text": "Povlecite trak sličic do želene sličice in tapnite shrani. Ponovite za vsako sličico, ki jo želite.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Obdržite le najboljše",
         "text": "Odprite sličice čez cel zaslon, jih povečajte za preverjanje ostrine in izbrišite zamegljene.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Predogled, ki poveča shranjeno sličico"
+        "image_alt": "Plošča z dvema shranjenima sličicama in gumbom za izvoz"
       },
       {
         "name": "Izvozite in delite",
@@ -225,7 +225,7 @@
       "description": "Vodiči za slike iz videa na iPhonu: ostreje od posnetka zaslona, shranjevanje sličic, video v slike, video v PDF, thumbnaili ter JPG ali PNG.",
       "eyebrow": "Vodiči",
       "h1": "Slika iz videa na iPhonu: vsi vodiči",
-      "intro": "Vsak vodič odgovori na eno vprašanje: kaj zmore iPhone sam (in česa ne) ter kako to najhitreje narediti z Video To Photo – Grab Frame."
+      "intro": "Vsak vodič odgovori na eno vprašanje: kaj zmore iPhone sam (in česa ne) ter kako to najhitreje narediti z Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Domov",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Kako naredim sliko iz videa na iPhonu?",
-        "answer": "Od iOS 27 odprite video v Fotografijah, ga ustavite in shranite sličico kot fotografijo iz menija ••• (po eno). V starejšem iOS ali če želite veliko slik v JPG, PNG, HEIC, ZIP ali PDF, uporabite Video To Photo – Grab Frame.",
+        "answer": "Od iOS 27 odprite video v Fotografijah, ga ustavite in shranite sličico kot fotografijo iz menija ••• (po eno). V starejšem iOS ali če želite veliko slik v JPG, PNG, HEIC, ZIP ali PDF, uporabite Grab Frame from Video Clips.",
         "guide": "slika-iz-videa-iphone"
       },
       {
         "question": "Zakaj je posnetek zaslona videa tako slab?",
-        "answer": "Posnetek zaslona zajame zaslon: 4K sličica se zmanjša na velikost zaslona, ostanejo kontrolniki predvajanja ali črni robovi, HDR-video pa potemni. Sličico shranite iz datoteke s Fotografijami v iOS 27 ali z Video To Photo – Grab Frame in izvozite v PNG ali HEIC.",
+        "answer": "Posnetek zaslona zajame zaslon: 4K sličica se zmanjša na velikost zaslona, ostanejo kontrolniki predvajanja ali črni robovi, HDR-video pa potemni. Sličico shranite iz datoteke s Fotografijami v iOS 27 ali z Grab Frame from Video Clips in izvozite v PNG ali HEIC.",
         "guide": "posnetek-zaslona-videa-iphone"
       },
       {
         "question": "Kako shranim sliko iz videa?",
-        "answer": "Delite video iz Fotografij v Video To Photo – Grab Frame, poiščite sličico, jo shranite in tapnite Izvozi. Slika gre v Fotografije ali Datoteke. Izvirni video ostane nespremenjen.",
+        "answer": "Delite video iz Fotografij v Grab Frame from Video Clips, poiščite sličico, jo shranite in tapnite Izvozi. Slika gre v Fotografije ali Datoteke. Izvirni video ostane nespremenjen.",
         "guide": "shraniti-sliko-iz-videa"
       },
       {
         "question": "Na kaj paziti pri aplikaciji za slike iz videa?",
-        "answer": "Na štiri stvari: natančen izbor sličice, izvoz v ločljivosti videa, obdelavo v napravi in skupinski izvoz. Video To Photo – Grab Frame izpolnjuje vse in izvaža v JPG, PNG, HEIC, ZIP ali PDF.",
+        "answer": "Na štiri stvari: natančen izbor sličice, izvoz v ločljivosti videa, obdelavo v napravi in skupinski izvoz. Grab Frame from Video Clips izpolnjuje vse in izvaža v JPG, PNG, HEIC, ZIP ali PDF.",
         "guide": "aplikacija-slika-iz-videa"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Kako pregledam video sličico za sličico na iPhonu?",
-        "answer": "Ustavite video v Fotografijah in počasi vlecite trak sličic. V Video To Photo – Grab Frame vlečete z velikim predogledom in pravo sličico shranite takoj.",
+        "answer": "Ustavite video v Fotografijah in počasi vlecite trak sličic. V Grab Frame from Video Clips vlečete z velikim predogledom in pravo sličico shranite takoj.",
         "guide": "video-slicica-za-slicico-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Kako pretvorim video v JPG ali PNG na iPhonu?",
-        "answer": "Z Video To Photo – Grab Frame shranite izbrane sličice v JPG, PNG ali HEIC. JPG za deljenje, PNG za urejanje brez izgub, HEIC za majhne in ostre datoteke.",
+        "answer": "Z Grab Frame from Video Clips shranite izbrane sličice v JPG, PNG ali HEIC. JPG za deljenje, PNG za urejanje brez izgub, HEIC za majhne in ostre datoteke.",
         "guide": "video-v-jpg-png"
       },
       {
         "question": "Kako naredim PDF iz videa?",
-        "answer": "Shranite pomembne sličice v Video To Photo – Grab Frame in pri izvozu izberite PDF. Dobite en PDF s sličicami, idealen za snemalne knjige, zapiske in poročila.",
+        "answer": "Shranite pomembne sličice v Grab Frame from Video Clips in pri izvozu izberite PDF. Dobite en PDF s sličicami, idealen za snemalne knjige, zapiske in poročila.",
         "guide": "video-v-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-iz-videa"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Slika iz videa — aplikacija za sličice za iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto in video",

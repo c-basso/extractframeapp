@@ -12,11 +12,11 @@
   "card_title": "Video sličica za sličico na iPhonu",
   "card_summary": "Kako natančno priti do prave sličice in jo shraniti.",
   "lead": "Pri 30 fps ima vsaka sekunda 30 sličic, pri 60 fps 60. Pravi trenutek je le v eni od njih. Zato potrebujete pregled sličico za sličico.",
-  "quick_answer": "V Fotografijah ustavite video in počasi vlecite trak sličic. Natančneje gre v Video To Photo – Grab Frame: velik predogled, natančen trak in takojšnje shranjevanje sličice.",
+  "quick_answer": "V Fotografijah ustavite video in počasi vlecite trak sličic. Natančneje gre v Grab Frame from Video Clips: velik predogled, natančen trak in takojšnje shranjevanje sličice.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><h2>Fotografije ali Grab Frame?</h2><table><thead><tr><th></th><th>Fotografije</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Sličica za sličico</td><td>Vlečenje traku</td><td>Natančen trak, velik predogled</td></tr><tr><td>Shranjevanje</td><td>iOS 27, ena sličica</td><td>Takoj, več sličic</td></tr><tr><td>Formati</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite video",
-        "text": "Delite ga iz Fotografij v Video To Photo – Grab Frame.",
+        "text": "Delite ga iz Fotografij v Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Približajte se trenutku",
         "text": "Hitro povlecite trak približno na pravo mesto.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Počasi, sličica za sličico",

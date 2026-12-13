@@ -12,18 +12,18 @@
     "twitter_description": "iPhone videolarından HD fotoğraflar. JPG, PNG, HEIC, ZIP, PDF. Çevrimdışı, yükleme yok.",
     "geo_region": "TR",
     "geo_placename": "Türkiye",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Video To Photo – Grab Frame uygulama simgesi",
+    "logo_alt": "Grab Frame from Video Clips uygulama simgesi",
     "title": "iPhone'da videodan fotoğraf alma — tam kare, net",
     "title_html": "<span class=\"grad-text\">Videodan fotoğraf</span> al. Tam kare, kusursuz net.",
     "subtitle": "Ana kadar kaydır ve bir ya da onlarca kare kaydet. JPG, PNG veya HEIC olarak dışa aktar. Her şey iPhone'da olur: yükleme yok, hesap yok.",
-    "entity_definition": "Video To Photo – Grab Frame, videolardan kare çıkarıp yüksek çözünürlüklü fotoğraf olarak kaydeden bir iPhone uygulamasıdır. Tüm işlem cihazda yapılır.",
+    "entity_definition": "Grab Frame from Video Clips, videolardan kare çıkarıp yüksek çözünürlüklü fotoğraf olarak kaydeden bir iPhone uygulamasıdır. Tüm işlem cihazda yapılır.",
     "subheadline": "Fotoğraflar'dan paylaş, anı bul, kaydet. Bu kadar.",
-    "download_alt": "Video To Photo – Grab Frame'i App Store'dan indir",
+    "download_alt": "Grab Frame from Video Clips'i App Store'dan indir",
     "phone_text": "Videodan kare almak için dokun",
-    "qr_alt": "Video To Photo – Grab Frame indirme QR kodu",
+    "qr_alt": "Grab Frame from Video Clips indirme QR kodu",
     "qr_text": "Yüklemek için iPhone kamerasıyla tara",
     "bullets": [
       "Çevrimdışı çalışır",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Videodan fotoğraf — iPhone için kare uygulaması",
     "application_category": "PhotoApplication",
     "application_sub_category": "Fotoğraf ve Video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+        "alt": "Grab Frame from Video Clips: her videodan en iyi an",
         "title": "En iyi an",
         "caption": "Arşivdeki her videodan."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi",
-        "title": "Beğendiğin her şeyi kaydet",
-        "caption": "Grab This Frame'e istediğin kadar dokun."
+        "alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici",
+        "title": "En iyi kareler otomatik seçilir",
+        "caption": "Anı kendin bul ya da en iyi kareleri uygulama seçsin."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Kaydedilen bir kareyi büyüten önizleme",
-        "title": "Sadece en iyileri tut",
-        "caption": "Dışa aktarmadan önce yakınlaştır."
+        "alt": "Alınan iki kare ve dışa aktar düğmesi olan panel",
+        "title": "Her kare jilet gibi net",
+        "caption": "Aldığın kareleri kontrol et, sonra tam kalitede dışa aktar."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Her videodan HD fotoğraf"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "iPhone'da videodan fotoğraf nasıl alınır",
@@ -192,19 +192,19 @@
         "name": "Videoyu Fotoğraflar'dan paylaş",
         "text": "Videoyu Fotoğraflar'da aç, Paylaş'a dokun ve uygulamayı seç. Ya da uygulamayı açıp bir video seç. Kare ekranı hemen açılır.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Anı bul ve kaydet",
         "text": "Kare şeridinde doğru kareye kaydır ve kaydet'e dokun. İstediğin her kare için tekrarla.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "Sadece en iyileri tut",
         "text": "Kareleri tam ekran aç, netliği kontrol etmek için yakınlaştır ve bulanık olanları sil.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "Dışa aktar ve paylaş",
@@ -225,7 +225,7 @@
       "description": "iPhone'da videodan fotoğraf alma rehberleri: ekran görüntüsünden daha net, kare kaydetme, çok kare çıkarma, videoyu PDF'e çevirme, kapak fotoğrafı ve JPG ya da PNG.",
       "eyebrow": "Rehberler",
       "h1": "iPhone'da videodan fotoğraf: tüm rehberler",
-      "intro": "Her rehber tek bir soruyu yanıtlar: iPhone kendi başına neyi yapabilir (ve neyi yapamaz), ve Video To Photo – Grab Frame ile en hızlı nasıl yapılır."
+      "intro": "Her rehber tek bir soruyu yanıtlar: iPhone kendi başına neyi yapabilir (ve neyi yapamaz), ve Grab Frame from Video Clips ile en hızlı nasıl yapılır."
     },
     "labels": {
       "home": "Ana sayfa",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "iPhone'da videodan fotoğraf nasıl alınır?",
-        "answer": "iOS 27'den itibaren videoyu Fotoğraflar'da aç, duraklat ve kareyi ••• ile fotoğraf olarak kaydet (tek tek). Eski iOS'ta ya da çok sayıda fotoğrafı JPG, PNG, HEIC, ZIP veya PDF olarak istiyorsan Video To Photo – Grab Frame'i kullan.",
+        "answer": "iOS 27'den itibaren videoyu Fotoğraflar'da aç, duraklat ve kareyi ••• ile fotoğraf olarak kaydet (tek tek). Eski iOS'ta ya da çok sayıda fotoğrafı JPG, PNG, HEIC, ZIP veya PDF olarak istiyorsan Grab Frame from Video Clips'i kullan.",
         "guide": "videodan-fotograf-alma-iphone"
       },
       {
         "question": "Videodan alınan ekran görüntüsü neden bu kadar kötü?",
-        "answer": "Ekran görüntüsü ekranı kaydeder: 4K bir kare ekran boyutuna küçülür, oynat düğmesi veya siyah şeritler girer, HDR videolarda da karanlık çıkar. Kareyi iOS 27'de Fotoğraflar'la ya da Video To Photo – Grab Frame ile dosyadan kaydet ve PNG veya HEIC olarak aktar.",
+        "answer": "Ekran görüntüsü ekranı kaydeder: 4K bir kare ekran boyutuna küçülür, oynat düğmesi veya siyah şeritler girer, HDR videolarda da karanlık çıkar. Kareyi iOS 27'de Fotoğraflar'la ya da Grab Frame from Video Clips ile dosyadan kaydet ve PNG veya HEIC olarak aktar.",
         "guide": "videodan-ekran-goruntusu-alma-iphone"
       },
       {
         "question": "Videodan bir kare fotoğraf olarak nasıl kaydedilir?",
-        "answer": "Videoyu Fotoğraflar'dan Video To Photo – Grab Frame ile paylaş, kareyi bul, kaydet ve Dışa Aktar'a dokun. Fotoğraflar'a veya Dosyalar'a gider. Orijinal video değişmez.",
+        "answer": "Videoyu Fotoğraflar'dan Grab Frame from Video Clips ile paylaş, kareyi bul, kaydet ve Dışa Aktar'a dokun. Fotoğraflar'a veya Dosyalar'a gider. Orijinal video değişmez.",
         "guide": "videodan-kare-alma-iphone"
       },
       {
         "question": "Videodan fotoğraf alma uygulamasında nelere bakmalıyım?",
-        "answer": "Dört şeye: hassas kare seçimi, video çözünürlüğünde aktarma, cihazda işleme ve toplu aktarma. Video To Photo – Grab Frame hepsini sağlar ve JPG, PNG, HEIC, ZIP veya PDF olarak aktarır.",
+        "answer": "Dört şeye: hassas kare seçimi, video çözünürlüğünde aktarma, cihazda işleme ve toplu aktarma. Grab Frame from Video Clips hepsini sağlar ve JPG, PNG, HEIC, ZIP veya PDF olarak aktarır.",
         "guide": "videodan-fotograf-alma-uygulamasi"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "iPhone'da video kare kare nasıl izlenir?",
-        "answer": "Videoyu Fotoğraflar'da duraklat ve kare şeridinde yavaşça kaydır. Video To Photo – Grab Frame'de büyük önizlemeyle kaydırır ve doğru kareyi hemen kaydedersin.",
+        "answer": "Videoyu Fotoğraflar'da duraklat ve kare şeridinde yavaşça kaydır. Grab Frame from Video Clips'de büyük önizlemeyle kaydırır ve doğru kareyi hemen kaydedersin.",
         "guide": "video-kare-kare-izleme-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "iPhone'da video JPG veya PNG'ye nasıl çevrilir?",
-        "answer": "Video To Photo – Grab Frame ile seçtiğin kareleri JPG, PNG veya HEIC olarak kaydedersin. Göndermek için JPG, kayıpsız düzenleme için PNG, küçük ve net dosyalar için HEIC.",
+        "answer": "Grab Frame from Video Clips ile seçtiğin kareleri JPG, PNG veya HEIC olarak kaydedersin. Göndermek için JPG, kayıpsız düzenleme için PNG, küçük ve net dosyalar için HEIC.",
         "guide": "video-jpg-cevirme"
       },
       {
         "question": "Videodan PDF nasıl yapılır?",
-        "answer": "Önemli kareleri Video To Photo – Grab Frame'de kaydet ve dışa aktarırken PDF seç. Karelerle tek bir PDF alırsın; storyboard, ders notu ve raporlar için kullanışlı.",
+        "answer": "Önemli kareleri Grab Frame from Video Clips'de kaydet ve dışa aktarırken PDF seç. Karelerle tek bir PDF alırsın; storyboard, ders notu ve raporlar için kullanışlı.",
         "guide": "video-pdf-donusturme"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-kapak-fotografi-yapma"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Videodan fotoğraf — iPhone için kare uygulaması",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Fotoğraf ve Video",

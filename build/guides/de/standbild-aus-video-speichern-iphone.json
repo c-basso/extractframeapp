@@ -12,16 +12,16 @@
   "card_title": "Einzelbild aus Video als Foto speichern",
   "card_summary": "Ein exaktes Einzelbild in Fotos oder Dateien exportieren – ohne das Originalvideo anzutasten.",
   "lead": "Du weißt genau, welches Bild du willst. Jetzt soll es als ganz normales Foto neben den anderen liegen. So geht's auf dem iPhone.",
-  "quick_answer": "Ab iOS 27: Video in Fotos öffnen, pausieren, auf „•••“ tippen und das Einzelbild als Foto sichern. Bei älterem iOS oder für mehrere Bilder, PNG, ZIP oder PDF: Video mit Video To Photo – Grab Frame teilen, Bild aufnehmen, auf Exportieren tippen und in Fotos oder Dateien speichern.",
+  "quick_answer": "Ab iOS 27: Video in Fotos öffnen, pausieren, auf „•••“ tippen und das Einzelbild als Foto sichern. Bei älterem iOS oder für mehrere Bilder, PNG, ZIP oder PDF: Video mit Grab Frame from Video Clips teilen, Bild aufnehmen, auf Exportieren tippen und in Fotos oder Dateien speichern.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video",
+    "alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Option 1: integriert in iOS 27</h2><ol><li>Öffne das Video in Fotos und pausiere beim gewünschten Bild (für mehr Präzision über die Leiste wischen).</li><li>Tippe oben rechts auf <strong>„•••“</strong>.</li><li>Wähle, das Einzelbild als Foto zu sichern (<em>Save Video Frame as Photo</em>).</li></ol><p>Gespeichert wird in Videoauflösung als HEIF oder JPG (je nach Kameraformat). Beachte: <strong>ein Bild pro Vorgang</strong>, und das Foto übernimmt das <strong>Datum des Videos</strong> – du findest es beim Video, nicht oben in „Neueste“.</p><h2>Option 2: mehrere Bilder oder iOS 26 und älter</h2><p>In älteren Versionen lässt sich kein Bild integriert exportieren – bleibt der Screenshot, der den Bildschirm statt des Bildes speichert (siehe <a href=\"/de/guides/screenshot-video-iphone-ohne-qualitaetsverlust/\">warum Screenshots Qualität verlieren</a>). Und selbst unter iOS 27 ist eine App schneller für Serien, PNG, ZIP oder PDF.</p>",
   "steps": {
-    "heading": "Standbild aus Video mit Video To Photo – Grab Frame speichern",
+    "heading": "Standbild aus Video mit Grab Frame from Video Clips speichern",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Öffne das Video, tippe auf Teilen und wähle die App. Sie öffnet sich direkt im Aufnahmemodus.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: die besten Momente aus jedem Video"
+        "image_alt": "Grab Frame from Video Clips: die besten Momente aus jedem Video"
       },
       {
         "name": "Bild finden und aufnehmen",
         "text": "Wische über den Streifen bis zum exakten Moment und tippe auf Aufnehmen. Der Zähler zeigt, wie viele Bilder du hast.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Aufnahme-Button und Leiste mit vier gespeicherten Einzelbildern"
+        "image_alt": "Bildauswahl mit Videovorschau, Filmstreifen und Grab-Frame-Button"
       },
       {
         "name": "Format wählen",

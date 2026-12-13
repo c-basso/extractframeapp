@@ -16,7 +16,7 @@
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+    "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Waarom een foto uit een video wazig is</h2><ul><li><strong>Bewegingsonscherpte.</strong> Elk frame wordt een fractie van een seconde belicht. Beweegt het onderwerp, dan vervaagt het.</li><li><strong>Screenshot.</strong> De video wordt verkleind tot schermformaat en opnieuw opgeslagen. Zie <a href=\"/nl/guides/screenshot-video-iphone-zonder-kwaliteitsverlies/\">waarom een screenshot kwaliteit verliest</a>.</li><li><strong>Videocompressie.</strong> Video is sterk gecomprimeerd; sommige frames hebben minder detail.</li><li><strong>Weinig licht.</strong> Langere belichting en sterke ruisonderdrukking wissen detail.</li></ul><h2>Wat je achteraf kunt doen</h2><table><thead><tr><th>Probleem</th><th>Oplossing</th></tr></thead><tbody><tr><td>Onderwerp bewogen</td><td>Bewaar meerdere naburige frames en kies de scherpste</td></tr><tr><td>Foto klein of afgesneden</td><td>Exporteer uit het bestand, geen screenshot</td></tr><tr><td>Compressieblokjes</td><td>Exporteer PNG of HEIC en sla niet opnieuw op</td></tr><tr><td>Ogen dicht</td><td>Schuif langzaam; het goede frame ligt vaak 1–2 frames verder</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Open de video",
-        "text": "Deel hem vanuit Foto's met Video To Photo – Grab Frame. De frames komen uit het bestand, niet van het scherm.",
+        "text": "Deel hem vanuit Foto's met Grab Frame from Video Clips. De frames komen uit het bestand, niet van het scherm.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Zoek de stilte",
         "text": "Schuif rond de beweging en zoek de 'pauze': het hoogste punt van een sprong, vlak voor een lach.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Bewaar een reeks en vergelijk",
         "text": "Bewaar 3–5 frames rond het moment en zoom in op ogen, randen of tekst. Verwijder de zachte frames.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer zonder extra compressie",

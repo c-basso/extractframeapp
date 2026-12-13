@@ -12,11 +12,11 @@
   "card_title": "Video snímku po snímke na iPhone",
   "card_summary": "Ako sa presne dostať k správnej snímke a uložiť ju.",
   "lead": "Pri 30 fps má každá sekunda 30 snímok, pri 60 fps 60. Správny okamih je len v jednej z nich. Preto potrebujete prechádzať video snímku po snímke.",
-  "quick_answer": "Vo Fotkách pozastavte video a pomaly ťahajte pás snímok. Presnejšie to ide vo Video To Photo – Grab Frame: veľký náhľad, presný pás a okamžité uloženie snímky.",
+  "quick_answer": "Vo Fotkách pozastavte video a pomaly ťahajte pás snímok. Presnejšie to ide vo Grab Frame from Video Clips: veľký náhľad, presný pás a okamžité uloženie snímky.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p><h2>Fotky alebo Grab Frame?</h2><table><thead><tr><th></th><th>Fotky</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Snímku po snímke</td><td>Ťahanie pásu</td><td>Presný pás, veľký náhľad</td></tr><tr><td>Uloženie</td><td>iOS 27, jedna snímka</td><td>Hneď, viac snímok</td></tr><tr><td>Formáty</td><td>HEIF, JPG</td><td>JPG, PNG, HEIC</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorte video",
-        "text": "Zdieľajte ho z Fotiek do Video To Photo – Grab Frame.",
+        "text": "Zdieľajte ho z Fotiek do Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Priblížte sa k okamihu",
         "text": "Rýchlo potiahnite pás približne na správne miesto.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Pomaly, snímku po snímke",

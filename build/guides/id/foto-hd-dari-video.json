@@ -12,11 +12,11 @@
   "card_title": "Foto HD dari video: kenapa buram",
   "card_summary": "Penyebab dan solusi foto buram, gelap, dan beresolusi rendah.",
   "lead": "Foto yang diambil dari video sering kurang tajam dibanding foto biasa. Ada alasannya: video dibuat untuk gerakan berkelanjutan, bukan untuk frame tunggal. Dengan beberapa pengaturan dan frame yang tepat, hasilnya bisa jauh lebih tajam.",
-  "quick_answer": "Pilih frame dengan gerakan paling sedikit, simpan dari file video (bukan screenshot), dan rekam dalam 4K 60 fps dengan cahaya cukup. Jika foto gelap atau pudar, penyebabnya video HDR. Video To Photo – Grab Frame menyimpan frame dari file dalam resolusi penuh.",
+  "quick_answer": "Pilih frame dengan gerakan paling sedikit, simpan dari file video (bukan screenshot), dan rekam dalam 4K 60 fps dengan cahaya cukup. Jika foto gelap atau pudar, penyebabnya video HDR. Grab Frame from Video Clips menyimpan frame dari file dalam resolusi penuh.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Kenapa fotonya buram?</h2><table><thead><tr><th>Penyebab</th><th>Gejala</th><th>Solusi</th></tr></thead><tbody><tr><td>Blur gerakan</td><td>Tangan, bola tampak kabur</td><td>Frame sebelahnya, lebih banyak cahaya, 60 fps</td></tr><tr><td>Screenshot</td><td>Resolusi layar, kontrol</td><td>Simpan dari file</td></tr><tr><td>Kompresi</td><td>Area kotak-kotak</td><td>Video asli, bukan dari WhatsApp</td></tr><tr><td>Video HDR</td><td>Foto gelap atau pudar</td><td>Lihat di bawah</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video asli",
-        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame. Gunakan file asli.",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Grab Frame from Video Clips. Gunakan file asli.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Cari frame paling tajam",
         "text": "Geser frame demi frame di sekitar momennya. Frame sebelum atau sesudahnya sering jauh lebih tajam.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Bandingkan dengan zoom",

@@ -12,11 +12,11 @@
   "card_title": "Videodan çok sayıda kare çıkarma",
   "card_summary": "Tek videodan bir kare dizisi, görüntü, ZIP veya PDF olarak.",
   "lead": "Storyboard, spor serisi, öncesi-sonrası, tepki derlemesi: bazen tek fotoğraf yetmez. Videoyu fotoğrafa çevirmek için tüm videoyu yüzlerce kareye bölmene gerek yok. Sadece iPhone'la istediğin kareleri çıkarmanın yolu burada.",
-  "quick_answer": "Videoyu Video To Photo – Grab Frame'de aç ve istediğin her anda kaydet'e dokun. Kareleri kontrol et, kötü olanları sil ve hepsini tek seferde ayrı JPG, PNG veya HEIC dosyaları, ZIP ya da PDF olarak dışa aktar.",
+  "quick_answer": "Videoyu Grab Frame from Video Clips'de aç ve istediğin her anda kaydet'e dokun. Kareleri kontrol et, kötü olanları sil ve hepsini tek seferde ayrı JPG, PNG veya HEIC dosyaları, ZIP ya da PDF olarak dışa aktar.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: her videodan en iyi an",
+    "alt": "Grab Frame from Video Clips: her videodan en iyi an",
     "hide_in_article": true
   },
   "intro_html": "<h2>Tüm kareler mi, sadece iyiler mi?</h2><p>30 fps'lik 30 saniyelik bir videoda 900 kare vardır. Bilgisayarda ffmpeg veya VLC gibi hepsini dışa aktarmak yüzlerce neredeyse aynı dosya verir. Telefonda <strong>sadece gereken kareleri seçmek</strong> genelde daha hızlıdır.</p><table><thead><tr><th>Amaç</th><th>Yaklaşım</th></tr></thead><tbody><tr><td>Storyboard, adım adım anlatım</td><td>Sahne veya adım başına bir kare</td></tr><tr><td>Spor, hareket analizi</td><td>Düzenli aralıklarla kareler</td></tr><tr><td>En iyi fotoğrafı bulmak</td><td>3–5 komşu kareden en neti</td></tr><tr><td>Animasyon veya analiz için tüm kareler</td><td>Bilgisayar programı (ffmpeg)</td></tr></tbody></table><p>iOS 27'nin yerleşik özelliği tek seferde bir kare kaydeder, bu yüzden seriler için uygun değildir.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Videoyu aç",
-        "text": "Fotoğraflar'dan uygulamayla paylaş veya Video To Photo – Grab Frame'de seç.",
+        "text": "Fotoğraflar'dan uygulamayla paylaş veya Grab Frame from Video Clips'de seç.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: her videodan en iyi an"
+        "image_alt": "Grab Frame from Video Clips: her videodan en iyi an"
       },
       {
         "name": "Her anı kaydet",
         "text": "Şeritte kaydır ve her anda kaydet'e dokun. Sayaç sayıyı tutar.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Kare kaydetme düğmesi ve 4 kayıtlı kare içeren tepsi"
+        "image_alt": "Video önizlemesi, film şeridi ve Grab Frame düğmesi olan kare seçici"
       },
       {
         "name": "Kareleri kontrol et",
         "text": "Tam ekran aç, netliği kontrol et ve tekrarlanan ya da bulanık kareleri sil.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Kaydedilen bir kareyi büyüten önizleme"
+        "image_alt": "Alınan iki kare ve dışa aktar düğmesi olan panel"
       },
       {
         "name": "Hepsini dışa aktar",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Tüm kareleri otomatik aktarabilir miyim?",
-      "answer": "Video To Photo – Grab Frame kare seçmek için tasarlandı. Animasyon veya analiz için gerçekten her kare gerekiyorsa ffmpeg gibi bir bilgisayar programı daha uygundur."
+      "answer": "Grab Frame from Video Clips kare seçmek için tasarlandı. Animasyon veya analiz için gerçekten her kare gerekiyorsa ffmpeg gibi bir bilgisayar programı daha uygundur."
     },
     {
       "question": "Çok kareyi birlikte nasıl gönderirim?",

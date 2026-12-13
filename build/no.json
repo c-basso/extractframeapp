@@ -12,18 +12,18 @@
     "twitter_description": "HD-bilder fra iPhone-videoene dine. JPG, PNG, HEIC, ZIP, PDF. Offline, uten opplasting.",
     "geo_region": "NO",
     "geo_placename": "Norge",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Ikonet til Video To Photo – Grab Frame",
+    "logo_alt": "Ikonet til Grab Frame from Video Clips",
     "title": "Bilde fra video på iPhone — det nøyaktige bildet, skarpt",
     "title_html": "Ta <span class=\"grad-text\">bilde fra video</span>. Akkurat det bildet du vil ha, knivskarpt.",
     "subtitle": "Dra til øyeblikket og lagre ett eller dusinvis av bilder. Eksporter som JPG, PNG eller HEIC. Alt skjer på iPhone: uten opplasting, uten konto.",
-    "entity_definition": "Video To Photo – Grab Frame er en iPhone-app som henter bilder fra videoer og lagrer dem som foto i høy oppløsning. All behandling skjer på enheten.",
+    "entity_definition": "Grab Frame from Video Clips er en iPhone-app som henter bilder fra videoer og lagrer dem som foto i høy oppløsning. All behandling skjer på enheten.",
     "subheadline": "Del fra Bilder, finn øyeblikket, lagre. Ferdig.",
-    "download_alt": "Last ned Video To Photo – Grab Frame i App Store",
+    "download_alt": "Last ned Grab Frame from Video Clips i App Store",
     "phone_text": "Trykk for å ta bilde fra videoen",
-    "qr_alt": "QR-kode for å laste ned Video To Photo – Grab Frame",
+    "qr_alt": "QR-kode for å laste ned Grab Frame from Video Clips",
     "qr_text": "Skann med iPhone-kameraet for å installere",
     "bullets": [
       "Fungerer offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Bilde fra video — bildeapp for iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto og video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+        "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
         "title": "Det beste øyeblikket",
         "caption": "Fra hvilken som helst video i biblioteket."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder",
-        "title": "Lagre alt du liker",
-        "caption": "Trykk på Grab This Frame så ofte du vil."
+        "alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame",
+        "title": "De beste bildene, valgt automatisk",
+        "caption": "Finn øyeblikket selv, eller la appen velge de beste bildene."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Forhåndsvisning som forstørrer et lagret bilde",
-        "title": "Behold bare de beste",
-        "caption": "Zoom inn før eksport."
+        "alt": "Panel med to lagrede bilder og en eksportknapp",
+        "title": "Hvert bilde knivskarpt",
+        "caption": "Sjekk det du har lagret, og eksporter i full kvalitet."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD-bilder fra hvilken som helst video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Slik tar du bilde fra video på iPhone",
@@ -192,19 +192,19 @@
         "name": "Del videoen fra Bilder",
         "text": "Åpne videoen i Bilder, trykk på Del og velg appen. Eller åpne appen og velg videoen. Bildevisningen åpnes med en gang.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Finn øyeblikket og lagre",
         "text": "Dra bildestripen til bildet du vil ha, og trykk på lagre. Gjenta for hvert bilde du vil ha.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Behold bare de beste",
         "text": "Åpne bildene i fullskjerm, zoom inn for å sjekke skarpheten og slett de uskarpe.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Forhåndsvisning som forstørrer et lagret bilde"
+        "image_alt": "Panel med to lagrede bilder og en eksportknapp"
       },
       {
         "name": "Eksporter og del",
@@ -225,7 +225,7 @@
       "description": "Guider for å ta bilder fra video på iPhone: skarpere enn skjermbilde, lagre bilder, video til bilder, video til PDF, thumbnails og JPG eller PNG.",
       "eyebrow": "Guider",
       "h1": "Bilde fra video på iPhone: alle guider",
-      "intro": "Hver guide svarer på ett spørsmål: hva iPhone klarer selv (og hva den ikke klarer), og hvordan du gjør det raskest med Video To Photo – Grab Frame."
+      "intro": "Hver guide svarer på ett spørsmål: hva iPhone klarer selv (og hva den ikke klarer), og hvordan du gjør det raskest med Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Hjem",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Hvordan tar jeg bilde fra video på iPhone?",
-        "answer": "Fra iOS 27 åpner du videoen i Bilder, setter den på pause og lagrer bildet som foto fra •••-menyen (ett om gangen). På eldre iOS, eller hvis du vil ha mange bilder som JPG, PNG, HEIC, ZIP eller PDF, bruker du Video To Photo – Grab Frame.",
+        "answer": "Fra iOS 27 åpner du videoen i Bilder, setter den på pause og lagrer bildet som foto fra •••-menyen (ett om gangen). På eldre iOS, eller hvis du vil ha mange bilder som JPG, PNG, HEIC, ZIP eller PDF, bruker du Grab Frame from Video Clips.",
         "guide": "ta-bilde-fra-video-iphone"
       },
       {
         "question": "Hvorfor blir skjermbilde av video så dårlig?",
-        "answer": "Et skjermbilde tar bilde av skjermen: et 4K-bilde krymper til skjermstørrelse, avspillingskontroller eller svarte kanter blir med, og HDR-video blir mørk. Lagre bildet fra filen med Bilder i iOS 27 eller Video To Photo – Grab Frame, og eksporter som PNG eller HEIC.",
+        "answer": "Et skjermbilde tar bilde av skjermen: et 4K-bilde krymper til skjermstørrelse, avspillingskontroller eller svarte kanter blir med, og HDR-video blir mørk. Lagre bildet fra filen med Bilder i iOS 27 eller Grab Frame from Video Clips, og eksporter som PNG eller HEIC.",
         "guide": "skjermbilde-video-iphone"
       },
       {
         "question": "Hvordan lagrer jeg et bilde fra en video?",
-        "answer": "Del videoen fra Bilder til Video To Photo – Grab Frame, finn bildet, lagre det og trykk på Eksporter. Det havner i Bilder eller Filer. Originalvideoen forblir uendret.",
+        "answer": "Del videoen fra Bilder til Grab Frame from Video Clips, finn bildet, lagre det og trykk på Eksporter. Det havner i Bilder eller Filer. Originalvideoen forblir uendret.",
         "guide": "lagre-bilde-fra-video-iphone"
       },
       {
         "question": "Hva bør jeg se etter i en app som tar bilder fra video?",
-        "answer": "Fire ting: presist bildevalg, eksport i videoens oppløsning, behandling på enheten og masseeksport. Video To Photo – Grab Frame har alt dette og eksporterer til JPG, PNG, HEIC, ZIP eller PDF.",
+        "answer": "Fire ting: presist bildevalg, eksport i videoens oppløsning, behandling på enheten og masseeksport. Grab Frame from Video Clips har alt dette og eksporterer til JPG, PNG, HEIC, ZIP eller PDF.",
         "guide": "app-bilde-fra-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Hvordan ser jeg en video bilde for bilde på iPhone?",
-        "answer": "Sett videoen på pause i Bilder og dra bildestripen sakte. I Video To Photo – Grab Frame drar du med en stor forhåndsvisning og lagrer riktig bilde med en gang.",
+        "answer": "Sett videoen på pause i Bilder og dra bildestripen sakte. I Grab Frame from Video Clips drar du med en stor forhåndsvisning og lagrer riktig bilde med en gang.",
         "guide": "video-bilde-for-bilde-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Hvordan gjør jeg video om til JPG eller PNG på iPhone?",
-        "answer": "Med Video To Photo – Grab Frame lagrer du valgte bilder som JPG, PNG eller HEIC. JPG til deling, PNG til tapsfri redigering, HEIC til små og skarpe filer.",
+        "answer": "Med Grab Frame from Video Clips lagrer du valgte bilder som JPG, PNG eller HEIC. JPG til deling, PNG til tapsfri redigering, HEIC til små og skarpe filer.",
         "guide": "video-til-jpg-png"
       },
       {
         "question": "Hvordan lager jeg PDF fra en video?",
-        "answer": "Lagre de viktige bildene i Video To Photo – Grab Frame og velg PDF ved eksport. Du får én PDF med bildene, perfekt til storyboard, notater og rapporter.",
+        "answer": "Lagre de viktige bildene i Grab Frame from Video Clips og velg PDF ved eksport. Du får én PDF med bildene, perfekt til storyboard, notater og rapporter.",
         "guide": "video-til-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-fra-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Bilde fra video — bildeapp for iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto og video",

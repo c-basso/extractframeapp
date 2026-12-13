@@ -12,11 +12,11 @@
   "card_title": "Kvalitetna slika iz videa: zašto je mutna",
   "card_summary": "Uzroci zamućenja, tamnih slika i niske rezolucije te rješenja.",
   "lead": "Slika izvučena iz videa često je mekša od fotografije. Za to postoji razlog: video je napravljen za kontinuirani pokret, a ne za pojedinačne kadrove. S nekoliko postavki i pravim kadrom možete dobiti mnogo oštriju sliku.",
-  "quick_answer": "Odaberite kadar s najmanje pokreta, spremite ga iz datoteke videa (ne screenshotom) i snimajte u 4K pri 60 fps uz dobro svjetlo. Ako je slika tamna ili izblijedjela, uzrok je HDR video. Video To Photo – Grab Frame sprema kadar iz datoteke u punoj rezoluciji.",
+  "quick_answer": "Odaberite kadar s najmanje pokreta, spremite ga iz datoteke videa (ne screenshotom) i snimajte u 4K pri 60 fps uz dobro svjetlo. Ako je slika tamna ili izblijedjela, uzrok je HDR video. Grab Frame from Video Clips sprema kadar iz datoteke u punoj rezoluciji.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa",
+    "alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Zašto je slika mutna?</h2><table><thead><tr><th>Uzrok</th><th>Simptom</th><th>Rješenje</th></tr></thead><tbody><tr><td>Zamućenje pokreta</td><td>Razmazana ruka, lopta</td><td>Susjedni kadar, više svjetla, 60 fps</td></tr><tr><td>Screenshot</td><td>Rezolucija zaslona, kontrole</td><td>Spremanje iz datoteke</td></tr><tr><td>Kompresija</td><td>Kockasta područja</td><td>Izvorni video, a ne onaj s WhatsAppa ili Vibera</td></tr><tr><td>HDR video</td><td>Tamna ili izblijedjela slika</td><td>Vidi dolje</td></tr></tbody></table><h2>Ugrađeni način (iOS 27)</h2><p>Od iOS-a 27 aplikacija Foto može sama spremiti kadar: otvorite video, zaustavite ga na željenom trenutku, dodirnite <strong>•••</strong> i odaberite <em>Save Video Frame as Photo</em>. Slika se sprema u formatu HEIF ili JPG, s datumom videa. Sprema se jedan kadar odjednom.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Otvorite izvorni video",
-        "text": "U aplikaciji Foto dodirnite Podijeli i odaberite Video To Photo – Grab Frame. Radite s izvornom datotekom.",
+        "text": "U aplikaciji Foto dodirnite Podijeli i odaberite Grab Frame from Video Clips. Radite s izvornom datotekom.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najbolji trenutak iz bilo kojeg videa"
+        "image_alt": "Grab Frame from Video Clips: najbolji trenutak iz bilo kojeg videa"
       },
       {
         "name": "Pronađite najoštriji kadar",
         "text": "Pomičite se kadar po kadar oko trenutka. Prethodni ili sljedeći kadar često je mnogo oštriji.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za spremanje kadra i traka s 4 spremljena kadra"
+        "image_alt": "Birač kadrova s pregledom videa, filmskom trakom i gumbom Grab Frame"
       },
       {
         "name": "Usporedite uvećano",

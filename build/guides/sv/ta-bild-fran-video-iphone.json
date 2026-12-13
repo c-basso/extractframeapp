@@ -12,38 +12,38 @@
   "card_title": "Så tar du bild från video på iPhone",
   "card_summary": "Tre sätt, från snabbast till bäst kvalitet, och när du ska välja vilket.",
   "lead": "Det bästa ögonblicket finns ofta bara i videon: leendet, hoppet, när ljusen på tårtan blåses ut. På iPhone kan du göra det till en bild på tre sätt. Skillnaden ligger i kvalitet, tempo och hur många bilder du behöver.",
-  "quick_answer": "På iOS 27 pausar du videon i Bilder, trycker på ••• och sparar bildrutan som foto. På äldre iOS, eller för många bilder i JPG, PNG eller HEIC, öppnar du videon i Video To Photo – Grab Frame, hittar bildrutan och sparar den i full upplösning.",
+  "quick_answer": "På iOS 27 pausar du videon i Bilder, trycker på ••• och sparar bildrutan som foto. På äldre iOS, eller för många bilder i JPG, PNG eller HEIC, öppnar du videon i Grab Frame from Video Clips, hittar bildrutan och sparar den i full upplösning.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst",
+    "alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Jämförelse</h2><table><thead><tr><th>Sätt</th><th>Kvalitet</th><th>Flera bildrutor</th><th>Format</th></tr></thead><tbody><tr><td>Skärmdump</td><td>Skärmupplösning</td><td>Nej</td><td>PNG</td></tr><tr><td>Bilder (iOS 27)</td><td>Full</td><td>En i taget</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Full</td><td>Ja, samtidigt</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Det inbyggda sättet (iOS 27)</h2><p>Från iOS 27 kan appen Bilder själv spara en bildruta: öppna videon, pausa vid rätt ögonblick, tryck på <strong>•••</strong> och välj <em>Save Video Frame as Photo</em>. Bilden sparas som HEIF eller JPG, med videons datum. En bildruta i taget.</p>",
+  "intro_html": "<h2>Jämförelse</h2><table><thead><tr><th>Sätt</th><th>Kvalitet</th><th>Flera bildrutor</th><th>Format</th></tr></thead><tbody><tr><td>Skärmdump</td><td>Skärmupplösning</td><td>Nej</td><td>PNG</td></tr><tr><td>Bilder (iOS 27)</td><td>Full</td><td>En i taget</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Full</td><td>Ja, samtidigt</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Det inbyggda sättet (iOS 27)</h2><p>Från iOS 27 kan appen Bilder själv spara en bildruta: öppna videon, pausa vid rätt ögonblick, tryck på <strong>•••</strong> och välj <em>Save Video Frame as Photo</em>. Bilden sparas som HEIF eller JPG, med videons datum. En bildruta i taget.</p>",
   "steps": {
     "heading": "Ta bild från video med Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Öppna videon",
-        "text": "Öppna videon i Bilder, tryck på Dela och välj Video To Photo – Grab Frame. Bildrutevyn öppnas direkt.",
+        "text": "Öppna videon i Bilder, tryck på Dela och välj Grab Frame from Video Clips. Bildrutevyn öppnas direkt.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bästa ögonblicket från vilken video som helst"
+        "image_alt": "Grab Frame from Video Clips: det bästa ögonblicket från vilken video som helst"
       },
       {
         "name": "Hitta ögonblicket",
         "text": "Dra bildruteremsan till rätt ögonblick och tryck på spara-knappen.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp för att spara bildruta och fack med 4 sparade bildrutor"
+        "image_alt": "Bildväljare med videoförhandsvisning, filmremsa och knappen Grab Frame"
       },
       {
         "name": "Kontrollera skärpan",
         "text": "Öppna bildrutan i helskärm och zooma in. Radera suddiga bildrutor.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Förhandsvisning som förstorar en sparad bildruta"
+        "image_alt": "Panel med två sparade bildrutor och en exportknapp"
       },
       {
         "name": "Exportera",

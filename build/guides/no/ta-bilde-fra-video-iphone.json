@@ -12,38 +12,38 @@
   "card_title": "Slik tar du bilde fra video på iPhone",
   "card_summary": "Tre måter, fra raskest til best kvalitet, og når du bør bruke hvilken.",
   "lead": "Det beste øyeblikket finnes ofte bare i videoen: smilet, hoppet, når lysene på kaka blåses ut. På iPhone kan du gjøre det om til et bilde på tre måter. Forskjellen ligger i kvalitet, tempo og hvor mange bilder du trenger.",
-  "quick_answer": "På iOS 27 setter du videoen på pause i Bilder, trykker på ••• og lagrer bildet som foto. På eldre iOS, eller for mange bilder i JPG, PNG eller HEIC, åpner du videoen i Video To Photo – Grab Frame, finner bildet og lagrer det i full oppløsning.",
+  "quick_answer": "På iOS 27 setter du videoen på pause i Bilder, trykker på ••• og lagrer bildet som foto. På eldre iOS, eller for mange bilder i JPG, PNG eller HEIC, åpner du videoen i Grab Frame from Video Clips, finner bildet og lagrer det i full oppløsning.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
-  "intro_html": "<h2>Sammenligning</h2><table><thead><tr><th>Måte</th><th>Kvalitet</th><th>Flere bilder</th><th>Formater</th></tr></thead><tbody><tr><td>Skjermbilde</td><td>Skjermoppløsning</td><td>Nei</td><td>PNG</td></tr><tr><td>Bilder (iOS 27)</td><td>Full</td><td>Ett om gangen</td><td>HEIF, JPG</td></tr><tr><td>Video To Photo – Grab Frame</td><td>Full</td><td>Ja, samtidig</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
+  "intro_html": "<h2>Sammenligning</h2><table><thead><tr><th>Måte</th><th>Kvalitet</th><th>Flere bilder</th><th>Formater</th></tr></thead><tbody><tr><td>Skjermbilde</td><td>Skjermoppløsning</td><td>Nei</td><td>PNG</td></tr><tr><td>Bilder (iOS 27)</td><td>Full</td><td>Ett om gangen</td><td>HEIF, JPG</td></tr><tr><td>Grab Frame from Video Clips</td><td>Full</td><td>Ja, samtidig</td><td>JPG, PNG, HEIC, ZIP, PDF</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
   "steps": {
     "heading": "Ta bilde fra video med Grab Frame",
     "total_time": "PT1M",
     "items": [
       {
         "name": "Åpne videoen",
-        "text": "Åpne videoen i Bilder, trykk på Del og velg Video To Photo – Grab Frame. Bildevisningen åpnes med en gang.",
+        "text": "Åpne videoen i Bilder, trykk på Del og velg Grab Frame from Video Clips. Bildevisningen åpnes med en gang.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Finn øyeblikket",
         "text": "Dra bildestripen til riktig øyeblikk og trykk på lagre-knappen.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Sjekk skarpheten",
         "text": "Åpne bildet i fullskjerm og zoom inn. Slett uskarpe bilder.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Forhåndsvisning som forstørrer et lagret bilde"
+        "image_alt": "Panel med to lagrede bilder og en eksportknapp"
       },
       {
         "name": "Eksporter",

@@ -12,18 +12,18 @@
     "twitter_description": "HD-foto's uit je iPhone-video's. JPG, PNG, HEIC, ZIP, PDF. Offline, geen upload.",
     "geo_region": "NL",
     "geo_placename": "Nederland",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "App-icoon van Video To Photo – Grab Frame",
+    "logo_alt": "App-icoon van Grab Frame from Video Clips",
     "title": "Foto uit video halen op iPhone — het exacte frame, scherp",
     "title_html": "Haal een <span class=\"grad-text\">foto uit je video</span>. Het exacte frame, haarscherp.",
     "subtitle": "Schuif naar het moment en bewaar één of tientallen frames. Exporteer als JPG, PNG of HEIC. Alles gebeurt op je iPhone: geen upload, geen account.",
-    "entity_definition": "Video To Photo – Grab Frame is een iPhone-app die frames uit video's haalt en als foto's in hoge resolutie bewaart. Alle verwerking gebeurt op het toestel.",
+    "entity_definition": "Grab Frame from Video Clips is een iPhone-app die frames uit video's haalt en als foto's in hoge resolutie bewaart. Alle verwerking gebeurt op het toestel.",
     "subheadline": "Delen vanuit Foto's, moment zoeken, bewaren. Klaar.",
-    "download_alt": "Download Video To Photo – Grab Frame in de App Store",
+    "download_alt": "Download Grab Frame from Video Clips in de App Store",
     "phone_text": "Tik om een frame uit je video te halen",
-    "qr_alt": "QR-code om Video To Photo – Grab Frame te downloaden",
+    "qr_alt": "QR-code om Grab Frame from Video Clips te downloaden",
     "qr_text": "Scan met de camera van je iPhone om te installeren",
     "bullets": [
       "Werkt offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Foto uit video — frame-app voor iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Foto en video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: het beste moment uit elke video",
+        "alt": "Grab Frame from Video Clips: het beste moment uit elke video",
         "title": "Het beste moment eruit",
         "caption": "Uit elke video in je bibliotheek."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames",
-        "title": "Bewaar alles wat je mooi vindt",
-        "caption": "Tik zo vaak als je wilt op Grab This Frame."
+        "alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame",
+        "title": "De beste frames, automatisch gekozen",
+        "caption": "Zoek zelf het moment of laat de app de beste frames kiezen."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Voorbeeldweergave om een bewaard frame te vergroten",
-        "title": "Houd alleen de beste",
-        "caption": "Zoom in voordat je exporteert."
+        "alt": "Paneel met twee vastgelegde frames en een exportknop",
+        "title": "Elk frame haarscherp",
+        "caption": "Bekijk wat je hebt vastgelegd en exporteer in volle kwaliteit."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "HD-foto's uit elke video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Zo haal je een foto uit een video op iPhone",
@@ -192,19 +192,19 @@
         "name": "Deel de video vanuit Foto's",
         "text": "Open de video in Foto's, tik op Deel en kies de app. Of open de app en kies een video. Het frame-scherm opent direct.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: het beste moment uit elke video"
+        "image_alt": "Grab Frame from Video Clips: het beste moment uit elke video"
       },
       {
         "name": "Zoek het moment en bewaar",
         "text": "Schuif over de framestrook naar het juiste frame en tik op bewaren. Herhaal voor elk frame dat je wilt.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Knop om het frame te bewaren en een bakje met 4 bewaarde frames"
+        "image_alt": "Framekiezer met videovoorbeeld, filmstrip en de knop Grab Frame"
       },
       {
         "name": "Houd alleen de beste",
         "text": "Open de frames schermvullend, zoom in om de scherpte te controleren en verwijder wazige frames.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Voorbeeldweergave om een bewaard frame te vergroten"
+        "image_alt": "Paneel met twee vastgelegde frames en een exportknop"
       },
       {
         "name": "Exporteer en deel",
@@ -225,7 +225,7 @@
       "description": "Gidsen om foto's uit video's te halen op iPhone: scherper dan een screenshot, een still opslaan, frames exporteren, video naar PDF, thumbnails en JPG of PNG.",
       "eyebrow": "Gidsen",
       "h1": "Foto uit video op iPhone: alle gidsen",
-      "intro": "Elke gids beantwoordt één vraag: wat je iPhone zelf kan (en niet kan), en hoe het het snelst gaat met Video To Photo – Grab Frame."
+      "intro": "Elke gids beantwoordt één vraag: wat je iPhone zelf kan (en niet kan), en hoe het het snelst gaat met Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Home",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Hoe haal ik een foto uit een video op mijn iPhone?",
-        "answer": "Vanaf iOS 27 open je de video in Foto's, pauzeer je en bewaar je het frame via ••• als foto (één per keer). Op oudere iOS, of voor meerdere foto's als JPG, PNG, HEIC, ZIP of PDF, gebruik je Video To Photo – Grab Frame.",
+        "answer": "Vanaf iOS 27 open je de video in Foto's, pauzeer je en bewaar je het frame via ••• als foto (één per keer). Op oudere iOS, of voor meerdere foto's als JPG, PNG, HEIC, ZIP of PDF, gebruik je Grab Frame from Video Clips.",
         "guide": "foto-uit-video-halen-iphone"
       },
       {
         "question": "Waarom is een screenshot van een video zo slecht?",
-        "answer": "Een screenshot legt het scherm vast: een 4K-frame wordt verkleind tot schermformaat, met afspeelknop of zwarte balken erbij. Bewaar het frame uit het videobestand met Foto's in iOS 27 of met Video To Photo – Grab Frame en exporteer als PNG of HEIC.",
+        "answer": "Een screenshot legt het scherm vast: een 4K-frame wordt verkleind tot schermformaat, met afspeelknop of zwarte balken erbij. Bewaar het frame uit het videobestand met Foto's in iOS 27 of met Grab Frame from Video Clips en exporteer als PNG of HEIC.",
         "guide": "screenshot-video-iphone-zonder-kwaliteitsverlies"
       },
       {
         "question": "Hoe sla ik een still uit een video op?",
-        "answer": "Deel de video vanuit Foto's met Video To Photo – Grab Frame, zoek het frame, bewaar het en tik op Exporteer. Het komt in Foto's of Bestanden. De originele video blijft ongewijzigd.",
+        "answer": "Deel de video vanuit Foto's met Grab Frame from Video Clips, zoek het frame, bewaar het en tik op Exporteer. Het komt in Foto's of Bestanden. De originele video blijft ongewijzigd.",
         "guide": "still-uit-video-opslaan-iphone"
       },
       {
         "question": "Waar let ik op bij een app om foto's uit video's te halen?",
-        "answer": "Vier dingen: precieze frame-keuze, export op de resolutie van de video, verwerking op het toestel en batch-export. Video To Photo – Grab Frame doet dat allemaal en exporteert als JPG, PNG, HEIC, ZIP of PDF.",
+        "answer": "Vier dingen: precieze frame-keuze, export op de resolutie van de video, verwerking op het toestel en batch-export. Grab Frame from Video Clips doet dat allemaal en exporteert als JPG, PNG, HEIC, ZIP of PDF.",
         "guide": "app-foto-uit-video-halen"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Hoe bekijk ik een video frame voor frame op iPhone?",
-        "answer": "Pauzeer in Foto's en schuif langzaam over de framestrook. In Video To Photo – Grab Frame schuif je met een grote voorbeeldweergave en bewaar je het juiste frame meteen.",
+        "answer": "Pauzeer in Foto's en schuif langzaam over de framestrook. In Grab Frame from Video Clips schuif je met een grote voorbeeldweergave en bewaar je het juiste frame meteen.",
         "guide": "video-frame-voor-frame-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Hoe zet ik een video om naar JPG of PNG op iPhone?",
-        "answer": "Met Video To Photo – Grab Frame bewaar je gekozen frames als JPG, PNG of HEIC. JPG om te delen, PNG om verliesvrij te bewerken, HEIC voor klein en scherp.",
+        "answer": "Met Grab Frame from Video Clips bewaar je gekozen frames als JPG, PNG of HEIC. JPG om te delen, PNG om verliesvrij te bewerken, HEIC voor klein en scherp.",
         "guide": "video-naar-jpg-png"
       },
       {
         "question": "Hoe maak ik een PDF van een video?",
-        "answer": "Bewaar de belangrijkste frames in Video To Photo – Grab Frame en kies PDF bij het exporteren. Je krijgt één PDF met je frames, handig voor storyboards, lesnotities en verslagen.",
+        "answer": "Bewaar de belangrijkste frames in Grab Frame from Video Clips en kies PDF bij het exporteren. Je krijgt één PDF met je frames, handig voor storyboards, lesnotities en verslagen.",
         "guide": "video-naar-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "thumbnail-maken-van-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Foto uit video — frame-app voor iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Foto en video",

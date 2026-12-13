@@ -12,11 +12,11 @@
   "card_title": "Estrarre più fotogrammi da un video",
   "card_summary": "Un'intera serie di fotogrammi da un video, esportati insieme: immagini, ZIP o PDF.",
   "lead": "Storyboard, sequenze sportive, prima e dopo, reazioni… a volte un fotogramma non basta. Ecco come estrarne quanti ne servono, direttamente su iPhone.",
-  "quick_answer": "Apri il video in Video To Photo – Grab Frame e tocca cattura su ogni momento che ti serve. Controlla la serie, elimina il superfluo ed esporta tutto in una volta: JPG, PNG o HEIC singoli, un archivio ZIP o un PDF.",
+  "quick_answer": "Apri il video in Grab Frame from Video Clips e tocca cattura su ogni momento che ti serve. Controlla la serie, elimina il superfluo ed esporta tutto in una volta: JPG, PNG o HEIC singoli, un archivio ZIP o un PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video",
+    "alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Tutti i fotogrammi o quelli giusti?</h2><p>Un video di 30 secondi a 30 fps sono 900 fotogrammi. Esportarli tutti (come fanno ffmpeg o VLC sul computer) dà centinaia di file quasi identici. Sul telefono è quasi sempre più veloce <strong>scegliere quelli che contano</strong> ed esportare solo quelli.</p><table><thead><tr><th>Obiettivo</th><th>Approccio migliore</th></tr></thead><tbody><tr><td>Storyboard o passaggi di un tutorial</td><td>Un fotogramma per scena o passaggio</td></tr><tr><td>Sport, movimento</td><td>Fotogrammi a intervalli regolari</td></tr><tr><td>Trovare la foto perfetta</td><td>3–5 fotogrammi vicini, tenere il più nitido</td></tr><tr><td>Ogni fotogramma per animazione o analisi</td><td>Meglio un programma sul computer (ffmpeg)</td></tr></tbody></table><p>La funzione integrata di iOS 27 salva un fotogramma alla volta: scomoda per le serie.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Apri il video",
-        "text": "Condividilo da Foto con l'app o sceglilo dentro Video To Photo – Grab Frame.",
+        "text": "Condividilo da Foto con l'app o sceglilo dentro Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: i momenti migliori di qualsiasi video"
+        "image_alt": "Grab Frame from Video Clips: i momenti migliori di qualsiasi video"
       },
       {
         "name": "Cattura ogni momento",
         "text": "Scorri la striscia e tocca cattura su ogni momento. Il contatore mostra quanti ne hai.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Pulsante di cattura e barra con quattro fotogrammi salvati"
+        "image_alt": "Selettore di fotogrammi con anteprima del video, striscia e pulsante Grab Frame"
       },
       {
         "name": "Controlla la serie",
         "text": "Apri i fotogrammi a schermo intero, verifica la nitidezza ed elimina doppioni e mossi.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Anteprima del fotogramma con zoom"
+        "image_alt": "Pannello con due fotogrammi catturati e pulsante Esporta"
       },
       {
         "name": "Esportali insieme",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Posso estrarre automaticamente tutti i fotogrammi?",
-      "answer": "Video To Photo – Grab Frame è pensata per scegliere i fotogrammi. Se ti serve davvero ogni fotogramma per animazione o analisi, è più comodo un programma sul computer come ffmpeg."
+      "answer": "Grab Frame from Video Clips è pensata per scegliere i fotogrammi. Se ti serve davvero ogni fotogramma per animazione o analisi, è più comodo un programma sul computer come ffmpeg."
     },
     {
       "question": "Come invio tanti fotogrammi insieme?",

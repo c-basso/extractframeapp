@@ -12,11 +12,11 @@
   "card_title": "Cara simpan gambar dari video",
   "card_summary": "Satu bingkai, resolusi penuh, disimpan dalam Foto atau Fail.",
   "lead": "Kadangkala anda hanya perlukan satu gambar: untuk profil, kad ucapan atau mesej. Begini cara simpan gambar dari video di iPhone, tepat di tempat yang anda perlukan.",
-  "quick_answer": "Kongsi video dari apl Foto ke Video To Photo – Grab Frame, cari bingkainya, simpan dan ketik Eksport. Gambar masuk ke Foto atau Fail. Di iOS 27, apl Foto juga boleh: jeda video, ••• → simpan bingkai sebagai foto.",
+  "quick_answer": "Kongsi video dari apl Foto ke Grab Frame from Video Clips, cari bingkainya, simpan dan ketik Eksport. Gambar masuk ke Foto atau Fail. Di iOS 27, apl Foto juga boleh: jeda video, ••• → simpan bingkai sebagai foto.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video",
+    "alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cara terbina dalam (iOS 27)</h2><p>Mulai iOS 27, apl Foto boleh menyimpan bingkai sendiri: buka video, jeda pada detik yang dikehendaki, ketik <strong>•••</strong> dan pilih <em>Save Video Frame as Photo</em>. Gambar disimpan dalam format HEIF atau JPG, dengan tarikh video. Satu bingkai pada satu masa.</p><h2>Di mana gambar disimpan?</h2><table><thead><tr><th>Destinasi</th><th>Untuk</th></tr></thead><tbody><tr><td>Foto (Terkini)</td><td>Berkongsi, album, iCloud</td></tr><tr><td>Fail</td><td>Kerja, cetakan, komputer</td></tr><tr><td>Kongsi</td><td>Terus ke WhatsApp, Telegram, e-mel</td></tr></tbody></table>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video dalam apl",
-        "text": "Dalam apl Foto, ketik Kongsi → Video To Photo – Grab Frame, atau buka apl dan pilih video.",
+        "text": "Dalam apl Foto, ketik Kongsi → Grab Frame from Video Clips, atau buka apl dan pilih video.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: detik terbaik daripada mana-mana video"
+        "image_alt": "Grab Frame from Video Clips: detik terbaik daripada mana-mana video"
       },
       {
         "name": "Cari bingkai",
         "text": "Seret jalur bingkai sehingga sampai ke detik yang tepat.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butang simpan bingkai dan dulang dengan 4 bingkai disimpan"
+        "image_alt": "Pemilih bingkai dengan pratonton video, jalur filem dan butang Grab Frame"
       },
       {
         "name": "Simpan bingkai",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Bolehkah disimpan dalam PNG?",
-      "answer": "Boleh, dalam Video To Photo – Grab Frame. Apl Foto di iOS 27 menyimpan dalam HEIF atau JPG."
+      "answer": "Boleh, dalam Grab Frame from Video Clips. Apl Foto di iOS 27 menyimpan dalam HEIF atau JPG."
     },
     {
       "question": "Perlukan internet?",

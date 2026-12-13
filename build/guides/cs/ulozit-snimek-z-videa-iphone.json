@@ -12,16 +12,16 @@
   "card_title": "Snímek z videa jako fotka",
   "card_summary": "Exportujte správný snímek do Fotek nebo Souborů, aniž byste měnili původní video.",
   "lead": "Víte přesně, který snímek chcete. Chcete ho mít jako normální fotku vedle ostatních. Takhle to uděláte na iPhonu.",
-  "quick_answer": "iOS 27 a novější: otevřete video ve Fotkách, pozastavte ho a uložte snímek přes •••. Starší iOS nebo více snímků, PNG, ZIP či PDF: nasdílejte video do Video To Photo – Grab Frame, uložte snímky a vyexportujte je do Fotek nebo Souborů.",
+  "quick_answer": "iOS 27 a novější: otevřete video ve Fotkách, pozastavte ho a uložte snímek přes •••. Starší iOS nebo více snímků, PNG, ZIP či PDF: nasdílejte video do Grab Frame from Video Clips, uložte snímky a vyexportujte je do Fotek nebo Souborů.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa",
+    "alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Způsob 1: vestavěná funkce iOS 27</h2><ol><li>Otevřete video ve Fotkách a pozastavte na požadovaném snímku (posouváním pásu se trefíte přesně).</li><li>Klepněte na <strong>•••</strong> vpravo nahoře.</li><li>Zvolte uložení snímku jako fotky (<em>Save Video Frame as Photo</em>).</li></ol><p>Dostanete fotku v rozlišení videa jako HEIF nebo JPG (podle nastavení fotoaparátu). Pozor: jde o <strong>jeden snímek najednou</strong> a fotka dostane <strong>datum videa</strong>. Hledejte ji vedle videa, ne nahoře v Nedávných.</p><h2>Způsob 2: více snímků nebo iOS 26 a starší</h2><p>Starší verze vestavěnou funkci nemají, jen snímek obrazovky (<a href=\"/cs/guides/screenshot-videa-iphone-bez-ztraty-kvality/\">proč ztrácí kvalitu</a>). I na iOS 27 je aplikace rychlejší, když chcete sérii snímků, PNG nebo ZIP/PDF.</p>",
   "steps": {
-    "heading": "Jak uložit snímek ve Video To Photo – Grab Frame",
+    "heading": "Jak uložit snímek ve Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Otevřete video, klepněte na Sdílet a vyberte aplikaci. Obrazovka snímků se otevře hned.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: nejlepší okamžik z každého videa"
+        "image_alt": "Grab Frame from Video Clips: nejlepší okamžik z každého videa"
       },
       {
         "name": "Najděte snímek a uložte",
         "text": "Posuňte se k okamžiku a klepněte na uložení. Počítadlo ukazuje, kolik snímků máte.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačítko uložení snímku a zásobník se 4 uloženými snímky"
+        "image_alt": "Výběr snímku s náhledem videa, filmovým pásem a tlačítkem Grab Frame"
       },
       {
         "name": "Zvolte formát",

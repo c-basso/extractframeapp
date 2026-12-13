@@ -12,11 +12,11 @@
   "card_title": "Como escolher um app para tirar foto de vídeo",
   "card_summary": "Seis critérios que separam um bom app de frames e um checklist para testar qualquer um em dois minutos.",
   "lead": "Pesquise «vídeo para foto» na App Store e você vai achar dezenas de apps parecidos. Quase todos fazem o básico. A diferença está nos detalhes: a precisão na hora de escolher o frame, o tamanho do resultado e se o seu vídeo vai para a internet.",
-  "quick_answer": "Um bom app deixa você escolher o frame exato, salva a partir do arquivo (não da tela), processa no aparelho, captura vários de uma vez e exporta em vários formatos. O Video To Photo – Grab Frame faz tudo isso e ainda exporta em ZIP e PDF, com projetos que você retoma depois.",
+  "quick_answer": "Um bom app deixa você escolher o frame exato, salva a partir do arquivo (não da tela), processa no aparelho, captura vários de uma vez e exporta em vários formatos. O Grab Frame from Video Clips faz tudo isso e ainda exporta em ZIP e PDF, com projetos que você retoma depois.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo",
+    "alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Para que um app se o iOS 27 já faz?</h2><p>Desde o iOS 27, o Fotos consegue salvar um frame pausado. Um app continua útil em versões anteriores e quando você precisa de muitos frames, PNG ou ZIP/PDF.</p><h2>6 critérios de um bom app</h2><ol><li><strong>Seleção precisa.</strong> Faixa de frames ou controle deslizante para acertar o momento exato.</li><li><strong>Extração de verdade.</strong> A imagem vem do arquivo, não da tela. Teste com um vídeo 4K na horizontal e veja o tamanho.</li><li><strong>Processamento no aparelho.</strong> Vídeos de família não deveriam ir para servidor. Confira a privacidade na App Store e teste no modo avião.</li><li><strong>Captura em lote.</strong> Storyboards, esporte e tutoriais pedem muitos frames de uma vez.</li><li><strong>Formatos e exportação.</strong> JPG, PNG e HEIC resolvem tudo; ZIP e PDF são raros, mas muito úteis.</li><li><strong>Preço justo.</strong> O que é grátis, o que é assinatura e se existe compra única.</li></ol>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abra um vídeo de verdade",
-        "text": "Use um vídeo na horizontal com movimento. Compartilhe pelo Fotos com o Video To Photo – Grab Frame: o modo de captura abre.",
+        "text": "Use um vídeo na horizontal com movimento. Compartilhe pelo Fotos com o Grab Frame from Video Clips: o modo de captura abre.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: os melhores momentos de qualquer vídeo"
+        "image_alt": "Grab Frame from Video Clips: os melhores momentos de qualquer vídeo"
       },
       {
         "name": "Tente acertar um frame",
         "text": "Procure uma piscada ou uma bola no ar. Com a faixa e a pré-visualização grande fica fácil: toque em capturar.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botão de captura e faixa com quatro frames salvos"
+        "image_alt": "Seletor de frames com prévia do vídeo, tira de frames e botão Grab Frame"
       },
       {
         "name": "Capture vários e compare",
         "text": "Salve 4 ou 5, abra a pré-visualização e dê zoom. Você deve conseguir apagar os ruins antes de exportar.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Tela de pré-visualização do frame com zoom"
+        "image_alt": "Painel com dois frames capturados e botão Exportar"
       },
       {
         "name": "Exporte e confira o arquivo",
@@ -54,15 +54,15 @@
       }
     ]
   },
-  "body_html": "<h2>Video To Photo – Grab Frame em resumo</h2><table><thead><tr><th>Recurso</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Abrir pelo Compartilhar do Fotos</td><td>Sim, direto no modo de captura</td></tr><tr><td>Origem do frame</td><td>Arquivo de vídeo</td></tr><tr><td>Captura em lote</td><td>Muitos frames por sessão</td></tr><tr><td>Formatos</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Exportação</td><td>Arquivos, ZIP ou PDF</td></tr><tr><td>Projetos</td><td>Salvos e retomáveis</td></tr><tr><td>Privacidade</td><td>100% no aparelho, sem conta</td></tr><tr><td>Preço</td><td>Download grátis; Pro por compra dentro do app (teste grátis, anual ou vitalício)</td></tr></tbody></table><h2>Quando você não precisa de app</h2><p>No iOS 27, para um único frame, use o Fotos: pause, «•••», salvar frame como foto. Em iOS antigos, para uma referência rápida, um print resolve.</p>",
+  "body_html": "<h2>Grab Frame from Video Clips em resumo</h2><table><thead><tr><th>Recurso</th><th>Grab Frame</th></tr></thead><tbody><tr><td>Abrir pelo Compartilhar do Fotos</td><td>Sim, direto no modo de captura</td></tr><tr><td>Origem do frame</td><td>Arquivo de vídeo</td></tr><tr><td>Captura em lote</td><td>Muitos frames por sessão</td></tr><tr><td>Formatos</td><td>JPEG, PNG, HEIC</td></tr><tr><td>Exportação</td><td>Arquivos, ZIP ou PDF</td></tr><tr><td>Projetos</td><td>Salvos e retomáveis</td></tr><tr><td>Privacidade</td><td>100% no aparelho, sem conta</td></tr><tr><td>Preço</td><td>Download grátis; Pro por compra dentro do app (teste grátis, anual ou vitalício)</td></tr></tbody></table><h2>Quando você não precisa de app</h2><p>No iOS 27, para um único frame, use o Fotos: pause, «•••», salvar frame como foto. Em iOS antigos, para uma referência rápida, um print resolve.</p>",
   "faq": [
     {
       "question": "Existe app grátis para tirar foto de vídeo?",
-      "answer": "O Video To Photo – Grab Frame tem download grátis. Alguns recursos fazem parte do Pro, por compra dentro do app: teste grátis, assinatura anual ou compra vitalícia. Veja os preços atuais na App Store."
+      "answer": "O Grab Frame from Video Clips tem download grátis. Alguns recursos fazem parte do Pro, por compra dentro do app: teste grátis, assinatura anual ou compra vitalícia. Veja os preços atuais na App Store."
     },
     {
       "question": "Esses apps enviam meus vídeos?",
-      "answer": "Serviços online, sim. O Video To Photo – Grab Frame processa tudo no iPhone e funciona offline."
+      "answer": "Serviços online, sim. O Grab Frame from Video Clips processa tudo no iPhone e funciona offline."
     },
     {
       "question": "Funciona com vídeos 4K e em câmera lenta?",

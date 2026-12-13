@@ -12,11 +12,11 @@
   "card_title": "Video v JPG, PNG ali HEIC",
   "card_summary": "Za kaj je kateri format in kako izvoziti sličice.",
   "lead": "Videa ni mogoče preprosto pretvoriti v en JPG: slika vedno nastane iz izbrane sličice. Vprašanje je, v katerem formatu jo shraniti: JPG, PNG ali HEIC. Vsak ima svoje mesto.",
-  "quick_answer": "Izberite sličico v Video To Photo – Grab Frame in jo izvozite v JPG (odpre se povsod), PNG (brez izgub, za urejanje) ali HEIC (majhne datoteke, za naprave Apple). Več sličic naenkrat shranite v Datoteke, ZIP ali PDF.",
+  "quick_answer": "Izberite sličico v Grab Frame from Video Clips in jo izvozite v JPG (odpre se povsod), PNG (brez izgub, za urejanje) ali HEIC (majhne datoteke, za naprave Apple). Več sličic naenkrat shranite v Datoteke, ZIP ali PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa",
+    "alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Kateri format izbrati?</h2><table><thead><tr><th>Format</th><th>Prednost</th><th>Kdaj</th></tr></thead><tbody><tr><td>JPG</td><td>Deluje povsod</td><td>Deljenje, e-pošta, splet</td></tr><tr><td>PNG</td><td>Brez izgub</td><td>Urejanje, thumbnail, besedilo na sliki</td></tr><tr><td>HEIC</td><td>Majhna datoteka</td><td>Knjižnica Fotografije, naprave Apple</td></tr></tbody></table><h2>Vgrajeni način (iOS 27)</h2><p>Od iOS 27 lahko aplikacija Fotografije sama shrani sličico: odprite video, ga ustavite na pravem trenutku, tapnite <strong>•••</strong> in izberite <em>Save Video Frame as Photo</em>. Slika se shrani v formatu HEIF ali JPG z datumom videa. Po ena sličica naenkrat.</p><p>Fotografije ne ponujajo ne PNG ne skupinskega shranjevanja. Za to potrebujete aplikacijo.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Odprite video",
-        "text": "V Fotografijah tapnite Deli in izberite Video To Photo – Grab Frame.",
+        "text": "V Fotografijah tapnite Deli in izberite Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najboljši trenutek iz katerega koli videa"
+        "image_alt": "Grab Frame from Video Clips: najboljši trenutek iz katerega koli videa"
       },
       {
         "name": "Izberite sličice",
         "text": "Vlecite trak in shranite želene sličice. Eno ali desetine.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Gumb za shranjevanje sličice in pladenj s 4 shranjenimi sličicami"
+        "image_alt": "Izbirnik sličic s predogledom videa, filmskim trakom in gumbom Grab Frame"
       },
       {
         "name": "Izberite format",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kako pretvorim video v JPG na iPhonu?",
-      "answer": "Izberite sličico v Video To Photo – Grab Frame in jo izvozite kot JPG. V iOS 27 tudi Fotografije shranijo sličico v HEIF ali JPG."
+      "answer": "Izberite sličico v Grab Frame from Video Clips in jo izvozite kot JPG. V iOS 27 tudi Fotografije shranijo sličico v HEIF ali JPG."
     },
     {
       "question": "PNG ali JPG?",

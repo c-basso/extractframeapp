@@ -12,11 +12,11 @@
   "card_title": "Screenshot z videa bez straty kvality",
   "card_summary": "Prečo je screenshot horší ako skutočná snímka a ako sa tomu vyhnúť.",
   "lead": "Najrýchlejší spôsob, ako zachytiť okamih z videa, je screenshot: bočné tlačidlo a zvýšenie hlasitosti naraz. Výsledok však často sklame. Tu je prečo a čo urobiť namiesto toho.",
-  "quick_answer": "Screenshot ukladá displej, nie video: rozlíšenie klesne, ovládacie prvky zostanú a HDR video stmavne. Pre plnú kvalitu uložte snímku zo súboru: v iOS 27 vo Fotkách (••• → uložiť snímku) alebo vo Video To Photo – Grab Frame ako PNG či HEIC.",
+  "quick_answer": "Screenshot ukladá displej, nie video: rozlíšenie klesne, ovládacie prvky zostanú a HDR video stmavne. Pre plnú kvalitu uložte snímku zo súboru: v iOS 27 vo Fotkách (••• → uložiť snímku) alebo vo Grab Frame from Video Clips ako PNG či HEIC.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa",
+    "alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa",
     "hide_in_article": true
   },
   "intro_html": "<h2>Screenshot alebo skutočná snímka?</h2><table><thead><tr><th></th><th>Screenshot</th><th>Snímka zo súboru</th></tr></thead><tbody><tr><td>Rozlíšenie</td><td>Displej</td><td>Video (až 4K)</td></tr><tr><td>Ovládanie, pruhy</td><td>Často</td><td>Nikdy</td></tr><tr><td>Presný okamih</td><td>Ťažko</td><td>Snímku po snímke</td></tr><tr><td>HDR video</td><td>Tmavé alebo vyblednuté</td><td>Správna konverzia</td></tr></tbody></table><h2>Vstavaný spôsob (iOS 27)</h2><p>Od iOS 27 vie aplikácia Fotky sama uložiť snímku z videa: otvorte video, pozastavte ho v správnom okamihu, ťuknite na <strong>•••</strong> a vyberte <em>Save Video Frame as Photo</em>. Fotka sa uloží vo formáte HEIF alebo JPG s dátumom videa. Vždy len jedna snímka.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Zdieľajte video",
-        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Video To Photo – Grab Frame.",
+        "text": "Vo Fotkách ťuknite na Zdieľať a vyberte Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: najlepší okamih z akéhokoľvek videa"
+        "image_alt": "Grab Frame from Video Clips: najlepší okamih z akéhokoľvek videa"
       },
       {
         "name": "Zastavte na snímke",
         "text": "Potiahnite pás snímok. Veľký náhľad ukazuje presne to, čo sa uloží.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tlačidlo na uloženie snímky a zásobník so 4 uloženými snímkami"
+        "image_alt": "Výber snímky s náhľadom videa, filmovým pásom a tlačidlom Grab Frame"
       },
       {
         "name": "Uložte",

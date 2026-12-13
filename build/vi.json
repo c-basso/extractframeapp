@@ -12,18 +12,18 @@
     "twitter_description": "Ảnh HD từ video trên iPhone. JPG, PNG, HEIC, ZIP, PDF. Offline, không tải lên.",
     "geo_region": "VN",
     "geo_placename": "Việt Nam",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Biểu tượng ứng dụng Video To Photo – Grab Frame",
+    "logo_alt": "Biểu tượng ứng dụng Grab Frame from Video Clips",
     "title": "Cắt ảnh từ video trên iPhone — đúng khung hình, thật nét",
     "title_html": "Cắt <span class=\"grad-text\">ảnh từ video</span>. Đúng khung hình, nét hoàn hảo.",
     "subtitle": "Kéo đến khoảnh khắc và lưu một hoặc hàng chục khung hình. Xuất JPG, PNG hoặc HEIC. Mọi thứ diễn ra trên iPhone: không tải lên, không cần tài khoản.",
-    "entity_definition": "Video To Photo – Grab Frame là ứng dụng iPhone lấy khung hình từ video và lưu thành ảnh độ phân giải cao. Mọi xử lý diễn ra trên máy.",
+    "entity_definition": "Grab Frame from Video Clips là ứng dụng iPhone lấy khung hình từ video và lưu thành ảnh độ phân giải cao. Mọi xử lý diễn ra trên máy.",
     "subheadline": "Chia sẻ từ Ảnh, tìm khoảnh khắc, lưu. Xong.",
-    "download_alt": "Tải Video To Photo – Grab Frame trên App Store",
+    "download_alt": "Tải Grab Frame from Video Clips trên App Store",
     "phone_text": "Chạm để lấy khung hình từ video",
-    "qr_alt": "Mã QR tải Video To Photo – Grab Frame",
+    "qr_alt": "Mã QR tải Grab Frame from Video Clips",
     "qr_text": "Quét bằng camera iPhone để cài đặt",
     "bullets": [
       "Dùng offline",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Cắt ảnh từ video — ứng dụng lấy khung hình cho iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Ảnh & Video"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video",
+        "alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video",
         "title": "Khoảnh khắc đẹp nhất",
         "caption": "Từ mọi video trong thư viện."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu",
-        "title": "Lưu mọi thứ bạn thích",
-        "caption": "Chạm Grab This Frame bao nhiêu lần tùy ý."
+        "alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame",
+        "title": "Khung hình đẹp nhất, chọn tự động",
+        "caption": "Tự tua đến khoảnh khắc hoặc để ứng dụng chọn những khung hình đẹp nhất."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Bản xem trước phóng to khung hình đã lưu",
-        "title": "Chỉ giữ tấm đẹp nhất",
-        "caption": "Phóng to trước khi xuất."
+        "alt": "Bảng có hai khung hình đã lấy và nút Xuất",
+        "title": "Mọi khung hình đều sắc nét",
+        "caption": "Xem lại các khung hình đã lấy rồi xuất với chất lượng đầy đủ."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Ảnh HD từ mọi video"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Cách cắt ảnh từ video trên iPhone",
@@ -192,19 +192,19 @@
         "name": "Chia sẻ video từ Ảnh",
         "text": "Mở video trong Ảnh, chạm Chia sẻ và chọn ứng dụng. Hoặc mở ứng dụng rồi chọn video. Màn hình khung hình mở ngay.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: khoảnh khắc đẹp nhất từ mọi video"
+        "image_alt": "Grab Frame from Video Clips: khoảnh khắc đẹp nhất từ mọi video"
       },
       {
         "name": "Tìm khoảnh khắc và lưu",
         "text": "Kéo dải khung hình đến khung bạn muốn rồi chạm lưu. Lặp lại cho mỗi khung hình cần lấy.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Nút lưu khung hình và khay có 4 khung hình đã lưu"
+        "image_alt": "Màn hình chọn khung hình với bản xem trước video, dải khung hình và nút Grab Frame"
       },
       {
         "name": "Chỉ giữ tấm đẹp nhất",
         "text": "Mở khung hình toàn màn hình, phóng to kiểm tra độ nét và xóa tấm bị nhòe.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Bản xem trước phóng to khung hình đã lưu"
+        "image_alt": "Bảng có hai khung hình đã lấy và nút Xuất"
       },
       {
         "name": "Xuất và chia sẻ",
@@ -225,7 +225,7 @@
       "description": "Hướng dẫn cắt ảnh từ video trên iPhone: nét hơn chụp màn hình, lưu khung hình, tách nhiều ảnh, chuyển video sang PDF, làm thumbnail và chuyển sang JPG hoặc PNG.",
       "eyebrow": "Hướng dẫn",
       "h1": "Cắt ảnh từ video trên iPhone: tất cả hướng dẫn",
-      "intro": "Mỗi hướng dẫn trả lời một câu hỏi: iPhone tự làm được gì (và không làm được gì), và cách nhanh nhất với Video To Photo – Grab Frame."
+      "intro": "Mỗi hướng dẫn trả lời một câu hỏi: iPhone tự làm được gì (và không làm được gì), và cách nhanh nhất với Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Trang chủ",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Cách cắt ảnh từ video trên iPhone?",
-        "answer": "Từ iOS 27, mở video trong Ảnh, tạm dừng rồi lưu khung hình thành ảnh qua ••• (mỗi lần một ảnh). Trên iOS cũ hoặc khi cần nhiều ảnh dạng JPG, PNG, HEIC, ZIP hay PDF, hãy dùng Video To Photo – Grab Frame.",
+        "answer": "Từ iOS 27, mở video trong Ảnh, tạm dừng rồi lưu khung hình thành ảnh qua ••• (mỗi lần một ảnh). Trên iOS cũ hoặc khi cần nhiều ảnh dạng JPG, PNG, HEIC, ZIP hay PDF, hãy dùng Grab Frame from Video Clips.",
         "guide": "cat-anh-tu-video-tren-iphone"
       },
       {
         "question": "Vì sao chụp màn hình video lại mờ?",
-        "answer": "Chụp màn hình lưu màn hình: khung hình 4K bị thu nhỏ về màn hình, dính nút phát hoặc viền đen, video HDR còn bị tối. Hãy lưu khung hình từ tệp bằng Ảnh trên iOS 27 hoặc Video To Photo – Grab Frame rồi xuất PNG hay HEIC.",
+        "answer": "Chụp màn hình lưu màn hình: khung hình 4K bị thu nhỏ về màn hình, dính nút phát hoặc viền đen, video HDR còn bị tối. Hãy lưu khung hình từ tệp bằng Ảnh trên iOS 27 hoặc Grab Frame from Video Clips rồi xuất PNG hay HEIC.",
         "guide": "chup-man-hinh-video-iphone"
       },
       {
         "question": "Làm sao lưu một khung hình từ video thành ảnh?",
-        "answer": "Chia sẻ video từ Ảnh sang Video To Photo – Grab Frame, tìm khung hình, lưu rồi chạm Xuất. Ảnh vào Ảnh hoặc Tệp. Video gốc không đổi.",
+        "answer": "Chia sẻ video từ Ảnh sang Grab Frame from Video Clips, tìm khung hình, lưu rồi chạm Xuất. Ảnh vào Ảnh hoặc Tệp. Video gốc không đổi.",
         "guide": "chup-anh-tu-video-iphone"
       },
       {
         "question": "Chọn app cắt ảnh từ video cần xem gì?",
-        "answer": "Bốn điều: chọn khung hình chính xác, xuất ở độ phân giải video, xử lý trên máy và xuất hàng loạt. Video To Photo – Grab Frame có đủ và xuất JPG, PNG, HEIC, ZIP hoặc PDF.",
+        "answer": "Bốn điều: chọn khung hình chính xác, xuất ở độ phân giải video, xử lý trên máy và xuất hàng loạt. Grab Frame from Video Clips có đủ và xuất JPG, PNG, HEIC, ZIP hoặc PDF.",
         "guide": "app-cat-anh-tu-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Xem video từng khung hình trên iPhone thế nào?",
-        "answer": "Tạm dừng video trong Ảnh và kéo chậm dải khung hình. Trong Video To Photo – Grab Frame, bạn kéo với bản xem trước lớn và lưu ngay khung hình cần.",
+        "answer": "Tạm dừng video trong Ảnh và kéo chậm dải khung hình. Trong Grab Frame from Video Clips, bạn kéo với bản xem trước lớn và lưu ngay khung hình cần.",
         "guide": "xem-video-tung-khung-hinh-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Chuyển video sang JPG hoặc PNG trên iPhone thế nào?",
-        "answer": "Trong Video To Photo – Grab Frame, khung hình đã chọn được lưu dạng JPG, PNG hoặc HEIC. JPG để gửi, PNG để chỉnh sửa không mất chất lượng, HEIC cho tệp nhỏ mà nét.",
+        "answer": "Trong Grab Frame from Video Clips, khung hình đã chọn được lưu dạng JPG, PNG hoặc HEIC. JPG để gửi, PNG để chỉnh sửa không mất chất lượng, HEIC cho tệp nhỏ mà nét.",
         "guide": "chuyen-video-sang-jpg"
       },
       {
         "question": "Làm PDF từ video thế nào?",
-        "answer": "Lưu các khung hình chính trong Video To Photo – Grab Frame và chọn PDF khi xuất. Bạn nhận một PDF gồm các khung hình, tiện cho storyboard, ghi chú và báo cáo.",
+        "answer": "Lưu các khung hình chính trong Grab Frame from Video Clips và chọn PDF khi xuất. Bạn nhận một PDF gồm các khung hình, tiện cho storyboard, ghi chú và báo cáo.",
         "guide": "chuyen-video-sang-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "lam-thumbnail-youtube"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Cắt ảnh từ video — ứng dụng lấy khung hình cho iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Ảnh & Video",

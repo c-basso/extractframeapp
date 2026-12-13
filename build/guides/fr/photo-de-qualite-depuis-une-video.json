@@ -16,7 +16,7 @@
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo",
+    "alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo",
     "hide_in_article": true
   },
   "intro_html": "<h2>Pourquoi les photos tirées d'une vidéo sont floues</h2><ul><li><strong>Flou de mouvement.</strong> Chaque image est exposée une fraction de seconde ; si le sujet bouge, il est flou.</li><li><strong>Capture d'écran.</strong> La vidéo est réduite à la taille de l'écran puis réenregistrée. Voir <a href=\"/fr/guides/capture-ecran-video-iphone-sans-perte/\">pourquoi la capture perd en qualité</a>.</li><li><strong>Compression vidéo.</strong> La vidéo est très compressée et certaines images sont moins détaillées.</li><li><strong>Faible lumière.</strong> Dans le noir, l'appareil expose plus longtemps et réduit plus le bruit : les détails disparaissent.</li></ul><h2>Ce qu'on peut corriger après coup</h2><table><thead><tr><th>Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Sujet flou</td><td>Gardez plusieurs images voisines, choisissez la nette</td></tr><tr><td>Photo petite ou recadrée</td><td>Extrayez du fichier, pas de capture</td></tr><tr><td>Blocs de compression</td><td>Export PNG ou HEIC, sans réenregistrer</td></tr><tr><td>Yeux fermés</td><td>Avancez lentement : la bonne image est souvent à 1 ou 2 images</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Ouvrez la vidéo",
-        "text": "Partagez-la depuis Photos vers Video To Photo – Grab Frame pour que l'image vienne du fichier, pas de l'écran.",
+        "text": "Partagez-la depuis Photos vers Grab Frame from Video Clips pour que l'image vienne du fichier, pas de l'écran.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame : les meilleurs moments de n'importe quelle vidéo"
+        "image_alt": "Grab Frame from Video Clips : les meilleurs moments de n'importe quelle vidéo"
       },
       {
         "name": "Cherchez le moment immobile",
         "text": "Parcourez autour de l'action et cherchez les pics : le haut d'un saut, la pause avant un rire.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Bouton de capture d'image et bandeau de quatre images enregistrées"
+        "image_alt": "Sélecteur d'image avec aperçu de la vidéo, pellicule et bouton Grab Frame"
       },
       {
         "name": "Gardez une rafale et comparez",
         "text": "Capturez 3 à 5 images voisines, zoomez sur les yeux, les contours ou le texte dans l'aperçu et supprimez les images molles.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Écran d'aperçu de l'image avec zoom"
+        "image_alt": "Panneau avec deux images capturées et un bouton Exporter"
       },
       {
         "name": "Exportez sans compression en plus",

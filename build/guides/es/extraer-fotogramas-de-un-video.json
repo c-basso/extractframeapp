@@ -12,11 +12,11 @@
   "card_title": "Extraer varios fotogramas de un video",
   "card_summary": "Saca una serie completa de fotogramas de un video y expórtalos juntos: imágenes, un ZIP o un PDF.",
   "lead": "Storyboards, secuencias deportivas, antes y después, reacciones… a veces un fotograma no basta. Así sacas todos los que necesites en tu iPhone.",
-  "quick_answer": "Abre el video en Video To Photo – Grab Frame y pulsa capturar en cada momento. Revisa la serie, borra lo que sobre y exporta todo de golpe: JPG, PNG o HEIC sueltos, un ZIP o un PDF.",
+  "quick_answer": "Abre el video en Grab Frame from Video Clips y pulsa capturar en cada momento. Revisa la serie, borra lo que sobre y exporta todo de golpe: JPG, PNG o HEIC sueltos, un ZIP o un PDF.",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video",
+    "alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video",
     "hide_in_article": true
   },
   "intro_html": "<h2>¿Todos los fotogramas o los importantes?</h2><p>Un video de 30 segundos a 30 fps son 900 fotogramas. Exportarlos todos (como hacen ffmpeg o VLC en el ordenador) deja cientos de archivos casi iguales. En el móvil casi siempre es más rápido <strong>elegir los que importan</strong> y exportar solo esos.</p><table><thead><tr><th>Objetivo</th><th>Mejor enfoque</th></tr></thead><tbody><tr><td>Storyboard o pasos de un tutorial</td><td>Un fotograma por escena o paso</td></tr><tr><td>Deporte o movimiento</td><td>Fotogramas a intervalos regulares</td></tr><tr><td>Encontrar la foto perfecta</td><td>3–5 fotogramas seguidos, el más nítido</td></tr><tr><td>Cada fotograma para animación o análisis</td><td>Mejor programas de ordenador (ffmpeg)</td></tr></tbody></table><p>La función integrada de iOS 27 guarda un fotograma cada vez, así que no es cómoda para series.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Abre el video",
-        "text": "Compártelo desde Fotos con la app o elígelo dentro de Video To Photo – Grab Frame.",
+        "text": "Compártelo desde Fotos con la app o elígelo dentro de Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: los mejores momentos de cualquier video"
+        "image_alt": "Grab Frame from Video Clips: los mejores momentos de cualquier video"
       },
       {
         "name": "Captura cada momento",
         "text": "Desliza por la tira y pulsa capturar en cada momento. El contador muestra cuántos llevas.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Botón para capturar el fotograma y bandeja con cuatro fotogramas guardados"
+        "image_alt": "Selector de fotogramas con vista previa del vídeo, tira de fotogramas y botón Grab Frame"
       },
       {
         "name": "Revisa la serie",
         "text": "Abre los fotogramas a pantalla completa, comprueba la nitidez y borra duplicados o movidos.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Pantalla de vista previa del fotograma con zoom"
+        "image_alt": "Panel con dos fotogramas capturados y botón de exportar"
       },
       {
         "name": "Expórtalos juntos",
@@ -62,7 +62,7 @@
     },
     {
       "question": "¿Puedo extraer todos los fotogramas automáticamente?",
-      "answer": "Video To Photo – Grab Frame está pensada para elegir fotogramas. Si de verdad necesitas cada fotograma para animación o análisis, es más cómodo un programa de ordenador como ffmpeg."
+      "answer": "Grab Frame from Video Clips está pensada para elegir fotogramas. Si de verdad necesitas cada fotograma para animación o análisis, es más cómodo un programa de ordenador como ffmpeg."
     },
     {
       "question": "¿Cómo envío muchos fotogramas a la vez?",

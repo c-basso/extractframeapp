@@ -12,11 +12,11 @@
   "card_title": "Monta kuvaa videosta",
   "card_summary": "Ruutusarja yhdestä videosta, vietynä kuvina, ZIPinä tai PDF:nä.",
   "lead": "Kuvakäsikirjoitus, urheilusarja, ennen ja jälkeen, reaktiokooste: joskus yksi kuva ei riitä. Näin saat videosta niin monta ruutua kuin haluat, pelkällä iPhonella.",
-  "quick_answer": "Avaa video Video To Photo – Grab Framessa ja napauta tallenna jokaisen haluamasi hetken kohdalla. Tarkista ruudut, poista huonot ja vie kaikki kerralla erillisinä JPG-, PNG- tai HEIC-tiedostoina, ZIPinä tai PDF:nä.",
+  "quick_answer": "Avaa video Grab Frame from Video Clipsssa ja napauta tallenna jokaisen haluamasi hetken kohdalla. Tarkista ruudut, poista huonot ja vie kaikki kerralla erillisinä JPG-, PNG- tai HEIC-tiedostoina, ZIPinä tai PDF:nä.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta",
+    "alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta",
     "hide_in_article": true
   },
   "intro_html": "<h2>Kaikki ruudut vai vain hyvät?</h2><p>30 sekunnin videossa 30 fps:llä on 900 ruutua. Jos viet ne kaikki kuten ffmpegillä tai VLC:llä tietokoneella, saat satoja lähes samanlaisia tiedostoja. Puhelimella on yleensä nopeampaa <strong>valita vain tarvitsemasi ruudut</strong>.</p><table><thead><tr><th>Tavoite</th><th>Tapa</th></tr></thead><tbody><tr><td>Kuvakäsikirjoitus, vaiheittainen ohje</td><td>Yksi ruutu kohtausta tai vaihetta kohden</td></tr><tr><td>Urheilu, liikeanalyysi</td><td>Ruudut tasaisin välein</td></tr><tr><td>Paras kuva</td><td>Tarkin 3–5 vierekkäisestä ruudusta</td></tr><tr><td>Kaikki ruudut animaatioon tai analyysiin</td><td>Tietokoneohjelma (ffmpeg)</td></tr></tbody></table><p>iOS 27:n sisäänrakennettu toiminto tallentaa yhden ruudun kerrallaan, joten se ei sovi sarjoihin.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Avaa video",
-        "text": "Jaa se Kuvista sovellukseen tai valitse se Video To Photo – Grab Framessa.",
+        "text": "Jaa se Kuvista sovellukseen tai valitse se Grab Frame from Video Clipsssa.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: paras hetki mistä tahansa videosta"
+        "image_alt": "Grab Frame from Video Clips: paras hetki mistä tahansa videosta"
       },
       {
         "name": "Tallenna jokainen hetki",
         "text": "Vedä nauhaa ja napauta tallenna jokaisen hetken kohdalla. Laskuri pitää kirjaa.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Ruudun tallennuspainike ja alusta, jossa 4 tallennettua ruutua"
+        "image_alt": "Kuvanvalitsin, jossa videon esikatselu, filminauha ja Grab Frame -painike"
       },
       {
         "name": "Tarkista ruudut",
         "text": "Avaa koko näytölle, tarkista terävyys ja poista kaksoiskappaleet ja epätarkat ruudut.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Esikatselu, joka suurentaa tallennetun ruudun"
+        "image_alt": "Paneeli, jossa kaksi poimittua kuvaa ja vientipainike"
       },
       {
         "name": "Vie kaikki",
@@ -62,7 +62,7 @@
     },
     {
       "question": "Voinko viedä kaikki ruudut automaattisesti?",
-      "answer": "Video To Photo – Grab Frame on tehty ruutujen valitsemiseen. Jos tarvitset todella jokaisen ruudun animaatioon tai analyysiin, tietokoneohjelma kuten ffmpeg sopii paremmin."
+      "answer": "Grab Frame from Video Clips on tehty ruutujen valitsemiseen. Jos tarvitset todella jokaisen ruudun animaatioon tai analyysiin, tietokoneohjelma kuten ffmpeg sopii paremmin."
     },
     {
       "question": "Miten lähetän monta ruutua kerralla?",

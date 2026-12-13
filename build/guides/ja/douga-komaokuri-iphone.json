@@ -12,11 +12,11 @@
   "card_title": "iPhoneで動画をコマ送りする",
   "card_summary": "動画の中の正確な瞬間を見つけて、写真として保存する。",
   "lead": "スイング、ゴールの瞬間、技、まばたき。再生と一時停止だけでは確認できません。ほぼ1コマずつ動画を送る必要があります。iPhoneでのやり方と、見つけたコマの保存方法です。",
-  "quick_answer": "「写真」で一時停止し、フレームの帯をゆっくりなぞります。iOS 27以降なら、そのまま「•••」からコマを保存できます。複数の瞬間を一度に集めたいなら、Video To Photo – Grab Frameで大きなプレビューを見ながら帯をなぞり、瞬間ごとに保存します。",
+  "quick_answer": "「写真」で一時停止し、フレームの帯をゆっくりなぞります。iOS 27以降なら、そのまま「•••」からコマを保存できます。複数の瞬間を一度に集めたいなら、Grab Frame from Video Clipsで大きなプレビューを見ながら帯をなぞり、瞬間ごとに保存します。",
   "published": "2026-09-30",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を",
+    "alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を",
     "hide_in_article": true
   },
   "intro_html": "<h2>「写真」アプリでコマ送りする</h2><ol><li>動画を開いて一時停止。</li><li>下のフレームの帯に触れ、左右にゆっくりなぞる。</li><li>帯を少し長押しすると拡大され、細かく合わせやすくなります。</li></ol><p>iOS 27以降なら、見つけた瞬間で<strong>「•••」</strong>をタップしてフレームを写真として保存できます。古いiOSでは<a href=\"/ja/guides/douga-sukusho-kougashitsu/\">画質が落ちるスクショ</a>しかなく、アプリを使えばどのバージョンでも複数の瞬間を保存できます。</p><h2>ゆっくり送る理由</h2><p>30fpsなら1コマ33ミリ秒、60fpsなら17ミリ秒。まばたきやボールに当たる瞬間、表情は2コマほどで変わります。最高の1枚と失敗の差は、たった1コマということも珍しくありません。</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "アプリで動画を開く",
-        "text": "「写真」からVideo To Photo – Grab Frameに共有すると、大きなプレビューとフレームの帯が表示されます。",
+        "text": "「写真」からGrab Frame from Video Clipsに共有すると、大きなプレビューとフレームの帯が表示されます。",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame：どんな動画からもベストな瞬間を"
+        "image_alt": "Grab Frame from Video Clips：どんな動画からもベストな瞬間を"
       },
       {
         "name": "帯をゆっくりなぞる",
         "text": "少しずつ指を動かしてプレビューを確認。動きの前後を行ったり来たりします。",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "フレーム保存ボタンと保存済み4コマのトレイ"
+        "image_alt": "動画プレビュー、フィルムストリップ、Grab Frameボタンのあるフレーム選択画面"
       },
       {
         "name": "前後のコマも保存",
         "text": "保存をタップし、少し動かしてまた保存。プレビューで比べてベストを残します。",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "保存したフレームを拡大表示するプレビュー画面"
+        "image_alt": "取り出した2枚のフレームと書き出しボタンのあるシート"
       },
       {
         "name": "ベストを書き出す",
@@ -62,7 +62,7 @@
     },
     {
       "question": "見つけたコマはどう保存する？",
-      "answer": "iOS 27なら「写真」の「•••」から。どのバージョンでも、Video To Photo – Grab Frameで同じ瞬間を探して保存し、JPG・PNG・HEICで書き出せます。"
+      "answer": "iOS 27なら「写真」の「•••」から。どのバージョンでも、Grab Frame from Video Clipsで同じ瞬間を探して保存し、JPG・PNG・HEICで書き出せます。"
     },
     {
       "question": "60fpsで撮るべき？",

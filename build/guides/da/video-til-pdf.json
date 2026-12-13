@@ -12,11 +12,11 @@
   "card_title": "Billeder fra en video i én PDF",
   "card_summary": "De vigtigste øjeblikke i en video i én PDF: storyboard, noter, godkendelse.",
   "lead": "En PDF med nøglebillederne er den hurtigste måde at vise, hvad en video indeholder, til en, der ikke skal se den. En kunde, der godkender en klipning, en studerende, der repeterer en forelæsning, et team, der godkender et storyboard.",
-  "quick_answer": "Åbn videoen i Video To Photo – Grab Frame, og gem et billede ved hvert vigtigt øjeblik. Tryk på Eksportér, vælg billedformat og derefter PDF. Du får én PDF med billederne, klar til at sende via AirDrop, Messenger, mail eller Arkiver.",
+  "quick_answer": "Åbn videoen i Grab Frame from Video Clips, og gem et billede ved hvert vigtigt øjeblik. Tryk på Eksportér, vælg billedformat og derefter PDF. Du får én PDF med billederne, klar til at sende via AirDrop, Messenger, mail eller Arkiver.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Hvad betyder „video til PDF“?</h2><p>En PDF kan ikke afspille video. At lave en video om til PDF betyder at gemme <strong>stillbilleder</strong> og samle dem i ét dokument. Det handler om, <em>hvilke billeder du vælger</em>: en PDF med 900 ens billeder er ubrugelig, en PDF med 12 nøglebilleder er guld værd.</p><h2>Nyttigt til</h2><ul><li><strong>Storyboard eller shotliste</strong>: ét billede pr. scene til pitch og præsentationer.</li><li><strong>Forelæsningsnoter</strong>: slides og tavle fra en optaget forelæsning.</li><li><strong>Kundegodkendelse</strong>: kommentarer i en PDF er nemmere end at lede efter tidskoder.</li><li><strong>Sportsanalyse</strong>: faserne i en bevægelse i rækkefølge.</li><li><strong>Vejledninger</strong>: en skærmoptagelse som trin-for-trin-guide.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Åbn videoen",
-        "text": "Del den fra Fotos til Video To Photo – Grab Frame, eller vælg den i appen.",
+        "text": "Del den fra Fotos til Grab Frame from Video Clips, eller vælg den i appen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Gem nøglebillederne",
         "text": "Gå gennem videoen, og tryk på gem ved hver scene, slide eller trin.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Vælg PDF ved eksport",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kan jeg lave en video om til PDF uden at uploade den?",
-      "answer": "Ja. Video To Photo – Grab Frame laver PDF'en på din iPhone ud fra de gemte billeder; videoen forlader ikke enheden."
+      "answer": "Ja. Grab Frame from Video Clips laver PDF'en på din iPhone ud fra de gemte billeder; videoen forlader ikke enheden."
     },
     {
       "question": "I hvilken rækkefølge er billederne i PDF'en?",

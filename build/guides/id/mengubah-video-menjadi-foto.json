@@ -12,11 +12,11 @@
   "card_title": "Cara mengubah video menjadi foto",
   "card_summary": "Banyak frame sekaligus, hanya yang Anda butuhkan.",
   "lead": "Kadang satu foto tidak cukup: seluruh lompatan, setiap langkah resep, semua adegan untuk storyboard. Mengubah seluruh video jadi foto ratusan lembar justru bikin berantakan. Lebih baik pilih hanya yang Anda perlukan.",
-  "quick_answer": "Buka video di Video To Photo – Grab Frame, simpan frame sebanyak yang Anda mau, lalu ekspor sekaligus: sebagai file, ZIP, atau PDF. App Foto di iOS 27 hanya menyimpan satu frame setiap kali.",
+  "quick_answer": "Buka video di Grab Frame from Video Clips, simpan frame sebanyak yang Anda mau, lalu ekspor sekaligus: sebagai file, ZIP, atau PDF. App Foto di iOS 27 hanya menyimpan satu frame setiap kali.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Cara mendapatkan banyak foto</h2><table><thead><tr><th>Cara</th><th>Kelebihan</th><th>Kekurangan</th></tr></thead><tbody><tr><td>Screenshot berulang</td><td>Tanpa aplikasi</td><td>Lambat, resolusi rendah</td></tr><tr><td>Foto (iOS 27)</td><td>Bawaan</td><td>Satu frame setiap kali</td></tr><tr><td>ffmpeg di komputer</td><td>Semua frame</td><td>Ribuan foto, perlu komputer</td></tr><tr><td>Grab Frame</td><td>Hanya yang dipilih, ekspor massal</td><td>Beberapa fitur Pro</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Simpan frame berurutan",
         "text": "Geser ke setiap momen dan ketuk simpan. Frame terkumpul di baki.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Tinjau dan rapikan",

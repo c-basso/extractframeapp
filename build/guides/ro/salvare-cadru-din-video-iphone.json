@@ -12,16 +12,16 @@
   "card_title": "Salvează un cadru din video ca poză",
   "card_summary": "Exportă cadrul potrivit în Poze sau Fișiere, fără să modifici clipul original.",
   "lead": "Știi exact ce cadru vrei. Vrei doar să-l ai ca poză obișnuită, lângă celelalte. Iată cum faci pe iPhone.",
-  "quick_answer": "iOS 27 sau mai nou: deschide clipul în Poze, pune pauză și salvează cadrul prin •••. iOS mai vechi sau mai multe cadre, PNG, ZIP ori PDF: partajează clipul cu Video To Photo – Grab Frame, salvează cadrele și exportă-le în Poze sau Fișiere.",
+  "quick_answer": "iOS 27 sau mai nou: deschide clipul în Poze, pune pauză și salvează cadrul prin •••. iOS mai vechi sau mai multe cadre, PNG, ZIP ori PDF: partajează clipul cu Grab Frame from Video Clips, salvează cadrele și exportă-le în Poze sau Fișiere.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+    "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
     "hide_in_article": true
   },
   "intro_html": "<h2>Metoda 1: funcția integrată din iOS 27</h2><ol><li>Deschide clipul în Poze și pune pauză pe cadrul dorit (glisează pe bandă ca să nimerești exact).</li><li>Atinge <strong>•••</strong> din dreapta sus.</li><li>Alege opțiunea de salvare a cadrului ca poză (<em>Save Video Frame as Photo</em>).</li></ol><p>Primești o poză la rezoluția video-ului, ca HEIF sau JPG (în funcție de setările camerei). Reține: e <strong>un cadru o dată</strong>, iar poza primește <strong>data clipului</strong>. Caut-o lângă video, nu sus în Recente.</p><h2>Metoda 2: mai multe cadre sau iOS 26 și mai vechi</h2><p>Versiunile mai vechi nu au funcție integrată, doar captura de ecran (<a href=\"/ro/guides/screenshot-video-iphone-fara-pierderea-calitatii/\">de ce pierde calitate</a>). Și pe iOS 27, o aplicație e mai rapidă când vrei o serie de cadre, PNG sau ZIP/PDF.</p>",
   "steps": {
-    "heading": "Cum salvezi un cadru cu Video To Photo – Grab Frame",
+    "heading": "Cum salvezi un cadru cu Grab Frame from Video Clips",
     "total_time": "PT1M",
     "items": [
       {
@@ -29,14 +29,14 @@
         "text": "Deschide clipul, atinge Partajează și alege aplicația. Ecranul de cadre se deschide imediat.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Găsește cadrul și salvează",
         "text": "Glisează la moment și atinge salvarea. Contorul arată câte cadre ai.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Alege formatul",

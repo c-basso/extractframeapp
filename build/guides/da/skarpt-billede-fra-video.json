@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Hvorfor et billede fra en video er sløret</h2><ul><li><strong>Bevægelse.</strong> Hvert billede eksponeres en brøkdel af et sekund. Bevæger motivet sig, bliver det sløret.</li><li><strong>Skærmbillede.</strong> Videoen skaleres ned til skærmen og gemmes igen. Se <a href=\"/da/guides/skaermbillede-af-video-iphone/\">hvorfor skærmbilledet mister kvalitet</a>.</li><li><strong>Videokomprimering.</strong> Video er kraftigt komprimeret; nogle billeder har færre detaljer.</li><li><strong>Dårligt lys.</strong> Længere eksponering og kraftig støjreduktion sletter detaljer.</li></ul><h2>Det kan du gøre bagefter</h2><table><thead><tr><th>Problem</th><th>Løsning</th></tr></thead><tbody><tr><td>Motivet er rystet</td><td>Gem flere nabobilleder, og vælg det skarpeste</td></tr><tr><td>Billedet er lille eller beskåret</td><td>Eksportér fra filen, ikke med skærmbillede</td></tr><tr><td>Komprimeringsblokke</td><td>Eksportér PNG eller HEIC, og gem ikke igen</td></tr><tr><td>Lukkede øjne</td><td>Træk langsomt; det gode billede er ofte 1–2 billeder væk</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Åbn videoen",
-        "text": "Del den fra Fotos til Video To Photo – Grab Frame. Billederne kommer fra filen, ikke fra skærmen.",
+        "text": "Del den fra Fotos til Grab Frame from Video Clips. Billederne kommer fra filen, ikke fra skærmen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Find roen",
         "text": "Træk rundt om bevægelsen, og led efter „pausen“: toppen af et hop, lige før et smil.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Gem en serie, og sammenlign",
         "text": "Gem 3–5 billeder omkring øjeblikket, og zoom ind på øjne, kanter eller tekst. Slet de bløde billeder.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Forhåndsvisning, der forstørrer et gemt billede"
+        "image_alt": "Panel med to gemte billeder og en eksportknap"
       },
       {
         "name": "Eksportér uden ekstra komprimering",

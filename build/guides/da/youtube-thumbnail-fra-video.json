@@ -12,11 +12,11 @@
   "card_title": "Thumbnail eller cover fra en video",
   "card_summary": "Find billedet, der giver klik, gem det skarpt, og brug det som cover på YouTube, TikTok eller Reels.",
   "lead": "Den bedste thumbnail findes som regel allerede i din video: et ægte udtryk, et ægte øjeblik. Kunsten er at finde billedet og få det ud skarpt nok til at klare tekst, beskæring og komprimering.",
-  "quick_answer": "Åbn videoen i Video To Photo – Grab Frame, gem 2–3 skarpe og udtryksfulde øjeblikke, og eksportér det bedste som PNG. Tilføj stor tekst i din foretrukne editor (1280×720 til YouTube, 9:16 til Shorts, TikTok og Reels), og upload som thumbnail eller cover.",
+  "quick_answer": "Åbn videoen i Grab Frame from Video Clips, gem 2–3 skarpe og udtryksfulde øjeblikke, og eksportér det bedste som PNG. Tilføj stor tekst i din foretrukne editor (1280×720 til YouTube, 9:16 til Shorts, TikTok og Reels), og upload som thumbnail eller cover.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video",
+    "alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Hvad gør et godt thumbnail-billede?</h2><ul><li><strong>Et tydeligt ansigt eller motiv</strong>: tæt på, skarpt, gerne med blikket i kameraet.</li><li><strong>Følelse</strong>: overraskelse, smil eller koncentration virker bedre end et neutralt ansigt.</li><li><strong>Plads til tekst</strong>: et roligt område til et par ord.</li><li><strong>Skarphed</strong>: thumbnails er små, al sløring ses.</li></ul><h2>Thumbnail-størrelser</h2><table><thead><tr><th>Platform</th><th>Format</th><th>Størrelse</th></tr></thead><tbody><tr><td>YouTube</td><td>16:9</td><td>1280×720</td></tr><tr><td>Shorts, TikTok, Reels</td><td>9:16</td><td>1080×1920</td></tr><tr><td>Instagram-gitter</td><td>beskåret til 1:1 / 4:5</td><td>Motivet i midten</td></tr></tbody></table><p>Et billede fra en 1080p- eller 4K-video er allerede større. Det vigtigste er at eksportere fra filen, ikke tage et skærmbillede.</p>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Åbn den færdige video",
-        "text": "Del den fra Fotos til Video To Photo – Grab Frame, eller vælg den i appen.",
+        "text": "Del den fra Fotos til Grab Frame from Video Clips, eller vælg den i appen.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det bedste øjeblik fra enhver video"
+        "image_alt": "Grab Frame from Video Clips: det bedste øjeblik fra enhver video"
       },
       {
         "name": "Gem tre kandidater",
         "text": "Find de stærkeste øjeblikke, og gem dem. Udtryk skifter hurtigt, så gem også nabobillederne.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knap til at gemme billedet og en bakke med 4 gemte billeder"
+        "image_alt": "Billedvælger med videoforhåndsvisning, filmstrimmel og knappen Grab Frame"
       },
       {
         "name": "Vælg det skarpeste",
         "text": "Zoom ind på ansigtet i forhåndsvisningen, og slet slørede billeder eller lukkede øjne.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Forhåndsvisning, der forstørrer et gemt billede"
+        "image_alt": "Panel med to gemte billeder og en eksportknap"
       },
       {
         "name": "Eksportér PNG, og tilføj tekst",

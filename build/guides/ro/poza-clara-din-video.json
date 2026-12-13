@@ -16,7 +16,7 @@
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip",
+    "alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip",
     "hide_in_article": true
   },
   "intro_html": "<h2>De ce poza dintr-un video iese neclară</h2><ul><li><strong>Mișcarea.</strong> Fiecare cadru e expus o fracțiune de secundă. Dacă subiectul se mișcă, se estompează.</li><li><strong>Captura de ecran.</strong> Clipul e micșorat la ecran și salvat din nou. Vezi <a href=\"/ro/guides/screenshot-video-iphone-fara-pierderea-calitatii/\">de ce captura pierde calitate</a>.</li><li><strong>Compresia video.</strong> Video-ul e puternic comprimat; unele cadre au mai puține detalii.</li><li><strong>Lumina slabă.</strong> Expunerea mai lungă și reducerea puternică a zgomotului șterg detaliile.</li></ul><h2>Ce faci după filmare</h2><table><thead><tr><th>Problemă</th><th>Soluție</th></tr></thead><tbody><tr><td>Subiect mișcat</td><td>Salvează mai multe cadre vecine și alege-l pe cel mai clar</td></tr><tr><td>Poză mică sau tăiată</td><td>Exportă din fișier, nu face captură</td></tr><tr><td>Blocuri de compresie</td><td>Exportă PNG sau HEIC și nu salva din nou</td></tr><tr><td>Ochi închiși</td><td>Glisează încet; cadrul bun e adesea la 1–2 distanță</td></tr></tbody></table>",
@@ -26,24 +26,24 @@
     "items": [
       {
         "name": "Deschide clipul",
-        "text": "Partajează-l din Poze cu Video To Photo – Grab Frame. Cadrele vin din fișier, nu de pe ecran.",
+        "text": "Partajează-l din Poze cu Grab Frame from Video Clips. Cadrele vin din fișier, nu de pe ecran.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: cel mai bun moment din orice clip"
+        "image_alt": "Grab Frame from Video Clips: cel mai bun moment din orice clip"
       },
       {
         "name": "Găsește momentul de liniște",
         "text": "Glisează în jurul mișcării și caută „pauza”: vârful săriturii, clipa dinaintea zâmbetului.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Butonul de salvare a cadrului și tava cu 4 cadre salvate"
+        "image_alt": "Selector de cadre cu previzualizare video, bandă de cadre și butonul Grab Frame"
       },
       {
         "name": "Salvează o serie și compară",
         "text": "Salvează 3–5 cadre în jurul momentului și mărește ochii, marginile sau textul. Șterge cadrele moi.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Previzualizare care mărește un cadru salvat"
+        "image_alt": "Panou cu două cadre salvate și buton de export"
       },
       {
         "name": "Exportă fără compresie în plus",

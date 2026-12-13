@@ -12,11 +12,11 @@
   "card_title": "פריימים מווידאו ל-JPG,‏ PNG או HEIC",
   "card_summary": "הפורמט הנכון לפריימים וייצוא בלי ממיר אונליין.",
   "lead": "ממירי 'וידאו ל-JPG' אונליין מבקשים להעלות את כל הקובץ, לחכות ולהוריד ערימת תמונות. באייפון עושים את זה על המכשיר, רק עם הפריימים שרוצים ובפורמט שמתאים.",
-  "quick_answer": "פתחו את הסרטון ב-Video To Photo – Grab Frame, שמרו את הפריימים הרצויים, הקישו על 'ייצוא' ובחרו JPEG,‏ PNG או HEIC. JPG לשיתוף, PNG לעריכה ללא אובדן, HEIC לקבצים קטנים וחדים. ההמרה מתבצעת באייפון, בלי העלאה.",
+  "quick_answer": "פתחו את הסרטון ב-Grab Frame from Video Clips, שמרו את הפריימים הרצויים, הקישו על 'ייצוא' ובחרו JPEG,‏ PNG או HEIC. JPG לשיתוף, PNG לעריכה ללא אובדן, HEIC לקבצים קטנים וחדים. ההמרה מתבצעת באייפון, בלי העלאה.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון",
+    "alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון",
     "hide_in_article": true
   },
   "intro_html": "<h2>JPG,‏ PNG ו-HEIC: ההבדלים</h2><table><thead><tr><th>פורמט</th><th>איכות</th><th>גודל</th><th>מתאים ל</th></tr></thead><tbody><tr><td><strong>JPG / JPEG</strong></td><td>טובה מאוד (עם אובדן)</td><td>קטן</td><td>WhatsApp, רשתות, מייל, אתרים. נפתח בכל מקום</td></tr><tr><td><strong>PNG</strong></td><td>ללא אובדן</td><td>הכי גדול</td><td>עריכה, תמונות ממוזערות עם טקסט, קולאז'ים</td></tr><tr><td><strong>HEIC</strong></td><td>מצוינת</td><td>הכי קטן באותה איכות</td><td>ספריית Apple, אייפון ומק</td></tr></tbody></table><p>לא בטוחים? <strong>JPG</strong> לשיתוף, <strong>PNG</strong> לעריכה.</p><h2>למה לא ממיר אונליין?</h2><ul><li>צריך להעלות את כל הסרטון: איטי בגלישה סלולרית ולא מתאים לסרטונים פרטיים.</li><li>הרבה אתרים חותכים במרווחים קבועים: מאות תמונות, אבל אולי בלי הרגע שלכם.</li><li>לגרסאות חינמיות יש לרוב מגבלה או סימן מים.</li></ul>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "פתחו את הסרטון",
-        "text": "שתפו אותו מ'תמונות' ל-Video To Photo – Grab Frame או בחרו אותו באפליקציה.",
+        "text": "שתפו אותו מ'תמונות' ל-Grab Frame from Video Clips או בחרו אותו באפליקציה.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: הרגע הכי טוב מכל סרטון"
+        "image_alt": "Grab Frame from Video Clips: הרגע הכי טוב מכל סרטון"
       },
       {
         "name": "שמרו את הפריימים",
         "text": "הקישו על שמירה בכל רגע. רק הפריימים שנבחרו מומרים.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "כפתור שמירת פריים ומגש עם 4 פריימים שמורים"
+        "image_alt": "בורר פריימים עם תצוגה מקדימה של הסרטון, רצועת פריימים וכפתור Grab Frame"
       },
       {
         "name": "בחרו JPEG,‏ PNG או HEIC",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "אפשר להמיר וידאו ל-JPG בחינם באייפון?",
-      "answer": "את Video To Photo – Grab Frame מורידים בחינם; תכונות ה-Pro הן רכישה מתוך האפליקציה. הפריימים מומרים באייפון והסרטון לא מועלה לשום מקום."
+      "answer": "את Grab Frame from Video Clips מורידים בחינם; תכונות ה-Pro הן רכישה מתוך האפליקציה. הפריימים מומרים באייפון והסרטון לא מועלה לשום מקום."
     },
     {
       "question": "אפשר לשמור פריים מסרטון כ-PNG?",

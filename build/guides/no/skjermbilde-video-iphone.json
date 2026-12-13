@@ -12,11 +12,11 @@
   "card_title": "Skjermbilde av video uten kvalitetstap",
   "card_summary": "Hvorfor skjermbildet er dårligere enn et ekte bilde, og hvordan du unngår det.",
   "lead": "Den raskeste måten å ta vare på et øyeblikk fra en video er et skjermbilde: sideknappen og volum opp samtidig. Men resultatet skuffer ofte. Her er hvorfor, og hva du kan gjøre i stedet.",
-  "quick_answer": "Et skjermbilde lagrer skjermen, ikke videoen: oppløsningen faller, kontrollene blir med og HDR-video blir mørk. For full kvalitet lagrer du bildet fra filen: på iOS 27 i Bilder (••• → lagre bilde), eller i Video To Photo – Grab Frame som PNG eller HEIC.",
+  "quick_answer": "Et skjermbilde lagrer skjermen, ikke videoen: oppløsningen faller, kontrollene blir med og HDR-video blir mørk. For full kvalitet lagrer du bildet fra filen: på iOS 27 i Bilder (••• → lagre bilde), eller i Grab Frame from Video Clips som PNG eller HEIC.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video",
+    "alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Skjermbilde eller ekte bilde?</h2><table><thead><tr><th></th><th>Skjermbilde</th><th>Bilde fra filen</th></tr></thead><tbody><tr><td>Oppløsning</td><td>Skjerm</td><td>Video (opptil 4K)</td></tr><tr><td>Kontroller, kanter</td><td>Ofte</td><td>Aldri</td></tr><tr><td>Presist øyeblikk</td><td>Vanskelig</td><td>Bilde for bilde</td></tr><tr><td>HDR-video</td><td>Mørkt eller blekt</td><td>Riktig konvertering</td></tr></tbody></table><h2>Den innebygde måten (iOS 27)</h2><p>Fra iOS 27 kan Bilder-appen selv lagre et bilde fra en video: åpne videoen, sett den på pause på riktig øyeblikk, trykk på <strong>•••</strong> og velg <em>Save Video Frame as Photo</em>. Bildet lagres som HEIF eller JPG, med videoens dato. Ett bilde om gangen.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Del videoen",
-        "text": "Trykk på Del i Bilder og velg Video To Photo – Grab Frame.",
+        "text": "Trykk på Del i Bilder og velg Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: det beste øyeblikket fra hvilken som helst video"
+        "image_alt": "Grab Frame from Video Clips: det beste øyeblikket fra hvilken som helst video"
       },
       {
         "name": "Stopp på bildet",
         "text": "Dra bildestripen. Den store forhåndsvisningen viser nøyaktig hva som lagres.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Knapp for å lagre bilde og brett med 4 lagrede bilder"
+        "image_alt": "Bildevelger med videoforhåndsvisning, filmstripe og knappen Grab Frame"
       },
       {
         "name": "Lagre",

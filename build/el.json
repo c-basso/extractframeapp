@@ -12,18 +12,18 @@
     "twitter_description": "Φωτογραφίες HD από βίντεο στο iPhone. JPG, PNG, HEIC, ZIP, PDF. Χωρίς σύνδεση, χωρίς ανέβασμα.",
     "geo_region": "GR",
     "geo_placename": "Ελλάδα",
-    "og_site_name": "Video To Photo - Grab Frame"
+    "og_site_name": "Grab Frame from Video Clips"
   },
   "hero": {
-    "logo_alt": "Εικονίδιο εφαρμογής Video To Photo – Grab Frame",
+    "logo_alt": "Εικονίδιο εφαρμογής Grab Frame from Video Clips",
     "title": "Φωτογραφία από βίντεο στο iPhone — το ακριβές καρέ, καθαρό",
     "title_html": "Βγάλτε <span class=\"grad-text\">φωτογραφία από βίντεο</span>. Το ακριβές καρέ, πεντακάθαρο.",
     "subtitle": "Σύρετε στη στιγμή και αποθηκεύστε ένα ή δεκάδες καρέ. Εξαγωγή σε JPG, PNG ή HEIC. Όλα γίνονται στο iPhone: χωρίς ανέβασμα, χωρίς λογαριασμό.",
-    "entity_definition": "Το Video To Photo – Grab Frame είναι εφαρμογή iPhone που βγάζει καρέ από βίντεο και τα αποθηκεύει ως φωτογραφίες υψηλής ανάλυσης. Όλη η επεξεργασία γίνεται στη συσκευή.",
+    "entity_definition": "Το Grab Frame from Video Clips είναι εφαρμογή iPhone που βγάζει καρέ από βίντεο και τα αποθηκεύει ως φωτογραφίες υψηλής ανάλυσης. Όλη η επεξεργασία γίνεται στη συσκευή.",
     "subheadline": "Κοινοποίηση από τις Φωτογραφίες, βρείτε τη στιγμή, αποθήκευση. Έτοιμο.",
-    "download_alt": "Λήψη του Video To Photo – Grab Frame από το App Store",
+    "download_alt": "Λήψη του Grab Frame from Video Clips από το App Store",
     "phone_text": "Πατήστε για να βγάλετε καρέ από βίντεο",
-    "qr_alt": "Κωδικός QR για λήψη του Video To Photo – Grab Frame",
+    "qr_alt": "Κωδικός QR για λήψη του Grab Frame from Video Clips",
     "qr_text": "Σαρώστε με την κάμερα του iPhone για εγκατάσταση",
     "bullets": [
       "Λειτουργεί χωρίς σύνδεση",
@@ -33,7 +33,7 @@
     ]
   },
   "app_info": {
-    "name": "Video To Photo – Grab Frame",
+    "name": "Grab Frame from Video Clips",
     "alternate_name": "Φωτογραφία από βίντεο — εφαρμογή καρέ για iPhone",
     "application_category": "PhotoApplication",
     "application_sub_category": "Φωτογραφία και βίντεο"
@@ -123,7 +123,7 @@
         "src": "screenshots/v2/1-cover-780.webp",
         "src_390": "/screenshots/v2/1-cover-390.webp",
         "src_780": "/screenshots/v2/1-cover-780.webp",
-        "alt": "Video To Photo – Grab Frame: η καλύτερη στιγμή από κάθε βίντεο",
+        "alt": "Grab Frame from Video Clips: η καλύτερη στιγμή από κάθε βίντεο",
         "title": "Η καλύτερη στιγμή",
         "caption": "Από κάθε βίντεο της βιβλιοθήκης."
       },
@@ -131,17 +131,17 @@
         "src": "screenshots/v2/2-choose-780.webp",
         "src_390": "/screenshots/v2/2-choose-390.webp",
         "src_780": "/screenshots/v2/2-choose-780.webp",
-        "alt": "Κουμπί αποθήκευσης καρέ και δίσκος με 4 αποθηκευμένα καρέ",
-        "title": "Αποθηκεύστε ό,τι σας αρέσει",
-        "caption": "Πατήστε Grab This Frame όσες φορές θέλετε."
+        "alt": "Επιλογέας καρέ με προεπισκόπηση βίντεο, λωρίδα καρέ και κουμπί Grab Frame",
+        "title": "Τα καλύτερα καρέ, επιλεγμένα αυτόματα",
+        "caption": "Βρείτε μόνοι σας τη στιγμή ή αφήστε την εφαρμογή να διαλέξει τα καλύτερα καρέ."
       },
       {
         "src": "screenshots/v2/3-preview-780.webp",
         "src_390": "/screenshots/v2/3-preview-390.webp",
         "src_780": "/screenshots/v2/3-preview-780.webp",
-        "alt": "Προεπισκόπηση που μεγεθύνει ένα αποθηκευμένο καρέ",
-        "title": "Κρατήστε τα καλύτερα",
-        "caption": "Μεγεθύνετε πριν την εξαγωγή."
+        "alt": "Πίνακας με δύο αποθηκευμένα καρέ και κουμπί εξαγωγής",
+        "title": "Κάθε καρέ πεντακάθαρο",
+        "caption": "Ελέγξτε τα καρέ που κρατήσατε και εξαγάγετέ τα σε πλήρη ποιότητα."
       },
       {
         "src": "screenshots/v2/4-export-780.webp",
@@ -181,7 +181,7 @@
     "text": "Φωτογραφίες HD από κάθε βίντεο"
   },
   "header": {
-    "app_name": "Video To Photo – Grab Frame"
+    "app_name": "Grab Frame from Video Clips"
   },
   "steps": {
     "heading": "Πώς βγάζω φωτογραφία από βίντεο στο iPhone",
@@ -192,19 +192,19 @@
         "name": "Κοινοποιήστε το βίντεο από τις Φωτογραφίες",
         "text": "Ανοίξτε το βίντεο στις Φωτογραφίες, πατήστε Κοινοποίηση και επιλέξτε την εφαρμογή. Ή ανοίξτε την εφαρμογή και διαλέξτε βίντεο. Η οθόνη καρέ ανοίγει αμέσως.",
         "image": "screenshots/v2/1-cover-780.webp",
-        "image_alt": "Video To Photo – Grab Frame: η καλύτερη στιγμή από κάθε βίντεο"
+        "image_alt": "Grab Frame from Video Clips: η καλύτερη στιγμή από κάθε βίντεο"
       },
       {
         "name": "Βρείτε τη στιγμή και αποθηκεύστε",
         "text": "Σύρετε τη λωρίδα καρέ στο σωστό καρέ και πατήστε αποθήκευση. Επαναλάβετε για κάθε καρέ που θέλετε.",
         "image": "screenshots/v2/2-choose-780.webp",
-        "image_alt": "Κουμπί αποθήκευσης καρέ και δίσκος με 4 αποθηκευμένα καρέ"
+        "image_alt": "Επιλογέας καρέ με προεπισκόπηση βίντεο, λωρίδα καρέ και κουμπί Grab Frame"
       },
       {
         "name": "Κρατήστε μόνο τα καλύτερα",
         "text": "Ανοίξτε τα καρέ σε πλήρη οθόνη, μεγεθύνετε για να ελέγξετε την ευκρίνεια και διαγράψτε τα θολά.",
         "image": "screenshots/v2/3-preview-780.webp",
-        "image_alt": "Προεπισκόπηση που μεγεθύνει ένα αποθηκευμένο καρέ"
+        "image_alt": "Πίνακας με δύο αποθηκευμένα καρέ και κουμπί εξαγωγής"
       },
       {
         "name": "Εξαγωγή και κοινοποίηση",
@@ -225,7 +225,7 @@
       "description": "Οδηγοί για φωτογραφίες από βίντεο στο iPhone: πιο καθαρά από στιγμιότυπο, αποθήκευση καρέ, πολλά καρέ μαζί, βίντεο σε PDF, thumbnail και JPG ή PNG.",
       "eyebrow": "Οδηγοί",
       "h1": "Φωτογραφία από βίντεο στο iPhone: όλοι οι οδηγοί",
-      "intro": "Κάθε οδηγός απαντά σε μία ερώτηση: τι μπορεί να κάνει μόνο του το iPhone (και τι όχι), και πώς γίνεται πιο γρήγορα με το Video To Photo – Grab Frame."
+      "intro": "Κάθε οδηγός απαντά σε μία ερώτηση: τι μπορεί να κάνει μόνο του το iPhone (και τι όχι), και πώς γίνεται πιο γρήγορα με το Grab Frame from Video Clips."
     },
     "labels": {
       "home": "Αρχική",
@@ -265,22 +265,22 @@
     "faq": [
       {
         "question": "Πώς βγάζω φωτογραφία από βίντεο στο iPhone;",
-        "answer": "Από το iOS 27 ανοίξτε το βίντεο στις Φωτογραφίες, κάντε παύση και αποθηκεύστε το καρέ μέσω ••• ως φωτογραφία (μία τη φορά). Σε παλαιότερο iOS ή όταν θέλετε πολλές φωτογραφίες σε JPG, PNG, HEIC, ZIP ή PDF, χρησιμοποιήστε το Video To Photo – Grab Frame.",
+        "answer": "Από το iOS 27 ανοίξτε το βίντεο στις Φωτογραφίες, κάντε παύση και αποθηκεύστε το καρέ μέσω ••• ως φωτογραφία (μία τη φορά). Σε παλαιότερο iOS ή όταν θέλετε πολλές φωτογραφίες σε JPG, PNG, HEIC, ZIP ή PDF, χρησιμοποιήστε το Grab Frame from Video Clips.",
         "guide": "fotografia-apo-video-iphone"
       },
       {
         "question": "Γιατί το στιγμιότυπο από βίντεο βγαίνει τόσο κακό;",
-        "answer": "Το στιγμιότυπο αποθηκεύει την οθόνη: ένα καρέ 4K μικραίνει στο μέγεθος της οθόνης, με κουμπί αναπαραγωγής ή μαύρες λωρίδες, και το βίντεο HDR βγαίνει σκοτεινό. Αποθηκεύστε το καρέ από το αρχείο με τις Φωτογραφίες στο iOS 27 ή με το Video To Photo – Grab Frame και εξαγάγετε σε PNG ή HEIC.",
+        "answer": "Το στιγμιότυπο αποθηκεύει την οθόνη: ένα καρέ 4K μικραίνει στο μέγεθος της οθόνης, με κουμπί αναπαραγωγής ή μαύρες λωρίδες, και το βίντεο HDR βγαίνει σκοτεινό. Αποθηκεύστε το καρέ από το αρχείο με τις Φωτογραφίες στο iOS 27 ή με το Grab Frame from Video Clips και εξαγάγετε σε PNG ή HEIC.",
         "guide": "screenshot-video-iphone-xoris-apoleia-poiotitas"
       },
       {
         "question": "Πώς αποθηκεύω καρέ από βίντεο ως φωτογραφία;",
-        "answer": "Κοινοποιήστε το βίντεο από τις Φωτογραφίες στο Video To Photo – Grab Frame, βρείτε το καρέ, αποθηκεύστε το και πατήστε Εξαγωγή. Καταλήγει στις Φωτογραφίες ή στα Αρχεία. Το αρχικό βίντεο δεν αλλάζει.",
+        "answer": "Κοινοποιήστε το βίντεο από τις Φωτογραφίες στο Grab Frame from Video Clips, βρείτε το καρέ, αποθηκεύστε το και πατήστε Εξαγωγή. Καταλήγει στις Φωτογραφίες ή στα Αρχεία. Το αρχικό βίντεο δεν αλλάζει.",
         "guide": "apothikeusi-kare-apo-video-iphone"
       },
       {
         "question": "Τι να κοιτάξω σε μια εφαρμογή για φωτογραφίες από βίντεο;",
-        "answer": "Τέσσερα πράγματα: ακριβή επιλογή καρέ, εξαγωγή στην ανάλυση του βίντεο, επεξεργασία στη συσκευή και μαζική εξαγωγή. Το Video To Photo – Grab Frame τα έχει όλα και εξάγει σε JPG, PNG, HEIC, ZIP ή PDF.",
+        "answer": "Τέσσερα πράγματα: ακριβή επιλογή καρέ, εξαγωγή στην ανάλυση του βίντεο, επεξεργασία στη συσκευή και μαζική εξαγωγή. Το Grab Frame from Video Clips τα έχει όλα και εξάγει σε JPG, PNG, HEIC, ZIP ή PDF.",
         "guide": "efarmogi-fotografia-apo-video"
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "question": "Πώς βλέπω ένα βίντεο καρέ-καρέ στο iPhone;",
-        "answer": "Κάντε παύση στο βίντεο στις Φωτογραφίες και σύρετε αργά τη λωρίδα καρέ. Στο Video To Photo – Grab Frame σύρετε με μεγάλη προεπισκόπηση και αποθηκεύετε αμέσως το σωστό καρέ.",
+        "answer": "Κάντε παύση στο βίντεο στις Φωτογραφίες και σύρετε αργά τη λωρίδα καρέ. Στο Grab Frame from Video Clips σύρετε με μεγάλη προεπισκόπηση και αποθηκεύετε αμέσως το σωστό καρέ.",
         "guide": "video-kare-kare-iphone"
       },
       {
@@ -300,12 +300,12 @@
       },
       {
         "question": "Πώς μετατρέπω βίντεο σε JPG ή PNG στο iPhone;",
-        "answer": "Με το Video To Photo – Grab Frame αποθηκεύετε τα επιλεγμένα καρέ σε JPG, PNG ή HEIC. JPG για αποστολή, PNG για επεξεργασία χωρίς απώλειες, HEIC για μικρά και καθαρά αρχεία.",
+        "answer": "Με το Grab Frame from Video Clips αποθηκεύετε τα επιλεγμένα καρέ σε JPG, PNG ή HEIC. JPG για αποστολή, PNG για επεξεργασία χωρίς απώλειες, HEIC για μικρά και καθαρά αρχεία.",
         "guide": "metatropi-video-se-jpg"
       },
       {
         "question": "Πώς φτιάχνω PDF από βίντεο;",
-        "answer": "Αποθηκεύστε τα βασικά καρέ στο Video To Photo – Grab Frame και επιλέξτε PDF στην εξαγωγή. Παίρνετε ένα PDF με τα καρέ, χρήσιμο για storyboard, σημειώσεις και αναφορές.",
+        "answer": "Αποθηκεύστε τα βασικά καρέ στο Grab Frame from Video Clips και επιλέξτε PDF στην εξαγωγή. Παίρνετε ένα PDF με τα καρέ, χρήσιμο για storyboard, σημειώσεις και αναφορές.",
         "guide": "video-se-pdf"
       },
       {
@@ -314,10 +314,10 @@
         "guide": "youtube-thumbnail-apo-video"
       }
     ],
-    "breadcrumb_home": "Video To Photo – Grab Frame",
+    "breadcrumb_home": "Grab Frame from Video Clips",
     "structured_data": {
       "software_application": {
-        "name": "Video To Photo – Grab Frame",
+        "name": "Grab Frame from Video Clips",
         "alternateName": "Φωτογραφία από βίντεο — εφαρμογή καρέ για iPhone",
         "applicationCategory": "PhotoApplication",
         "applicationSubCategory": "Φωτογραφία και βίντεο",

@@ -12,11 +12,11 @@
   "card_title": "Video ke JPG, PNG, atau HEIC",
   "card_summary": "Kegunaan setiap format dan cara mengekspor frame.",
   "lead": "Video tidak bisa langsung diubah menjadi satu JPG: foto selalu berasal dari frame yang dipilih. Pertanyaannya, simpan dalam format apa: JPG, PNG, atau HEIC. Masing-masing punya tempatnya.",
-  "quick_answer": "Pilih frame di Video To Photo – Grab Frame lalu ekspor ke JPG (terbuka di mana saja), PNG (lossless, untuk edit), atau HEIC (file kecil, untuk perangkat Apple). Banyak frame bisa disimpan sekaligus ke File, ZIP, atau PDF.",
+  "quick_answer": "Pilih frame di Grab Frame from Video Clips lalu ekspor ke JPG (terbuka di mana saja), PNG (lossless, untuk edit), atau HEIC (file kecil, untuk perangkat Apple). Banyak frame bisa disimpan sekaligus ke File, ZIP, atau PDF.",
   "published": "2026-10-01",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun",
+    "alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun",
     "hide_in_article": true
   },
   "intro_html": "<h2>Format mana yang dipilih?</h2><table><thead><tr><th>Format</th><th>Kelebihan</th><th>Kapan</th></tr></thead><tbody><tr><td>JPG</td><td>Didukung di mana saja</td><td>Berbagi, email, web</td></tr><tr><td>PNG</td><td>Lossless</td><td>Edit, thumbnail, teks di gambar</td></tr><tr><td>HEIC</td><td>File kecil</td><td>Galeri Foto, perangkat Apple</td></tr></tbody></table><h2>Cara bawaan (iOS 27)</h2><p>Mulai iOS 27, app Foto bisa menyimpan frame sendiri: buka video, jeda di momen yang diinginkan, ketuk <strong>•••</strong>, lalu pilih <em>Save Video Frame as Photo</em>. Foto disimpan dalam format HEIF atau JPG, dengan tanggal video. Satu frame setiap kali.</p><p>App Foto tidak menyediakan PNG maupun simpan massal. Untuk itu perlu aplikasi.</p>",
@@ -26,17 +26,17 @@
     "items": [
       {
         "name": "Buka video",
-        "text": "Di app Foto, ketuk Bagikan lalu pilih Video To Photo – Grab Frame.",
+        "text": "Di app Foto, ketuk Bagikan lalu pilih Grab Frame from Video Clips.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: momen terbaik dari video apa pun"
+        "image_alt": "Grab Frame from Video Clips: momen terbaik dari video apa pun"
       },
       {
         "name": "Pilih frame",
         "text": "Geser strip dan simpan frame yang diinginkan. Satu atau puluhan.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Tombol simpan frame dan baki berisi 4 frame tersimpan"
+        "image_alt": "Pemilih frame dengan pratinjau video, strip film, dan tombol Grab Frame"
       },
       {
         "name": "Pilih format",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Bagaimana mengubah video ke JPG di iPhone?",
-      "answer": "Pilih frame di Video To Photo – Grab Frame dan ekspor sebagai JPG. Di iOS 27, app Foto juga menyimpan frame dalam HEIF atau JPG."
+      "answer": "Pilih frame di Grab Frame from Video Clips dan ekspor sebagai JPG. Di iOS 27, app Foto juga menyimpan frame dalam HEIF atau JPG."
     },
     {
       "question": "PNG atau JPG?",

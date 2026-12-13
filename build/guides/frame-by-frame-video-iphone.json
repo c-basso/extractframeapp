@@ -11,11 +11,11 @@
   "card_title": "Go frame by frame through an iPhone video",
   "card_summary": "Find the precise moment in a video — and save it as a photo once you've found it.",
   "lead": "Checking a swing, a finish line, a trick or a blink needs more than play and pause. You need to crawl through the video one moment at a time. Here's how to do that on iPhone, and how to keep the frame you land on.",
-  "quick_answer": "In Photos, pause and drag slowly along the timeline strip to scrub; on iOS 27+ you can then save the frame with ••• → Save Video Frame as Photo. To collect several moments in one pass, open the clip in Video To Photo – Grab Frame, scrub the filmstrip while watching the large preview, and tap Grab This Frame on each.",
+  "quick_answer": "In Photos, pause and drag slowly along the timeline strip to scrub; on iOS 27+ you can then save the frame with ••• → Save Video Frame as Photo. To collect several moments in one pass, open the clip in Grab Frame from Video Clips, scrub the filmstrip while watching the large preview, and tap Grab Frame on each.",
   "published": "2026-09-28",
   "screenshot": {
     "src": "screenshots/v2/1-cover-780.webp",
-    "alt": "Video To Photo – Grab Frame: grab the best moments from any video",
+    "alt": "Grab Frame from Video Clips: grab the best moments from any video",
     "hide_in_article": true
   },
   "intro_html": "<h2>Frame by frame in the Photos app</h2><ol><li>Open the video and tap pause.</li><li>Touch the thumbnail strip (the timeline) at the bottom and drag slowly left or right.</li><li>Hold your finger on the strip for a moment to expand it for finer control.</li></ol><p>This is fine for viewing. Once you find the moment on iOS 27 or later, tap <strong>•••</strong> and choose <strong>Save Video Frame as Photo</strong> to keep it. On older iOS the only built-in option is a <a href=\"/guides/screenshot-video-iphone-without-losing-quality/\">screenshot, which loses quality</a> — and on any version, a frame grabber lets you keep several moments from the same pass.</p><h2>Why slow scrubbing matters</h2><p>At 30 fps, each frame lasts 33 milliseconds; at 60 fps, 17 ms. Blinks, ball contact and facial expressions change within a couple of frames, so the difference between a great still and a missed one is often one frame.</p>",
@@ -25,24 +25,24 @@
     "items": [
       {
         "name": "Open the video in the app",
-        "text": "Share the clip from Photos to Video To Photo – Grab Frame. It opens with a large preview and a filmstrip.",
+        "text": "Share the clip from Photos to Grab Frame from Video Clips. It opens with a large preview and a filmstrip.",
         "image": "screenshots/v2/1-cover-780.webp",
         "image_390": "/screenshots/v2/1-cover-390.webp",
-        "image_alt": "Video To Photo – Grab Frame: grab the best moments from any video"
+        "image_alt": "Grab Frame from Video Clips: grab the best moments from any video"
       },
       {
         "name": "Scrub slowly along the filmstrip",
         "text": "Drag in small movements and watch the preview. Go back and forth around the action until you land on the moment.",
         "image": "screenshots/v2/2-choose-780.webp",
         "image_390": "/screenshots/v2/2-choose-390.webp",
-        "image_alt": "Grab This Frame button with a tray of four grabbed frames from a cat video"
+        "image_alt": "Frame picker with a video preview, a filmstrip and the Grab Frame button"
       },
       {
         "name": "Grab it — and its neighbours",
-        "text": "Tap Grab This Frame, nudge a little and grab again. Compare them in the preview and keep the best.",
+        "text": "Tap Grab Frame, nudge a little and grab again. Compare them in the preview and keep the best.",
         "image": "screenshots/v2/3-preview-780.webp",
         "image_390": "/screenshots/v2/3-preview-390.webp",
-        "image_alt": "Frame Preview screen zooming into a grabbed video frame"
+        "image_alt": "Sheet with two grabbed frames and an Export button"
       },
       {
         "name": "Export the winner",
@@ -61,7 +61,7 @@
     },
     {
       "question": "How do I save the frame I found?",
-      "answer": "Open the video in Video To Photo – Grab Frame, scrub to the same moment and tap Grab This Frame, then export as JPG, PNG or HEIC."
+      "answer": "Open the video in Grab Frame from Video Clips, scrub to the same moment and tap Grab Frame, then export as JPG, PNG or HEIC."
     },
     {
       "question": "Is 60 fps better for frame by frame?",
